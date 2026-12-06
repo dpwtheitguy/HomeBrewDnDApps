@@ -1,0 +1,88 @@
+{
+  "personality": "BG3 Tabletop Enthusiast",
+  "review_type": "Targeted research/design proposal review; not app release acceptance",
+  "review_execution": "One review agent applied six named lenses sequentially; six independent humans are not claimed.",
+  "verdict": "passed_with_limits",
+  "verdict_scope": "Worked-example source/accounting coherence and honest research classification; not proof that1000items are gameplay-ready or buildable in the current app.",
+  "notes": "The580BG3 examples retain game source identity and do not automatically borrow game rarity as a2024 price. Alchemy, Combining, finiteforges/resources, moulds and dye additions are useful gaps. Those source examples still need individual tabletop conversion rather than a generic budget stamp.",
+  "evidence": {
+    "prototype_sha256": "dbe77d28d1e4c5d08b64e0621dbd14ee4cd81245bd504505173a5d1eb01d7bc4",
+    "features": 50,
+    "corpus_candidates": 1000,
+    "blocking_power_review_nodes": 1000,
+    "approved_playable_recipes": 0,
+    "example_total_cost_cp": 232505,
+    "example_solo_hours": 424,
+    "example_weight_lb_estimate": 2.1,
+    "example_requirements": {
+      "tool_proficiencies_and_access": [
+        "Woodcarver’s Tools",
+        "Painter’s Supplies",
+        "Jeweler’s Tools"
+      ],
+      "skill_proficiencies": [
+        "Arcana"
+      ],
+      "spells_prepared_on_each_enchanting_day": [
+        "Fireball"
+      ],
+      "enchanting_workdays": 50.0,
+      "dm_approval": "Whole item, material availability, quoted ornament appraisals and fractional-currency policy"
+    },
+    "source_checks": [
+      {
+        "url": "https://www.dndbeyond.com/sources/dnd/br-2024/magic-items",
+        "scope": "2024 magic crafting rarity/time/material requirements, spell preparation, category tools and slot/component rules for spells cast from items"
+      },
+      {
+        "url": "https://www.dndbeyond.com/sources/dnd/br-2024/magic-items-a-z#WandofFireballs",
+        "scope": "Rare, spellcaster attunement,7charges,1–3chargelevel3–5Fireball,DC15,dawn recharge and final-charge destruction"
+      },
+      {
+        "url": "https://www.dndbeyond.com/spells/2618887-fireball",
+        "scope": "2024Fireball normalcastingtime/range/shape/save/damage/ignition and scaling"
+      }
+    ]
+  },
+  "resolved_findings": [
+    {
+      "id": "RESEARCH-CASTING-WAIVER",
+      "status": "verified_fixed",
+      "recheck": "Current package explicitly records and validates uses_caster_spell_slots:false and requires_casting_components:false; decorative diamonds are not consumed on casting."
+    },
+    {
+      "id": "RESEARCH-CLUB-PROFICIENCY",
+      "status": "verified_fixed",
+      "recheck": "Club chassis explicitly identifies Simple Melee proficiency and Strength attack withPBonlyifproficient."
+    },
+    {
+      "id": "RESEARCH-ORNAMENT-WEIGHT",
+      "status": "verified_fixed",
+      "recheck": "Ornament weight is separately estimated+0.1lb; finalestimate2.1lb."
+    },
+    {
+      "id": "RESEARCH-LABOR-CLASSIFICATION",
+      "status": "verified_fixed",
+      "recheck": "Setting20gp is material allowance rather than paid labor; self-work remains16h and requirements separate tool/skill/spell domains."
+    }
+  ],
+  "scope_limits": [
+    {
+      "id": "RESEARCH-1000-BUILDABILITY",
+      "classification": "Goal not established by these artifacts",
+      "evidence": "Every candidate graph still includes blocking power review;0approved recipes. Graph shape and source discovery are not transactional creation, conversion completeness or balance approval.",
+      "required_before_claim": "Item-specific source powers, prerequisites, base forms/units, target rarity, total costs, work assignments and successful/negative creation/UAT evidence."
+    }
+  ],
+  "recommendations": [
+    "Keep whole-item rarity approval independent of source rarity and the number of selected power packages.",
+    "Encode per-stage actors/tools/spell-preparation eligibility before implementing hired jewelers and assistants.",
+    "Keep thefractional5CPwoodpolicy visibly configurable against the current app’s whole-GP convention.",
+    "Do not import this corpus as playable catalog data until record-level approval is complete."
+  ],
+  "limitations": [
+    "No Android or APK operation performed. Live0.6.0app is unchanged by this research.",
+    "No audit of all1000source powers and no certification of1000gameplay conversions.",
+    "Primary2024sources checked for the worked example/general framework; mythology verification limited to supplied source-discovery status."
+  ]
+}

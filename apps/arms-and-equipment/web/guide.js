@@ -243,14 +243,19 @@ function inspect(id, trigger, shopOffer) {
         inspection.appendChild(element("p", "Shop price · " + coins(shopOffer.price) + " · " + shopOffer.name, "rule"));
     }
     const price = item.market_price;
-    const priceRows = price ? [
+    const requiresVariant = price && price.quote_status === "requires_variant";
+    const variantRows = requiresVariant ? (price.variants || []).map(variant => [
+        variant.name + " · " + pretty(variant.rarity), coins(variant.value_cp) + " guide estimate"
+    ]) : [];
+    const priceRows = requiresVariant ? variantRows : price ? [
         ["Base cost", price.base_cost_gp + " gp"],
         ["Base buy", price.base_buy_gp + " gp"],
         ["Base sell", price.base_sell_gp + " gp"]
     ] : [];
-    if (price && price.decoration) priceRows.push(["Cosmetic premium", "+" + price.decoration.premium_gp + " gp included"]);
+    if (price && !requiresVariant && price.standard_value_cp != null) priceRows.unshift(["Guide price", coins(price.standard_value_cp)]);
+    if (price && price.decoration && !requiresVariant) priceRows.push(["Cosmetic premium", "+" + price.decoration.premium_gp + " gp included"]);
     const bg3Weapon = item.ruleset === "bg3" && item.type === "weapon";
-    const description = feetText((mechanics.variant_rules || {}).summary || item.description || (mechanics.reference_metadata || {}).source_note || "");
+    let description = feetText((mechanics.variant_rules || {}).summary || item.description || (mechanics.reference_metadata || {}).source_note || "");
     if (description) appendItemDescription(inspection, description);
     const rules = element("section");
     inspection.appendChild(rules);
@@ -266,6 +271,7 @@ function inspect(id, trigger, shopOffer) {
     inspection.appendChild(extra);
     itemDetails.then(supplements => {
         if (!extra.isConnected) return;
+        description = applySharedItemDescription(inspection, item, supplements[19], description);
         const present = addItemDetails(extra, item, supplements, trigger);
         if (extra.querySelector(".verified-bg3-summary")) statusLine.remove();
         if (!present && !bg3Weapon && !description && !rules.children.length) {
@@ -273,7 +279,7 @@ function inspect(id, trigger, shopOffer) {
         }
     });
     const ammunitionEnhancement = item.source_id === "open5e-srd-2024" && /^Ammunition \(\+[123]\)$/.test(item.name);
-    const variantPrices = {
+    const variantPrices = requiresVariant ? variantRows : {
         "open5e-srd-2024:srd-2024_ioun-stone": [["Value", "Varies by stone. See each variant’s rarity."]],
         "open5e-srd-2024:srd-2024_spell-scroll": [["Cantrip", "30 gp"], ["Level 1", "50 gp"]],
         "open5e-srd-2024:srd-2024_potions-of-healing": [["Common", "50 gp (equipment list)"],
@@ -283,6 +289,11 @@ function inspect(id, trigger, shopOffer) {
     if (variantPrices) {
         inspection.appendChild(element("h3", "Value by variant"));
         statList(inspection, variantPrices);
+        if (requiresVariant) {
+            inspection.appendChild(element("p", "Choose a variant before pricing this item. These are rarity-based guide estimates, not guaranteed shop quotes or crafting costs. This family entry has no single purchase price.", "rule"));
+            const variantSources = new Set((price.variants || []).flatMap(variant => (variant.source_refs || []).map(ref => ref.url)));
+            variantSources.forEach(url => inspection.appendChild(sourceLink(url, "Variant and value source")));
+        }
     } else if (price && ammunitionEnhancement) {
         inspection.appendChild(element("h3", "Value"));
         statList(inspection, [["Value basis", "Ten pieces are worth one potion of the same rarity."]]);
@@ -307,6 +318,7 @@ function inspect(id, trigger, shopOffer) {
                     : "Buy and sell use the BG3-style multiplier at neutral attitude and +0 Persuasion.";
         pricing.appendChild(element("p", quoteBasis, "meta"));
         if (price.appraisal_only) pricing.appendChild(element("p", "Indicative appraisal. Availability and resale depend on the campaign.", "meta"));
+        pricing.appendChild(element("p", "Shop quotes and budget filters use the guide price. Base buy and sell retain separate source/economy estimates for DM reference.", "meta"));
         inspection.appendChild(pricing);
     }
     inspection.appendChild(element("h3", "Source"));
@@ -382,7 +394,7 @@ function inspect(id, trigger, shopOffer) {
             node.tagName === "DT" ? node.textContent + " · " + node.nextElementSibling.textContent : node.textContent
     )).join("\n");
     const exportText = () => [item.name, classification, propertiesText, status, description, rulesText(),
-        price ? priceRows.map(([label, value]) => label + " · " + value).concat(price.method_label).join("\n") : "",
+        price ? priceRows.map(([label, value]) => label + " · " + value).concat(requiresVariant ? "Choose a variant; rarity-based guide estimates, not a single purchase quote." : price.method_label).join("\n") : "",
         ["Source · " + source, sourceUrl].filter(Boolean).join("\n"),
         note.value.trim() ? "Field notes\n" + note.value.trim() : ""].filter(Boolean).join("\n\n");
     const copyStatus = element("p", "", "meta");

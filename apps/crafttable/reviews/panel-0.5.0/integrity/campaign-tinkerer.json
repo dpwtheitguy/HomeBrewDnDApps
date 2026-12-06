@@ -1,0 +1,194 @@
+{
+  "personality": "Campaign Tinkerer",
+  "verdict": "passed_with_limits",
+  "release": "Crafttable0.5.0/code8; companion0.4.386/code392",
+  "review_execution": "One assigned agent applied five documented lenses with separately stated emphasis and verdicts, not five independent humans.",
+  "content_version": "2026-11-19.3",
+  "scope": {
+    "items": 156,
+    "recipes": 135,
+    "offline_cards": 149,
+    "shops": 11,
+    "new_recipes": [
+      "recipe:make-eyepatch",
+      "recipe:make-samurai-armor",
+      "recipe:make-katana",
+      "recipe:make-boomerang",
+      "recipe:make-grappling-hook",
+      "recipe:make-rope",
+      "recipe:make-crossbow-grappling-launcher"
+    ],
+    "new_local_items": [
+      "kahns:eyepatch",
+      "kahns:samurai-armor",
+      "kahns:katana",
+      "kahns:crossbow-grappling-launcher",
+      "kahns:boomerang"
+    ],
+    "focus": [
+      "explicit custom recipe appraisal versus source facts",
+      "active output promises survive removed recipes",
+      "reskin definitions do not overwrite originals",
+      "no custom editor falsely claimed"
+    ]
+  },
+  "features": {
+    "discovery-filters": {
+      "status": "reviewed",
+      "method": "code-inspection + isolated planner controls",
+      "reason": "Read rules-view predicates, recursive ingredient search, category/tool/time and Ready filtering. All135 recipe plans use same source-retaining engine paths. New names/summaries are searchable; no device interaction by this reviewer."
+    },
+    "ingredient-item-cards": {
+      "status": "reviewed",
+      "method": "packaged asset and schema inspection",
+      "reason": "All149 generated cards present, five local keys distinct from canonical IDs, structured provenance/base refs/source URLs valid. Inline definitions render via catalog_item_id || item.id; canonical144 mappings remain unchanged except two new supported components. Seven inline validation tests passed including JSON Schema."
+    },
+    "workshop-setup": {
+      "status": "reviewed",
+      "method": "source inspection + isolated engine negatives",
+      "reason": "Read native expected-revision CAS/save and setup draft/conflict handling. New recipes use existing tool vocabulary; missing tools and missing physical confirmation reject starts without state changes. Actual input and native saves belong to Android reviewers."
+    },
+    "inventory-protection": {
+      "status": "reviewed",
+      "method": "isolated packaged-engine execution",
+      "reason": "Protected woodworking materials block recursive launcher construction; invalid quantities/maps reject without mutation. Local outputs retain own inventory identities; partial use is exactly accounted."
+    },
+    "recursive-crafting-rules": {
+      "status": "reviewed",
+      "method": "isolated packaged-engine execution + data-ledger comparison",
+      "reason": "All135 recipes completed with exact allowed inputs; every empty state rejected unchanged. Launcher direct chain64hours, raw closure104hours/four operations. Five new designs plus two component recipes checked; source fidelity adjudication belongs to rules reviewers."
+    },
+    "plans-gathering": {
+      "status": "reviewed",
+      "method": "isolated packaged-engine execution + source inspection",
+      "reason": "Two launcher goals sharing one crossbow reserve it once. First can start, second rejects unchanged. All51 existing enchantment saved-plan workflows pass. UI gathering/basket paths inspected read-only."
+    },
+    "timed-projects": {
+      "status": "reviewed",
+      "method": "isolated packaged-engine execution",
+      "reason": "Launcher has no output at63hours, gives exactly one at64 and rejects repeated completion. Five new output agreements migrate/complete after recipe removal. Existing changed-output/duration fixture retains its original80hour one-item promise."
+    },
+    "regional-daily-shops": {
+      "status": "reviewed",
+      "method": "isolated dated stock fixtures + directory validation",
+      "reason": "All11 shops have stable stock on repeated date fixtures. New Wayfarer’s Workshop has shared identity, original-campaign provenance and consistent region/town. New special-gear offerings are actual stable shop stock, not guaranteed official-world availability."
+    },
+    "basket-pricing": {
+      "status": "reviewed",
+      "method": "isolated packaged-engine transactions",
+      "reason": "All217 offers for2026-11-19 purchased to stock limit; quote equals debit and standard per-item price, exhausted offer rejects unchanged, undo returns purse/inventory/stock. All merchants ignore legacy markup/Persuasion as intended."
+    },
+    "history-undo": {
+      "status": "reviewed",
+      "method": "isolated packaged-engine transactions + existing regressions",
+      "reason": "Purchase reversal conserves stock and purse; dependent events/transfers prevent inappropriate reversal. Full31 engine suite includes long-session compaction and duplicate-protected transfer receipts."
+    },
+    "save-restore-lifecycle": {
+      "status": "reviewed",
+      "method": "isolated JSON roundtrip/mutation + native source inspection",
+      "reason": "Malformed maps/types and unknown IDs reject. Old149-record baseline preserved byte-for-byte in newpack; new timed output snapshots survive JSON save and recipe removal. No OS lifecycle injection or user save changes performed here."
+    },
+    "exchange-deep-links": {
+      "status": "reviewed",
+      "method": "isolated engine + DEX/JavaScript inspection",
+      "reason": "All144 mapped identities roundtrip with duplicate and wrong-ruleset rejections. All5 local definitions reject outgoing and forged incoming transfers before ledger change. ActualDEX of BOTH APKs enforces companion392/CF8; JavaDEX and packagedJS guidance says0.5.0. Intent/deep-link code inspected; Android live dispatch belongs to separate reviewer."
+    },
+    "about-sources-credits": {
+      "status": "reviewed",
+      "method": "packaged UI/card/source inspection",
+      "reason": "Inline cards disclose reskin/homebrew basis, approved base identity, estimated standard value and unsupported Armory transfer. Central source/attribution credits retained; no new art family created. Actual compact rendering belongs to visual/platform reviewers."
+    }
+  },
+  "findings": [],
+  "positive_controls": {
+    "all_135_recipes_allowed_and_unready_negative_controls": {
+      "status": "passed",
+      "evidence": "135 recipes: exact inputs, output quantity, negative rejection preserves original fixture."
+    },
+    "all_51_upgrades_cannot_double_claim_or_consume_reserved_chassis": {
+      "status": "passed",
+      "evidence": "51 exact output identities and owned chassis consumed after saved-plan allocation."
+    },
+    "universal_prices_checkout_conservation_and_stock_rollback": {
+      "status": "passed",
+      "evidence": "217 current-date offers reconciled, exhausted and reversed without partial change."
+    },
+    "date_stock_stable_across_intervening_dates": {
+      "status": "passed",
+      "evidence": "All eleven shops use stateless local-date fixtures; rollback does not clear date-keyed purchases."
+    },
+    "malformed_save_types_and_unknown_ids_rejected": {
+      "status": "passed",
+      "evidence": "9 rejected malformed fixture types/IDs."
+    },
+    "active_project_terms_survive_changed_recipe_requirements_duration_and_output": {
+      "status": "passed",
+      "evidence": "The old 80-hour one-longsword agreement survives a version2 nine-output one-hour content fixture."
+    },
+    "transfer_roundtrip_all144_mapped_identities_and_duplicates": {
+      "status": "passed",
+      "evidence": "144 mappings preserve one owner per quantity and reject duplicate receipt/wrong ruleset."
+    },
+    "physical_material_flag_nonempty_recipe_contract": {
+      "status": "passed",
+      "evidence": {
+        "declared": true,
+        "actualGate": true,
+        "readyWithoutConfirmation": false,
+        "expectedReady": false
+      }
+    },
+    "new_local_items_reject_transfer_before_any_debit": {
+      "status": "passed",
+      "evidence": "5 local definitions rejected without changing any ledger"
+    },
+    "new_kit_direct_and_recursive_paths_conserve_owned_components": {
+      "status": "passed",
+      "evidence": {
+        "direct_hours": 64,
+        "recursive_hours": 104,
+        "operations": 4,
+        "protected_material_rejected": true
+      }
+    },
+    "saved_kit_and_cultural_outputs_survive_recipe_removal": {
+      "status": "passed",
+      "evidence": "5 new output agreements survive recipe removal"
+    },
+    "two_saved_kit_goals_cannot_reserve_one_crossbow_twice": {
+      "status": "passed",
+      "evidence": "One owned crossbow reserved once; later goal rejected unchanged"
+    }
+  },
+  "negative_controls": [
+    "Empty starts for all135recipes reject unchanged",
+    "Local item transfer and forged canonical claim reject unchanged for all5localdefs",
+    "Two saved launcher goals cannot reserve one crossbow twice",
+    "Protected material blocks raw launcher chain",
+    "Insufficient physical approval blocks direct launcher start",
+    "Stock exhaustion after full purchase rejects unchanged",
+    "Unknown IDs/malformed map types reject",
+    "Duplicate timed completion/transfer receipts reject"
+  ],
+  "apk_sha256": "880333872a9528cbb4407316cfcddd1bdd1aa0a3aa071d02157bc0629a6ccc85",
+  "companion_apk_sha256": "0a1f7523287bb0169274e50ef3c4c5d6333df6c4e6d4b8ca614ca6efca2716dd",
+  "content_sha256": "392e0426a0757c33f74673879c446726a0b3dc5a11f361241ea602dd824b5abe",
+  "evidence": [
+    "apk-evidence.json",
+    "probe.js",
+    "probe-results.json",
+    "crafttable-available-dex.txt",
+    "armory-available-dex.txt"
+  ],
+  "limitations": [
+    "No live Android/emulator/physical-device operation. Code inspection is distinguished from isolated engine and actual packaged assets.",
+    "This review does not adjudicate every gameplay interpretation; source/legacy balance belongs to the rules and conversion reviewers.",
+    "Five newly defined ordinary/cultural items deliberately cannot transfer to Armory until a canonical catalog integration is made. Their cards state this; supportedHook/Rope transfer mappings are present.",
+    "Manual inventory bookkeeping and editable exported backups are not treated as a secure multiplayer authority."
+  ],
+  "lessons": {
+    "onboarding": "A cultural name must not reuse a differently powered BG3 identity. Local definitions require their own namespaced IDs, explicit source basis and prices; mapped components require compatible receiver versions.",
+    "reviewer": "Test direct, recursive and competing-plan routes using the actual packaged engine, and distinguish local inspection from supported transfer.",
+    "deterministic_regression": "Keep135route positive/negative controls, five unmapped transfer rejects, component conservation, removed-recipe snapshots and dated universal-price stock fixtures."
+  }
+}

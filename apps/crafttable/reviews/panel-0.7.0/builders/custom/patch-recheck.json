@@ -1,0 +1,185 @@
+{
+  "verdict": "passed_with_limits",
+  "features": {
+    "discovery-filters": {
+      "status": "reviewed",
+      "reason": "Migration-focused disposition: Owned-armor search uses current label, notes and base name; creative terms are text, not gameplay filters.",
+      "method": "Shared-DB migration-focused Builder_Custom code inspection and isolated packaged-engine execution; Packaged UI renderEquipmentInstances inspection; current label/notes execution"
+    },
+    "ingredient-item-cards": {
+      "status": "reviewed",
+      "reason": "Migration-focused disposition: Literal custom labels and multiline HTML-like notes remain text; base +1 card identity is retained.",
+      "method": "Shared-DB migration-focused Builder_Custom code inspection and isolated packaged-engine execution; Packaged handler minimal-DOM probe; engine identity assertions; actual Android literal-text rendering and screenshot inspection at200%font"
+    },
+    "workshop-setup": {
+      "status": "reviewed",
+      "reason": "Migration-focused disposition: Real Smith’s Tools requirement and DM approval stay separate from names and notes.",
+      "method": "Shared-DB migration-focused Builder_Custom code inspection and isolated packaged-engine execution; startModification source inspection and equipment regression controls"
+    },
+    "inventory-protection": {
+      "status": "reviewed",
+      "reason": "Migration-focused disposition: Protected/reserved armor cannot be individualized; changing a name consumes no extra suit.",
+      "method": "Shared-DB migration-focused Builder_Custom code inspection and isolated packaged-engine execution; Isolated protected/reserved controls and two-suit ownership tests"
+    },
+    "recursive-crafting-rules": {
+      "status": "reviewed",
+      "reason": "Migration-focused disposition: Renaming an instance does not enter recursive recipe inputs or invent mechanical powers.",
+      "method": "Shared-DB migration-focused Builder_Custom code inspection and isolated packaged-engine execution; Packaged engine plan before/after creative edit; installed rules remain snapshotted"
+    },
+    "plans-gathering": {
+      "status": "reviewed",
+      "reason": "Migration-focused disposition: Cosmetic edits do not modify plan results or reserved supplies.",
+      "method": "Shared-DB migration-focused Builder_Custom code inspection and isolated packaged-engine execution; Packaged engine plan/planAll before/after assertions"
+    },
+    "timed-projects": {
+      "status": "reviewed",
+      "reason": "Old5-hour project retains16-hour/25material terms while new-generation project uses24-hour/30material terms; rollback honors both.",
+      "method": "generation-probe.cjs round1, actual packaged engine plus synthetic coherent reference revisions"
+    },
+    "regional-daily-shops": {
+      "status": "reviewed",
+      "reason": "Migration-focused disposition: Evocative Diamond/Fireproof/+99 labels do not change store stock or create shop inventory.",
+      "method": "Shared-DB migration-focused Builder_Custom code inspection and isolated packaged-engine execution; Packaged stock date/shop before/after assertion; not a full shop-date acceptance"
+    },
+    "basket-pricing": {
+      "status": "reviewed",
+      "reason": "Migration-focused disposition: Decorative text cannot alter published aggregate price or basket quote.",
+      "method": "Shared-DB migration-focused Builder_Custom code inspection and isolated packaged-engine execution; Packaged price and quoteBasket before/after assertions"
+    },
+    "history-undo": {
+      "status": "reviewed",
+      "reason": "Migration-focused disposition: Latest label edit undo preserves active work, costs and installed rules; repeated undo is denied.",
+      "method": "Shared-DB migration-focused Builder_Custom code inspection and isolated packaged-engine execution; Isolated stateful execution; 30 edit/restore loop"
+    },
+    "save-restore-lifecycle": {
+      "status": "reviewed",
+      "reason": "Freshfinalgenerationbounces andold/new agreementchecks pass; finalCFnativeeligibilityrejections preserveprivate state. Prioractualcorruption/peerrepair UI retainedsamepersonalJSONandprivateXMLbytes.",
+      "method": "11generation scenarios, generation-results.json; profile-python-validation.json validates both internally coherent candidates; actualnativepeerrepair with bothCFDBsnapshots corrupt, results.json"
+    },
+    "exchange-deep-links": {
+      "status": "reviewed",
+      "reason": "Migration-focused disposition: Individualized armor is deliberately excluded from flattened catalog transfers; names do not replace base identity.",
+      "method": "Shared-DB migration-focused Builder_Custom code inspection and isolated packaged-engine execution; prepareTransfer code review and equipment regression negative control"
+    },
+    "about-sources-credits": {
+      "status": "reviewed",
+      "reason": "Actual Sharedlibrary panel readable wide/360px, four46px-high updatebuttons, dirtydraftprotection, peer-copyconfirmation and nativepicker cancellation verified.",
+      "method": "RealWebView/nativecontrols; shared-wide.png/shared-compact.png; no DOM mocks for final UI."
+    },
+    "armor-customization": {
+      "status": "reviewed",
+      "reason": "Fresh11generationprobes on actual25fc/a3fdpack pass. Engine andcraftingJSONarebyteidentical to reviewed3a31pair. FinalnativeCFrejectsbothcoherentarmor eligibilitymutationsbeforeactivation, preservingcurrentpointerandpersonalstate.",
+      "method": "Packaged engine/verified virtual JSON; synthetic generation execution; coherent candidate validation; native import pending"
+    },
+    "shared-content-library": {
+      "status": "reviewed",
+      "reason": "Finala3fdpack is identical in bothAPKs; narrowrawvaries classification verified; actualCFnative54/54 includes bothownedarmor mutationrejects preservingpointer/private. Finalgeneration11cases pass after extraction; prioractualUIrecovery evidence remains explicitlycandidatebound.",
+      "method": "Seven actualAndroidUIcontrols with real native confirm/documentpicker and CF-reference-only corruption; screenshots inspected; private workshop bytes and state JSON compared exactly.; independently inspected final native-import-final-results.json target cases; final-current/artifact-parity.json; release-current/artifact-parity.json +raw-varies-controls.json +native-import-release-cf-results.json"
+    }
+  },
+  "findings": [
+    {
+      "id": "CUSTOM-SDB-001",
+      "severity": "P2",
+      "status": "verified_fixed",
+      "title": "A coherent library reclassification can strand an existing custom armor instance",
+      "reproduction": [
+        "Own and individualize kahns:samurai-armor; keep personal name/notes.",
+        "Candidate changes equipment_profile.kind armor→gear (or category medium→shield), removes thatIDfromarmor-spikes compatible_item_ids, coherently updates bothvirtualJSONaliases, normalizeddefinitions andchecksum metadata.",
+        "Candidate freshengineandPythonvalidate_databasepass. Itsid/ruleset/unit/catalog mappingcontractunchanged.",
+        "Candidate engine migrate(existing save) throws Unknown or duplicate owned armor instance. Native acceptance currently pending root matrix."
+      ],
+      "expected": "Reject incompatible owned-armor eligibility change before activation; preserve current library and save.",
+      "actual": "Final native import matrix rejects both coherent Samurai kind/category candidates before activation; active pointer and private personal state preserved. Positive generation/reference/terms cases pass current packaged engine.",
+      "positive_control": "Valid name/reference/modification term revision preserves original personal state and existing signed agreement; new project uses updated terms.",
+      "negative_control": "Kind→gear and category→shield both reproduced; candidate itself engine-valid after removing incompatible future-mod target.",
+      "evidence": [
+        "outputs/shared-db-2026-11-28/builder-custom/generation-results.json",
+        "outputs/shared-db-2026-11-28/builder-custom/profile-python-validation.json",
+        "outputs/shared-db-2026-11-28/builder-custom/profile-fixtures.json",
+        "outputs/shared-db-2026-11-28/native-import-final-results.json",
+        "outputs/shared-db-2026-11-28/builder-custom/final-current/generation-results.json",
+        "outputs/shared-db-2026-11-28/native-import-release-cf-results.json",
+        "outputs/shared-db-2026-11-28/builder-custom/release-current/generation-results.json"
+      ],
+      "lesson": "Onboarding compatibility needs derived owned-instance eligibility, beyond stable IDs and units. Review coherent semantic reclassification of an unmapped owned base. Deterministic native rejection must preserve personal state, active pointer and generation.",
+      "fix": "ContentRepository compatibility contract now includes CraftingAuthoringValidator.isArmor for every existing crafting ID; coherent eligibility flips should reject before pointer change."
+    }
+  ],
+  "limitations": [
+    "Final approval is Builder_Custom-specific. The narrow change classifies four source-rarity-varies families as magical/varies; their retained source guide/reference appraisals were observed, not independently reappraised. Explicit variant onboarding for those families remains future work. Only the authored six Giant Strength variants currently require a null parent scalar quote.",
+    "Final25fc/4449/a3fd pair was independently rechecked through current extractedengine/content generationprobes, sharedDBclassification/parity and actualCFnative54/54 evidence. SevenactualUI/recovery controls ran on preceding0.7.0candidate29f8/157c; finalAndroid/SAF/interop matrix belongs to root.",
+    "SuccessfulSAFselection harness was authored and syntaxchecked bythisreviewer; subsequentactualSAFruns are root-owned andnotclaimed as independent Builder_Customexecution.",
+    "ActualrollbackUI was not independently completed bythisreviewer; root native matrix coverslibraryoperations.",
+    "Physicalhardware,otherAndroid/WebViewversions,TalkBack andiOS remainoutside thisreview.",
+    "GenericExcalibur form/color/gem/powercomposer remainsresearch-only."
+  ],
+  "apk_sha256": "25fcd0354a45319ff62dc75ce455feb2af80df2bed581909f030a2fa0749f0e7",
+  "content_sha256": "a3fd26ced895e9f955cc70663e4ee89d8b4e9509af61dd8bb114cdcc10c13de7",
+  "build": "Crafttable0.7.0code11",
+  "rounds": [
+    {
+      "round": 1,
+      "scenarios": 5,
+      "result": "Reference rename/terms revision, personal byte preservation, twin edit, old/new contracts androllback pass."
+    },
+    {
+      "round": 2,
+      "scenarios": 4,
+      "result": "Samurai baseline positive andtwo coherent eligibility mutation hazards confirmed; rollback Unicode state conserved."
+    },
+    {
+      "round": 3,
+      "scenarios": 8,
+      "result": "15generation bounces+undo and6actual packaged shared-content.js dirty/cancel handler controls pass."
+    }
+  ],
+  "evidence": [
+    "outputs/shared-db-2026-11-28/builder-custom/artifact-parity.json",
+    "outputs/shared-db-2026-11-28/builder-custom/generation-results.json",
+    "outputs/shared-db-2026-11-28/builder-custom/update-panel-results.json",
+    "outputs/shared-db-2026-11-28/builder-custom/final/artifact-parity.json",
+    "outputs/shared-db-2026-11-28/builder-custom/final/generation-results.json",
+    "outputs/shared-db-2026-11-28/builder-custom/android/results.json",
+    "outputs/shared-db-2026-11-28/builder-custom/final-current/artifact-parity.json",
+    "outputs/shared-db-2026-11-28/builder-custom/final-current/generation-results.json",
+    "outputs/shared-db-2026-11-28/native-import-final-results.json",
+    "outputs/shared-db-2026-11-28/builder-custom/release-current/artifact-parity.json",
+    "outputs/shared-db-2026-11-28/builder-custom/release-current/generation-results.json",
+    "outputs/shared-db-2026-11-28/builder-custom/release-current/raw-varies-controls.json",
+    "outputs/shared-db-2026-11-28/native-import-release-cf-results.json"
+  ],
+  "companion_apk_sha256": "4449cedfee47adfdb452a92a30a692db17d32944c456b9b11862b53cb156d89e",
+  "content_version": "1.2e5c08851c276dd162dea004",
+  "android_evidence": {
+    "path": "outputs/shared-db-2026-11-28/builder-custom/android/results.json",
+    "checks": 7,
+    "workshop_sha256": "4f14f2d2babf0cee18168891cc421ae54ed3bc18fe958abd44713d34a66664f2",
+    "state_byte_exact": true
+  },
+  "release_targeted_recheck": {
+    "method": "Fresh final APK extraction +verifiedsharedDB read +11isolatedgenerationcases +4rawvariesclassificationSQLcontrols +directfinalnativeCFeligibilityevidenceinspection",
+    "engine_and_crafting_byte_identical_to_previous_review": true,
+    "generation_cases": 11,
+    "raw_varies_families": 4,
+    "native_cf_cases": 54,
+    "device_used": false
+  },
+  "reviewer": "Builder_Custom",
+  "per_lens_verdicts": {
+    "Builder_Custom": {
+      "verdict": "passed_with_limits",
+      "reason": "Finalpackagedtargeted11generationcases and4classificationcontrols pass; currentCFnative54/54verifiesownedarmorcompatibilityrejections; explicitprice/variant/UIcandidate limitations retained."
+    }
+  },
+  "issue_rechecks": [
+    {
+      "id": "CUSTOM-SDB-001",
+      "status": "verified_fixed",
+      "evidence": [
+        "outputs/shared-db-2026-11-28/native-import-release-cf-results.json owned-armor-kind-change /owned-armor-category-change",
+        "outputs/shared-db-2026-11-28/builder-custom/release-current/generation-results.json"
+      ]
+    }
+  ]
+}

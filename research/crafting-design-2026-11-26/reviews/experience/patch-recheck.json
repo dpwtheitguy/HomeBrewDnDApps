@@ -1,0 +1,90 @@
+{
+  "review_scope": "Research artifact clarity and workflow proposal only",
+  "date": "2026-11-26",
+  "method": [
+    "Read regenerated worked example and summary",
+    "Parsed corpus counts and block/approval states",
+    "Checked explicit prerequisite separation, accounting sums and readable spell/charge text"
+  ],
+  "artifacts": [
+    {
+      "path": "research/crafting-design-2026-11-26/features-50.json",
+      "sha256": "2432b2fd2376a58a5b40413a0f7f20688a1d6d4ea62bfc92c1a4064fe9198c95"
+    },
+    {
+      "path": "research/crafting-design-2026-11-26/features-50.csv",
+      "sha256": "39d75e41360f172f21f61339b659b582ddb5fc87d1ef3eae22b73dd806d4bb17"
+    },
+    {
+      "path": "research/crafting-design-2026-11-26/magic-item-corpus-1000.json",
+      "sha256": "0ee7837183996ce7f5e390aad485c6d8fa82b66bf0895d2bfa2e0b7ad4459892"
+    },
+    {
+      "path": "research/crafting-design-2026-11-26/magic-item-corpus-1000.csv",
+      "sha256": "ec562cbb5e31a57241d41b6793219698b06629602ea4949bc9cd9158304f036e"
+    },
+    {
+      "path": "research/crafting-design-2026-11-26/excalibur-fireball-club-example.json",
+      "sha256": "2c53187d1ceb4a6781a5dd1c180e64e96c776dd5d6354a1e0d32e3479b3420dc"
+    },
+    {
+      "path": "research/crafting-design-2026-11-26/research-summary.json",
+      "sha256": "bcee51845b458d972885a283719adf4303298cd27e6b1a407d47e0918d60d3dc"
+    }
+  ],
+  "checks": {
+    "readable_generated_prose": true,
+    "acyclic_paths_explicitly_still_blocked": 1000,
+    "approved_playable_recipes": 0,
+    "mythological_index_examples": 25,
+    "published_fantasy_examples": 975,
+    "requirements_separate_tools_skills_spells_approval": true,
+    "fireball_prepared_each_of_50_enchanting_days": true,
+    "estimated_weight_lb": 2.1,
+    "cost_sum_cp": 232505,
+    "hours_sum": 424,
+    "slot_component_waiver_explicit": true
+  },
+  "issue_rechecks": [
+    {
+      "id": "RESEARCH-UX-01",
+      "status": "verified_fixed",
+      "evidence": "Example/summary prose has normal spacing for CP/GP, actions, spell levels, charges and limitations."
+    },
+    {
+      "id": "RESEARCH-UX-02",
+      "status": "verified_fixed",
+      "evidence": "Summary now labels1000acyclicplanningpaths, separately1000pathswithblockingreviews and0approvedplayablerecipes; misleading structural_routes_passed key removed."
+    },
+    {
+      "id": "RESEARCH-UX-03",
+      "status": "verified_fixed",
+      "evidence": "Top-level requirements separate toolproficiency/access, Arcana skill, Fireball each of50enchantingdays and explicit DM/currency/appraisal decisions."
+    }
+  ],
+  "per_lens_verdicts": {
+    "Visual Presentation": {
+      "verdict": "passed_with_limits",
+      "scope": "Original design/artifact review plus targeted output-clarity recheck; no app/device or1000gameplay-conversion acceptance."
+    },
+    "Distracted Player": {
+      "verdict": "passed_with_limits",
+      "scope": "Original design/artifact review plus targeted output-clarity recheck; no app/device or1000gameplay-conversion acceptance."
+    },
+    "Apprentice Crafter": {
+      "verdict": "passed_with_limits",
+      "scope": "Original design/artifact review plus targeted output-clarity recheck; no app/device or1000gameplay-conversion acceptance."
+    },
+    "Device & Platform Reviewer": {
+      "verdict": "passed_with_limits",
+      "scope": "Original design/artifact review plus targeted output-clarity recheck; no app/device or1000gameplay-conversion acceptance."
+    }
+  },
+  "original_reports_retained": true,
+  "limitations": [
+    "A source index attestation is not a primary narrative audit or confirmation of magical powers.",
+    "The1000corpus examples do not have1000approvedplayablerecipes; all retain blocking review steps.",
+    "The example Rare whole-item balance and ornament/time/currency prices remain authored proposals requiring DM approval.",
+    "No actual UI, Android, physical tablet, old WebView, TalkBack or iOS behavior was tested."
+  ]
+}

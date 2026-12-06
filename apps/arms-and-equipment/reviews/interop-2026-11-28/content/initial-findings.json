@@ -1,0 +1,100 @@
+{
+  "scope": "1000 selected stable IDs, all144 mapped definitions plus856 unsupported negative cases;156convertedprofiles all unsupported by current craftingpack.",
+  "method": "One reviewer applied four named lenses; structured all-ID screening, mapped panel/identity/effectiveprice comparison, selected code/primary-source interpretation. Native/UIcaptures supplied by root separately.",
+  "initial_armory_apk_sha256": "e7dc6518fd5f532b017bfb6023d315cfc42da0fa3cae0997240fad9222a39e56",
+  "crafttable_apk_sha256": "c35b96088dee48bc24348eec058eeb703c41a2db78efb92629a31a60915351e8",
+  "initial_verdict": "failed_actionable_content_conflicts",
+  "findings": [
+    {
+      "id": "CONTENT-001",
+      "severity": "P2",
+      "affected_ids": [
+        "bg3-wiki:8440",
+        "bg3-wiki:8510"
+      ],
+      "observation": "Crafttable contains already-reviewed source-backed notes for dialog check/hostility and BG3 Intelligence-only implementation behavior, and toxin save-Advantage implementation exception; Armory fullcard lacked these details.",
+      "fix": "Shared authored overlay with exact existing notes and pinnedlinks consumed by both readers; no source archive edit.",
+      "expected": "Moving the same item between apps must not silently hide outcome-relevant qualifications.",
+      "observed_armory_apk_sha256": "e7dc6518fd5f532b017bfb6023d315cfc42da0fa3cae0997240fad9222a39e56"
+    },
+    {
+      "id": "CONTENT-002",
+      "severity": "P2",
+      "affected_ids": [
+        "bg3-wiki:13641"
+      ],
+      "observation": "Armory raw visible description says extract three petals to make Potion of Superior Healing directly, whereas its own curatedpanel and Crafttable require first Salts of Musk Creeper then any Suspension.",
+      "fix": "Authored source-backed summary overlay replaces visible/copy/share/PDF summary; preserves raw catalog record and hash.",
+      "expected": "Concise summary must not contradict full recipe.",
+      "observed_armory_apk_sha256": "e7dc6518fd5f532b017bfb6023d315cfc42da0fa3cae0997240fad9222a39e56"
+    },
+    {
+      "id": "CONTENT-003",
+      "severity": "P2",
+      "affected_ids": [
+        "BG3 sharedrecipe cohort26",
+        "physicalmaterial linkedroutes10"
+      ],
+      "observation": "Armory sharedrecipe card omits known-recipe/outside-combat/DM approval conditions visible in Crafttable, and ignores physical_materials_required when inputs are nonempty.",
+      "fix": "Exact existing BG3 scope paragraph and physicalmaterial confirmation field added to Armory consumer.",
+      "expected": "Recipe preview must preserve gameplay prerequisites when read in companion.",
+      "observed_armory_apk_sha256": "e7dc6518fd5f532b017bfb6023d315cfc42da0fa3cae0997240fad9222a39e56"
+    },
+    {
+      "id": "CONTENT-004",
+      "severity": "P3",
+      "affected_ids": [
+        "bg3-wiki:13641"
+      ],
+      "observation": "Root visually inspected first patched YellowMusk screenshot and found two source links running together as Source for clarified summarySource for clarified summary.",
+      "fix": "Numbered Summary source1/2 links with visible middle-dot separator; URLs retained and export summary unchanged.",
+      "expected": "Adjacent citations must be individually readable and clearly separated.",
+      "observed_armory_apk_sha256": "2f8d2f9d40f275dbfb65d94f9ed752f4af042365c927be7d35e40fdb20af9030"
+    },
+    {
+      "id": "CONTENT-005",
+      "severity": "P2",
+      "affected_ids": [
+        "open5e-srd-2024:srd-2024_potion-of-giant-strength"
+      ],
+      "observed_armory_apk_sha256": "953460b59fb2320cdb9076bee56397fdfea360387f5776583325167989337faa",
+      "observation": "Family card variant table spans Uncommon/Rare/VeryRare/Legendary but displays Basecost50/Buy125/Sell20 as one low-confidence category appraisal with no selected subtype. Bothwideandcompactcaptures confirm.",
+      "expected": "A variable-rarity family must not present one low-category appraisal as allvariants price. Distinguishguideestimatesbysubtype andrequireselection.",
+      "proposed_fix": "Use existingfamilypricepresentation pattern to show Hill200/Frost-or-Stone2000/Fire2000/Cloud20000/Storm100000gp raritybasedconsumableguideestimates, with primarysource and explicitDMavailability/pricecaveat; no rawsourcearchive change.",
+      "source_basis": [
+        {
+          "url": "https://www.dndbeyond.com/sources/dnd/br-2024/magic-items-a-z#PotionofGiantStrength",
+          "claim": "Variant rarities Uncommon,Rare,Rare,VeryRare,Legendary."
+        },
+        {
+          "url": "https://www.dndbeyond.com/sources/dnd/br-2024/magic-items#MagicItemRarity",
+          "claim": "Rarity values400,4000,40000,200000gp; halveconsumablevalue otherthanSpellScroll."
+        }
+      ],
+      "scope_note": "Unsupported by Crafttable; this is a selected Armory card quality defect, not a shareditemquoteconflict. No code changed pending root decision."
+    }
+  ],
+  "false_positives": [
+    {
+      "kind": "six-dormant-price_cp-estimates",
+      "status": "not_a_defect",
+      "reason": "Effective engine.price prefers nonnull source_value_cp, matching all144 Armory basevalues; temporary proposed edits reverted."
+    },
+    {
+      "kind": "six-null-toy-descriptions",
+      "status": "not_a_defect",
+      "reason": "Armory falls back to source_note; no combat powers promised. Native unsupported-transfer checks remain required."
+    }
+  ],
+  "evidence": [
+    "outputs/armory-crafttable-interop-2026-11-28/content/1000-dispositions.json",
+    "outputs/armory-crafttable-interop-2026-11-28/content/source-review.json",
+    "outputs/armory-crafttable-interop-2026-11-28/content/builder-refactor-parity.json"
+  ],
+  "limitations": [
+    "No1000-item fresh publisher/source verification claimed.",
+    "Legacy conversions are checked here for schema/comparator/provenance and exclusion from unsupported transfer, not newly certified balance.",
+    "No physical tablet actions by this reviewer.",
+    "Final packaged Android corrected-summary/Copy and note/disclosure rechecks pending root finalbuild."
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "armory_apk_sha256": "953460b59fb2320cdb9076bee56397fdfea360387f5776583325167989337faa",
+  "crafttable_apk_sha256": "c35b96088dee48bc24348eec058eeb703c41a2db78efb92629a31a60915351e8",
+  "scope": "Focused interoperability of1000selectedIDs:144mapped positivecases and856unsupportednegativecases. CONTENT005isOPEN Armory-only quality followup; not1000freshsource/pricingcertification.",
+  "per_lens_verdicts": {
+    "Player": {
+      "verdict": "passed_with_limits",
+      "scope": "Focusedinterop with closedCONTENT001-004; openArmory-onlyCONTENT005 on unsupportedIDexplicitlyexcludedfromblanketqualityclaim."
+    },
+    "DM": {
+      "verdict": "passed_with_limits",
+      "scope": "Focusedinterop with closedCONTENT001-004; openArmory-onlyCONTENT005 on unsupportedIDexplicitlyexcludedfromblanketqualityclaim."
+    },
+    "Rules Lawyer": {
+      "verdict": "passed_with_limits",
+      "scope": "Focusedinterop with closedCONTENT001-004; openArmory-onlyCONTENT005 on unsupportedIDexplicitlyexcludedfromblanketqualityclaim."
+    },
+    "Legacy Converter": {
+      "verdict": "passed_with_limits",
+      "scope": "Focusedinterop with closedCONTENT001-004; openArmory-onlyCONTENT005 on unsupportedIDexplicitlyexcludedfromblanketqualityclaim."
+    }
+  },
+  "issue_rechecks": [
+    {
+      "id": "CONTENT-001",
+      "status": "verified_fixed",
+      "evidence": "Actual latest packagedconsumer emits exact5sharedsource-backednotes+pinnedlinks; final2000rootcapture rows showcriticalMindReading andSimpleToxinqualifications, and reviewer inspectedtheirfocusedAndroidscreenshots."
+    },
+    {
+      "id": "CONTENT-002",
+      "status": "verified_fixed",
+      "evidence": "Finalwide/compactYellowcard shows3petals→Salts→Suspension→Potion; actualpriorpatchednativeCopyUIpayloadtestforwardedsuccessfully and itsguide.jsisbyte-identical to latestcandidate. LatestconsumerandallIDcapture verifycorrectsummaryreturn/exportinput; no newpastegestureclaim."
+    },
+    {
+      "id": "CONTENT-003",
+      "status": "verified_fixed",
+      "evidence": "Actuallatestpackagedconsumer verifies26BG3recipepermissionsand10physicalmaterialroutes; representativeactualAndroidexpandedrecipe/LightCrossbowcontrols showrequiredscope/gate;2nativeinput→actualcraft→returnjourneys retaincorrectoutputprofiles."
+    },
+    {
+      "id": "CONTENT-004",
+      "status": "verified_fixed",
+      "evidence": "Rootlatest360pxYellowJSONandimage showSummarysource1 · Summarysource2,exact2pinsand358pxscroll/clientequality; contentreviewer visually inspectedimage andconsumerassertsseparatortext/idempotence."
+    }
+  ],
+  "open_interoperability_findings": [],
+  "open_armory_quality_findings": [
+    {
+      "id": "CONTENT-005",
+      "severity": "P2",
+      "affected_ids": [
+        "open5e-srd-2024:srd-2024_potion-of-giant-strength"
+      ],
+      "observed_armory_apk_sha256": "953460b59fb2320cdb9076bee56397fdfea360387f5776583325167989337faa",
+      "observation": "Family card variant table spans Uncommon/Rare/VeryRare/Legendary but displays Basecost50/Buy125/Sell20 as one low-confidence category appraisal with no selected subtype. Bothwideandcompactcaptures confirm.",
+      "expected": "A variable-rarity family must not present one low-category appraisal as allvariants price. Distinguishguideestimatesbysubtype andrequireselection.",
+      "proposed_fix": "Use existingfamilypricepresentation pattern to show Hill200/Frost-or-Stone2000/Fire2000/Cloud20000/Storm100000gp raritybasedconsumableguideestimates, with primarysource and explicitDMavailability/pricecaveat; no rawsourcearchive change.",
+      "source_basis": [
+        {
+          "url": "https://www.dndbeyond.com/sources/dnd/br-2024/magic-items-a-z#PotionofGiantStrength",
+          "claim": "Variant rarities Uncommon,Rare,Rare,VeryRare,Legendary."
+        },
+        {
+          "url": "https://www.dndbeyond.com/sources/dnd/br-2024/magic-items#MagicItemRarity",
+          "claim": "Rarity values400,4000,40000,200000gp; halveconsumablevalue otherthanSpellScroll."
+        }
+      ],
+      "scope_note": "Unsupported by Crafttable; this is a selected Armory card quality defect, not a shareditemquoteconflict. No code changed pending root decision.",
+      "status": "open",
+      "scope": "Armory-only selected-card quality; item unsupported byCrafttable; not a shared interoperability failure."
+    }
+  ],
+  "evidence": [
+    "outputs/armory-crafttable-interop-2026-11-28/content/final/source-parity.json",
+    "outputs/armory-crafttable-interop-2026-11-28/content/final/consumer-probe.log",
+    "outputs/armory-crafttable-interop-2026-11-28/content/final/rendered-recheck.json",
+    "outputs/armory-crafttable-interop-2026-11-28/native-published/results.json",
+    "outputs/armory-crafttable-interop-2026-11-28/experience/final-android/results.json",
+    "outputs/armory-crafttable-interop-2026-11-28/yellow-final-360.json",
+    "outputs/armory-crafttable-interop-2026-11-28/crafting-journeys/results.json"
+  ],
+  "method_limits": [
+    "One reviewer appliedfourdistinctlenses. Rootoperatedallnative/capturejourneys; experiencerevieweroperatedfocusedUI.",
+    "RootfocusedCopytest predatescitation-format-onlypatch; guideCopyclosureunchangedbyte-for-byte, latestsummaryrendererrechecked.",
+    "No source or product edits made forCONTENT005. Fullsubtypepricing/search/shopsemanticsfollowuprequired."
+  ]
+}

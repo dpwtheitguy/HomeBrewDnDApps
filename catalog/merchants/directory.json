@@ -1,0 +1,204 @@
+{
+  "schema_version": 1,
+  "content_version": "2026-11-19.3",
+  "authority": "Shared merchant identity and location metadata only. Standalone apps retain their own stock, pricing, purchases and inventory policies; this directory does not synchronize ownership or stock.",
+  "settings": [
+    {
+      "id": "setting:mystara",
+      "name": "Mystara"
+    },
+    {
+      "id": "setting:ravenloft",
+      "name": "Ravenloft"
+    },
+    {
+      "id": "setting:forgotten-realms",
+      "name": "Forgotten Realms"
+    }
+  ],
+  "regions": [
+    {
+      "id": "region:thyatis",
+      "setting_id": "setting:mystara",
+      "name": "Thyatis"
+    },
+    {
+      "id": "region:karameikos",
+      "setting_id": "setting:mystara",
+      "name": "Karameikos"
+    },
+    {
+      "id": "region:glantri",
+      "setting_id": "setting:mystara",
+      "name": "Glantri"
+    },
+    {
+      "id": "region:barovia",
+      "setting_id": "setting:ravenloft",
+      "name": "Barovia"
+    },
+    {
+      "id": "region:chult",
+      "setting_id": "setting:forgotten-realms",
+      "name": "Chult"
+    }
+  ],
+  "settlements": [
+    {
+      "id": "settlement:thyatis-city",
+      "region_id": "region:thyatis",
+      "name": "Thyatis City"
+    },
+    {
+      "id": "settlement:threshold",
+      "region_id": "region:karameikos",
+      "name": "Threshold"
+    },
+    {
+      "id": "settlement:village-of-barovia",
+      "region_id": "region:barovia",
+      "name": "Village of Barovia"
+    },
+    {
+      "id": "settlement:vallaki",
+      "region_id": "region:barovia",
+      "name": "Vallaki"
+    }
+  ],
+  "merchants": [
+    {
+      "id": "merchant:chult-foragers-basket",
+      "name": "The Forager’s Basket",
+      "setting_id": "setting:forgotten-realms",
+      "region_id": "region:chult",
+      "settlement_id": null,
+      "provenance_kind": "original-campaign-shop",
+      "description": "Original campaign regional shop. The exact settlement has not been assigned; regional location is retained without inventing a town.",
+      "crafttable_shop_id": "shop:field"
+    },
+    {
+      "id": "merchant:glantri-copper-alembic",
+      "name": "The Copper Alembic",
+      "setting_id": "setting:mystara",
+      "region_id": "region:glantri",
+      "settlement_id": null,
+      "provenance_kind": "original-campaign-shop",
+      "description": "Original campaign regional shop. Its Glantri association does not establish a specific settlement.",
+      "crafttable_shop_id": "shop:alchemist"
+    },
+    {
+      "id": "merchant:thyatis-iron-oak",
+      "name": "The Iron & Oak",
+      "setting_id": "setting:mystara",
+      "region_id": "region:thyatis",
+      "settlement_id": null,
+      "provenance_kind": "original-campaign-shop",
+      "description": "Original campaign regional workshop supplier. The existing shop specifies Thyatis but not a settlement.",
+      "crafttable_shop_id": "shop:smith"
+    },
+    {
+      "id": "merchant:thyatis-market-provisioner",
+      "name": "Market Provisioner",
+      "setting_id": "setting:mystara",
+      "region_id": "region:thyatis",
+      "settlement_id": "settlement:thyatis-city",
+      "provenance_kind": "original-campaign-shop",
+      "description": "Original campaign merchant with shared identity; app stock and prices are independently defined.",
+      "crafttable_shop_id": "shop:thyatis-budget",
+      "armory_shop_key": "budget",
+      "price_tier": "budget"
+    },
+    {
+      "id": "merchant:thyatis-city-outfitter",
+      "name": "City Outfitter",
+      "setting_id": "setting:mystara",
+      "region_id": "region:thyatis",
+      "settlement_id": "settlement:thyatis-city",
+      "provenance_kind": "original-campaign-shop",
+      "description": "Original campaign merchant with shared identity; app stock and prices are independently defined.",
+      "crafttable_shop_id": "shop:thyatis-standard",
+      "armory_shop_key": "standard",
+      "price_tier": "standard"
+    },
+    {
+      "id": "merchant:thyatis-imperial-armorer",
+      "name": "Imperial Armorer",
+      "setting_id": "setting:mystara",
+      "region_id": "region:thyatis",
+      "settlement_id": "settlement:thyatis-city",
+      "provenance_kind": "original-campaign-shop",
+      "description": "Original campaign merchant with shared identity; app stock and prices are independently defined.",
+      "crafttable_shop_id": "shop:thyatis-premium",
+      "armory_shop_key": "premium",
+      "price_tier": "premium"
+    },
+    {
+      "id": "merchant:threshold-rivergate-outfitters",
+      "name": "Rivergate Outfitters",
+      "setting_id": "setting:mystara",
+      "region_id": "region:karameikos",
+      "settlement_id": "settlement:threshold",
+      "provenance_kind": "original-campaign-shop",
+      "description": "Original campaign merchant with shared identity; app stock and prices are independently defined.",
+      "crafttable_shop_id": "shop:threshold",
+      "armory_shop_key": "threshold",
+      "price_tier": "standard"
+    },
+    {
+      "id": "merchant:barovia-thistle-tallow",
+      "name": "Thistle & Tallow",
+      "setting_id": "setting:ravenloft",
+      "region_id": "region:barovia",
+      "settlement_id": "settlement:village-of-barovia",
+      "provenance_kind": "original-campaign-shop",
+      "description": "Original campaign crafting supplier, not a published named Curse of Strahd shop. Included to provide a regional crafting option without attributing this stock to Bildrath.",
+      "crafttable_shop_id": "shop:barovia-village",
+      "price_tier": "scarce"
+    },
+    {
+      "id": "merchant:vallaki-lantern-lock",
+      "name": "Lantern & Lock",
+      "setting_id": "setting:ravenloft",
+      "region_id": "region:barovia",
+      "settlement_id": "settlement:vallaki",
+      "provenance_kind": "original-campaign-shop",
+      "description": "Original campaign merchant with shared identity; app stock and prices are independently defined.",
+      "crafttable_shop_id": "shop:vallaki",
+      "armory_shop_key": "vallaki",
+      "price_tier": "premium"
+    },
+    {
+      "id": "merchant:barovia-bildrath",
+      "name": "Bildrath’s Mercantile",
+      "setting_id": "setting:ravenloft",
+      "region_id": "region:barovia",
+      "settlement_id": "settlement:village-of-barovia",
+      "provenance_kind": "published-setting-merchant",
+      "description": "Named Curse of Strahd merchant already referenced by the Armory. The directory reuses that identity and location; it does not add or authorize crafting stock at this business.",
+      "armory_shop_key": "bildrath",
+      "source_url": "https://dnd5.kwidz.ca/Adventures/Return%20to%20Ravenloft/Curse%20of%20Strahd%20%281-10%29.pdf#page=44"
+    },
+    {
+      "id": "merchant:thyatis-shieldwright",
+      "name": "Shieldwright’s Counter",
+      "setting_id": "setting:mystara",
+      "region_id": "region:thyatis",
+      "settlement_id": "settlement:thyatis-city",
+      "provenance_kind": "original-campaign-shop",
+      "description": "Original campaign supplier of ordinary shields for enchanting.",
+      "crafttable_shop_id": "shop:equipment-chassis",
+      "price_tier": "standard"
+    },
+    {
+      "id": "merchant:thyatis-wayfarers-workshop",
+      "name": "Wayfarer’s Workshop",
+      "setting_id": "setting:mystara",
+      "region_id": "region:thyatis",
+      "settlement_id": "settlement:thyatis-city",
+      "provenance_kind": "original-campaign-shop",
+      "description": "Original campaign travel-gear and cultural-equipment supplier.",
+      "crafttable_shop_id": "shop:wayfarers-workshop",
+      "price_tier": "standard"
+    }
+  ]
+}

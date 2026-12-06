@@ -17,6 +17,11 @@ import android.webkit.WebResourceRequest;
 import android.webkit.WebResourceResponse;
 import android.webkit.WebView;
 import android.webkit.WebViewClient;
+import android.webkit.WebChromeClient;
+import org.kahns.crafting.ExchangeStore;
+import org.kahns.content.ContentRepository;
+import org.kahns.content.ContentController;
+import java.io.ByteArrayInputStream;
 import org.json.JSONArray;
 import org.json.JSONException;
 import org.json.JSONObject;
@@ -42,6 +47,9 @@ public final class MainActivity extends Activity {
     private static final Pattern SEARCH_WORD = Pattern.compile("[\\p{L}\\p{N}]+");
     private WebView web;
     private CatalogBridge bridge;
+    private ExchangeStore exchange;
+    private ContentRepository content;
+    private ContentController contentController;
 
     @Override public void onCreate(Bundle state) {
         super.onCreate(state);
@@ -58,6 +66,11 @@ public final class MainActivity extends Activity {
         web.getSettings().setAllowFileAccess(false);
         web.getSettings().setAllowContentAccess(false);
         web.getSettings().setBlockNetworkLoads(true);
+        content=ContentRepository.get(this);
+        contentController=new ContentController(this,web);
+        exchange = new ExchangeStore(this, "armory");
+        queueExchangeIntent(getIntent());
+        web.setWebChromeClient(new WebChromeClient());
         bridge = new CatalogBridge();
         web.addJavascriptInterface(bridge, "Armory");
         web.setWebViewClient(new WebViewClient() {
@@ -81,9 +94,13 @@ public final class MainActivity extends Activity {
                 if (path.endsWith(".png")) mime = "image/png";
                 if (path.endsWith(".wav")) mime = "audio/wav";
                 try {
+                    if(path.endsWith(".json")||path.endsWith(".svg")||path.endsWith(".txt")||path.endsWith(".md")){
+                        String document=content.readDocument("web"+path);
+                        return new WebResourceResponse(mime,"UTF-8",document==null?null:new ByteArrayInputStream(document.getBytes("UTF-8")));
+                    }
                     return new WebResourceResponse(mime, (mime.startsWith("image/") || mime.startsWith("audio/")) ? null : "UTF-8",
                             getAssets().open("web" + path));
-                } catch (IOException error) {
+                } catch (Exception error) {
                     return new WebResourceResponse("text/plain", "UTF-8", null);
                 }
             }
@@ -92,10 +109,26 @@ public final class MainActivity extends Activity {
         web.loadUrl(ORIGIN + "/index.html");
     }
 
+    private void queueExchangeIntent(Intent intent) {
+        String transfer = intent.getStringExtra("kahns_transfer");
+        if (transfer != null) {
+            String error = exchange.queue(transfer);
+            if (!error.isEmpty()) android.widget.Toast.makeText(this, error, android.widget.Toast.LENGTH_LONG).show();
+        }
+    }
+    @Override protected void onNewIntent(Intent intent) {
+        super.onNewIntent(intent); setIntent(intent); queueExchangeIntent(intent);
+        web.evaluateJavascript("window.dispatchEvent(new Event('workshop-transfer'))", null);
+    }
     @Override protected void onDestroy() {
+        contentController.close();
         bridge.close();
         web.destroy();
         super.onDestroy();
+    }
+
+    @Override protected void onActivityResult(int request,int result,Intent data){
+        super.onActivityResult(request,result,data);contentController.result(request,result,data);
     }
 
     @Override public void onBackPressed() {
@@ -105,6 +138,7 @@ public final class MainActivity extends Activity {
     }
 
     private String readAsset(String path) throws IOException {
+        try{String document=content.readDocument(path);if(document!=null)return document;}catch(Exception error){throw new IOException("Shared content is unavailable.",error);}
         try (InputStream input = getAssets().open(path);
              ByteArrayOutputStream output = new ByteArrayOutputStream()) {
             byte[] buffer = new byte[32768];
@@ -115,6 +149,13 @@ public final class MainActivity extends Activity {
     }
 
     private final class CatalogBridge {
+        @JavascriptInterface public String contentInfo(){return contentController.info();}
+        @JavascriptInterface public String contentFingerprint(){try{return content.fingerprint();}catch(Exception error){return "";}}
+        @JavascriptInterface public void chooseContentPack(){contentController.choose();}
+        @JavascriptInterface public void syncContentFromCompanion(){contentController.sync();}
+        @JavascriptInterface public void rollbackContent(){contentController.rollback();}
+        @JavascriptInterface public void useBundledContent(){contentController.bundled();}
+
         private final SharedPreferences notes = getSharedPreferences("item-notes", MODE_PRIVATE);
         private final SharedPreferences preferences = getSharedPreferences("catalog-preferences", MODE_PRIVATE);
         private final SharedPreferences customItems = getSharedPreferences("custom-magic-items", MODE_PRIVATE);
@@ -124,52 +165,6 @@ public final class MainActivity extends Activity {
         private final Object catalogLock = new Object();
         private CancellationSignal pending;
         private boolean closed;
-
-        private SQLiteDatabase catalog() throws IOException, JSONException {
-            synchronized (catalogLock) {
-                return openCatalog();
-            }
-        }
-
-        private SQLiteDatabase openCatalog() throws IOException, JSONException {
-            if (database != null) return database;
-            JSONObject manifest = new JSONObject(readAsset("manifest.json"));
-            String version = manifest.getString("content_version");
-            if (manifest.getInt("format_version") != 1 || !version.matches("[0-9]+([.-][0-9]+)*")) {
-                throw new IOException("Unsupported catalog release");
-            }
-            String path = manifest.getString("database");
-            File target = new File(getFilesDir(), "catalog-" + version + "-search7.sqlite3");
-            if (!target.isFile()) {
-                File staging = new File(getFilesDir(), "catalog-install.tmp");
-                try (ZipInputStream zip = new ZipInputStream(getAssets().open("database.zip"));
-                     FileOutputStream output = new FileOutputStream(staging)) {
-                    ZipEntry entry = zip.getNextEntry();
-                    if (entry == null || !path.equals(entry.getName())) throw new IOException("Catalog database is missing");
-                    byte[] buffer = new byte[65536];
-                    int count;
-                    while ((count = zip.read(buffer)) != -1) output.write(buffer, 0, count);
-                    output.getFD().sync();
-                } catch (IOException error) {
-                    staging.delete();
-                    throw error;
-                }
-                if (!staging.renameTo(target)) throw new IOException("Could not install the catalog");
-            }
-            database = SQLiteDatabase.openDatabase(target.getPath(), null, SQLiteDatabase.OPEN_READONLY);
-            try (Cursor probe = database.rawQuery("SELECT id FROM item_search LIMIT 1", null)) {
-                fullText = probe.moveToFirst();
-            } catch (SQLiteException unsupported) {
-                fullText = false;
-            }
-            File[] obsolete = getFilesDir().listFiles((directory, name) ->
-                    !name.equals(target.getName())
-                            && name.matches("catalog-[0-9]+([.-][0-9]+)*-search[0-9]+[.]sqlite3"));
-            if (obsolete != null) {
-                for (File previous : obsolete) SQLiteDatabase.deleteDatabase(previous);
-            }
-            return database;
-        }
 
         @JavascriptInterface public String metadata() {
             try {
@@ -204,15 +199,13 @@ public final class MainActivity extends Activity {
         private synchronized void close() {
             closed = true;
             if (pending != null) pending.cancel();
-            searchWorker.execute(() -> {
-                if (database != null) database.close();
-            });
             searchWorker.shutdown();
         }
 
         private String query(String request, CancellationSignal signal) {
-            try {
-                SQLiteDatabase db = catalog();
+            try (ContentRepository.ReadLease lease=content.readLease()) {
+                SQLiteDatabase db=lease.database();
+                try(Cursor probe=db.rawQuery("SELECT id FROM item_search LIMIT 1",null)){fullText=probe.moveToFirst();}catch(SQLiteException unsupported){fullText=false;}
                 signal.throwIfCanceled();
                 JSONObject query = new JSONObject(request);
                 StringBuilder where = new StringBuilder(" WHERE 1=1");
@@ -263,15 +256,15 @@ public final class MainActivity extends Activity {
                 JSONArray tags = query.optJSONArray("tags");
                 if (tags != null && tags.length() <= 5) {
                     for (int index = 0; index < tags.length(); index++) {
-                        where.append(" AND EXISTS (SELECT 1 FROM tags t WHERE t.item_id=i.id AND t.tag=?)");
+                        where.append(" AND EXISTS (SELECT 1 FROM effective_tags t WHERE t.item_id=i.id AND t.tag=?)");
                         arguments.add(tags.getString(index));
                     }
                 }
                 String order = "i.name_key, i.id";
                 String sort = query.optString("sort");
                 if ("reverse".equals(sort)) order = "i.name_key DESC, i.id";
-                if ("price-asc".equals(sort)) order = "i.price_copper, i.name_key, i.id";
-                if ("price-desc".equals(sort)) order = "i.price_copper DESC, i.name_key DESC, i.id DESC";
+                if ("price-asc".equals(sort)) order = "CASE WHEN i.price_copper IS NULL THEN 1 ELSE 0 END, i.price_copper, i.name_key, i.id";
+                if ("price-desc".equals(sort)) order = "CASE WHEN i.price_copper IS NULL THEN 1 ELSE 0 END, i.price_copper DESC, i.name_key DESC, i.id DESC";
                 if ("relevance".equals(sort)) {
                     if (!words.isEmpty()) {
                         order = "CASE WHEN lower(i.name)=? THEN 0 WHEN lower(i.name) LIKE ? THEN 1 ELSE 2 END, " + order;
@@ -305,9 +298,8 @@ public final class MainActivity extends Activity {
                     }
                 }
                 return new JSONObject().put("items", items).put("total", total).put("fullText", fullText).toString();
-            } catch (IOException | JSONException | SQLiteException error) {
-                return failure(error);
-            }
+            } catch (OperationCanceledException cancelled) {throw cancelled;}
+            catch (Exception error) {return failure(error);}
         }
 
         private void addFilter(StringBuilder where, ArrayList<String> arguments, String field, String value) {
@@ -323,15 +315,75 @@ public final class MainActivity extends Activity {
         }
 
         @JavascriptInterface public String item(String id) {
-            String sql = "SELECT i.data_json,p.price_json FROM items i JOIN item_prices p ON p.item_id=i.id WHERE i.id=?";
-            try (Cursor row = catalog().rawQuery(sql, new String[]{id})) {
-                if (!row.moveToFirst()) return "{}";
-                return new JSONObject(row.getString(0)).put("market_price", new JSONObject(row.getString(1))).toString();
-            } catch (IOException | JSONException | SQLiteException error) {
-                return failure(error);
-            }
+            try{return content.item(id).toString();}catch(Exception error){return failure(error);}
         }
 
+        private final SharedPreferences workshop = getSharedPreferences("workshop-bag-v1", MODE_PRIVATE);
+        private JSONObject workshopState() throws JSONException {
+            return new JSONObject(workshop.getString("state", "{\"inventory\":{},\"accepted\":{},\"sent\":{},\"history\":[]}"));
+        }
+        private JSONObject craftingItem(String id) throws Exception {return content.mappedItem(id);}
+        private void saveWorkshop(JSONObject state) throws Exception {
+            if (state.toString().length() > 2000000 || !workshop.edit().putString("state", state.toString()).commit()) throw new Exception("Unable to save the workshop bag.");
+        }
+        private void bagHistory(JSONObject state, String kind, String id, int before, int after) throws JSONException {
+            state.getJSONArray("history").put(new JSONObject().put("kind",kind).put("catalog_item_id",id).put("before",before).put("after",after));
+        }
+        @JavascriptInterface public synchronized String workshopBag() {
+            try { return workshopState().toString(); } catch (Exception error) { return failure(error); }
+        }
+        @JavascriptInterface public boolean supportsWorkshopItem(String id) {
+            try { craftingItem(id); return true; }
+            catch (Exception error) { return false; }
+        }
+        @JavascriptInterface public String workshopPending() { return exchange.pending(); }
+        @JavascriptInterface public boolean canSendToCrafttable() { return exchange.available("crafttable"); }
+        @JavascriptInterface public String exchangeItemRequest() {
+            String id=getIntent().getStringExtra("kahns_item_id"); return id==null ? "" : id;
+        }
+        @JavascriptInterface public synchronized String setWorkshopQuantity(String id, int quantity) {
+            try {
+                craftingItem(id);
+                if(quantity<0 || quantity>1000000) throw new Exception("Invalid quantity.");
+                JSONObject state=workshopState(), inventory=state.getJSONObject("inventory");
+                int before=inventory.optInt(id); inventory.put(id,quantity);
+                bagHistory(state,"manual adjustment",id,before,quantity); saveWorkshop(state); return "";
+            } catch(Exception error) { return error.getMessage(); }
+        }
+        @JavascriptInterface public synchronized String acceptWorkshopTransfer(String receipt) {
+            try {
+                JSONObject state=workshopState();
+                if(state.getJSONObject("accepted").has(receipt)) { exchange.ack(receipt); return "This receipt was already accepted."; }
+                JSONArray pending=new JSONArray(exchange.pending()); JSONObject envelope=null;
+                for(int i=0;i<pending.length();i++) if(receipt.equals(pending.getJSONObject(i).getString("id"))) envelope=pending.getJSONObject(i);
+                if(envelope==null) throw new Exception("Receipt is not in the inbox.");
+                String id=envelope.getString("catalog_item_id"); JSONObject item=craftingItem(id);
+                if(!item.getString("ruleset").equals(envelope.getString("ruleset"))) throw new Exception("Ruleset mismatch.");
+                JSONObject inventory=state.getJSONObject("inventory"); int before=inventory.optInt(id), after=before+envelope.getInt("quantity");
+                if(after>1000000) throw new Exception("Quantity limit exceeded.");
+                inventory.put(id,after); state.getJSONObject("accepted").put(receipt,true);
+                bagHistory(state,"received",id,before,after); saveWorkshop(state);
+                String error=exchange.ack(receipt); return error;
+            } catch(Exception error) { return error.getMessage(); }
+        }
+        @JavascriptInterface public synchronized String sendWorkshopItem(String id, int quantity) {
+            try {
+                if(!exchange.available("crafttable")) throw new Exception("Update both apps or synchronize their shared content before sending items.");
+                JSONObject item=craftingItem(id), state=workshopState(), inventory=state.getJSONObject("inventory");
+                int before=inventory.optInt(id);
+                if(quantity<1 || quantity>before) throw new Exception("Not enough owned items in the workshop bag.");
+                JSONObject envelope=new JSONObject().put("type","kahns-item-transfer").put("version",1)
+                    .put("id","transfer:"+UUID.randomUUID()).put("source","armory").put("destination","crafttable")
+                    .put("catalog_item_id",id).put("quantity",quantity).put("ruleset",item.getString("ruleset")).put("content_hash",content.fingerprint());
+                inventory.put(id,before-quantity); state.getJSONObject("sent").put(envelope.getString("id"),envelope);
+                bagHistory(state,"sent",id,before,before-quantity); saveWorkshop(state);
+                return exchange.dispatch(envelope.toString());
+            } catch(Exception error) { return error.getMessage(); }
+        }
+        @JavascriptInterface public synchronized String resendWorkshopTransfer(String id) {
+            try { return exchange.dispatch(workshopState().getJSONObject("sent").getJSONObject(id).toString()); }
+            catch(Exception error) { return "Unknown outgoing receipt."; }
+        }
         @JavascriptInterface public String note(String id) { return notes.getString(id, ""); }
 
         @JavascriptInterface public String customMagicItems() {

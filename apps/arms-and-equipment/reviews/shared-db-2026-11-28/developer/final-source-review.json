@@ -1,0 +1,59 @@
+{
+  "reviewer": "DBA Developer",
+  "status": "passed_with_limits",
+  "artifacts": {
+    "armory_apk_sha256": "4449cedfee47adfdb452a92a30a692db17d32944c456b9b11862b53cb156d89e",
+    "crafttable_apk_sha256": "25fcd0354a45319ff62dc75ce455feb2af80df2bed581909f030a2fa0749f0e7",
+    "database_sha256": "a3fd26ced895e9f955cc70663e4ee89d8b4e9509af61dd8bb114cdcc10c13de7",
+    "pack_sha256": "9088570394280fb90d34012ee9a4f881d0b839f81c9b55c6a5739bf0c7f3dc3c",
+    "content_version": "1.2e5c08851c276dd162dea004"
+  },
+  "own_method": [
+    "Extracted actual final APKs, compared fullsharedpack/DB bytes, all72document checksums and canonical view/count consistency.",
+    "Recompiled exactreviewed Java8 sources and D8 --min-api23 separatelyforbothapps; bothclasses.dex byte-identical tofinalAPK.",
+    "Inspected finalVaries source/card classification without changingquote rules orchildvariantcoverage."
+  ],
+  "evidence": [
+    {
+      "path": "outputs/shared-db-2026-11-28/developer/final/package-source-parity.json",
+      "sha256": "a199b4612df3b0dbc205cfc07aea9022632513317524d8ef1bb34593308398a4"
+    },
+    {
+      "path": "outputs/shared-db-2026-11-28/developer/final/dex-source-parity.json",
+      "sha256": "9b8edcdd3e8f90d040d56ace1386105874d17ba055ab6991a25af9327c0dd1f7"
+    }
+  ],
+  "prior_candidate_observation": {
+    "baseline_database_sha256": "3a31ffc70da56fbc0697300b68748839740862927d5046ff4685361881532864",
+    "crafttable_native_checks": 54,
+    "armory_native_checks": 54,
+    "failed": 0,
+    "personal_state_preserved": true,
+    "limit": "Earlier candidate observations retained as history. Final acceptance uses the separately referenced latest a3fd26 baseline replay."
+  },
+  "open_implementation_findings": [],
+  "limitations": [
+    "Ownreviewincludesimplementationauthorship, source/packageverification and actualcompilerproof; independentadmin/schema/panelandrootAndroid evidence provide separate acceptance."
+  ],
+  "final_native_replay": {
+    "baseline": "a3fd26ced895e9f955cc70663e4ee89d8b4e9509af61dd8bb114cdcc10c13de7",
+    "crafttable": 54,
+    "armory": 54,
+    "failed": 0,
+    "armory_private_xml_byte_exact": true,
+    "evidence": [
+      {
+        "path": "outputs/shared-db-2026-11-28/native-import-release-cf-results.json",
+        "sha256": "189bef3f0d18353db21bcf93141b9cb7ea3f6fa976096a1404bfe94ea885b39a"
+      },
+      {
+        "path": "outputs/shared-db-2026-11-28/native-import-armory-final-results.json",
+        "sha256": "189bef3f0d18353db21bcf93141b9cb7ea3f6fa976096a1404bfe94ea885b39a"
+      },
+      {
+        "path": "outputs/shared-db-2026-11-28/native-import-armory-private-parity.json",
+        "sha256": "71c29428d739accf26d5600d0a5bf9f88b0657b317ac5c68008a9fdf68704ef7"
+      }
+    ]
+  }
+}

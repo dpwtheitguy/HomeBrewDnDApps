@@ -1,0 +1,2150 @@
+{
+  "batch_id": "crafttable-bg3-ten-2026-11-18",
+  "reviewed_on": "2026-11-18",
+  "content_version": "2026-11-18.3",
+  "scope": "Ten finished native BG3 craftables plus eight raw-to-extract recipes required to make them from raw ingredients. No tabletop conversions.",
+  "baseline": {
+    "items": {
+      "bg3:rogues": "f45e202057a5df0f8aa954c21d934cbf3ad90fe7077ec5d7a576eef48b4f99ec",
+      "bg3:mugwort": "02a7a4845de6fac9d8f1833886d2de755b6a206cee805b52ee383468976b3843",
+      "bg3:balsam": "ec3e6cff2354aaf0c26e7ec5aba3a79f787e7d80807ae1d7c3d8d74d45e7a308",
+      "bg3:bullywug": "3b1825baa9825f4ee3ac0994fa20e5e8e645ee0b74e98770d25e642793630aaa",
+      "bg3:mergrass": "69e01db1fd95b910982566910eb434fb418e319192c51cc9b9dd61adbcf78a2b",
+      "bg3:rogues-salts": "c968fd9a0a0df80879706e8fa20e56585cb422cb7229051b60743e135d17aac6",
+      "bg3:mugwort-salts": "d325d37ac05b02db06626248d64512cc0cc8e2ba4e0d0307a6427ccecd1b5de6",
+      "bg3:balsam-ashes": "75661c8fec8aac7e2cdb5a61b64ba5958814e2474c0fdadd05c0844631e8a5bd",
+      "bg3:bullywug-suspension": "9b691e473de45899674934d206ad9af71a52ef14ab0ad9e0db99a84d51f91d9b",
+      "bg3:mergrass-suspension": "1002097e33170325023760274abeaecdf319a509a3488e0059e686a0977017f0",
+      "bg3:healing": "d7ae53f21a2abe81b9b64a456dffee191eeddafa6f63c86c0677d8f6110d2452",
+      "bg3:greater-healing": "7ddbf439b38cfb7419c4c40c912aace099054b036c3e62fac4982acd21244767",
+      "bg3:antidote": "18c44583af432e7c97825dc93d90313eba99e2b8842e3ed77005a5a43cb5783a",
+      "supplies:smith": "432a55102adc5ef8a9fdeb7e8750b1b54033828b9b22e60a97f8a638863d8c05",
+      "supplies:wood": "74f24c34b2ccbe5b809c83f21463bbdae50ffe43835e66bc6d049456c0de3806",
+      "supplies:herbal": "0948b7a32c0175ca55ed3c577720f94f5658d72d73a3b4fee218c3cde3cf1206",
+      "supplies:magic": "7ea6894f99b49eb7aecb11874767acc42020072b528088457a577eefdd169ed5",
+      "srd:dagger": "2e04292a405d2dd8c359345b2b92d7570c87d64cd4cad1ae099d65be4340f1a5",
+      "srd:longsword": "338ba6e885b59bbc96485cf3fb2d8e9240518dd6735c606b54f6587a7ca7757f",
+      "srd:battleaxe": "6550f20926b7f997cdea6dffe6fbdfd3462dd882d0a0edab465e6652f58c439b",
+      "srd:spear": "ad8c758d1a359534aad259fb3aec03200540cd58e5c431a6de24152fae31203d",
+      "srd:chain-mail": "4d24426ddac452ae3a9ea9b97375c70f4820691501d7952f99f6e00055dfed97",
+      "srd:plate-armor": "ca56a49152ce8a6fea486fcb09dc16663b698f93f72bc9b0d1f88b6d595b3c44",
+      "srd:potion-of-healing": "d7e8e415b211d91ce07b44ff76c3fcdd9ada4cfef77de166a191ac97ae3e17c0",
+      "srd:battleaxe-plus-1": "2b48b2de4c06c74b7431f5488ba43d6a18f2b98ab3f1d8ba76dd7eee2557c2c2",
+      "supplies:leather": "469dc8ed635cefc916b553fe6aa49b20ba0a471e55a3b152b6fc00d634b2cf9e",
+      "supplies:textile": "6fe673d8d21980333ecbabc79c1557340a701ffaeb1c85bf4cb0dfcca15cf113",
+      "supplies:tinker": "586052efdec31cc2ea11edc6437ad4a4a727006069c8a61b0aaeeb92ced6a79d",
+      "srd:blowgun": "50d60d04e79df9e870479a8f6023194186396ff6d09ed2b5fa826a0284990b41",
+      "srd:breastplate": "093ce60436255466dc01610bd61056a7b3b3f8e926efd5cf7ecb733a8666f888",
+      "srd:chain-shirt": "804e40adb38d11fc8f7b3d3fd4dff7561f7f1adb62864080de88ba1461ca77e9",
+      "srd:club": "188a3e2223b356de4796682769019dae1699649970b1352eff9b69cba3a642d3",
+      "srd:dart": "b3e197fde9b3e822a9d649383a16997dcd78708aab7ff8fdb018760ba74da64c",
+      "srd:flail": "bf014f231967c539475745e97f10481aac3396ba14ddc361c2e306039fae3aaf",
+      "srd:glaive": "45d33edc7d8f6a6ef315a469203bbdd6756ea081a6f12bd4948b8f2ca81e3074",
+      "srd:greataxe": "ec057767d9264ad79c6e69248de9265d28071e097849b52d337598cd5216b1fb",
+      "srd:greatclub": "47607538d57e9daabe22287ce97eda41561e9149ff3d8f8edc0b26eda5a80633",
+      "srd:greatsword": "0cdbf6a037a2d7186268604763fad19ef29ef23fe052b84fae193ce091982921",
+      "srd:halberd": "f9a4401a4c998afb89efbe7aa81e850cf28e84ec6ad63b4aada9600b8c023bea",
+      "srd:half-plate-armor": "b2532648715ec0b73dc2e1d1349ee122f17ed450a547ac9a2b0c9013b8d009cf",
+      "srd:hand-crossbow": "e6bc0ae5041292ab17bc89aecbf22f4e18594e2c57ac1c21f81cb6455b0b675a",
+      "srd:handaxe": "87570558ab415616a8bdb08df180b1a2b97c79e25b011fb7961d9a2380a59025",
+      "srd:heavy-crossbow": "82a95bdddf22a1b5d4943a07dbafbcd588694ead2a27dc2f4b25b346bad17a1b",
+      "srd:hide-armor": "c82f43f9a900b51d94c1ea3e591e7933434e1f60fbd769b048f072ff24053b4c",
+      "srd:javelin": "11fe10fb57912a77df9f965e71b732a5f8e49e7220417562c4fd34b9acafde0f",
+      "srd:lance": "2538f3ce55d86497c964a763c7e09009504c0db01f62d9c72f65c90824e099c6",
+      "srd:leather-armor": "2190b5776c2b469a2750666d68a56237acc8e936c6968ece42a87a1c958ce629",
+      "srd:light-crossbow": "fddbc9176781b7db583622fa43f5e683c4d0f850150b778c56bb8fd6ce921a1b",
+      "srd:light-hammer": "439eece121d4e387052d2c3a85245ec3d50a6e62e8eea6af7eac1452f84b855e",
+      "srd:longbow": "5dc1baa224ce20906d2343baf66b19bb71952760ac8f04ffd28ad8eb1b36ed4d",
+      "srd:mace": "151169238be6eee8f9a9f7c12640a0addbe29d1cb95ac2b8a60f48beb7230ee0",
+      "srd:maul": "dc20f5b91042159468cff4abe74aa8489f93026b40bcdb10c3d0fad5e9e79338",
+      "srd:morningstar": "66618e29d2d3178ecc68db3dc68963e65a2708b64c1da49627eb731516119c81",
+      "srd:musket": "0ec6c1861b4d01c16fa42d906e50bbf5ff2072159c8aab6eaf2f3905de6fe00b",
+      "srd:padded-armor": "ec89cf377af7cc9e4f9a267b363afe66886f292fba24fcee47dad6ddcf51f927",
+      "srd:pike": "65e6df7a4b2dd9c1b72ed6794b2646a9bc5e6c3f237863e305f3edfc6b190c7e",
+      "srd:pistol": "dde6b0be75780e7a87749dd767eb6c8a319678601bc61dcb68e32725baa8b251",
+      "srd:quarterstaff": "4a70687e71062717de96481c10848f5081acd50f5c916a6210599921452d5cac",
+      "srd:rapier": "7fdba642aa16238e09c526dc4f4cdabf790161716e1db4d022d66c61c50b0926",
+      "srd:ring-mail": "3732861d084cbed3e879253d9245930a1e15f87de89490e2383c90d061213a48",
+      "srd:scale-mail": "fcb801517128111a63d6eda1452f1a7a4e6d8a4b430b5bc11b3b647505f9c278",
+      "srd:scimitar": "2030636f88007dcd84511f59538ef12b21e793821d5e6724114ba80f1fdd0c7e",
+      "srd:shortbow": "655343e3e5d75b2fe86527b54dbaa17a0ba6b89ec9324519e976f33dfa77f14b",
+      "srd:shortsword": "8447808bf919651ac8c3205afc1b8eb3a9b300938dc26c3c89e2b6a3b068eb61",
+      "srd:sickle": "12381329284821c1ce2399c76a92abaa76d3d4790f8b6545fcead24031989fbe",
+      "srd:sling": "b773664b552a41e1ebb3bfd87da7d36cb32134ed380d92bd92c8aef3961c5b1a",
+      "srd:splint-armor": "67c8f3db47e5ee33f275175c09bb7e33966fc706d520f1c480d6dfcc112d4658",
+      "srd:studded-leather-armor": "2fb3a38537cbc088b34787fb111b85a6fcbe2b5175a6b22e65259a3968d304eb",
+      "srd:trident": "f348a46e701711a61fce8f6672ffe1e1ac010cf65eda0ee98628eaf9f4db6f10",
+      "srd:war-pick": "32b39b9b984232523c591f44cee10325d8f4261f61ba8e6fe3385384f4e8cf70",
+      "srd:warhammer": "19852eecea997023a27854edbe588196652a584fac885e8ea35e42741466641a",
+      "srd:whip": "9dff2962ab86297ad117d86289d2fe14b5ccee74e65451bfbff41c5c3d67e1f3"
+    },
+    "recipes": {
+      "recipe:extract-rogues": "dd2ccaad11828cf5e5902005e263fba106b63caccd0c4c9de7461a137ba5bde2",
+      "recipe:extract-mugwort": "00818ed5b07d8aef8743447b0a30f69358bbed150af1cad3ccc7426d16506390",
+      "recipe:extract-balsam": "32728181c97d6a94a96abf5d4de7abd9404488367827ad2521d7d5b3e81d4e48",
+      "recipe:extract-bullywug": "026068d070e33a9612af749b0a5f31d00d91b4d107108f22986c5435db07352a",
+      "recipe:extract-mergrass": "8b955006acb079c9e3c8c35906275aca0b2ea41322f8173611901bb1f46fb7fc",
+      "recipe:brew-healing": "15c087f630af7c239cb16bf89a3ed58856610f55b02ee29cf3e87d09bfc0c6d4",
+      "recipe:brew-greater-healing": "e42c87c529f556c1ede34bcdd6c80fc8266db9ae275155e20b06d633beece423",
+      "recipe:brew-antidote": "c627587a96b8a8a87d048e613ab605c768b16edd8945745619c917b84c036d2a",
+      "recipe:make-dagger": "2731adb02cdab6513fe45857120e9bf225d98f295b05c26bf5aacb73bb266c40",
+      "recipe:make-longsword": "2505468e56e4a7ae1292cca816f453da6e607adc79bacc058d9ce17d60762e67",
+      "recipe:make-battleaxe": "e2c05ed4b6d96f564406a703c74bbaebd107073d4ce8597d50c2d1a59c9acf09",
+      "recipe:make-spear": "5d91f33d9b3c4f7dec0c30a165d7b232500bdc7a122cd2f43bc3047d111e0ced",
+      "recipe:make-chain-mail": "e37e60aa0518dbe03c73736d60b950c2970371ab19ee090cb01ed288d3a14a5a",
+      "recipe:make-plate-armor": "7e96762a17d9a4bb4e758c62dcfcf01bd1fe81f8018df9c3e69dd7dc63c71f91",
+      "recipe:brew-srd-healing": "c7ff2697ebab83ba8b8549f00efd81be0d123fce897955138d728d19a585474e",
+      "recipe:enchant-battleaxe": "e6c5a2aedf8e45d2a664be5f461cdc38ab6a6a3c9a015c80b6efc42bf2fb540c",
+      "recipe:make-blowgun": "6546f6a096c9e7e61bb1062bf0c96b9a8f056ebc0709b9c904167f044eb898b3",
+      "recipe:make-breastplate": "36469522ab644228be2868dbd10828d512e0d817f2d0bc6f1db91e5bd1b4e995",
+      "recipe:make-chain-shirt": "585031a95d3dc29cb722e6b2f6fa78508a7b4b85f516f3fd62fbbb68b1304930",
+      "recipe:make-club": "581b3429c61725ca6f69a3f9d627813b285071b374b42b6e39651ca75c0b80ca",
+      "recipe:make-dart": "586ff7dd9e10351cb0854f390a0af2f34df684465224b541532a11ab201ad5a6",
+      "recipe:make-flail": "9eaaad2ccb461dd4b145c1798e702fd2eeb0c5547c0a7fa75ddabef2b9da1e22",
+      "recipe:make-glaive": "15b158f8aa85961590565436c500a1c1f4b2485250e0720b2da9769122c4bfb1",
+      "recipe:make-greataxe": "f6d67a8679d0635b7941c60f27230a18c49d8da3adf7184bd61debb95f2afd0e",
+      "recipe:make-greatclub": "c1a6fcfc3eed12471c4a6851a17529db5f32e2eb559d15f1faede8b329c37b91",
+      "recipe:make-greatsword": "1cbaf1ddbd39651d5473ce24865920e0583062d248a02881ab652a0c6b6d168f",
+      "recipe:make-halberd": "4395b159063356a1f8dc750f63b4c95778605ed777731b7dc2a3f144693eb565",
+      "recipe:make-half-plate-armor": "95591fd11a21d0dbf566e55980187b2819f7fbf839d1a73b32c2a9f5f383c6e6",
+      "recipe:make-hand-crossbow": "7d29f8348194b75c8455b4fcd3896ec94747c01f35d0e99d492a92378610330f",
+      "recipe:make-handaxe": "7cd447cad4cb61372bd17f1423d35fe64692dfb3af24f2a320cba99d7ada2f06",
+      "recipe:make-heavy-crossbow": "336fa6ab571cb4654d2adf1d5fadf55f5f4aa2e9ea0ef8a3d69286506f97407e",
+      "recipe:make-hide-armor": "c329c2fa5dd211c6f3d41ed9134f004195eb5f4673d83ebdb2cf52722434cae4",
+      "recipe:make-javelin": "bc8330be9d709875e9a92e4a954968bb38ca11b578943bd7a66b734bd552159c",
+      "recipe:make-lance": "6741b6f4388646c81ea677fcc929ef3e88b240fd14024b6c3fd158e5f06b2d0c",
+      "recipe:make-leather-armor": "b8e437506a64891c2990baa9a851aa856688e100b913215631b2a2b81afc873f",
+      "recipe:make-light-crossbow": "c605e8340086e9db28ba5da1fc6c58b141cfa9a1a1c68133b07d049d81f42fe1",
+      "recipe:make-light-hammer": "fb275ab011b30c75f82e4647e1ea199c5efb9e91c902c2e744ba1c54d410dce8",
+      "recipe:make-longbow": "28e115aebfdb2f0cab1d3c63cdc7b18bc1e20e547bd237492d20054cf9b9ce88",
+      "recipe:make-mace": "1e3117aed74e1a3db92472ed458cf0ec7ed5c216947cf7dc19fc8d59a60292a0",
+      "recipe:make-maul": "b243d8b50e34f283a674b0491204b5ed20b5cd6707e2f26257f69d02e7214905",
+      "recipe:make-morningstar": "8168fcaac91ffbbe7e4f6e8406c0d14ec2ad0faf2818838fe05a8b718a67158d",
+      "recipe:make-musket": "d466fe401d35b0300a9ecbabec65833bbd6c66c9f3ffffc7717e33d8640a1a3d",
+      "recipe:make-padded-armor": "c685ff27d478ddc32fb80dd1937ec5d21215d8dcd974b1c5a00fc0baad626f7a",
+      "recipe:make-pike": "de97ff3c0309dc76d75141cada981cf018e7762373426c81268e50fdec1cfd9a",
+      "recipe:make-pistol": "da3e0b43001b2e037c3f811e51a48ae0a7eb21aef28a6f2575fc83f6370204e3",
+      "recipe:make-quarterstaff": "5ebe755b0e19bde4fa1adb3f03d1909e3a09c532ad5cba85bdd52c4341adf271",
+      "recipe:make-rapier": "307f4fe72f6f8476a14d9aebb1dc889774d7f86c7ec81b46fafd625ec0b5504c",
+      "recipe:make-ring-mail": "2112b93181c5eb6161d4f2b39fad47ba318921656098b6f4c2f25f74793bd596",
+      "recipe:make-scale-mail": "a5c2de3d17b5ed4b0ef313b3c2488fd4b55626b2692f92263680bcb87511b949",
+      "recipe:make-scimitar": "ac8b338de2ad273aea9b2bc7fc69c90f952ba07a5410cc9a7285cc01f564c726",
+      "recipe:make-shortbow": "b9f2910881f6503b657092015bea2f4f85ba5598854b196fe7f3aaf6cb86d0a4",
+      "recipe:make-shortsword": "6fa9702fb90a4217c80a7bc09517723b1a1e91f4c3e28eaf6cc8f5b0e41c9b02",
+      "recipe:make-sickle": "be0b72fc19b3d31ea61ed67793b2d30326b4ea8f0286845244251937e87bd7d8",
+      "recipe:make-sling": "b6a80e1999385345e379e340344a0a3e0287d427429c0016dabf459e3d44910f",
+      "recipe:make-splint-armor": "7d3308decb8d0e869282e9db0cbcb178af003a535eaa35f62b87ca394e78511b",
+      "recipe:make-studded-leather-armor": "3539543cffe4c077c786e3d33b9f2dc1f18121ea73abb5055cf2e3746368d022",
+      "recipe:make-trident": "0aa29d6729bffeebf7c5e7135019cdcb12e8e2b56a4148ae43f915a73552ac4b",
+      "recipe:make-war-pick": "d0c3de211f694f222fd3eaf108855d154f0c6dd193cb3cb5d1101841015ca327",
+      "recipe:make-warhammer": "a897834372ae835bcd92504950d59feb749a442a63cd91645a619fbf50e4419e",
+      "recipe:make-whip": "e3626d1a8e4bf0fa02fee25582e9db3b19e06df7ca3e877eeaac0d0e23c2a5e3"
+    },
+    "processes": {
+      "process:extract-rogues": "4f0b7fb2179a52e6dbd9003e817a917d9574f54c478e442a6454cb96ed4b669f",
+      "process:extract-mugwort": "057e6d726ff9be56c639ca1e6f5ab7f31df6e5eb686288c30e1b9818cf05c7ab",
+      "process:extract-balsam": "8e20f016f79189871d3c5f02c919d0bc5b5c6faaecea39e05736efa45a51c193",
+      "process:extract-bullywug": "475e205b40645113613423a760b91f9fd1eb052552a934a95bb2a3e72bc671d5",
+      "process:extract-mergrass": "688a0f7db4080019f830b2e47e915760fe2c15420c12b092b7c4d962eaf6fc85",
+      "process:brew-healing": "8d6104fe61b3f2dd9c79bae0b36573714efabe2027d68711e9587b9b800924e0",
+      "process:brew-greater-healing": "77de73cfe47bc88c7c147acca4a0d879a32a76802098128b1dda2f2ac5100ab3",
+      "process:brew-antidote": "8725d7114bef27e2f40d8f5d104b40b5580c7e56fd202024eaf6f45101a73dd5",
+      "process:make-dagger": "2e61496b133ca153140c50c02aaf9fa929822bf73301fa3e19ff76ec24d67781",
+      "process:make-longsword": "53abb77d0b96f11d28593a55851b9889326cc42f02d27e713ad1c6338a49f079",
+      "process:make-battleaxe": "0b844becb056b0db12393df2532e50f6a40f052ca35665ce89e1875a7f909168",
+      "process:make-spear": "39a713594aa9833da7ca92427c6d70970df4174aca6694371946debf0a82dfcb",
+      "process:make-chain-mail": "45281aaf8b0807dca85477802522d4323dee228d331220e9b4831b17391d2131",
+      "process:make-plate-armor": "7f54a9cae32b635073bcdaf73d043fb7f2f521e7b98bd67655a934e83a69a9c5",
+      "process:brew-srd-healing": "3a45d0f432f0472ad948460f279b99a54b94aad668f4c1220edd1d3ac4ed6dcd",
+      "process:enchant-battleaxe": "1129ba008cafe742bf6ce2bb35dc31c532723d87bac82c07b09086e815fde13f",
+      "process:make-blowgun": "d483219b15d737b1d2f980cd70229f9dce6d253dd92fe06820cec808a37e971a",
+      "process:make-breastplate": "1d142a0e7bcdaf016cb9646f7ebcf1994a91cbebad5f172b9fbf2d4b5b824217",
+      "process:make-chain-shirt": "372a7b18fb0b77372d1c27062ca23c3dfd8b4e3e7eac19ee55321d69ccbbbfd2",
+      "process:make-club": "231c3cfe1b9cb9b132bd1ca2adc1cb4e8f2dbd02b714b4d0651e068db1f38700",
+      "process:make-dart": "b946253a8bb0450aaf03cefb84955fb643f4f1300f0c18cf780f9609b81e0fa2",
+      "process:make-flail": "f7931a4a9072d9ec5b8b5bdaa89ce7e13b065ac12b25b058260066953ce11db7",
+      "process:make-glaive": "4d96c2af3732cb891055a1a52887e63da656349d17b8a1bb5c5b2a6529ca2f38",
+      "process:make-greataxe": "595ae7fed59b7f20f06bc298b8d0dd59c19a516485831ab13d51c95cc7f4a947",
+      "process:make-greatclub": "2dd8d12948b32f0fc403c49690f7be3d7a15bc2b6b20709b36c405186cf99017",
+      "process:make-greatsword": "e699520503ae33e754673ab94380178de0fd9ee123cd42c6dc7800eda8b93574",
+      "process:make-halberd": "7da18f484b645e33797c85f70a87496bce801fb5e1ba42f11191734b0f996251",
+      "process:make-half-plate-armor": "4deacd035dcee2929d1c6f4bb37a3db71bff2af33981a25795cf0cd5a97d60ab",
+      "process:make-hand-crossbow": "4eabfe6943a763bb349185fed67367366b6a5bdeb83d9f167443939b93b2e8f0",
+      "process:make-handaxe": "964dcc9478da79b88580b660318e88be1db620526687da4138d96a6f4da4c3fb",
+      "process:make-heavy-crossbow": "26ca5f64a03e991803dbdd8fb1ef8d04a27d28138e47dfc1a0cb23dad803868e",
+      "process:make-hide-armor": "9ade770cbaaefe95c71a36d6a9750a56f4ecd2e6a2f2c7ff19cc03632c5aec08",
+      "process:make-javelin": "e949849ddb023b7e38425181af9afb325f654d8a7bbea5b801b52b0690f335fe",
+      "process:make-lance": "f0a14f24c57ea5484752710075c82e6b59c8a27b845190b0f1dec8a84a8b96e9",
+      "process:make-leather-armor": "08ca37afc9e6df31b8f7d524f92cef8d29f4540b2d655adc08d8940ceb5df4aa",
+      "process:make-light-crossbow": "ee286681f0bc6dc1761316dff9025157076b0e63e55b9e849880661f0e85b9f4",
+      "process:make-light-hammer": "597617285c6908141121f4dd4e6a594a3045644a33372a5ef6ec7922ef9c749e",
+      "process:make-longbow": "eda1ea33d83134cb6027f0e925644552f4e6eac3a8644f644286f6f04731d00e",
+      "process:make-mace": "2dfa7805ab15d53251c6eb1347aca1900a4ac8369849f0558596970ac0de87c4",
+      "process:make-maul": "26f34f3d59dba5b89218d48f8f252d6e66c177c00ce0c0ad45308debeaf29c80",
+      "process:make-morningstar": "d042efb19d01c09e3c87e15064aa5c4ab7e0554df461d3bea0770cd49ed19988",
+      "process:make-musket": "dc2dc46799e6ed9ae63cad8a3fe92c674e94bfe40dc00f7288481b33f04afc63",
+      "process:make-padded-armor": "dbf1c95454ca18b4db31ade0208d5af2ad3c1505ab07d360b9a4da0cb43e301f",
+      "process:make-pike": "26a5837adb189ba4064a3c4164bda4ad77f40550cc6de77124bf1c50d4f43b11",
+      "process:make-pistol": "7fa35623481b4e779b03c0658fb0bd7e38d95d464247ba1ffc3620576f9c35a6",
+      "process:make-quarterstaff": "7ee0cc6e9b5fd1202b03eae7f117f38f1a32ca1ab69ad4b71f1c21bf9af688f0",
+      "process:make-rapier": "452cc36138a982d021f81780da3a133d22ceb3ae4b3ad5fe2c827dedc2f58fb2",
+      "process:make-ring-mail": "044842685512db82bde822a4d1b6ea914db6e54e78a228e5e1570c08f92cc036",
+      "process:make-scale-mail": "e7d40708929a5f5b7c2535adeb81f57a07529ccef3be22b29978f22c40e4f0ac",
+      "process:make-scimitar": "7e26c271a0dbc43fde8b617c1989abcf479c939c26b4013d6e62f525270fa87a",
+      "process:make-shortbow": "f53150f9ed9cd3bb367e9df0485defcd0ee87c239b96ea274a167be6cb877951",
+      "process:make-shortsword": "280098cff992db8aeb3e8e23a9e05b4008ab5ada79e52ab515de41c20f007f6e",
+      "process:make-sickle": "799561652d940b15c1cbd10d0f72e9e911c0e3de4c563f6b7e5045b3dc5b6b1d",
+      "process:make-sling": "c30b88a9c3c7c31a273db34cfbc55baa685a7518039968299698ae1a93383eed",
+      "process:make-splint-armor": "9008aaf0634f1ce504c26fa53b5e3c2d718c637f57c8e4f8d3b6229c928d2b00",
+      "process:make-studded-leather-armor": "6fb09982267b0ad3fd915e3049936630c0f44d16f64cc752110fc956c1cff48d",
+      "process:make-trident": "4b816db8618744e6ed74d0baaa4093e5bd5b372213a44aec00ca7832a65bce0f",
+      "process:make-war-pick": "0a2ac663d92292c115e89f09fc661c7e70a899d016661ed8bf4f164c7f7a3c09",
+      "process:make-warhammer": "50f0c6c40bd6bbee306a67ce5ab1ae427b647275bb5839ff32fccbb37c9dd6df",
+      "process:make-whip": "948fe9b7ccb5f8bef560a33cf0404b2fa410f494ff6ad7ea6638e1257462e181"
+    },
+    "shops": {
+      "shop:field": "8287b098b7f497dc2caa780bc8b1a25dc3c6ebdb29e1a42776b7b260ffe0dd22",
+      "shop:alchemist": "5530edaceb9fbd31f09364f6d6b22c5fb43ee71cdf326433688710c1dd27e9d1",
+      "shop:smith": "438cca363539edc3faca3a47dddaf7eb8ec07a86306f87ad31241a7a0a1bfb79"
+    }
+  },
+  "sources": [
+    {
+      "title": "Basic Poison",
+      "page_id": 3776,
+      "revision": 416327,
+      "url": "https://bg3.wiki/wiki/Basic_Poison",
+      "permanent_url": "https://bg3.wiki/w/index.php?title=Basic_Poison&oldid=416327",
+      "local_cache": ".cache/bg3-revisions/416327.json",
+      "sha256": "9ff83d6347d3e7faccc7177daffd968a226ab344068e1682e20c3ef8e5c6e68e",
+      "role": "item-or-extraction"
+    },
+    {
+      "title": "Potion of Animal Speaking",
+      "page_id": 3789,
+      "revision": 425903,
+      "url": "https://bg3.wiki/wiki/Potion_of_Animal_Speaking",
+      "permanent_url": "https://bg3.wiki/w/index.php?title=Potion_of_Animal_Speaking&oldid=425903",
+      "local_cache": ".cache/bg3-revisions/425903.json",
+      "sha256": "8cd71e1996552df9801cdf862345ade67878df1dd18513836ce57cf41e51ccca",
+      "role": "item-or-extraction"
+    },
+    {
+      "title": "Potion of Invisibility",
+      "page_id": 3790,
+      "revision": 421946,
+      "url": "https://bg3.wiki/wiki/Potion_of_Invisibility",
+      "permanent_url": "https://bg3.wiki/w/index.php?title=Potion_of_Invisibility&oldid=421946",
+      "local_cache": ".cache/bg3-revisions/421946.json",
+      "sha256": "1700aff19de062d526ce412d973e94f4d5b341301f85488cf0911c2d805050ba",
+      "role": "item-or-extraction"
+    },
+    {
+      "title": "Potion of Speed",
+      "page_id": 3792,
+      "revision": 441270,
+      "url": "https://bg3.wiki/wiki/Potion_of_Speed",
+      "permanent_url": "https://bg3.wiki/w/index.php?title=Potion_of_Speed&oldid=441270",
+      "local_cache": ".cache/bg3-revisions/441270.json",
+      "sha256": "03308105275eaa9b450f75750b020efd55327a7904b1d820259870e8e209e767",
+      "role": "item-or-extraction"
+    },
+    {
+      "title": "Autumncrocus",
+      "page_id": 5883,
+      "revision": 416204,
+      "url": "https://bg3.wiki/wiki/Autumncrocus",
+      "permanent_url": "https://bg3.wiki/w/index.php?title=Autumncrocus&oldid=416204",
+      "local_cache": ".cache/bg3-revisions/416204.json",
+      "sha256": "7bb92c63dba4dc570492d88333a1010a46e8812b709f5312c8960bcf6c1a6a2a",
+      "role": "item-or-extraction"
+    },
+    {
+      "title": "Potion of Feather Fall",
+      "page_id": 8435,
+      "revision": 421938,
+      "url": "https://bg3.wiki/wiki/Potion_of_Feather_Fall",
+      "permanent_url": "https://bg3.wiki/w/index.php?title=Potion_of_Feather_Fall&oldid=421938",
+      "local_cache": ".cache/bg3-revisions/421938.json",
+      "sha256": "41b486d00a102e61685282ca8a25d58cb81bb19caecf6a7df2e840f8f62f91ce",
+      "role": "item-or-extraction"
+    },
+    {
+      "title": "Potion of Mind Reading",
+      "page_id": 8440,
+      "revision": 421947,
+      "url": "https://bg3.wiki/wiki/Potion_of_Mind_Reading",
+      "permanent_url": "https://bg3.wiki/w/index.php?title=Potion_of_Mind_Reading&oldid=421947",
+      "local_cache": ".cache/bg3-revisions/421947.json",
+      "sha256": "c9471c65319e3876e6691e6235ea880b13851d63ba1dcec8ec3014e2ff0a2535",
+      "role": "item-or-extraction"
+    },
+    {
+      "title": "Simple Toxin",
+      "page_id": 8510,
+      "revision": 423244,
+      "url": "https://bg3.wiki/wiki/Simple_Toxin",
+      "permanent_url": "https://bg3.wiki/w/index.php?title=Simple_Toxin&oldid=423244",
+      "local_cache": ".cache/bg3-revisions/423244.json",
+      "sha256": "d2263f386b5e22e7145147e0be3220f8c4c4d6947e84e6c8346d033ef540ed0f",
+      "role": "item-or-extraction"
+    },
+    {
+      "title": "Potion of Flying",
+      "page_id": 8922,
+      "revision": 421939,
+      "url": "https://bg3.wiki/wiki/Potion_of_Flying",
+      "permanent_url": "https://bg3.wiki/w/index.php?title=Potion_of_Flying&oldid=421939",
+      "local_cache": ".cache/bg3-revisions/421939.json",
+      "sha256": "dbac8952db5455f5f3c53c3dfa882a52a36766e4851608890d3b6be7ac4a86be",
+      "role": "deferred-candidate",
+      "approval": "Not onboarded in this batch; retained as research evidence only."
+    },
+    {
+      "title": "Daggerroot",
+      "page_id": 9531,
+      "revision": 417475,
+      "url": "https://bg3.wiki/wiki/Daggerroot",
+      "permanent_url": "https://bg3.wiki/w/index.php?title=Daggerroot&oldid=417475",
+      "local_cache": ".cache/bg3-revisions/417475.json",
+      "sha256": "a768f08f836bf4430cc08f821087f46791af1967febb6b75859a9fd294af7df7",
+      "role": "item-or-extraction"
+    },
+    {
+      "title": "Oil of Accuracy",
+      "page_id": 12161,
+      "revision": 421459,
+      "url": "https://bg3.wiki/wiki/Oil_of_Accuracy",
+      "permanent_url": "https://bg3.wiki/w/index.php?title=Oil_of_Accuracy&oldid=421459",
+      "local_cache": ".cache/bg3-revisions/421459.json",
+      "sha256": "67638cdd1aa073eaa8f74d7df2d4e404fe7d441f15187d14233d5aa62d35b5b1",
+      "role": "item-or-extraction"
+    },
+    {
+      "title": "Hyena Ear",
+      "page_id": 12866,
+      "revision": 419636,
+      "url": "https://bg3.wiki/wiki/Hyena_Ear",
+      "permanent_url": "https://bg3.wiki/w/index.php?title=Hyena_Ear&oldid=419636",
+      "local_cache": ".cache/bg3-revisions/419636.json",
+      "sha256": "6a658b97389f01e3684353f13f6bae18bad5490134ae70e65df3d0b0c4614bec",
+      "role": "item-or-extraction"
+    },
+    {
+      "title": "Acorn Truffle",
+      "page_id": 13022,
+      "revision": 415769,
+      "url": "https://bg3.wiki/wiki/Acorn_Truffle",
+      "permanent_url": "https://bg3.wiki/w/index.php?title=Acorn_Truffle&oldid=415769",
+      "local_cache": ".cache/bg3-revisions/415769.json",
+      "sha256": "e39ca604181e22f1acd61e7223cda2198cd68e5748b5208907032db0d195f237",
+      "role": "item-or-extraction"
+    },
+    {
+      "title": "Oil of Bane",
+      "page_id": 13034,
+      "revision": 421460,
+      "url": "https://bg3.wiki/wiki/Oil_of_Bane",
+      "permanent_url": "https://bg3.wiki/w/index.php?title=Oil_of_Bane&oldid=421460",
+      "local_cache": ".cache/bg3-revisions/421460.json",
+      "sha256": "e5ba65a686db9275ba234ace47157603d34ee11bce5b710376add13c348d4f79",
+      "role": "item-or-extraction"
+    },
+    {
+      "title": "Bonecap",
+      "page_id": 13186,
+      "revision": 416645,
+      "url": "https://bg3.wiki/wiki/Bonecap",
+      "permanent_url": "https://bg3.wiki/w/index.php?title=Bonecap&oldid=416645",
+      "local_cache": ".cache/bg3-revisions/416645.json",
+      "sha256": "269a2318f828c6e61faf382b3c25fa3ac18c6643b9747a88280ddd314bcaa321",
+      "role": "item-or-extraction"
+    },
+    {
+      "title": "Imp Patagium",
+      "page_id": 13646,
+      "revision": 419689,
+      "url": "https://bg3.wiki/wiki/Imp_Patagium",
+      "permanent_url": "https://bg3.wiki/w/index.php?title=Imp_Patagium&oldid=419689",
+      "local_cache": ".cache/bg3-revisions/419689.json",
+      "sha256": "2a8312c47c6e4e9f4327d0d0b6f17d2d38df074de590b71e43819c117faea38f",
+      "role": "item-or-extraction"
+    },
+    {
+      "title": "Eagle Feather",
+      "page_id": 13720,
+      "revision": 418048,
+      "url": "https://bg3.wiki/wiki/Eagle_Feather",
+      "permanent_url": "https://bg3.wiki/w/index.php?title=Eagle_Feather&oldid=418048",
+      "local_cache": ".cache/bg3-revisions/418048.json",
+      "sha256": "1de5ee89ca852994dd7228ff7c2226c01bb9031b9014c01280291a1752a70119",
+      "role": "deferred-candidate",
+      "approval": "Not onboarded in this batch; retained as research evidence only."
+    },
+    {
+      "title": "Putrefied Tumour",
+      "page_id": 13738,
+      "revision": 422053,
+      "url": "https://bg3.wiki/wiki/Putrefied_Tumour",
+      "permanent_url": "https://bg3.wiki/w/index.php?title=Putrefied_Tumour&oldid=422053",
+      "local_cache": ".cache/bg3-revisions/422053.json",
+      "sha256": "65eeacc3015e4292b0fbebd581a9bf542305d9a5aff6a6f70143210e8ed2d3e3",
+      "role": "item-or-extraction"
+    },
+    {
+      "title": "Ashes of Hyena Ear",
+      "page_id": 14161,
+      "revision": 416127,
+      "url": "https://bg3.wiki/wiki/Ashes_of_Hyena_Ear",
+      "permanent_url": "https://bg3.wiki/w/index.php?title=Ashes_of_Hyena_Ear&oldid=416127",
+      "local_cache": ".cache/bg3-revisions/416127.json",
+      "sha256": "8d83030a5aefd0c5cc210f34598c9fdfa80ca4617d65a1736aa014c1854f1cdb",
+      "role": "item-or-extraction"
+    },
+    {
+      "title": "Ashes of Imp Patagium",
+      "page_id": 14708,
+      "revision": 416128,
+      "url": "https://bg3.wiki/wiki/Ashes_of_Imp_Patagium",
+      "permanent_url": "https://bg3.wiki/w/index.php?title=Ashes_of_Imp_Patagium&oldid=416128",
+      "local_cache": ".cache/bg3-revisions/416128.json",
+      "sha256": "07b8cb2b6b71987bf2d821845aa40d12bcc8e16b05095edb6944c74c22d92de2",
+      "role": "item-or-extraction"
+    },
+    {
+      "title": "Alchemy",
+      "page_id": 6058,
+      "revision": 408872,
+      "url": "https://bg3.wiki/wiki/Alchemy",
+      "permanent_url": "https://bg3.wiki/w/index.php?title=Alchemy&oldid=408872",
+      "local_cache": ".cache/bg3-revisions/408872.json",
+      "sha256": "f1a73425baecc8ff5e5a48f640dcaf12445b387eb4b9bcd18c391f7c21cb663c",
+      "role": "shared-alchemy"
+    },
+    {
+      "title": "Sublimate of Autumn Crocus",
+      "page_id": 13767,
+      "revision": 423675,
+      "url": "https://bg3.wiki/wiki/Sublimate_of_Autumn_Crocus",
+      "permanent_url": "https://bg3.wiki/w/index.php?title=Sublimate_of_Autumn_Crocus&oldid=423675",
+      "local_cache": ".cache/bg3-revisions/423675.json",
+      "sha256": "4c81edfa8d039b321f7cea94fbb3f8f9ca01ab37f4c90e1c15eef04ffe121203",
+      "role": "item-or-extraction"
+    },
+    {
+      "title": "Ashes of Daggerroot",
+      "page_id": 14158,
+      "revision": 416123,
+      "url": "https://bg3.wiki/wiki/Ashes_of_Daggerroot",
+      "permanent_url": "https://bg3.wiki/w/index.php?title=Ashes_of_Daggerroot&oldid=416123",
+      "local_cache": ".cache/bg3-revisions/416123.json",
+      "sha256": "cea925326ecb5805785027a3f59bebc30df82e8d86e8ca5c08942f360183d175",
+      "role": "item-or-extraction"
+    },
+    {
+      "title": "Essence of Acorn Truffle",
+      "page_id": 14165,
+      "revision": 418274,
+      "url": "https://bg3.wiki/wiki/Essence_of_Acorn_Truffle",
+      "permanent_url": "https://bg3.wiki/w/index.php?title=Essence_of_Acorn_Truffle&oldid=418274",
+      "local_cache": ".cache/bg3-revisions/418274.json",
+      "sha256": "de234f0b2181afb3ae914c19092fa828d07ca6ce6fe54dc37b496cc2af005dd3",
+      "role": "item-or-extraction"
+    },
+    {
+      "title": "Vitriol of Bonecap",
+      "page_id": 14173,
+      "revision": 424697,
+      "url": "https://bg3.wiki/wiki/Vitriol_of_Bonecap",
+      "permanent_url": "https://bg3.wiki/w/index.php?title=Vitriol_of_Bonecap&oldid=424697",
+      "local_cache": ".cache/bg3-revisions/424697.json",
+      "sha256": "ed57fbfa9ab6de1143f4334900c71a1fbf5304c8f1a13384e8049bd1ba827fb6",
+      "role": "item-or-extraction"
+    },
+    {
+      "title": "Sublimate of Eagle Feathers",
+      "page_id": 14827,
+      "revision": 423679,
+      "url": "https://bg3.wiki/wiki/Sublimate_of_Eagle_Feathers",
+      "permanent_url": "https://bg3.wiki/w/index.php?title=Sublimate_of_Eagle_Feathers&oldid=423679",
+      "local_cache": ".cache/bg3-revisions/423679.json",
+      "sha256": "8c415663f68426674aee241617a6a988c8dd40ad8a77d41e697dd411990c6aa3",
+      "role": "deferred-candidate",
+      "approval": "Not onboarded in this batch; retained as research evidence only."
+    },
+    {
+      "title": "Vitriol of Putrefied Tumour",
+      "page_id": 17813,
+      "revision": 424701,
+      "url": "https://bg3.wiki/wiki/Vitriol_of_Putrefied_Tumour",
+      "permanent_url": "https://bg3.wiki/w/index.php?title=Vitriol_of_Putrefied_Tumour&oldid=424701",
+      "local_cache": ".cache/bg3-revisions/424701.json",
+      "sha256": "438da2c25bfb375e723d2c028e5192ab9fc0d8255debbd4317cd01d1212164ba",
+      "role": "item-or-extraction"
+    },
+    {
+      "title": "Bullywug Trumpet",
+      "page_id": 9234,
+      "revision": 422851,
+      "url": "https://bg3.wiki/wiki/Bullywug_Trumpet",
+      "permanent_url": "https://bg3.wiki/w/index.php?title=Bullywug_Trumpet&oldid=422851",
+      "local_cache": ".cache/bg3-revisions/422851.json",
+      "sha256": "8f2bfaff2d363998a138898cc39c510504e1d536d0e95c0e81a5c0601d888722",
+      "role": "item-or-extraction"
+    },
+    {
+      "title": "Mergrass",
+      "page_id": 9530,
+      "revision": 420917,
+      "url": "https://bg3.wiki/wiki/Mergrass",
+      "permanent_url": "https://bg3.wiki/w/index.php?title=Mergrass&oldid=420917",
+      "local_cache": ".cache/bg3-revisions/420917.json",
+      "sha256": "678f0456b083f63d5effcb681e42d6bf4efd4d02e750f9841828ad8130c96cbb",
+      "role": "item-or-extraction"
+    },
+    {
+      "title": "Suspension of Bullywug Trumpet",
+      "page_id": 14169,
+      "revision": 423748,
+      "url": "https://bg3.wiki/wiki/Suspension_of_Bullywug_Trumpet",
+      "permanent_url": "https://bg3.wiki/w/index.php?title=Suspension_of_Bullywug_Trumpet&oldid=423748",
+      "local_cache": ".cache/bg3-revisions/423748.json",
+      "sha256": "b9796a724680ba814889791ca1dcc5d8049669f64743ed7fbbc6d4d74feca90f",
+      "role": "item-or-extraction"
+    },
+    {
+      "title": "Suspension of Mergrass",
+      "page_id": 14171,
+      "revision": 423753,
+      "url": "https://bg3.wiki/wiki/Suspension_of_Mergrass",
+      "permanent_url": "https://bg3.wiki/w/index.php?title=Suspension_of_Mergrass&oldid=423753",
+      "local_cache": ".cache/bg3-revisions/423753.json",
+      "sha256": "38554d512a02054ddd575564a9c0d9198d5269b4b9eb80507051dfe23bcac60e",
+      "role": "item-or-extraction"
+    },
+    {
+      "title": "Potion of Superior Healing",
+      "page_id": 8769,
+      "revision": 421952,
+      "url": "https://bg3.wiki/wiki/Potion_of_Superior_Healing",
+      "permanent_url": "https://bg3.wiki/w/index.php?title=Potion_of_Superior_Healing&oldid=421952",
+      "local_cache": ".cache/bg3-revisions/421952.json",
+      "sha256": "591026d7759f025dec91efa1e78b1850fcf2ea695a66c57ce93cc5fb3b0cdc3a",
+      "role": "item-or-extraction"
+    },
+    {
+      "title": "Salts of Musk Creeper",
+      "page_id": 13759,
+      "revision": 422612,
+      "url": "https://bg3.wiki/wiki/Salts_of_Musk_Creeper",
+      "permanent_url": "https://bg3.wiki/w/index.php?title=Salts_of_Musk_Creeper&oldid=422612",
+      "local_cache": ".cache/bg3-revisions/422612.json",
+      "sha256": "d6b580208012c8a0eba38539fa192a7ddbb15e11549a95365f16c7f822b6c82f",
+      "role": "item-or-extraction"
+    },
+    {
+      "title": "Yellow Musk Creeper Petals",
+      "page_id": 13641,
+      "revision": 425052,
+      "url": "https://bg3.wiki/wiki/Yellow_Musk_Creeper_Petals",
+      "permanent_url": "https://bg3.wiki/w/index.php?title=Yellow_Musk_Creeper_Petals&oldid=425052",
+      "local_cache": ".cache/bg3-revisions/425052.json",
+      "sha256": "cfb280cfa92136d69c7ff175932b74d31a733dceae03f076b7008d1879e1b16c",
+      "role": "item-or-extraction"
+    },
+    {
+      "title": "Detect Thoughts",
+      "page_id": 2350,
+      "revision": 328589,
+      "url": "https://bg3.wiki/wiki/Detect_Thoughts",
+      "permanent_url": "https://bg3.wiki/w/index.php?title=Detect_Thoughts&oldid=328589",
+      "local_cache": ".cache/bg3-revisions/328589.json",
+      "sha256": "bfbed192e0dd4ce5da7d2952f78bd93cec303ba5943606531435ae7b55c7bfd7",
+      "role": "item-or-extraction"
+    },
+    {
+      "title": "Coatings",
+      "page_id": 10702,
+      "revision": 438130,
+      "url": "https://bg3.wiki/wiki/Coatings",
+      "permanent_url": "https://bg3.wiki/w/index.php?title=Coatings&oldid=438130",
+      "local_cache": ".cache/bg3-revisions/438130.json",
+      "sha256": "05d0e3450f80d8f3f57b3555da08f40fc83ae43d9168d96cc3cb1263a8a25960",
+      "role": "item-or-extraction"
+    },
+    {
+      "title": "Throw",
+      "page_id": 3768,
+      "revision": 428492,
+      "url": "https://bg3.wiki/wiki/Throw",
+      "permanent_url": "https://bg3.wiki/w/index.php?title=Throw&oldid=428492",
+      "local_cache": ".cache/bg3-revisions/428492.json",
+      "sha256": "4b400f734f63d0189c5ccf693ccc1be8a0bfcbd27708d382d1338e26e7fb1ccc",
+      "role": "item-or-extraction"
+    },
+    {
+      "title": "Poison Cloud",
+      "page_id": 14048,
+      "revision": 407732,
+      "url": "https://bg3.wiki/wiki/Poison_Cloud",
+      "permanent_url": "https://bg3.wiki/w/index.php?title=Poison_Cloud&oldid=407732",
+      "local_cache": ".cache/bg3-revisions/407732.json",
+      "sha256": "c10c7e9039fbaf499370209602ecf57414d78357bbd9b1087afef8ff59714249",
+      "role": "item-or-extraction"
+    },
+    {
+      "title": "Speak with Animals (condition)",
+      "page_id": 5482,
+      "revision": 437010,
+      "url": "https://bg3.wiki/wiki/Speak_with_Animals_%28condition%29",
+      "permanent_url": "https://bg3.wiki/w/index.php?oldid=437010",
+      "local_cache": ".cache/bg3-revisions/437010.json",
+      "sha256": "c5fefd4312d76218a8ec6cd399bd2339a19f2b71bad4bb452746948d0b1f64d9",
+      "role": "gameplay-dependency"
+    }
+  ],
+  "finished_craftables": [
+    {
+      "title": "Potion of Speed",
+      "item_id": "bg3:potion-speed",
+      "catalog_item_id": "bg3-wiki:3792",
+      "recipe_id": "recipe:brew-speed",
+      "specific_item_id": "bg3:hyena-ashes",
+      "specific_title": "Ashes of Hyena Ear",
+      "generic_tag": "salt",
+      "specific_quantity": 1,
+      "generic_quantity": 1,
+      "output_quantity": 1,
+      "source_titles": [
+        "Potion of Speed",
+        "Ashes of Hyena Ear",
+        "Alchemy"
+      ],
+      "alchemy_table_evidence": "| {{MdRarityItem|Potion of Speed}}||{{MdRarityItem|Ashes of Hyena Ear}}||{{MdRarityItem|Hyena Ear}}||Salt || 1{{ref| name = \"honour mode\"|In Honour Mode this level requiremenet is increased to 6.}} || 1 || 0.95"
+    },
+    {
+      "title": "Potion of Invisibility",
+      "item_id": "bg3:potion-invisibility",
+      "catalog_item_id": "bg3-wiki:3790",
+      "recipe_id": "recipe:brew-invisibility",
+      "specific_item_id": "bg3:imp-ashes",
+      "specific_title": "Ashes of Imp Patagium",
+      "generic_tag": "essence",
+      "specific_quantity": 1,
+      "generic_quantity": 1,
+      "output_quantity": 1,
+      "source_titles": [
+        "Potion of Invisibility",
+        "Ashes of Imp Patagium",
+        "Alchemy"
+      ],
+      "alchemy_table_evidence": "| {{MdRarityItem|Potion of Invisibility}}||{{MdRarityItem|Ashes of Imp Patagium}}||{{MdRarityItem|Imp Patagium}}||Essence || 6 || 1 || 1.97"
+    },
+    {
+      "title": "Potion of Animal Speaking",
+      "item_id": "bg3:potion-animal-speaking",
+      "catalog_item_id": "bg3-wiki:3789",
+      "recipe_id": "recipe:brew-animal-speaking",
+      "specific_item_id": "bg3:acorn-essence",
+      "specific_title": "Essence of Acorn Truffle",
+      "generic_tag": "salt",
+      "specific_quantity": 1,
+      "generic_quantity": 1,
+      "output_quantity": 1,
+      "source_titles": [
+        "Potion of Animal Speaking",
+        "Essence of Acorn Truffle",
+        "Alchemy"
+      ],
+      "alchemy_table_evidence": "| {{MdRarityItem|Potion of Animal Speaking}}||{{MdRarityItem|Essence of Acorn Truffle}} ||{{MdRarityItem|Acorn Truffle}}||Salt || 1 || 1 || 1.08"
+    },
+    {
+      "title": "Potion of Mind Reading",
+      "item_id": "bg3:potion-mind-reading",
+      "catalog_item_id": "bg3-wiki:8440",
+      "recipe_id": "recipe:brew-mind-reading",
+      "specific_item_id": "bg3:mergrass-suspension",
+      "specific_title": "Suspension of Mergrass",
+      "generic_tag": "sublimate",
+      "specific_quantity": 1,
+      "generic_quantity": 1,
+      "output_quantity": 1,
+      "source_titles": [
+        "Potion of Mind Reading",
+        "Suspension of Mergrass",
+        "Alchemy",
+        "Detect Thoughts"
+      ],
+      "alchemy_table_evidence": "| {{MdRarityItem|Potion of Mind Reading}}||{{MdRarityItem|Suspension of Mergrass}}||{{MdRarityItem|Mergrass}}||Sublimate || 1 || 1 || 0.95"
+    },
+    {
+      "title": "Potion of Feather Fall",
+      "item_id": "bg3:potion-feather-fall",
+      "catalog_item_id": "bg3-wiki:8435",
+      "recipe_id": "recipe:brew-feather-fall",
+      "specific_item_id": "bg3:autumn-sublimate",
+      "specific_title": "Sublimate of Autumn Crocus",
+      "generic_tag": "essence",
+      "specific_quantity": 1,
+      "generic_quantity": 1,
+      "output_quantity": 1,
+      "source_titles": [
+        "Potion of Feather Fall",
+        "Sublimate of Autumn Crocus",
+        "Alchemy"
+      ],
+      "alchemy_table_evidence": "| {{MdRarityItem|Potion of Feather Fall}}||{{MdRarityItem|Sublimate of Autumn Crocus}}||{{MdRarityItem|Autumncrocus}}||Essence || 1 || 1 || 1.08"
+    },
+    {
+      "title": "Oil of Accuracy",
+      "item_id": "bg3:oil-accuracy",
+      "catalog_item_id": "bg3-wiki:12161",
+      "recipe_id": "recipe:brew-oil-accuracy",
+      "specific_item_id": "bg3:daggerroot-ashes",
+      "specific_title": "Ashes of Daggerroot",
+      "generic_tag": "salt",
+      "specific_quantity": 1,
+      "generic_quantity": 1,
+      "output_quantity": 1,
+      "source_titles": [
+        "Oil of Accuracy",
+        "Ashes of Daggerroot",
+        "Alchemy"
+      ],
+      "alchemy_table_evidence": "| {{MdItemIcon|Oil of Accuracy}} ||{{MdItemIcon|Ashes of Daggerroot}}|| {{MdItemIcon|Daggerroot}}||Salt || 1 || 1 || 0.95"
+    },
+    {
+      "title": "Oil of Bane",
+      "item_id": "bg3:oil-bane",
+      "catalog_item_id": "bg3-wiki:13034",
+      "recipe_id": "recipe:brew-oil-bane",
+      "specific_item_id": "bg3:tumour-vitriol",
+      "specific_title": "Vitriol of Putrefied Tumour",
+      "generic_tag": "sublimate",
+      "specific_quantity": 1,
+      "generic_quantity": 1,
+      "output_quantity": 1,
+      "source_titles": [
+        "Oil of Bane",
+        "Vitriol of Putrefied Tumour",
+        "Alchemy"
+      ],
+      "alchemy_table_evidence": "| {{MdItemIcon|Oil of Bane}}||{{MdItemIcon|Vitriol of Putrefied Tumour}}||{{MdItemIcon|Putrefied Tumour}}||Sublimate || 9 || 6 || 1.03"
+    },
+    {
+      "title": "Basic Poison",
+      "item_id": "bg3:basic-poison",
+      "catalog_item_id": "bg3-wiki:3776",
+      "recipe_id": "recipe:brew-basic-poison",
+      "specific_item_id": "bg3:bonecap-vitriol",
+      "specific_title": "Vitriol of Bonecap",
+      "generic_tag": "ash",
+      "specific_quantity": 1,
+      "generic_quantity": 1,
+      "output_quantity": 1,
+      "source_titles": [
+        "Basic Poison",
+        "Vitriol of Bonecap",
+        "Alchemy"
+      ],
+      "alchemy_table_evidence": "| {{MdItemIcon|Basic Poison}}||{{MdItemIcon|Vitriol of Bonecap}}||{{MdItemIcon|Bonecap}}||Ashes || 1 || 1 || 0.95"
+    },
+    {
+      "title": "Simple Toxin",
+      "item_id": "bg3:simple-toxin",
+      "catalog_item_id": "bg3-wiki:8510",
+      "recipe_id": "recipe:brew-simple-toxin",
+      "specific_item_id": "bg3:bullywug-suspension",
+      "specific_title": "Suspension of Bullywug Trumpet",
+      "generic_tag": "sublimate",
+      "specific_quantity": 1,
+      "generic_quantity": 1,
+      "output_quantity": 1,
+      "source_titles": [
+        "Simple Toxin",
+        "Suspension of Bullywug Trumpet",
+        "Alchemy"
+      ],
+      "alchemy_table_evidence": "| {{MdItemIcon|Simple Toxin}}||{{MdItemIcon|Suspension of Bullywug Trumpet}}||{{MdItemIcon|Bullywug Trumpet}}||Sublimate || 1 || 1 || 0.93"
+    },
+    {
+      "title": "Potion of Superior Healing",
+      "item_id": "bg3:potion-superior-healing",
+      "catalog_item_id": "bg3-wiki:8769",
+      "recipe_id": "recipe:brew-superior-healing",
+      "specific_item_id": "bg3:musk-creeper-salts",
+      "specific_title": "Salts of Musk Creeper",
+      "generic_tag": "suspension",
+      "specific_quantity": 1,
+      "generic_quantity": 1,
+      "output_quantity": 1,
+      "source_titles": [
+        "Potion of Superior Healing",
+        "Salts of Musk Creeper",
+        "Alchemy"
+      ],
+      "alchemy_table_evidence": "| {{MdRarityItem|Potion of Superior Healing}}||{{MdRarityItem|Salts of Musk Creeper}}||{{MdRarityItem|Yellow Musk Creeper Petals}}||Suspension || 6 || 8 || 0.49"
+    }
+  ],
+  "extraction_dependencies": [
+    {
+      "recipe_id": "recipe:extract-hyena-ear",
+      "raw_item_id": "bg3:hyena-ear",
+      "extract_item_id": "bg3:hyena-ashes",
+      "raw_title": "Hyena Ear",
+      "extract_title": "Ashes of Hyena Ear",
+      "quantity_in": 3,
+      "quantity_out": 1,
+      "source_titles": [
+        "Hyena Ear",
+        "Ashes of Hyena Ear",
+        "Alchemy"
+      ]
+    },
+    {
+      "recipe_id": "recipe:extract-imp-patagium",
+      "raw_item_id": "bg3:imp-patagium",
+      "extract_item_id": "bg3:imp-ashes",
+      "raw_title": "Imp Patagium",
+      "extract_title": "Ashes of Imp Patagium",
+      "quantity_in": 3,
+      "quantity_out": 1,
+      "source_titles": [
+        "Imp Patagium",
+        "Ashes of Imp Patagium",
+        "Alchemy"
+      ]
+    },
+    {
+      "recipe_id": "recipe:extract-acorn-truffle",
+      "raw_item_id": "bg3:acorn-truffle",
+      "extract_item_id": "bg3:acorn-essence",
+      "raw_title": "Acorn Truffle",
+      "extract_title": "Essence of Acorn Truffle",
+      "quantity_in": 3,
+      "quantity_out": 1,
+      "source_titles": [
+        "Acorn Truffle",
+        "Essence of Acorn Truffle",
+        "Alchemy"
+      ]
+    },
+    {
+      "recipe_id": "recipe:extract-autumncrocus",
+      "raw_item_id": "bg3:autumncrocus",
+      "extract_item_id": "bg3:autumn-sublimate",
+      "raw_title": "Autumncrocus",
+      "extract_title": "Sublimate of Autumn Crocus",
+      "quantity_in": 3,
+      "quantity_out": 1,
+      "source_titles": [
+        "Autumncrocus",
+        "Sublimate of Autumn Crocus",
+        "Alchemy"
+      ]
+    },
+    {
+      "recipe_id": "recipe:extract-daggerroot",
+      "raw_item_id": "bg3:daggerroot",
+      "extract_item_id": "bg3:daggerroot-ashes",
+      "raw_title": "Daggerroot",
+      "extract_title": "Ashes of Daggerroot",
+      "quantity_in": 3,
+      "quantity_out": 1,
+      "source_titles": [
+        "Daggerroot",
+        "Ashes of Daggerroot",
+        "Alchemy"
+      ]
+    },
+    {
+      "recipe_id": "recipe:extract-putrefied-tumour",
+      "raw_item_id": "bg3:putrefied-tumour",
+      "extract_item_id": "bg3:tumour-vitriol",
+      "raw_title": "Putrefied Tumour",
+      "extract_title": "Vitriol of Putrefied Tumour",
+      "quantity_in": 3,
+      "quantity_out": 1,
+      "source_titles": [
+        "Putrefied Tumour",
+        "Vitriol of Putrefied Tumour",
+        "Alchemy"
+      ]
+    },
+    {
+      "recipe_id": "recipe:extract-bonecap",
+      "raw_item_id": "bg3:bonecap",
+      "extract_item_id": "bg3:bonecap-vitriol",
+      "raw_title": "Bonecap",
+      "extract_title": "Vitriol of Bonecap",
+      "quantity_in": 3,
+      "quantity_out": 1,
+      "source_titles": [
+        "Bonecap",
+        "Vitriol of Bonecap",
+        "Alchemy"
+      ]
+    },
+    {
+      "recipe_id": "recipe:extract-yellow-musk-creeper",
+      "raw_item_id": "bg3:yellow-musk-petals",
+      "extract_item_id": "bg3:musk-creeper-salts",
+      "raw_title": "Yellow Musk Creeper Petals",
+      "extract_title": "Salts of Musk Creeper",
+      "quantity_in": 3,
+      "quantity_out": 1,
+      "source_titles": [
+        "Yellow Musk Creeper Petals",
+        "Salts of Musk Creeper",
+        "Alchemy"
+      ]
+    }
+  ],
+  "new_items": [
+    {
+      "id": "bg3:hyena-ear",
+      "name": "Hyena Ear",
+      "tags": [
+        "raw"
+      ],
+      "price_cp": 500,
+      "summary": "Three matching specimens can be extracted to make one Ashes of Hyena Ear.",
+      "ruleset": "bg3",
+      "catalog_item_id": "bg3-wiki:12866",
+      "icon": "food",
+      "unit": "each",
+      "source_url": "https://bg3.wiki/wiki/Hyena_Ear",
+      "source_value_cp": 500,
+      "price_basis": "source-list-value",
+      "appraisal_note": "Pinned BG3 base value; the same reference value is used at every shop. The DM may set a different tabletop campaign price."
+    },
+    {
+      "id": "bg3:hyena-ashes",
+      "name": "Ashes of Hyena Ear",
+      "tags": [
+        "extract",
+        "ash"
+      ],
+      "price_cp": 1800,
+      "summary": "A BG3 alchemical ash prepared from three Hyena Ear ingredients; used in brewing recipes.",
+      "ruleset": "bg3",
+      "catalog_item_id": "bg3-wiki:14161",
+      "icon": "alchemy",
+      "unit": "each",
+      "source_url": "https://bg3.wiki/wiki/Ashes_of_Hyena_Ear",
+      "source_value_cp": 1800,
+      "price_basis": "source-list-value",
+      "appraisal_note": "Pinned BG3 base value; the same reference value is used at every shop. The DM may set a different tabletop campaign price."
+    },
+    {
+      "id": "bg3:imp-patagium",
+      "name": "Imp Patagium",
+      "tags": [
+        "raw"
+      ],
+      "price_cp": 900,
+      "summary": "Three matching specimens can be extracted to make one Ashes of Imp Patagium.",
+      "ruleset": "bg3",
+      "catalog_item_id": "bg3-wiki:13646",
+      "icon": "food",
+      "unit": "each",
+      "source_url": "https://bg3.wiki/wiki/Imp_Patagium",
+      "source_value_cp": 900,
+      "price_basis": "source-list-value",
+      "appraisal_note": "Pinned BG3 base value; the same reference value is used at every shop. The DM may set a different tabletop campaign price."
+    },
+    {
+      "id": "bg3:imp-ashes",
+      "name": "Ashes of Imp Patagium",
+      "tags": [
+        "extract",
+        "ash"
+      ],
+      "price_cp": 1300,
+      "summary": "A BG3 alchemical ash prepared from three Imp Patagium ingredients; used in brewing recipes.",
+      "ruleset": "bg3",
+      "catalog_item_id": "bg3-wiki:14708",
+      "icon": "alchemy",
+      "unit": "each",
+      "source_url": "https://bg3.wiki/wiki/Ashes_of_Imp_Patagium",
+      "source_value_cp": 1300,
+      "price_basis": "source-list-value",
+      "appraisal_note": "Pinned BG3 base value; the same reference value is used at every shop. The DM may set a different tabletop campaign price."
+    },
+    {
+      "id": "bg3:acorn-truffle",
+      "name": "Acorn Truffle",
+      "tags": [
+        "raw"
+      ],
+      "price_cp": 200,
+      "summary": "Three matching specimens can be extracted to make one Essence of Acorn Truffle.",
+      "ruleset": "bg3",
+      "catalog_item_id": "bg3-wiki:13022",
+      "icon": "food",
+      "unit": "each",
+      "source_url": "https://bg3.wiki/wiki/Acorn_Truffle",
+      "source_value_cp": 200,
+      "price_basis": "source-list-value",
+      "appraisal_note": "Pinned BG3 base value; the same reference value is used at every shop. The DM may set a different tabletop campaign price."
+    },
+    {
+      "id": "bg3:acorn-essence",
+      "name": "Essence of Acorn Truffle",
+      "tags": [
+        "extract",
+        "essence"
+      ],
+      "price_cp": 1000,
+      "summary": "A BG3 alchemical essence prepared from three Acorn Truffle ingredients; used in brewing recipes.",
+      "ruleset": "bg3",
+      "catalog_item_id": "bg3-wiki:14165",
+      "icon": "alchemy",
+      "unit": "each",
+      "source_url": "https://bg3.wiki/wiki/Essence_of_Acorn_Truffle",
+      "source_value_cp": 1000,
+      "price_basis": "source-list-value",
+      "appraisal_note": "Pinned BG3 base value; the same reference value is used at every shop. The DM may set a different tabletop campaign price."
+    },
+    {
+      "id": "bg3:autumncrocus",
+      "name": "Autumncrocus",
+      "tags": [
+        "raw"
+      ],
+      "price_cp": 200,
+      "summary": "Three matching specimens can be extracted to make one Sublimate of Autumn Crocus.",
+      "ruleset": "bg3",
+      "catalog_item_id": "bg3-wiki:5883",
+      "icon": "food",
+      "unit": "each",
+      "source_url": "https://bg3.wiki/wiki/Autumncrocus",
+      "source_value_cp": 200,
+      "price_basis": "source-list-value",
+      "appraisal_note": "Pinned BG3 base value; the same reference value is used at every shop. The DM may set a different tabletop campaign price."
+    },
+    {
+      "id": "bg3:autumn-sublimate",
+      "name": "Sublimate of Autumn Crocus",
+      "tags": [
+        "extract",
+        "sublimate"
+      ],
+      "price_cp": 1000,
+      "summary": "A BG3 alchemical sublimate prepared from three Autumncrocus ingredients; used in brewing recipes.",
+      "ruleset": "bg3",
+      "catalog_item_id": "bg3-wiki:13767",
+      "icon": "alchemy",
+      "unit": "each",
+      "source_url": "https://bg3.wiki/wiki/Sublimate_of_Autumn_Crocus",
+      "source_value_cp": 1000,
+      "price_basis": "source-list-value",
+      "appraisal_note": "Pinned BG3 base value; the same reference value is used at every shop. The DM may set a different tabletop campaign price."
+    },
+    {
+      "id": "bg3:daggerroot",
+      "name": "Daggerroot",
+      "tags": [
+        "raw"
+      ],
+      "price_cp": 500,
+      "summary": "Three matching specimens can be extracted to make one Ashes of Daggerroot.",
+      "ruleset": "bg3",
+      "catalog_item_id": "bg3-wiki:9531",
+      "icon": "food",
+      "unit": "each",
+      "source_url": "https://bg3.wiki/wiki/Daggerroot",
+      "source_value_cp": 500,
+      "price_basis": "source-list-value",
+      "appraisal_note": "Pinned BG3 base value; the same reference value is used at every shop. The DM may set a different tabletop campaign price."
+    },
+    {
+      "id": "bg3:daggerroot-ashes",
+      "name": "Ashes of Daggerroot",
+      "tags": [
+        "extract",
+        "ash"
+      ],
+      "price_cp": 1800,
+      "summary": "A BG3 alchemical ash prepared from three Daggerroot ingredients; used in brewing recipes.",
+      "ruleset": "bg3",
+      "catalog_item_id": "bg3-wiki:14158",
+      "icon": "alchemy",
+      "unit": "each",
+      "source_url": "https://bg3.wiki/wiki/Ashes_of_Daggerroot",
+      "source_value_cp": 1800,
+      "price_basis": "source-list-value",
+      "appraisal_note": "Pinned BG3 base value; the same reference value is used at every shop. The DM may set a different tabletop campaign price."
+    },
+    {
+      "id": "bg3:putrefied-tumour",
+      "name": "Putrefied Tumour",
+      "tags": [
+        "raw"
+      ],
+      "price_cp": 1100,
+      "summary": "Three matching specimens can be extracted to make one Vitriol of Putrefied Tumour.",
+      "ruleset": "bg3",
+      "catalog_item_id": "bg3-wiki:13738",
+      "icon": "food",
+      "unit": "each",
+      "source_url": "https://bg3.wiki/wiki/Putrefied_Tumour",
+      "source_value_cp": 1100,
+      "price_basis": "source-list-value",
+      "appraisal_note": "Pinned BG3 base value; the same reference value is used at every shop. The DM may set a different tabletop campaign price."
+    },
+    {
+      "id": "bg3:tumour-vitriol",
+      "name": "Vitriol of Putrefied Tumour",
+      "tags": [
+        "extract",
+        "vitriol"
+      ],
+      "price_cp": 3500,
+      "summary": "A BG3 alchemical vitriol prepared from three Putrefied Tumour ingredients; used in brewing recipes.",
+      "ruleset": "bg3",
+      "catalog_item_id": "bg3-wiki:17813",
+      "icon": "alchemy",
+      "unit": "each",
+      "source_url": "https://bg3.wiki/wiki/Vitriol_of_Putrefied_Tumour",
+      "source_value_cp": 3500,
+      "price_basis": "source-list-value",
+      "appraisal_note": "Pinned BG3 base value; the same reference value is used at every shop. The DM may set a different tabletop campaign price."
+    },
+    {
+      "id": "bg3:bonecap",
+      "name": "Bonecap",
+      "tags": [
+        "raw"
+      ],
+      "price_cp": 500,
+      "summary": "Three matching specimens can be extracted to make one Vitriol of Bonecap.",
+      "ruleset": "bg3",
+      "catalog_item_id": "bg3-wiki:13186",
+      "icon": "food",
+      "unit": "each",
+      "source_url": "https://bg3.wiki/wiki/Bonecap",
+      "source_value_cp": 500,
+      "price_basis": "source-list-value",
+      "appraisal_note": "Pinned BG3 base value; the same reference value is used at every shop. The DM may set a different tabletop campaign price."
+    },
+    {
+      "id": "bg3:bonecap-vitriol",
+      "name": "Vitriol of Bonecap",
+      "tags": [
+        "extract",
+        "vitriol"
+      ],
+      "price_cp": 1800,
+      "summary": "A BG3 alchemical vitriol prepared from three Bonecap ingredients; used in brewing recipes.",
+      "ruleset": "bg3",
+      "catalog_item_id": "bg3-wiki:14173",
+      "icon": "alchemy",
+      "unit": "each",
+      "source_url": "https://bg3.wiki/wiki/Vitriol_of_Bonecap",
+      "source_value_cp": 1800,
+      "price_basis": "source-list-value",
+      "appraisal_note": "Pinned BG3 base value; the same reference value is used at every shop. The DM may set a different tabletop campaign price."
+    },
+    {
+      "id": "bg3:potion-speed",
+      "name": "Potion of Speed",
+      "tags": [
+        "potion"
+      ],
+      "price_cp": 2000,
+      "summary": "Three turns of Hastened, followed by one turn of Lethargic when the effect ends.",
+      "ruleset": "bg3",
+      "catalog_item_id": "bg3-wiki:3792",
+      "icon": "potion",
+      "unit": "each",
+      "source_url": "https://bg3.wiki/wiki/Potion_of_Speed",
+      "source_value_cp": 2000,
+      "price_basis": "source-list-value",
+      "appraisal_note": "Pinned BG3 base value; the same reference value is used at every shop. The DM may set a different tabletop campaign price."
+    },
+    {
+      "id": "bg3:potion-invisibility",
+      "name": "Potion of Invisibility",
+      "tags": [
+        "potion"
+      ],
+      "price_cp": 6500,
+      "summary": "Become Invisible for 10 turns. Attacking, casting and taking damage are among the effects that end it.",
+      "ruleset": "bg3",
+      "catalog_item_id": "bg3-wiki:3790",
+      "icon": "potion",
+      "unit": "each",
+      "source_url": "https://bg3.wiki/wiki/Potion_of_Invisibility",
+      "source_value_cp": 6500,
+      "price_basis": "source-list-value",
+      "appraisal_note": "Pinned BG3 base value; the same reference value is used at every shop. The DM may set a different tabletop campaign price."
+    },
+    {
+      "id": "bg3:potion-animal-speaking",
+      "name": "Potion of Animal Speaking",
+      "tags": [
+        "potion"
+      ],
+      "price_cp": 1300,
+      "summary": "Drink as a Bonus Action to speak with and understand beasts until the next Long Rest.",
+      "ruleset": "bg3",
+      "catalog_item_id": "bg3-wiki:3789",
+      "icon": "potion",
+      "unit": "each",
+      "source_url": "https://bg3.wiki/wiki/Potion_of_Animal_Speaking",
+      "source_value_cp": 1300,
+      "price_basis": "source-list-value",
+      "appraisal_note": "Pinned BG3 base value; the same reference value is used at every shop. The DM may set a different tabletop campaign price."
+    },
+    {
+      "id": "bg3:potion-mind-reading",
+      "name": "Potion of Mind Reading",
+      "tags": [
+        "potion"
+      ],
+      "price_cp": 2000,
+      "summary": "Drink as a Bonus Action to gain Detect Thoughts for eligible dialogue until the next Long Rest.",
+      "ruleset": "bg3",
+      "catalog_item_id": "bg3-wiki:8440",
+      "icon": "potion",
+      "unit": "each",
+      "source_url": "https://bg3.wiki/wiki/Potion_of_Mind_Reading",
+      "source_value_cp": 2000,
+      "price_basis": "source-list-value",
+      "appraisal_note": "Pinned BG3 base value; the same reference value is used at every shop. The DM may set a different tabletop campaign price."
+    },
+    {
+      "id": "bg3:potion-feather-fall",
+      "name": "Potion of Feather Fall",
+      "tags": [
+        "potion"
+      ],
+      "price_cp": 1300,
+      "summary": "Ignore falling damage for 10 turns; drink as a Bonus Action or throw as an Action for a 3 ft-radius splash.",
+      "ruleset": "bg3",
+      "catalog_item_id": "bg3-wiki:8435",
+      "icon": "potion",
+      "unit": "each",
+      "source_url": "https://bg3.wiki/wiki/Potion_of_Feather_Fall",
+      "source_value_cp": 1300,
+      "price_basis": "source-list-value",
+      "appraisal_note": "Pinned BG3 base value; the same reference value is used at every shop. The DM may set a different tabletop campaign price."
+    },
+    {
+      "id": "bg3:oil-accuracy",
+      "name": "Oil of Accuracy",
+      "tags": [
+        "coating"
+      ],
+      "price_cp": 2000,
+      "summary": "Coat the active weapon set as a Bonus Action: +2 to attack rolls for 10 turns. No damage bonus or thrown-attack bonus.",
+      "ruleset": "bg3",
+      "catalog_item_id": "bg3-wiki:12161",
+      "icon": "potion",
+      "unit": "each",
+      "source_url": "https://bg3.wiki/wiki/Oil_of_Accuracy",
+      "source_value_cp": 2000,
+      "price_basis": "source-list-value",
+      "appraisal_note": "Pinned BG3 base value; the same reference value is used at every shop. The DM may set a different tabletop campaign price."
+    },
+    {
+      "id": "bg3:oil-bane",
+      "name": "Oil of Bane",
+      "tags": [
+        "coating"
+      ],
+      "price_cp": 4000,
+      "summary": "Ten-turn weapon coating. Hits can apply two-turn Bane on a failed DC 11 Charisma save, reducing attacks and saves by 1d4.",
+      "ruleset": "bg3",
+      "catalog_item_id": "bg3-wiki:13034",
+      "icon": "potion",
+      "unit": "each",
+      "source_url": "https://bg3.wiki/wiki/Oil_of_Bane",
+      "source_value_cp": 4000,
+      "price_basis": "source-list-value",
+      "appraisal_note": "Pinned BG3 base value; the same reference value is used at every shop. The DM may set a different tabletop campaign price."
+    },
+    {
+      "id": "bg3:basic-poison",
+      "name": "Basic Poison",
+      "tags": [
+        "coating"
+      ],
+      "price_cp": 2000,
+      "summary": "Apply a 10-turn weapon coating as a Bonus Action, or throw as an Action to create a 3 ft-radius poison cloud.",
+      "ruleset": "bg3",
+      "catalog_item_id": "bg3-wiki:3776",
+      "icon": "potion",
+      "unit": "each",
+      "source_url": "https://bg3.wiki/wiki/Basic_Poison",
+      "source_value_cp": 2000,
+      "price_basis": "source-list-value",
+      "appraisal_note": "Pinned BG3 base value; the same reference value is used at every shop. The DM may set a different tabletop campaign price."
+    },
+    {
+      "id": "bg3:simple-toxin",
+      "name": "Simple Toxin",
+      "tags": [
+        "coating"
+      ],
+      "price_cp": 2500,
+      "summary": "Ten-turn weapon coating; hits can apply delayed Poison damage. Throwing creates a 3 ft-radius toxin area.",
+      "ruleset": "bg3",
+      "catalog_item_id": "bg3-wiki:8510",
+      "icon": "potion",
+      "unit": "each",
+      "source_url": "https://bg3.wiki/wiki/Simple_Toxin",
+      "source_value_cp": 2500,
+      "price_basis": "source-list-value",
+      "appraisal_note": "Pinned BG3 base value; the same reference value is used at every shop. The DM may set a different tabletop campaign price."
+    },
+    {
+      "id": "bg3:yellow-musk-petals",
+      "name": "Yellow Musk Creeper Petals",
+      "tags": [
+        "raw"
+      ],
+      "price_cp": 1400,
+      "summary": "Three matching petals can be extracted to make one Salts of Musk Creeper.",
+      "ruleset": "bg3",
+      "catalog_item_id": "bg3-wiki:13641",
+      "icon": "food",
+      "unit": "each",
+      "source_url": "https://bg3.wiki/wiki/Yellow_Musk_Creeper_Petals",
+      "source_value_cp": 1400,
+      "price_basis": "source-list-value",
+      "appraisal_note": "Pinned BG3 base value; the same reference value is used at every shop. The DM may set a different tabletop campaign price."
+    },
+    {
+      "id": "bg3:musk-creeper-salts",
+      "name": "Salts of Musk Creeper",
+      "tags": [
+        "extract",
+        "salt"
+      ],
+      "price_cp": 2000,
+      "summary": "A BG3 alchemical salt prepared from three Yellow Musk Creeper Petals; used to brew Superior Healing.",
+      "ruleset": "bg3",
+      "catalog_item_id": "bg3-wiki:13759",
+      "icon": "alchemy",
+      "unit": "each",
+      "source_url": "https://bg3.wiki/wiki/Salts_of_Musk_Creeper",
+      "source_value_cp": 2000,
+      "price_basis": "source-list-value",
+      "appraisal_note": "Pinned BG3 base value; the same reference value is used at every shop. The DM may set a different tabletop campaign price."
+    },
+    {
+      "id": "bg3:potion-superior-healing",
+      "name": "Potion of Superior Healing",
+      "tags": [
+        "potion"
+      ],
+      "price_cp": 2500,
+      "summary": "Drink as a Bonus Action to restore 8d4 + 8 Hit Points and remove Burning. Throw as an Action up to 60 ft for a 3 ft-radius healing splash.",
+      "ruleset": "bg3",
+      "catalog_item_id": "bg3-wiki:8769",
+      "icon": "potion",
+      "unit": "each",
+      "source_url": "https://bg3.wiki/wiki/Potion_of_Superior_Healing",
+      "source_value_cp": 2500,
+      "price_basis": "source-list-value",
+      "appraisal_note": "Pinned BG3 base value; the same reference value is used at every shop. The DM may set a different tabletop campaign price."
+    }
+  ],
+  "new_recipes": [
+    {
+      "id": "recipe:extract-hyena-ear",
+      "version": 1,
+      "name": "Prepare Ashes of Hyena Ear",
+      "ruleset": "bg3",
+      "inputs": [
+        {
+          "item_id": "bg3:hyena-ear",
+          "quantity": 3
+        }
+      ],
+      "outputs": [
+        {
+          "item_id": "bg3:hyena-ashes",
+          "quantity": 1
+        }
+      ],
+      "process_id": "process:extract-hyena-ear",
+      "requirements": [],
+      "source_url": "https://bg3.wiki/wiki/Ashes_of_Hyena_Ear",
+      "changes": "Native BG3 alchemy only. This workshop assumes the recipe is known and alchemy is performed outside combat. Tabletop use needs DM approval; this is not an official D&D 2024 crafting recipe.",
+      "category": "Extracts",
+      "physical_materials_required": false
+    },
+    {
+      "id": "recipe:extract-imp-patagium",
+      "version": 1,
+      "name": "Prepare Ashes of Imp Patagium",
+      "ruleset": "bg3",
+      "inputs": [
+        {
+          "item_id": "bg3:imp-patagium",
+          "quantity": 3
+        }
+      ],
+      "outputs": [
+        {
+          "item_id": "bg3:imp-ashes",
+          "quantity": 1
+        }
+      ],
+      "process_id": "process:extract-imp-patagium",
+      "requirements": [],
+      "source_url": "https://bg3.wiki/wiki/Ashes_of_Imp_Patagium",
+      "changes": "Native BG3 alchemy only. This workshop assumes the recipe is known and alchemy is performed outside combat. Tabletop use needs DM approval; this is not an official D&D 2024 crafting recipe.",
+      "category": "Extracts",
+      "physical_materials_required": false
+    },
+    {
+      "id": "recipe:extract-acorn-truffle",
+      "version": 1,
+      "name": "Prepare Essence of Acorn Truffle",
+      "ruleset": "bg3",
+      "inputs": [
+        {
+          "item_id": "bg3:acorn-truffle",
+          "quantity": 3
+        }
+      ],
+      "outputs": [
+        {
+          "item_id": "bg3:acorn-essence",
+          "quantity": 1
+        }
+      ],
+      "process_id": "process:extract-acorn-truffle",
+      "requirements": [],
+      "source_url": "https://bg3.wiki/wiki/Essence_of_Acorn_Truffle",
+      "changes": "Native BG3 alchemy only. This workshop assumes the recipe is known and alchemy is performed outside combat. Tabletop use needs DM approval; this is not an official D&D 2024 crafting recipe.",
+      "category": "Extracts",
+      "physical_materials_required": false
+    },
+    {
+      "id": "recipe:extract-autumncrocus",
+      "version": 1,
+      "name": "Prepare Sublimate of Autumn Crocus",
+      "ruleset": "bg3",
+      "inputs": [
+        {
+          "item_id": "bg3:autumncrocus",
+          "quantity": 3
+        }
+      ],
+      "outputs": [
+        {
+          "item_id": "bg3:autumn-sublimate",
+          "quantity": 1
+        }
+      ],
+      "process_id": "process:extract-autumncrocus",
+      "requirements": [],
+      "source_url": "https://bg3.wiki/wiki/Sublimate_of_Autumn_Crocus",
+      "changes": "Native BG3 alchemy only. This workshop assumes the recipe is known and alchemy is performed outside combat. Tabletop use needs DM approval; this is not an official D&D 2024 crafting recipe.",
+      "category": "Extracts",
+      "physical_materials_required": false
+    },
+    {
+      "id": "recipe:extract-daggerroot",
+      "version": 1,
+      "name": "Prepare Ashes of Daggerroot",
+      "ruleset": "bg3",
+      "inputs": [
+        {
+          "item_id": "bg3:daggerroot",
+          "quantity": 3
+        }
+      ],
+      "outputs": [
+        {
+          "item_id": "bg3:daggerroot-ashes",
+          "quantity": 1
+        }
+      ],
+      "process_id": "process:extract-daggerroot",
+      "requirements": [],
+      "source_url": "https://bg3.wiki/wiki/Ashes_of_Daggerroot",
+      "changes": "Native BG3 alchemy only. This workshop assumes the recipe is known and alchemy is performed outside combat. Tabletop use needs DM approval; this is not an official D&D 2024 crafting recipe.",
+      "category": "Extracts",
+      "physical_materials_required": false
+    },
+    {
+      "id": "recipe:extract-putrefied-tumour",
+      "version": 1,
+      "name": "Prepare Vitriol of Putrefied Tumour",
+      "ruleset": "bg3",
+      "inputs": [
+        {
+          "item_id": "bg3:putrefied-tumour",
+          "quantity": 3
+        }
+      ],
+      "outputs": [
+        {
+          "item_id": "bg3:tumour-vitriol",
+          "quantity": 1
+        }
+      ],
+      "process_id": "process:extract-putrefied-tumour",
+      "requirements": [],
+      "source_url": "https://bg3.wiki/wiki/Vitriol_of_Putrefied_Tumour",
+      "changes": "Native BG3 alchemy only. This workshop assumes the recipe is known and alchemy is performed outside combat. Tabletop use needs DM approval; this is not an official D&D 2024 crafting recipe.",
+      "category": "Extracts",
+      "physical_materials_required": false
+    },
+    {
+      "id": "recipe:extract-bonecap",
+      "version": 1,
+      "name": "Prepare Vitriol of Bonecap",
+      "ruleset": "bg3",
+      "inputs": [
+        {
+          "item_id": "bg3:bonecap",
+          "quantity": 3
+        }
+      ],
+      "outputs": [
+        {
+          "item_id": "bg3:bonecap-vitriol",
+          "quantity": 1
+        }
+      ],
+      "process_id": "process:extract-bonecap",
+      "requirements": [],
+      "source_url": "https://bg3.wiki/wiki/Vitriol_of_Bonecap",
+      "changes": "Native BG3 alchemy only. This workshop assumes the recipe is known and alchemy is performed outside combat. Tabletop use needs DM approval; this is not an official D&D 2024 crafting recipe.",
+      "category": "Extracts",
+      "physical_materials_required": false
+    },
+    {
+      "id": "recipe:brew-speed",
+      "version": 1,
+      "name": "Brew Potion of Speed",
+      "ruleset": "bg3",
+      "inputs": [
+        {
+          "item_id": "bg3:hyena-ashes",
+          "quantity": 1
+        },
+        {
+          "tag": "salt",
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item_id": "bg3:potion-speed",
+          "quantity": 1
+        }
+      ],
+      "process_id": "process:brew-speed",
+      "requirements": [],
+      "source_url": "https://bg3.wiki/wiki/Potion_of_Speed",
+      "changes": "Native BG3 alchemy only. This workshop assumes the recipe is known and alchemy is performed outside combat. Tabletop use needs DM approval; this is not an official D&D 2024 crafting recipe.",
+      "category": "Alchemy",
+      "physical_materials_required": false
+    },
+    {
+      "id": "recipe:brew-invisibility",
+      "version": 1,
+      "name": "Brew Potion of Invisibility",
+      "ruleset": "bg3",
+      "inputs": [
+        {
+          "item_id": "bg3:imp-ashes",
+          "quantity": 1
+        },
+        {
+          "tag": "essence",
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item_id": "bg3:potion-invisibility",
+          "quantity": 1
+        }
+      ],
+      "process_id": "process:brew-invisibility",
+      "requirements": [],
+      "source_url": "https://bg3.wiki/wiki/Potion_of_Invisibility",
+      "changes": "Native BG3 alchemy only. This workshop assumes the recipe is known and alchemy is performed outside combat. Tabletop use needs DM approval; this is not an official D&D 2024 crafting recipe.",
+      "category": "Alchemy",
+      "physical_materials_required": false
+    },
+    {
+      "id": "recipe:brew-animal-speaking",
+      "version": 1,
+      "name": "Brew Potion of Animal Speaking",
+      "ruleset": "bg3",
+      "inputs": [
+        {
+          "item_id": "bg3:acorn-essence",
+          "quantity": 1
+        },
+        {
+          "tag": "salt",
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item_id": "bg3:potion-animal-speaking",
+          "quantity": 1
+        }
+      ],
+      "process_id": "process:brew-animal-speaking",
+      "requirements": [],
+      "source_url": "https://bg3.wiki/wiki/Potion_of_Animal_Speaking",
+      "changes": "Native BG3 alchemy only. This workshop assumes the recipe is known and alchemy is performed outside combat. Tabletop use needs DM approval; this is not an official D&D 2024 crafting recipe.",
+      "category": "Alchemy",
+      "physical_materials_required": false
+    },
+    {
+      "id": "recipe:brew-mind-reading",
+      "version": 1,
+      "name": "Brew Potion of Mind Reading",
+      "ruleset": "bg3",
+      "inputs": [
+        {
+          "item_id": "bg3:mergrass-suspension",
+          "quantity": 1
+        },
+        {
+          "tag": "sublimate",
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item_id": "bg3:potion-mind-reading",
+          "quantity": 1
+        }
+      ],
+      "process_id": "process:brew-mind-reading",
+      "requirements": [],
+      "source_url": "https://bg3.wiki/wiki/Potion_of_Mind_Reading",
+      "changes": "Native BG3 alchemy only. This workshop assumes the recipe is known and alchemy is performed outside combat. Tabletop use needs DM approval; this is not an official D&D 2024 crafting recipe.",
+      "category": "Alchemy",
+      "physical_materials_required": false
+    },
+    {
+      "id": "recipe:brew-feather-fall",
+      "version": 1,
+      "name": "Brew Potion of Feather Fall",
+      "ruleset": "bg3",
+      "inputs": [
+        {
+          "item_id": "bg3:autumn-sublimate",
+          "quantity": 1
+        },
+        {
+          "tag": "essence",
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item_id": "bg3:potion-feather-fall",
+          "quantity": 1
+        }
+      ],
+      "process_id": "process:brew-feather-fall",
+      "requirements": [],
+      "source_url": "https://bg3.wiki/wiki/Potion_of_Feather_Fall",
+      "changes": "Native BG3 alchemy only. This workshop assumes the recipe is known and alchemy is performed outside combat. Tabletop use needs DM approval; this is not an official D&D 2024 crafting recipe.",
+      "category": "Alchemy",
+      "physical_materials_required": false
+    },
+    {
+      "id": "recipe:brew-oil-accuracy",
+      "version": 1,
+      "name": "Prepare Oil of Accuracy",
+      "ruleset": "bg3",
+      "inputs": [
+        {
+          "item_id": "bg3:daggerroot-ashes",
+          "quantity": 1
+        },
+        {
+          "tag": "salt",
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item_id": "bg3:oil-accuracy",
+          "quantity": 1
+        }
+      ],
+      "process_id": "process:brew-oil-accuracy",
+      "requirements": [],
+      "source_url": "https://bg3.wiki/wiki/Oil_of_Accuracy",
+      "changes": "Native BG3 alchemy only. This workshop assumes the recipe is known and alchemy is performed outside combat. Tabletop use needs DM approval; this is not an official D&D 2024 crafting recipe.",
+      "category": "Coatings",
+      "physical_materials_required": false
+    },
+    {
+      "id": "recipe:brew-oil-bane",
+      "version": 1,
+      "name": "Prepare Oil of Bane",
+      "ruleset": "bg3",
+      "inputs": [
+        {
+          "item_id": "bg3:tumour-vitriol",
+          "quantity": 1
+        },
+        {
+          "tag": "sublimate",
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item_id": "bg3:oil-bane",
+          "quantity": 1
+        }
+      ],
+      "process_id": "process:brew-oil-bane",
+      "requirements": [],
+      "source_url": "https://bg3.wiki/wiki/Oil_of_Bane",
+      "changes": "Native BG3 alchemy only. This workshop assumes the recipe is known and alchemy is performed outside combat. Tabletop use needs DM approval; this is not an official D&D 2024 crafting recipe.",
+      "category": "Coatings",
+      "physical_materials_required": false
+    },
+    {
+      "id": "recipe:brew-basic-poison",
+      "version": 1,
+      "name": "Prepare Basic Poison",
+      "ruleset": "bg3",
+      "inputs": [
+        {
+          "item_id": "bg3:bonecap-vitriol",
+          "quantity": 1
+        },
+        {
+          "tag": "ash",
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item_id": "bg3:basic-poison",
+          "quantity": 1
+        }
+      ],
+      "process_id": "process:brew-basic-poison",
+      "requirements": [],
+      "source_url": "https://bg3.wiki/wiki/Basic_Poison",
+      "changes": "Native BG3 alchemy only. This workshop assumes the recipe is known and alchemy is performed outside combat. Tabletop use needs DM approval; this is not an official D&D 2024 crafting recipe.",
+      "category": "Coatings",
+      "physical_materials_required": false
+    },
+    {
+      "id": "recipe:brew-simple-toxin",
+      "version": 1,
+      "name": "Prepare Simple Toxin",
+      "ruleset": "bg3",
+      "inputs": [
+        {
+          "item_id": "bg3:bullywug-suspension",
+          "quantity": 1
+        },
+        {
+          "tag": "sublimate",
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item_id": "bg3:simple-toxin",
+          "quantity": 1
+        }
+      ],
+      "process_id": "process:brew-simple-toxin",
+      "requirements": [],
+      "source_url": "https://bg3.wiki/wiki/Simple_Toxin",
+      "changes": "Native BG3 alchemy only. This workshop assumes the recipe is known and alchemy is performed outside combat. Tabletop use needs DM approval; this is not an official D&D 2024 crafting recipe.",
+      "category": "Coatings",
+      "physical_materials_required": false
+    },
+    {
+      "id": "recipe:extract-yellow-musk-creeper",
+      "version": 1,
+      "name": "Prepare Salts of Musk Creeper",
+      "ruleset": "bg3",
+      "inputs": [
+        {
+          "item_id": "bg3:yellow-musk-petals",
+          "quantity": 3
+        }
+      ],
+      "outputs": [
+        {
+          "item_id": "bg3:musk-creeper-salts",
+          "quantity": 1
+        }
+      ],
+      "process_id": "process:extract-yellow-musk-creeper",
+      "requirements": [],
+      "source_url": "https://bg3.wiki/wiki/Salts_of_Musk_Creeper",
+      "changes": "Native BG3 alchemy only. This workshop assumes the recipe is known and alchemy is performed outside combat. Tabletop use needs DM approval; this is not an official D&D 2024 crafting recipe.",
+      "category": "Extracts",
+      "physical_materials_required": false
+    },
+    {
+      "id": "recipe:brew-superior-healing",
+      "version": 1,
+      "name": "Brew Potion of Superior Healing",
+      "ruleset": "bg3",
+      "inputs": [
+        {
+          "item_id": "bg3:musk-creeper-salts",
+          "quantity": 1
+        },
+        {
+          "tag": "suspension",
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item_id": "bg3:potion-superior-healing",
+          "quantity": 1
+        }
+      ],
+      "process_id": "process:brew-superior-healing",
+      "requirements": [],
+      "source_url": "https://bg3.wiki/wiki/Potion_of_Superior_Healing",
+      "changes": "Native BG3 alchemy only. This workshop assumes the recipe is known and alchemy is performed outside combat. Tabletop use needs DM approval; this is not an official D&D 2024 crafting recipe.",
+      "category": "Alchemy",
+      "physical_materials_required": false
+    }
+  ],
+  "new_processes": [
+    {
+      "id": "process:extract-hyena-ear",
+      "steps": [
+        {
+          "order": 1,
+          "text": "Use three Hyena Ear specimens in BG3 alchemy outside combat."
+        },
+        {
+          "order": 2,
+          "text": "Consume all three specimens to make one Ashes of Hyena Ear."
+        }
+      ],
+      "duration_hours": 0,
+      "check": null,
+      "completion": "Consume three raw ingredients and add one extract in the same saved transaction."
+    },
+    {
+      "id": "process:extract-imp-patagium",
+      "steps": [
+        {
+          "order": 1,
+          "text": "Use three Imp Patagium specimens in BG3 alchemy outside combat."
+        },
+        {
+          "order": 2,
+          "text": "Consume all three specimens to make one Ashes of Imp Patagium."
+        }
+      ],
+      "duration_hours": 0,
+      "check": null,
+      "completion": "Consume three raw ingredients and add one extract in the same saved transaction."
+    },
+    {
+      "id": "process:extract-acorn-truffle",
+      "steps": [
+        {
+          "order": 1,
+          "text": "Use three Acorn Truffle specimens in BG3 alchemy outside combat."
+        },
+        {
+          "order": 2,
+          "text": "Consume all three specimens to make one Essence of Acorn Truffle."
+        }
+      ],
+      "duration_hours": 0,
+      "check": null,
+      "completion": "Consume three raw ingredients and add one extract in the same saved transaction."
+    },
+    {
+      "id": "process:extract-autumncrocus",
+      "steps": [
+        {
+          "order": 1,
+          "text": "Use three Autumncrocus specimens in BG3 alchemy outside combat."
+        },
+        {
+          "order": 2,
+          "text": "Consume all three specimens to make one Sublimate of Autumn Crocus."
+        }
+      ],
+      "duration_hours": 0,
+      "check": null,
+      "completion": "Consume three raw ingredients and add one extract in the same saved transaction."
+    },
+    {
+      "id": "process:extract-daggerroot",
+      "steps": [
+        {
+          "order": 1,
+          "text": "Use three Daggerroot specimens in BG3 alchemy outside combat."
+        },
+        {
+          "order": 2,
+          "text": "Consume all three specimens to make one Ashes of Daggerroot."
+        }
+      ],
+      "duration_hours": 0,
+      "check": null,
+      "completion": "Consume three raw ingredients and add one extract in the same saved transaction."
+    },
+    {
+      "id": "process:extract-putrefied-tumour",
+      "steps": [
+        {
+          "order": 1,
+          "text": "Use three Putrefied Tumour specimens in BG3 alchemy outside combat."
+        },
+        {
+          "order": 2,
+          "text": "Consume all three specimens to make one Vitriol of Putrefied Tumour."
+        }
+      ],
+      "duration_hours": 0,
+      "check": null,
+      "completion": "Consume three raw ingredients and add one extract in the same saved transaction."
+    },
+    {
+      "id": "process:extract-bonecap",
+      "steps": [
+        {
+          "order": 1,
+          "text": "Use three Bonecap specimens in BG3 alchemy outside combat."
+        },
+        {
+          "order": 2,
+          "text": "Consume all three specimens to make one Vitriol of Bonecap."
+        }
+      ],
+      "duration_hours": 0,
+      "check": null,
+      "completion": "Consume three raw ingredients and add one extract in the same saved transaction."
+    },
+    {
+      "id": "process:brew-speed",
+      "steps": [
+        {
+          "order": 1,
+          "text": "In BG3 alchemy outside combat, select one Ashes of Hyena Ear and one allowed salt extract."
+        },
+        {
+          "order": 2,
+          "text": "Consume one of each extract to make one Potion of Speed. Repeat both ingredient quantities for every additional batch."
+        }
+      ],
+      "duration_hours": 0,
+      "check": null,
+      "completion": "Consume both extracts and add one finished item in the same saved transaction."
+    },
+    {
+      "id": "process:brew-invisibility",
+      "steps": [
+        {
+          "order": 1,
+          "text": "In BG3 alchemy outside combat, select one Ashes of Imp Patagium and one allowed essence extract."
+        },
+        {
+          "order": 2,
+          "text": "Consume one of each extract to make one Potion of Invisibility. Repeat both ingredient quantities for every additional batch."
+        }
+      ],
+      "duration_hours": 0,
+      "check": null,
+      "completion": "Consume both extracts and add one finished item in the same saved transaction."
+    },
+    {
+      "id": "process:brew-animal-speaking",
+      "steps": [
+        {
+          "order": 1,
+          "text": "In BG3 alchemy outside combat, select one Essence of Acorn Truffle and one allowed salt extract."
+        },
+        {
+          "order": 2,
+          "text": "Consume one of each extract to make one Potion of Animal Speaking. Repeat both ingredient quantities for every additional batch."
+        }
+      ],
+      "duration_hours": 0,
+      "check": null,
+      "completion": "Consume both extracts and add one finished item in the same saved transaction."
+    },
+    {
+      "id": "process:brew-mind-reading",
+      "steps": [
+        {
+          "order": 1,
+          "text": "In BG3 alchemy outside combat, select one Suspension of Mergrass and one allowed sublimate extract."
+        },
+        {
+          "order": 2,
+          "text": "Consume one of each extract to make one Potion of Mind Reading. Repeat both ingredient quantities for every additional batch."
+        }
+      ],
+      "duration_hours": 0,
+      "check": null,
+      "completion": "Consume both extracts and add one finished item in the same saved transaction."
+    },
+    {
+      "id": "process:brew-feather-fall",
+      "steps": [
+        {
+          "order": 1,
+          "text": "In BG3 alchemy outside combat, select one Sublimate of Autumn Crocus and one allowed essence extract."
+        },
+        {
+          "order": 2,
+          "text": "Consume one of each extract to make one Potion of Feather Fall. Repeat both ingredient quantities for every additional batch."
+        }
+      ],
+      "duration_hours": 0,
+      "check": null,
+      "completion": "Consume both extracts and add one finished item in the same saved transaction."
+    },
+    {
+      "id": "process:brew-oil-accuracy",
+      "steps": [
+        {
+          "order": 1,
+          "text": "In BG3 alchemy outside combat, select one Ashes of Daggerroot and one allowed salt extract."
+        },
+        {
+          "order": 2,
+          "text": "Consume one of each extract to make one Oil of Accuracy. Repeat both ingredient quantities for every additional batch."
+        }
+      ],
+      "duration_hours": 0,
+      "check": null,
+      "completion": "Consume both extracts and add one finished item in the same saved transaction."
+    },
+    {
+      "id": "process:brew-oil-bane",
+      "steps": [
+        {
+          "order": 1,
+          "text": "In BG3 alchemy outside combat, select one Vitriol of Putrefied Tumour and one allowed sublimate extract."
+        },
+        {
+          "order": 2,
+          "text": "Consume one of each extract to make one Oil of Bane. Repeat both ingredient quantities for every additional batch."
+        }
+      ],
+      "duration_hours": 0,
+      "check": null,
+      "completion": "Consume both extracts and add one finished item in the same saved transaction."
+    },
+    {
+      "id": "process:brew-basic-poison",
+      "steps": [
+        {
+          "order": 1,
+          "text": "In BG3 alchemy outside combat, select one Vitriol of Bonecap and one allowed ash extract."
+        },
+        {
+          "order": 2,
+          "text": "Consume one of each extract to make one Basic Poison. Repeat both ingredient quantities for every additional batch."
+        }
+      ],
+      "duration_hours": 0,
+      "check": null,
+      "completion": "Consume both extracts and add one finished item in the same saved transaction."
+    },
+    {
+      "id": "process:brew-simple-toxin",
+      "steps": [
+        {
+          "order": 1,
+          "text": "In BG3 alchemy outside combat, select one Suspension of Bullywug Trumpet and one allowed sublimate extract."
+        },
+        {
+          "order": 2,
+          "text": "Consume one of each extract to make one Simple Toxin. Repeat both ingredient quantities for every additional batch."
+        }
+      ],
+      "duration_hours": 0,
+      "check": null,
+      "completion": "Consume both extracts and add one finished item in the same saved transaction."
+    },
+    {
+      "id": "process:extract-yellow-musk-creeper",
+      "steps": [
+        {
+          "order": 1,
+          "text": "Use three Yellow Musk Creeper Petals in BG3 alchemy outside combat."
+        },
+        {
+          "order": 2,
+          "text": "Consume all three petals to make one Salts of Musk Creeper."
+        }
+      ],
+      "duration_hours": 0,
+      "check": null,
+      "completion": "Consume three raw ingredients and add one extract in the same saved transaction."
+    },
+    {
+      "id": "process:brew-superior-healing",
+      "steps": [
+        {
+          "order": 1,
+          "text": "In BG3 alchemy outside combat, select one Salts of Musk Creeper and one allowed suspension extract."
+        },
+        {
+          "order": 2,
+          "text": "Consume one of each extract to make one Potion of Superior Healing. Repeat both ingredient quantities for every additional batch."
+        }
+      ],
+      "duration_hours": 0,
+      "check": null,
+      "completion": "Consume both extracts and add one finished item in the same saved transaction."
+    }
+  ],
+  "expected_totals": {
+    "items": 98,
+    "recipes": 78,
+    "bg3_recipes": 26,
+    "finished_additions": 10,
+    "extraction_additions": 8,
+    "mapped_item_cards": 91,
+    "shops": 9
+  },
+  "policy": "Native BG3 alchemy only. This workshop assumes the recipe is known and alchemy is performed outside combat. Tabletop use needs DM approval; this is not an official D&D 2024 crafting recipe.",
+  "open_questions": [],
+  "deferred_candidates": [
+    {
+      "title": "Potion of Flying",
+      "catalog_item_id": "bg3-wiki:8922",
+      "original_recipe_id": "recipe:brew-flying",
+      "reason": "The item and Potions table establish throwable support, but the reviewed evidence does not establish the exact splash footprint. Deferred pending verified game data; no radius inferred from pickup range.",
+      "related_unshipped_items": [
+        "Eagle Feather",
+        "Sublimate of Eagle Feathers"
+      ],
+      "source_revisions": [
+        421939,
+        423679,
+        418048
+      ],
+      "replacement_title": "Potion of Superior Healing"
+    }
+  ],
+  "baseline_content_version": "2026-11-18.2",
+  "merchant_directory": "catalog/merchants/directory.json"
+}

@@ -1,0 +1,75 @@
+{
+  "release": "Crafttable 0.6.0/code9; companion 0.4.387/code393",
+  "content_version": "2026-11-19.4",
+  "apk_sha256": "b6b82ba6be74acd66fcda24267404ab98caf7e1e0a8315e3b89e9cdcf7e93a8b",
+  "companion_apk_sha256": "5ebdf3866e3c22850cf1faf48798239641337c0e1ec19683ad67430b2b20c908",
+  "content_sha256": "872221acae3e9b63ec7252489e7a59574dd55353626371ca25d4594f94c3979a",
+  "method": "Read the actual final APK rules and UI; compare packaged content/engine/UI byte-for-byte with reviewed source; execute the packaged engine in isolated fixtures. No Android interaction.",
+  "checks": {
+    "recipePositive": 135,
+    "recipeEmptyNegativeUnchanged": 135,
+    "armorProfilesInstalledAndPreserved": 25,
+    "invalidBaseRejections": 4,
+    "DMApprovalRejections": 25,
+    "duplicateOrRepeatedCompletionRejections": 50,
+    "removedDefinitionAgreementPreserved": true,
+    "protectedArmorAndReservedMaterials": true,
+    "ruleQualifiersChecked": 12,
+    "combatAutomation": "Not implemented or claimed; gameplay rules reviewed as printed instructions."
+  },
+  "migration": {
+    "realV2ToV3EconomicFieldsPreserved": true,
+    "twoPassMigrationStable": true,
+    "pendingOrdinaryProjectPreserved": true,
+    "legacyHistoryRetained": true
+  },
+  "authoring_clarifications_verified": [
+    "Standalone grapple text repeats armor training and wearing requirements.",
+    "Flat 1d4 rider excludes ability, magic-armor and weapon/Unarmed Strike damage bonuses; resistance, immunity and vulnerability remain applicable.",
+    "Both legacy comparator and governing modern grapple rule are clickable, and source_urls is retained in the agreement snapshot."
+  ],
+  "issue_rechecks": [],
+  "per_lens_verdicts": {
+    "Player": {
+      "verdict": "passed_with_limits",
+      "initial_report": "player.json",
+      "scope": "Original all-fourteen-feature review plus final packaged rules, all-25 installation controls and actual v2 migration recheck.",
+      "open_actionable_findings": []
+    },
+    "DM": {
+      "verdict": "passed_with_limits",
+      "initial_report": "dm.json",
+      "scope": "Original all-fourteen-feature review plus final packaged rules, all-25 installation controls and actual v2 migration recheck.",
+      "open_actionable_findings": []
+    },
+    "Rules Lawyer": {
+      "verdict": "passed_with_limits",
+      "initial_report": "rules-lawyer.json",
+      "scope": "Original all-fourteen-feature review plus final packaged rules, all-25 installation controls and actual v2 migration recheck.",
+      "open_actionable_findings": []
+    },
+    "D&D 2024 Purist": {
+      "verdict": "passed_with_limits",
+      "initial_report": "dnd2024-purist.json",
+      "scope": "Original all-fourteen-feature review plus final packaged rules, all-25 installation controls and actual v2 migration recheck.",
+      "open_actionable_findings": []
+    },
+    "BG3 Tabletop Enthusiast": {
+      "verdict": "passed_with_limits",
+      "initial_report": "bg3-tabletop-enthusiast.json",
+      "scope": "Original all-fourteen-feature review plus final packaged rules, all-25 installation controls and actual v2 migration recheck.",
+      "open_actionable_findings": []
+    },
+    "Legacy Converter": {
+      "verdict": "passed_with_limits",
+      "initial_report": "legacy-converter.json",
+      "scope": "Original all-fourteen-feature review plus final packaged rules, all-25 installation controls and actual v2 migration recheck.",
+      "open_actionable_findings": []
+    }
+  },
+  "limitations": [
+    "Original fourteen-family source/code/runtime scope remains applicable.",
+    "No live Android or physical tablet operation by this reviewer; actual lifecycle/UI evidence belongs to the separate experience panel.",
+    "Combat behavior is printed tabletop rules, not automated attack or grapple resolution; balance still requires table playtesting."
+  ]
+}

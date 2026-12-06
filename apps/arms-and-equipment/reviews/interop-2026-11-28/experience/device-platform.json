@@ -1,0 +1,86 @@
+{
+  "review_execution": "One assigned reviewer applied three named experience lenses; own focused Android operation, independent screening of root-operated captures and representative manual screenshot inspection are distinguished.",
+  "scope": {
+    "selected_records": 1000,
+    "mapped": 144,
+    "unsupported_negative_controls": 856,
+    "rendered_states": 2000
+  },
+  "artifacts": {
+    "outputs/arms-and-equipment-guide-debug.apk": "953460b59fb2320cdb9076bee56397fdfea360387f5776583325167989337faa",
+    "outputs/kahns-crafttable-debug.apk": "c35b96088dee48bc24348eec058eeb703c41a2db78efb92629a31a60915351e8"
+  },
+  "initial_apk": "Armory0.4.388/e7dc6518fd5f532b017bfb6023d315cfc42da0fa3cae0997240fad9222a39e56",
+  "focused_android_apk": "Armory0.4.389/2f8d2f9d40f275dbfb65d94f9ed752f4af042365c927be7d35e40fdb20af9030",
+  "final_scope_parity": "953460latest changes only numbered/separated summary-source link labels versus own9focusedAndroidcases; workshop-exchange,guide and crafting pack bytes unchanged. Root latest7nativegroups and2000cardstates run exactlatestAPK.",
+  "coverage_ledger": "apps/arms-and-equipment/reviews/interop-2026-11-28/experience/all-1000-dispositions.json",
+  "evidence": [
+    "outputs/armory-crafttable-interop-2026-11-28/experience/render-screening.json",
+    "outputs/armory-crafttable-interop-2026-11-28/experience/preflight.json",
+    "outputs/armory-crafttable-interop-2026-11-28/experience/final-android/results.json",
+    "outputs/armory-crafttable-interop-2026-11-28/experience/bag-affordance-final-packaged.json",
+    "outputs/armory-crafttable-interop-2026-11-28/experience/burst-source-fixed.json",
+    "outputs/armory-crafttable-interop-2026-11-28/experience/format-only-recheck.json",
+    "outputs/armory-crafttable-interop-2026-11-28/native-published/results.json",
+    "outputs/armory-crafttable-interop-2026-11-28/yellow-final-360.json",
+    "outputs/armory-crafttable-interop-2026-11-28/crafting-journeys/results.json"
+  ],
+  "limitations": [
+    "Focused interoperability regression; no fresh manual reconciliation of1000rules against every original source.",
+    "PhysicalSM-T290,API23runtime,TalkBack,lowmemorydevice andiOS not tested.",
+    "Clipboard export UI payload and successful actualnativebridge were checked; Android longpress/pastegesture was not verified after KEYCODE_PASTE failed as a harness/input-method limitation.",
+    "Generic/variant-family prices are guide/category appraisals; unsupported family records suchasPotionofGiantStrength are not certified as individualvariant merchantquotes.",
+    "Customizedarmor/custommagicitems are separate identities and do not automatically flatten into transfers."
+  ],
+  "personality": "Device & Platform Reviewer",
+  "verdict": "passed_with_limits",
+  "finding_ids": [
+    "UX-EVENTSTORM-002"
+  ],
+  "findings": [
+    {
+      "id": "UX-EVENTSTORM-002",
+      "status": "verified_fixed",
+      "resolution": "100ms debounce coalesces finiteburst; actuallatest144native roundtrip/replays/restarts pass."
+    }
+  ],
+  "resolution": {
+    "finding": "Reverse144item nativeintent burst persisted receipts but originalUI stalled beyond20seconds due repeated growinginbox renders.",
+    "fix": "100ms debounce coalesces finiteburst; actuallatest144native roundtrip/replays/restarts pass.",
+    "status": "verified_fixed"
+  },
+  "lessons": {
+    "onboarding": "Declare supported-pack membership before offering ownership actions; keep common recipe-scope and authored summary clarifications in shared data.",
+    "reviewer": "Test realistic finite intent bursts and accumulated history, then inspect source anchors at compact width; separate unsupported scope from conflicts and category appraisals from pervariant prices.",
+    "regression": "All1000exactIDrenderstates perlayout, all144bidirectionalnativeidentity/conservation controls and856negatives; bounded1000notification scheduler, actual source/Copy payload and visible citation separators."
+  },
+  "measured_matrix": {
+    "wide": {
+      "release": "2026-11-15.417",
+      "width": 1280,
+      "height": 776
+    },
+    "compact": {
+      "release": "2026-11-15.417",
+      "width": 602,
+      "height": 938
+    },
+    "extra_narrow": {
+      "layout": 360,
+      "scroll": 360,
+      "inspection_client": 358,
+      "inspection_scroll": 358
+    },
+    "stress_bag": {
+      "render_ms": 917.9000000000233,
+      "owned": 144,
+      "sent": 144,
+      "history": 432,
+      "layout": 1280,
+      "scroll": 1280,
+      "overlay_scroll": 1280,
+      "overlay_client": 1280
+    },
+    "interpretation": "917.9ms on desktopemulator with144owned/144sent/432history proves absenceof20sstall, not sub100ms orphysicaltablet performance. Per-rendernamecaching/batchedlookup/lazyhistory is a deferredoptimization recommendation."
+  }
+}

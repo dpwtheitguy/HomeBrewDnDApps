@@ -1,0 +1,195 @@
+{
+  "personality": "DBA Admin",
+  "verdict": "passed_with_limits",
+  "scope": "Shared-content database integrity, atomic operations, compatibility, private-state isolation and migration/recovery; not a full game-source or physical-device certification",
+  "armory_version": "0.5.0/code396",
+  "crafttable_version": "0.7.0/code11",
+  "armory_apk_sha256": "4449cedfee47adfdb452a92a30a692db17d32944c456b9b11862b53cb156d89e",
+  "crafttable_apk_sha256": "25fcd0354a45319ff62dc75ce455feb2af80df2bed581909f030a2fa0749f0e7",
+  "database_sha256": "a3fd26ced895e9f955cc70663e4ee89d8b4e9509af61dd8bb114cdcc10c13de7",
+  "content_version": "1.2e5c08851c276dd162dea004",
+  "shared_pack_sha256": "9088570394280fb90d34012ee9a4f881d0b839f81c9b55c6a5739bf0c7f3dc3c",
+  "method": [
+    "Own complete extracted-APK SQLite, source, mapping, value and index audits on both current APKs and the historical baseline.",
+    "Own five isolated Python operations tests and construction, hashing and semantic verification of all 51 fixtures.",
+    "Independently reconciled108 root-executed Android checks across two manifest-verified target APKs, all51 embedded fixture hashes in each test APK, and DEX class definitions proving target native implementations execute.",
+    "Source inspection of current native storage, provider, activation, read lease, compatibility and receipt code. This reviewer did not operate a device.",
+    "Reconciled latest old-APK-to-final upgrade evidence for seven named fields across both apps and matched its historical receipt IDs to the latest seeded pre-upgrade journal. Earlier candidate Custom repair evidence retains its generation qualifier; final native tests independently cover both apps."
+  ],
+  "counts": {
+    "catalog_items_per_apk": 3352,
+    "shared_mappings": 144,
+    "offline_cards": 149,
+    "recipes": 135,
+    "shops": 11,
+    "documents": 72,
+    "typed_giant_strength_variants": 6,
+    "packaged_source_audit_findings": 0,
+    "own_operations_tests": 5,
+    "native_passed": 108,
+    "native_failed": 0,
+    "native_runs": 2,
+    "native_checks_per_app": 54,
+    "native_fixture_cases_per_app": 51,
+    "native_rejections_per_app": 49,
+    "native_accepted_updates_then_rollback_per_app": 2,
+    "native_advanced_checks_per_app": 3,
+    "source_defined_variable_rarity_rows": 4,
+    "effective_variable_rarity_rows": 5
+  },
+  "per_lens_verdicts": {
+    "DBA Admin": {
+      "verdict": "passed_with_limits",
+      "scope": "Exact final two-APK database parity and independently reconciled native operational contract:54 actual checks against each app, plus latest old-APK-to-final seven-field upgrade evidence."
+    }
+  },
+  "artifacts": [
+    {
+      "path": "outputs/arms-and-equipment-guide-debug.apk",
+      "sha256": "4449cedfee47adfdb452a92a30a692db17d32944c456b9b11862b53cb156d89e"
+    },
+    {
+      "path": "outputs/kahns-crafttable-debug.apk",
+      "sha256": "25fcd0354a45319ff62dc75ce455feb2af80df2bed581909f030a2fa0749f0e7"
+    },
+    {
+      "path": "outputs/shared-content/kahns-content.zip",
+      "sha256": "9088570394280fb90d34012ee9a4f881d0b839f81c9b55c6a5739bf0c7f3dc3c"
+    }
+  ],
+  "evidence": [
+    {
+      "path": "outputs/shared-db-2026-11-28/admin/baseline-audit.json",
+      "sha256": "14b624e75e782d87d1ded9e8186e4ae0110ecae073bdbb13e5cba6b27bc3b094"
+    },
+    {
+      "path": "outputs/shared-db-2026-11-28/admin/legacy-audit.json",
+      "sha256": "7c966ad3d811da0ae8c72ed066a19eb42f4347218a1d27a0640d4d0293daed38"
+    },
+    {
+      "path": "outputs/shared-db-2026-11-28/admin/armory-shared-release-audit.json",
+      "sha256": "b8ea5bd767f1a80a8c3bf0b5100f2e1cb4edd8c4c825eef13031f9d3bbbf4710"
+    },
+    {
+      "path": "outputs/shared-db-2026-11-28/admin/crafttable-shared-release-audit.json",
+      "sha256": "b8ea5bd767f1a80a8c3bf0b5100f2e1cb4edd8c4c825eef13031f9d3bbbf4710"
+    },
+    {
+      "path": "outputs/shared-db-2026-11-28/admin/packaged-parity-release.json",
+      "sha256": "b8fa7fbaaeee7a0c936771b4724a54a09d7974778ddb8d7c6b94d23eacad66b4"
+    },
+    {
+      "path": "outputs/shared-db-2026-11-28/admin/operations-tests-release.log",
+      "sha256": "6442f49b7c0f9ae9be9d47b186214a911e1a1f1afab542462cc4dcd8463b50d7"
+    },
+    {
+      "path": "outputs/shared-db-2026-11-28/admin/fixtures/fixture-index.json",
+      "sha256": "bd26f5950ae7693921f1556d09547a05d12d5ae796b2134302e4263ca0b42f95"
+    },
+    {
+      "path": "outputs/shared-db-2026-11-28/admin/fixture-readiness-release.json",
+      "sha256": "14203651ef2ddea0527c30114d3450190c27946f959c9aac27752a0ce9f1fb6f"
+    },
+    {
+      "path": "outputs/shared-db-2026-11-28/admin/native-pair-release-reconciliation.json",
+      "sha256": "996b2275bc96a8130dcd40e19da4e40319a2652c397a39cf6cc99fb4328cb5b8"
+    },
+    {
+      "path": "outputs/shared-db-2026-11-28/native-import-release-cf-results.json",
+      "sha256": "189bef3f0d18353db21bcf93141b9cb7ea3f6fa976096a1404bfe94ea885b39a"
+    },
+    {
+      "path": "outputs/shared-db-2026-11-28/native-import-armory-final-results.json",
+      "sha256": "189bef3f0d18353db21bcf93141b9cb7ea3f6fa976096a1404bfe94ea885b39a"
+    },
+    {
+      "path": "outputs/shared-db-2026-11-28/native-import-armory-private-parity.json",
+      "sha256": "71c29428d739accf26d5600d0a5bf9f88b0657b317ac5c68008a9fdf68704ef7"
+    },
+    {
+      "path": "apps/content-tests/src/QaInstrumentation.java",
+      "sha256": "513009429d8e514b021f6ec0193af464ffabe803d50996776190864e444c714b"
+    },
+    {
+      "path": "outputs/shared-db-2026-11-28/upgrade-result.json",
+      "sha256": "63db999616120115354e85fde457c418073b3af50ce77cf38195ea615b98595a"
+    },
+    {
+      "path": "outputs/shared-db-2026-11-28/upgrade-before.json",
+      "sha256": "9b232053e6a56881a75eb3961612f07fcd08ae9b473a80021425fc25af3af2c9"
+    },
+    {
+      "path": "outputs/shared-db-2026-11-28/legacy-receipt-upgrade.json",
+      "sha256": "2ab019817a370a2b7b7bd47168a05d9518601c4389293f1eeab5405eb05cf628"
+    }
+  ],
+  "issue_rechecks": [
+    {
+      "id": "DBA-INSTALL-001",
+      "status": "verified_fixed",
+      "evidence": "Content-addressed filenames, full DBsize/hash/integrity, every document digest and metadata checks reject bad candidates before active-pointer changes; both packaged bytes independentlyverified."
+    },
+    {
+      "id": "DBA-INSTALL-002",
+      "status": "verified_fixed",
+      "evidence": "Each actual app target activates/rolls back both valid updates, preserves its private preferences, retains the original selector after a real AtomicFile failure, and recovers compatible previous data after corrupting its active readonly snapshot."
+    },
+    {
+      "id": "DBA-PROJECTION-001",
+      "status": "verified_fixed",
+      "evidence": "Runtime/normalized unit,ruleset,mapping,component,requirement andmerchant drift fixtures rejected with concrete semantic errors; internallycoherent Ropeunit change is rejected by oldidentity/unit compatibility rather than malformed-data checks."
+    },
+    {
+      "id": "DBA-MANIFEST-001",
+      "status": "verified_fixed",
+      "evidence": "Schema/engine2,fractional/string versions,emptyversion,digest/size,duplicate/traversal/missing files,documentindex/count andinternalmetadata mutations rejected before pointer/state mutation."
+    },
+    {
+      "id": "DBA-LEASE-001",
+      "status": "verified_fixed",
+      "evidence": "Actual ReadLease retains an old query handle across activation; signed peer copy returns exact baseline. Source uses retained handles and retires after leases drain."
+    },
+    {
+      "id": "DBA-LEGACY-RETRY-001",
+      "status": "verified_fixed",
+      "evidence": "Strict version/ID checks and pending semantic comparison ignoring transport-hash enrichment preserve old journal bytes; root legacy-upgrade report shows both historical receipt directions accepted with ordinary/armor project progress retained."
+    },
+    {
+      "id": "DBA-PREPARED-001",
+      "status": "verified_fixed",
+      "evidence": "Nine missing/orphan/duplicate preparedprojection fixtures and typed-text price case rejected. All3352 currentitems and source fields/indices pass independent packaged audits."
+    },
+    {
+      "id": "DBA-VARIANTS-001",
+      "status": "verified_fixed",
+      "evidence": "Both native runs reject all six typed-variant/family drift cases; exact final audits verify authored Giant Strength values andNULLfamilyquotes. All four original raw varies records now preserve normalized rarity_mode=varies and prepared Varies/varies; the one authored family makes five effective variable-rarity rows."
+    },
+    {
+      "id": "DBA-CONTENT-001",
+      "status": "verified_fixed",
+      "evidence": "Giant Strength family now has explicit variant values with sourceprovenance, requires_variant instead of scalar50gp, magical classification and usableVaries filterindices; original sourcefields stayunchanged."
+    }
+  ],
+  "open_actionable_findings": [],
+  "private_state_scope": {
+    "native_import_matrix": "The51fixturecases and three advanced checks ran separately in actual Crafttable and actual Armory target processes:108 passing checks. Target preferences were compared after every operation; no empty namespace is counted as another app’s data.",
+    "armory_xml": "Four real Armory preference files—item-notes,catalog-preferences,custom-magic-items andworkshop-bag-v1—were independently snapshotted before and after its full54run and were byte-identical.",
+    "both_app_upgrade": "Latest root test explicitly installed the old APKs first, seeded state, then installed the final pair. All seven named snapshot fields are preserved; upgrade-result baseline is the final a3fd database. Legacy receipt IDs match the latest before-snapshot.",
+    "repair_ui": "Older Custom candidate UI evidence remains scoped to157c. The final native runs independently prove active-corruption recovery, peer synchronization, read leases and rollback in each app; final UI capture remains root’s application-review scope.",
+    "reviewer_method": "No Android device was operated by this DBA reviewer; results were independently reconciled from root execution."
+  },
+  "lessons": {
+    "onboarding": "Reconcile original facts and normalized projections structurally. Coherent but engine-invalid data needs the actual authoring validator, while changing an existing armor capability needs the prior-state compatibility guard.",
+    "validators": "Check complete prepared-ID coverage, integer price columns, every document digest and declared count, strict JSON numeric versions, typed variants, null family prices and both Varies indices.",
+    "tests": "Validate a good baseline first. Negative tests must hit the intended guard. Coherent unit and armor candidates can pass fresh validation but must fail against the prior contract. Instrumentation must execute the real app classes.",
+    "state": "Keep player stores separate. Preserve agreed project terms and historical receipt identities. Use verified content-addressed generations, atomic activation and read leases.",
+    "reporting": "Distinguish SQL/Python review, root-executed Android evidence, earlier candidate evidence and final package fingerprints. Empty same-named preferences do not represent another app’s actual state."
+  },
+  "limitations": [
+    "Root and the other reviewers still own full UI, filter, crafting and personality-panel regressions. This operational verdict does not assert that they have finished.",
+    "Physical SM-T290, Android API 23 runtime, TalkBack and iOS remain unverified.",
+    "SHA256 detects integrity relative to a manifest. It does not authenticate a publisher or certify gameplay facts; local packs remain explicit trusted-content choices.",
+    "The current master contains 3,352 items and has bounded native pack, database and document limits. No unlimited-storage claim is made.",
+    "Future schema or engine contracts, new proficiency/effect domains and compatibility-profile changes require explicit migration and version handling."
+  ]
+}

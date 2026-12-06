@@ -1,0 +1,204 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Kahn’s shared merchant identity and location directory",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "content_version",
+    "authority",
+    "settings",
+    "regions",
+    "settlements",
+    "merchants"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": 1
+    },
+    "content_version": {
+      "type": "string",
+      "minLength": 1
+    },
+    "authority": {
+      "type": "string",
+      "minLength": 1
+    },
+    "settings": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "name"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^setting:[a-z0-9-]+$"
+          },
+          "name": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "regions": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "setting_id",
+          "name"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^region:[a-z0-9-]+$"
+          },
+          "setting_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "name": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "settlements": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "region_id",
+          "name"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^settlement:[a-z0-9-]+$"
+          },
+          "region_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "name": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "merchants": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "name",
+          "setting_id",
+          "region_id",
+          "settlement_id",
+          "provenance_kind",
+          "description"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^merchant:[a-z0-9-]+$"
+          },
+          "name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "setting_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "region_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "settlement_id": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "minLength": 1
+          },
+          "provenance_kind": {
+            "enum": [
+              "original-campaign-shop",
+              "published-setting-merchant"
+            ]
+          },
+          "description": {
+            "type": "string",
+            "minLength": 1
+          },
+          "crafttable_shop_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "armory_shop_key": {
+            "type": "string",
+            "minLength": 1
+          },
+          "price_tier": {
+            "enum": [
+              "budget",
+              "standard",
+              "premium",
+              "scarce"
+            ]
+          },
+          "source_url": {
+            "type": "string",
+            "pattern": "^https://"
+          }
+        },
+        "additionalProperties": false,
+        "anyOf": [
+          {
+            "required": [
+              "crafttable_shop_id"
+            ]
+          },
+          {
+            "required": [
+              "armory_shop_key"
+            ]
+          }
+        ],
+        "allOf": [
+          {
+            "if": {
+              "properties": {
+                "provenance_kind": {
+                  "const": "published-setting-merchant"
+                }
+              }
+            },
+            "then": {
+              "required": [
+                "source_url"
+              ]
+            }
+          }
+        ]
+      }
+    }
+  },
+  "additionalProperties": false
+}

@@ -1,0 +1,241 @@
+{
+  "personality": "DBA Developer",
+  "scope": "Current shared-native implementation and exact final package/source parity, plus reconciliation of root-executed real Android update/guard/private-preservation evidence. Not an independent implementation author or own device operator.",
+  "verdict": "passed_with_limits",
+  "per_lens_verdicts": {
+    "DBA Developer": {
+      "verdict": "passed_with_limits",
+      "scope": "Identical 45,342,720-byte read-only database and pack in both APKs; independent compiler/DEX byte parity; 108 current native checks including 98 rejections, four valid updates and six operational checks; preserved player state."
+    }
+  },
+  "artifacts": {
+    "armory_apk_sha256": "4449cedfee47adfdb452a92a30a692db17d32944c456b9b11862b53cb156d89e",
+    "crafttable_apk_sha256": "25fcd0354a45319ff62dc75ce455feb2af80df2bed581909f030a2fa0749f0e7",
+    "database_sha256": "a3fd26ced895e9f955cc70663e4ee89d8b4e9509af61dd8bb114cdcc10c13de7",
+    "pack_sha256": "9088570394280fb90d34012ee9a4f881d0b839f81c9b55c6a5739bf0c7f3dc3c",
+    "content_version": "1.2e5c08851c276dd162dea004"
+  },
+  "evidence": [
+    {
+      "path": "outputs/shared-db-2026-11-28/developer/final/package-source-parity.json",
+      "sha256": "a199b4612df3b0dbc205cfc07aea9022632513317524d8ef1bb34593308398a4"
+    },
+    {
+      "path": "outputs/shared-db-2026-11-28/developer/final/dex-source-parity.json",
+      "sha256": "9b8edcdd3e8f90d040d56ace1386105874d17ba055ab6991a25af9327c0dd1f7"
+    },
+    {
+      "path": "outputs/shared-db-2026-11-28/native-import-release-cf-results.json",
+      "sha256": "189bef3f0d18353db21bcf93141b9cb7ea3f6fa976096a1404bfe94ea885b39a"
+    },
+    {
+      "path": "outputs/shared-db-2026-11-28/native-import-armory-final-results.json",
+      "sha256": "189bef3f0d18353db21bcf93141b9cb7ea3f6fa976096a1404bfe94ea885b39a"
+    },
+    {
+      "path": "outputs/shared-db-2026-11-28/native-import-armory-private-parity.json",
+      "sha256": "71c29428d739accf26d5600d0a5bf9f88b0657b317ac5c68008a9fdf68704ef7"
+    }
+  ],
+  "native_matrix": {
+    "crafttable": {
+      "passed": 54,
+      "failed": 0,
+      "rejection_fixtures": 49,
+      "valid_update_fixtures": 2,
+      "operational_checks": 3,
+      "personal_state_preserved": true,
+      "case_names": [
+        "schema2",
+        "engine2",
+        "schema-fractional",
+        "schema-string",
+        "empty-version",
+        "checksum-wrong",
+        "size-wrong",
+        "database-truncated",
+        "path-traversal",
+        "duplicate-db",
+        "missing-manifest",
+        "outer-document-index-wrong",
+        "outer-counts-wrong",
+        "runtime-unit-drift",
+        "runtime-ruleset-drift",
+        "runtime-mapping-drift",
+        "runtime-component-drift",
+        "normalized-unit-drift",
+        "normalized-ruleset-drift",
+        "identity-removal",
+        "nonrequired-document-digest",
+        "missing-required-table",
+        "normalized-requirement-removal",
+        "normalized-component-unit-drift",
+        "metadata-engine-drift",
+        "undeclared-unresolved-reference",
+        "runtime-merchant-drift",
+        "variant-ruleset-drift",
+        "variant-profile-drift",
+        "variant-value-drift",
+        "variant-parent-drift",
+        "family-classification-drift",
+        "family-scalar-quote-drift",
+        "coherent-existing-unit-change",
+        "prepared-price-missing",
+        "prepared-price-orphan",
+        "prepared-price-duplicate",
+        "prepared-card-missing",
+        "prepared-card-orphan",
+        "prepared-card-duplicate",
+        "prepared-search-missing",
+        "prepared-search-orphan",
+        "prepared-search-duplicate",
+        "valid-additive-document",
+        "valid-unmapped-price-override",
+        "typed-prepared-price-index",
+        "fractional-process",
+        "empty-recipe-output",
+        "empty-modification-rules",
+        "owned-armor-kind-change",
+        "owned-armor-category-change",
+        "read-lease-and-signed-peer-sync",
+        "atomic-pointer-write-failure",
+        "damaged-active-recovery"
+      ],
+      "evidence": {
+        "path": "outputs/shared-db-2026-11-28/native-import-release-cf-results.json",
+        "sha256": "189bef3f0d18353db21bcf93141b9cb7ea3f6fa976096a1404bfe94ea885b39a"
+      }
+    },
+    "armory": {
+      "passed": 54,
+      "failed": 0,
+      "rejection_fixtures": 49,
+      "valid_update_fixtures": 2,
+      "operational_checks": 3,
+      "personal_state_preserved": true,
+      "case_names": [
+        "schema2",
+        "engine2",
+        "schema-fractional",
+        "schema-string",
+        "empty-version",
+        "checksum-wrong",
+        "size-wrong",
+        "database-truncated",
+        "path-traversal",
+        "duplicate-db",
+        "missing-manifest",
+        "outer-document-index-wrong",
+        "outer-counts-wrong",
+        "runtime-unit-drift",
+        "runtime-ruleset-drift",
+        "runtime-mapping-drift",
+        "runtime-component-drift",
+        "normalized-unit-drift",
+        "normalized-ruleset-drift",
+        "identity-removal",
+        "nonrequired-document-digest",
+        "missing-required-table",
+        "normalized-requirement-removal",
+        "normalized-component-unit-drift",
+        "metadata-engine-drift",
+        "undeclared-unresolved-reference",
+        "runtime-merchant-drift",
+        "variant-ruleset-drift",
+        "variant-profile-drift",
+        "variant-value-drift",
+        "variant-parent-drift",
+        "family-classification-drift",
+        "family-scalar-quote-drift",
+        "coherent-existing-unit-change",
+        "prepared-price-missing",
+        "prepared-price-orphan",
+        "prepared-price-duplicate",
+        "prepared-card-missing",
+        "prepared-card-orphan",
+        "prepared-card-duplicate",
+        "prepared-search-missing",
+        "prepared-search-orphan",
+        "prepared-search-duplicate",
+        "valid-additive-document",
+        "valid-unmapped-price-override",
+        "typed-prepared-price-index",
+        "fractional-process",
+        "empty-recipe-output",
+        "empty-modification-rules",
+        "owned-armor-kind-change",
+        "owned-armor-category-change",
+        "read-lease-and-signed-peer-sync",
+        "atomic-pointer-write-failure",
+        "damaged-active-recovery"
+      ],
+      "evidence": {
+        "path": "outputs/shared-db-2026-11-28/native-import-armory-final-results.json",
+        "sha256": "189bef3f0d18353db21bcf93141b9cb7ea3f6fa976096a1404bfe94ea885b39a"
+      }
+    }
+  },
+  "armory_private_xml": {
+    "byte_exact": true,
+    "before": {
+      "item-notes": "4af5b3a272ddd78064bed8dd2834d1e8a3cb78dffee658bfd1f5a4da241db83c",
+      "catalog-preferences": "02f05bb8c8668c4afe011cbbd8f9af7c81ffecd6497ba940164182879a109c08",
+      "custom-magic-items": "2d5233c23f744a7118a0ba206f65bd27a6b1f12f1834bb1cbe891fc20c65aec9",
+      "workshop-bag-v1": "20d24fd2a311d5dfedfeb12db747e7328e71574a36f747c06331e53594d6da55"
+    },
+    "after": {
+      "item-notes": "4af5b3a272ddd78064bed8dd2834d1e8a3cb78dffee658bfd1f5a4da241db83c",
+      "catalog-preferences": "02f05bb8c8668c4afe011cbbd8f9af7c81ffecd6497ba940164182879a109c08",
+      "custom-magic-items": "2d5233c23f744a7118a0ba206f65bd27a6b1f12f1834bb1cbe891fc20c65aec9",
+      "workshop-bag-v1": "20d24fd2a311d5dfedfeb12db747e7328e71574a36f747c06331e53594d6da55"
+    }
+  },
+  "checks": [
+    "Exact supplied APK hashes match both final source-reviewed packages.",
+    "Shared ZIP and DB bytes match between apps; every72document SHA matches; no duplicate authoritativeJSONassets.",
+    "Independent Java8+D8rebuild produces byte-identicalclasses.dex for eachapp; reviewed native sourcefiles remainunchanged after proof.",
+    "All51distinct inputfixtures (49reject +2accept) and3operational checks pass ineach app.",
+    "Malformed archive/schema/engine/metadata/documents/projections/units/mappings/recipes/variants/indices are rejected without changing active content or player state.",
+    "Two validupdates demonstrate data changes without APK rebuilding; readlease/signed-peer-copy, pointer-writefailure and damaged-active recovery pass.",
+    "Both coherent oldarmor-role mutations reject under immutable derivedisArmor contract.",
+    "Four Armory SharedPreferences XMLfiles have exactbefore/after hashes; CF reports personalstate preserved for each fixture.",
+    "Varies source semantics preserved forIounStone/Healing/Giant without addingunsupportedvariants or changingextraquote policies."
+  ],
+  "issue_rechecks": [
+    {
+      "id": "coherent-engine-authoring",
+      "status": "verified_fixed",
+      "evidence": "fractional-process,empty-recipe-output,empty-modification-rules reject inboth54-case latestnative matrices."
+    },
+    {
+      "id": "owned-armor-role-compatibility",
+      "status": "verified_fixed",
+      "evidence": "owned-armor-kind-change andowned-armor-category-change reject inboth latestnative matrices whileactivepointer/playerstate stayunchanged."
+    },
+    {
+      "id": "prepared-projection-and-type-coverage",
+      "status": "verified_fixed",
+      "evidence": "Missing/orphan/duplicate price/card/search projections andtyped-prepared-price-index reject inboth matrices."
+    },
+    {
+      "id": "source-varies-classification",
+      "status": "verified_fixed",
+      "evidence": "Current finalDB package queries confirm rarity_modevaries and preparedVaries/varies forIoun,Healing,Giant; currentbothnative matrices activate/recoverthis exactbaseline."
+    }
+  ],
+  "open_actionable_findings": [],
+  "lessons": [
+    "Database copy equality is necessary but runtime-document/normalized/effective-index agreement must also be checked.",
+    "A fully coherent bad recipe can still violate the crafting engine; validate authoring semantics before activation.",
+    "Preserve derived owned-item eligibility as well asIDs/rulesets/units; do not freeze allfutureagreement text.",
+    "Record concreteguardcounts correctly:51inputfixtures includes2allowedupdates, not51rejections.",
+    "Keep mutable saves separate and verify actualprivatebytes ratherthan trusting no-code-change claims."
+  ],
+  "limitations": [
+    "DBA Developer authored the implementation. Independent Admin, Schema and personality reviewers provide separate review. This report clearly distinguishes own source/package/compiler verification from root-executed Android evidence.",
+    "No own emulator or physical-device operation. Root executed native tests on the disposable emulator.",
+    "API23 runtime, physical SM-T290, TalkBack and iOS remain unverified.",
+    "Checksums protect integrity. Downloaded local packs require explicit user trust; no publisher-signature verification is claimed.",
+    "Acceptance covers the implemented modules and APIs, not unpopulated future D&D domains."
+  ]
+}

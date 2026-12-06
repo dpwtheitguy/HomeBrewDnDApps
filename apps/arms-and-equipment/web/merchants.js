@@ -66,6 +66,28 @@ const merchantShops = {
     }
 };
 
+// Shared location identity; stock policies stay in their existing app adapter.
+const sharedMerchantDirectory = fetch("merchants.json").then(response => {
+    if (!response.ok) throw Error("Merchant directory is unavailable");
+    return response.json();
+}).then(directory => {
+    const regions=new Map(directory.regions.map(row=>[row.id,row.name]));
+    const settings=new Map(directory.settings.map(row=>[row.id,row.name]));
+    const settlements=new Map(directory.settlements.map(row=>[row.id,row.name]));
+    directory.merchants.forEach(row=>{
+        const shop=merchantShops[row.armory_shop_key]; if (!shop) return;
+        shop.merchant_id=row.id; shop.name=row.name;
+        shop.location=[settlements.get(row.settlement_id),regions.get(row.region_id),settings.get(row.setting_id)].filter(Boolean).join(" · ");
+    });
+    return directory;
+}).catch(()=>null);
+
+let standardMerchantPrices = new Map();
+const standardMerchantPricesReady = fetch("crafting-recipes.json").then(response => response.json()).then(pack => {
+    pack.items.filter(item => item.catalog_item_id).forEach(item => standardMerchantPrices.set(item.catalog_item_id,
+        item.source_value_cp === null || item.source_value_cp === undefined ? item.price_cp : item.source_value_cp));
+}).catch(()=>{});
+
 const merchantCategories = {
     all: "All", weapon: "Weapons", armor: "Armor & shields", ammunition: "Ammunition",
     potion: "Potions", gear: "Gear", featured: "Daily finds"
@@ -100,12 +122,13 @@ let activeMerchantCategory = "all";
 let renderedMerchantDate = "";
 
 function merchantPrice(shop, slug, item) {
-    if (shop.originalPrices) {
-        const original = shop.originalPrices[slug];
-        return Number.isFinite(original) && original > 0 && original < 2500 ? original * 10 : null;
-    }
+    const reference = item.content_value || {};
+    const market = item.market_price || {};
+    if ((reference.quote_status && reference.quote_status !== "reference_value") || (market.quote_status && market.quote_status !== "reference_value")) return null;
+    if (market.standard_value_cp != null && Number.isFinite(Number(market.standard_value_cp)) && Number(market.standard_value_cp) >= 0) return Math.round(Number(market.standard_value_cp));
+    if (standardMerchantPrices.has(item.id)) return standardMerchantPrices.get(item.id);
     const base = item.market_price && item.market_price.base_cost_gp;
-    return base != null && Number(base) > 0 ? Math.round(Number(base) * shop.rate) : null;
+    return base != null && Number.isFinite(Number(base)) && Number(base) >= 0 ? Math.round(Number(base) * 100) : null;
 }
 
 function renderMerchant() {
@@ -115,7 +138,7 @@ function renderMerchant() {
     byId("merchant-name").textContent = shop.name;
     byId("merchant-location").textContent = shop.location;
     byId("merchant-origin").textContent = shop.source ? "Published shop" : "App-created shop";
-    byId("merchant-policy").textContent = shop.policy;
+    byId("merchant-policy").textContent = "Standard guide prices apply at every shop. Selection and daily finds vary by region; the DM decides any price adjustments.";
     const source = byId("merchant-source");
     source.hidden = !shop.source;
     source.textContent = shop.sourceLabel || "";
@@ -186,7 +209,9 @@ function setupMerchants() {
     };
     window.setInterval(refreshDate, 30000);
     document.addEventListener("visibilitychange", refreshDate);
-    byId("open-merchants").addEventListener("click", () => {
+    byId("open-merchants").addEventListener("click", async () => {
+        await sharedMerchantDirectory;
+        await standardMerchantPricesReady;
         dismissInspection(false);
         byId("catalog-shelf").hidden = true;
         byId("merchants").hidden = false;

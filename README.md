@@ -8,6 +8,12 @@ Open the downloaded APK on your Android device. If prompted, allow installs from
 
 [Android build and testing guide](apps/arms-and-equipment/README.md)
 
+## Armory and Crafttable integration builds
+
+The shared-library test pair is [Crafttable](builds/kahns-crafttable-latest-debug.apk) and its [Arms and Equipment companion](builds/crafttable-companion-arms-and-equipment-debug.apk). Both bundle identical versioned reference data. Personal saves remain private to each app. The original Armory beta download above stays frozen.
+
+A [separate library update ZIP](builds/kahns-content-latest.zip) can be imported through **About → Shared library**, or copied from the companion app. See [using the shared library](docs/shared-content/using-the-library.md) for supported transfers, updates and scope limits. Local release artifacts appear on GitHub after they are pushed.
+
 ## Project overview
 
 A family of planned offline Android apps for the Galaxy Tab A 8.0 (SM-T290). **Kahn’s Complete Guide to Arms and Equipment** is the first app. **Complete Guide to Fighters**, **Complete Guide to Wizard**, and **Complete Guide to Ninja** are planned character apps. Additional titles can use the same catalog.

@@ -1,0 +1,70 @@
+{
+  "personality": "Quartermaster",
+  "scope": "1000selected Armory records, including all144mapped Crafttable identities and856explicit unsupported-negative controls.",
+  "review_date": "2026-11-28",
+  "initial_artifacts": {
+    "builds/crafttable-companion-arms-and-equipment-debug.apk": "e7dc6518fd5f532b017bfb6023d315cfc42da0fa3cae0997240fad9222a39e56",
+    "builds/kahns-crafttable-latest-debug.apk": "c35b96088dee48bc24348eec058eeb703c41a2db78efb92629a31a60915351e8"
+  },
+  "verdict": "passed_with_limits",
+  "conclusion": "Effective source-first prices agree across all144mapped identities; 11shops and Persuasion controls do not alter them. Duplicatebasket,insufficientfunds, dailyfinds and ownershipoverflow controls pass in isolated fixtures.",
+  "methods": [
+    "Extracted actual published APK assets and SQLite database.",
+    "Compared every selected SQLite/JSON/sample identity and price row.",
+    "Executed14adversarial families against engine extracted from actualCrafttableAPK.",
+    "Read current native Java transport/businessrule contract and ownership UI source."
+  ],
+  "counts": {
+    "sample": 1000,
+    "mapped": 144,
+    "price_mismatches": 0
+  },
+  "pack_parity": true,
+  "probes": {
+    "method": "Isolated execution of engine extracted from exact published Crafttable APK, not Android/native invocation.",
+    "mapped": 144,
+    "unsupported": 856,
+    "passed": 14,
+    "checks": [
+      "All144mapped incoming identities preserve exact item/quantity/source and durable duplicate control",
+      "All856unsupported sample identities reject without modifying any workshop field",
+      "All144mapped wrong-ruleset siblings reject unchanged even in All mode",
+      "All144outgoing exact stableID and quantity are conserved without flattening display names",
+      "Invalid incoming numeric quantities are atomically refused",
+      "Invalid route,protocol,type,unknown catalog/prototype identifiers reject atomically",
+      "Every unmapped local material/design cannot be sent or debited as a canonical item",
+      "All144protected outgoing identities reject atomic debit",
+      "Incoming upper-bound ownership overflow rejects and never records receipt",
+      "Versioned durable received receipt survives50later economic events and retry rejects",
+      "Personalized +1armor removes exactlyone interchangeable suit and cannot transfer instance ID or nonexistent stack",
+      "Every mapped shop price is universal across11shops and Persuasion-20..20",
+      "Every shop daily stock stable and dailyfinds1..3 through10date fixtures without clockmutation",
+      "Checkout empty purse and duplicate basket overstock both preserve whole ledger"
+    ]
+  },
+  "all_id_dispositions": "outputs/armory-crafttable-interop-2026-11-28/integrity/all-1000-dispositions.json",
+  "findings": [],
+  "recommendations": [
+    "Compare effective quoted price rather than dormant fallback price_cp or theoretical base_buy_gp; reserve source facts and campaign procurement estimates as separately labeled data."
+  ],
+  "limitations": [
+    "This is a focused interoperability review, not a fresh full16personality Crafttable feature acceptance.",
+    "One delegated reviewer applied four distinct named perspectives; these are not four independent human testers.",
+    "This reviewer executed packaged-engine and database fixtures and read native source; no Android/device operations were performed by this reviewer. Root provides actual native transfer and rendered-card evidence separately.",
+    "Every1000selected ID was screened structurally and given a disposition; source correctness for1000items was not freshly manually reconciled to every originalbook/page.",
+    "This app documents tabletop rules and does not simulate combat or enforce campaign DM judgment.",
+    "PhysicalSM-T290,API23runtime,TalkBack,iOS,arbitrarycustominstance transfers and unbounded storage are not verified."
+  ],
+  "lessons": {
+    "onboarding": "Require canonicalID,ruleset,quantityunit and effective-price checks plus explicit unsupported scopes; derive source-first price exactly as runtime.",
+    "reviewer": "Do not classify dormant fallback estimates, +1parenthesis presentation, manual owned-quantity adjustments or explicitRope50ft campaign convention as proven game-data conflicts. Compare actualvisible quotes and source-card fields.",
+    "regression": "Retain positive mapped identity and negative unsupported/wrongruleset conservation checks, durable receipt replay, native ruleset/quantity guards and actual rendered-card cross-app comparisons."
+  },
+  "source_and_policy_notes": {
+    "price_precedence": "source_value_cp when nonnull, otherwiseprice_cp; equal to Armory base_cost_gp×100 for all144. Armory theoreticalbuy/sell appraisals are not actual universalshop quote.",
+    "display_names": "51+1weapon/armor names differ only by parentheses; Rope differs by explicit50ft campaign supply-unit convention. Identity is never chosen by displayname.",
+    "protocol_units": "Envelopeversion1 carries canonicalID,integerquantity andruleset; both currentAPKs embed identicalpack. A future pack with changed per-item units needs compatibility policy.",
+    "dormant_shop_policy_copy": "Armory shop objects retain setting-specific historical markup strings; currentrender uses universal-price explanation and quote function. Preserve historicalsourcepolicy separately if normalizing metadata.",
+    "receipt_id_hardening": "Internalengineidentity accepts whitespace ID, nativeprotocolregex rejects; no normalUI path generates suchIDs. Unsupported custom envelope authoring/forgedbackup hardening recommendation, not reproduced legitimate-transfer loss."
+  }
+}

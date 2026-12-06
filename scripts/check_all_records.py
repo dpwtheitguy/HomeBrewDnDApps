@@ -52,6 +52,7 @@ def capture(serial, inventory, output, screenshot_count=0, packaged_rules=None):
             records = inventory['records']
             # Spread captures across the sorted inventory while the intended card is open.
             screenshot_count = min(screenshot_count, len(records))
+            screenshot_index = []
             screenshot_indices = {
                 index * (len(records) - 1) // max(1, screenshot_count - 1)
                 for index in range(screenshot_count)
@@ -67,22 +68,23 @@ def capture(serial, inventory, output, screenshot_count=0, packaged_rules=None):
                         dev.eval('armoryQA.run(' + json.dumps(options) + ')')
                         result = dev.result()
                         expected = json.dumps(item['id'])
-                        fields = json.dumps((packaged_rules or {}).get(item['id'], {}))
+                        profile = json.dumps((packaged_rules or {}).get(item['id'], {}))
                         screen = dev.eval('''(async () => {
                             const id = ''' + expected + ''';
-                            const fields = ''' + fields + ''';
+                            const profile = ''' + profile + ''';
                             const card = Array.from(grid.querySelectorAll("[data-id]")).find(node => node.dataset.id === id);
                             if (!card) return null;
                             card.click();
                             await itemDetails;
                             const rules = Array.from(inspection.querySelectorAll("details")).find(
-                                details => details.firstElementChild.textContent === "Baldur’s Gate 3 rules");
+                                details => details.firstElementChild.textContent === profile.label);
                             const rendered = new Map(Array.from(rules ? rules.querySelectorAll("dt") : [], label => [
                                 label.textContent, label.nextElementSibling.textContent
                             ]));
                             return {id: selected, title: inspection.querySelector("h2").textContent,
                                 text: inspection.innerText, overflow: inspection.scrollWidth - inspection.clientWidth,
-                                mismatchedRules: Object.entries(fields).filter(([label, value]) =>
+                                rulesVisible: Boolean(rules && rules.open),
+                                mismatchedRules: Object.entries(profile.fields || {}).filter(([label, value]) =>
                                     rendered.get(label) !== feetText(value)).map(([label]) => label),
                                 links: Array.from(inspection.querySelectorAll("a"), a => a.href)};
                         })()''')
@@ -92,10 +94,21 @@ def capture(serial, inventory, output, screenshot_count=0, packaged_rules=None):
                                           'matches': result['total'], 'screen': screen},
                                          ensure_ascii=False), file=out)
                         if ok and index in screenshot_indices:
-                            dev.eval('new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(resolve)))')
+                            # Native SurfaceFlinger can trail WebView RAF callbacks on
+                            # headless/software rendering; wait for a settled frame too.
+                            dev.eval('new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(() => setTimeout(resolve,800))))')
+                            frame_expression = '({id:selected,title:(inspection.querySelector("h2")||{}).textContent,term:byId("search").value,busy:grid.getAttribute("aria-busy")})'
+                            before = dev.eval(frame_expression)
+                            if before['id'] != item['id'] or before['title'] != item['name'] or before['term'] != item['name'] or before['busy'] == 'true':
+                                raise ValueError('Screenshot readiness differs from expected item: '+str(before))
                             file_id = re.sub(r'[^a-zA-Z0-9-]', '-', item['id'])
                             image = subprocess.check_output(adb + ['exec-out', 'screencap', '-p'])
-                            (screenshots / f'{serial}-{file_id}.png').write_bytes(image)
+                            after = dev.eval(frame_expression)
+                            if after != before:raise ValueError('Screenshot item changed during native capture')
+                            filename=f'{serial}-{file_id}.png'
+                            (screenshots / filename).write_bytes(image)
+                            screenshot_index.append({'expected_id':item['id'],'expected_title':item['name'],'filename':filename,'before':before,'after':after,'native_frame_settle_ms':800})
+                            (output.parent / 'screenshot-index.json').write_text(json.dumps({'viewport':viewport,'records':screenshot_index},indent=2)+'\n')
                         dev.eval('dismissInspection(false)')
             finally:
                 dev.eval('armoryQA.restore();true')
@@ -161,6 +174,36 @@ def check_bg3_panels(path, links_by_id, assertions):
     return {'checked': checked, 'findings': findings}
 
 
+def check_conversion_panels(path, profiles, inventory):
+    findings = []
+    checked = 0
+    with path.open(encoding='utf-8') as stream:
+        next(stream)
+        for line in stream:
+            row = json.loads(line)
+            item_id = row['expected']
+            if item_id not in inventory:
+                continue
+            checked += 1
+            screen = row['screen'] or {}
+            text = screen.get('text', '')
+            profile = profiles.get(item_id, {})
+            issues = []
+            if not screen.get('rulesVisible'):
+                issues.append('Playable panel absent or collapsed')
+            issues.extend(f'{label} differs from the packaged rule' for label in screen.get('mismatchedRules', []))
+            if profile.get('rules_source') not in screen.get('links', []):
+                issues.append('Missing modern rules link')
+            for label, key in (('Base cost', 'base_cost_gp'), ('Base buy', 'base_buy_gp'),
+                               ('Base sell', 'base_sell_gp')):
+                if not re.search(rf'^{label}\n{re.escape(inventory[item_id][key])} gp$', text, re.MULTILINE):
+                    issues.append(f'{label} differs from the packaged value')
+            if re.search(r'Factual metadata only|Adaptation needed', text, re.IGNORECASE):
+                issues.append('Stale placeholder status')
+            findings.extend({'id': item_id, 'issue': issue} for issue in issues)
+    return {'checked': checked, 'findings': findings}
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('archive', type=Path)
@@ -196,8 +239,15 @@ def main():
         with ZipFile(args.archive) as archive:
             member = 'catalog/supplements/curated-item-details.json'
             details = json.loads(archive.read(member)) if member in archive.namelist() else {'records': {}}
-        rules = {item_id: row['fields'] for item_id, rows in details['records'].items()
+        rules = {item_id: {'label': 'Baldur’s Gate 3 rules', 'fields': row['fields']}
+                 for item_id, rows in details['records'].items()
                  for row in rows if row['status'] == 'reviewed-bg3-rules'}
+        conversions = {row['id']: row['conversion_prices'] for row in inventory['records']
+                       if 'conversion_prices' in row}
+        conversion_profiles = {item_id: {
+            **entry, 'label': entry['label'] + (' · DM review' if entry['status'] == 'original-draft' else ''),
+        } for item_id in conversions if (entry := next(iter(details['records'].get(item_id, [])), None))}
+        rules.update(conversion_profiles)
         failures = capture(args.serial, inventory, capture_path, args.screenshots, rules)
         visual = check_visual(capture_path, inventory['records'])
         (args.output / f'{args.serial}-visual.json').write_text(json.dumps(visual, indent=2) + '\n')
@@ -206,10 +256,14 @@ def main():
                                                  for row in inventory['records'] if 'pinned_links' in row},
                                     assertions)
         (args.output / f'{args.serial}-bg3.json').write_text(json.dumps(gameplay, indent=2) + '\n')
+        conversion_report = check_conversion_panels(capture_path, conversion_profiles, conversions)
+        if conversions:
+            (args.output / f'{args.serial}-conversions.json').write_text(json.dumps(conversion_report, indent=2) + '\n')
+            print(f"Conversion cards checked: {conversion_report['checked']}, findings: {len(conversion_report['findings'])}")
         print(f"Visual candidates: {len(visual['findings'])}")
         print(f"BG3 panel candidates: {len(gameplay['findings'])}")
         print(f'Android navigation failures: {failures}')
-        failed |= bool(failures or visual['findings'] or gameplay['findings'])
+        failed |= bool(failures or visual['findings'] or gameplay['findings'] or conversion_report['findings'])
     return int(failed)
 
 

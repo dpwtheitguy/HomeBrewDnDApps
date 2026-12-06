@@ -1,0 +1,121 @@
+{
+  "reviewer": "Database Architect",
+  "verdict": "passed_with_limits",
+  "scope": "Targeted actual final-package/shared-content projection recheck after preserving source-authored Varies rarity. Read-only source/packaged validation; no emulator interaction.",
+  "artifacts": {
+    "outputs/arms-and-equipment-guide-debug.apk": {
+      "sha256": "4449cedfee47adfdb452a92a30a692db17d32944c456b9b11862b53cb156d89e",
+      "pack_sha256": "9088570394280fb90d34012ee9a4f881d0b839f81c9b55c6a5739bf0c7f3dc3c",
+      "database_sha256": "a3fd26ced895e9f955cc70663e4ee89d8b4e9509af61dd8bb114cdcc10c13de7",
+      "content_version": "1.2e5c08851c276dd162dea004"
+    },
+    "outputs/kahns-crafttable-debug.apk": {
+      "sha256": "25fcd0354a45319ff62dc75ce455feb2af80df2bed581909f030a2fa0749f0e7",
+      "pack_sha256": "9088570394280fb90d34012ee9a4f881d0b839f81c9b55c6a5739bf0c7f3dc3c",
+      "database_sha256": "a3fd26ced895e9f955cc70663e4ee89d8b4e9509af61dd8bb114cdcc10c13de7",
+      "content_version": "1.2e5c08851c276dd162dea004"
+    }
+  },
+  "database_counts": {
+    "items": 3352,
+    "crafting_items": 156,
+    "mappings": 144,
+    "recipes": 135,
+    "processes": 135,
+    "shops": 11,
+    "merchants": 12,
+    "documents": 72,
+    "variants": 6,
+    "offline_cards": 149,
+    "unresolved_entity_refs": 0
+  },
+  "shared_pack_byte_identical": true,
+  "source_varies_projection_checks": [
+    {
+      "id": "open5e-srd-2024:srd-2024_horn-of-valhalla",
+      "source_rarity": "varies",
+      "effective_rarity_mode": "varies",
+      "quote_status": "reference_value",
+      "index_rarity": "Varies",
+      "index_rarity_key": "varies",
+      "effective_value_cp": 20000000
+    },
+    {
+      "id": "open5e-srd-2024:srd-2024_ioun-stone",
+      "source_rarity": "varies",
+      "effective_rarity_mode": "varies",
+      "quote_status": "reference_value",
+      "index_rarity": "Varies",
+      "index_rarity_key": "varies",
+      "effective_value_cp": 2500
+    },
+    {
+      "id": "open5e-srd-2024:srd-2024_potions-of-healing",
+      "source_rarity": "varies",
+      "effective_rarity_mode": "varies",
+      "quote_status": "reference_value",
+      "index_rarity": "Varies",
+      "index_rarity_key": "varies",
+      "effective_value_cp": 5000
+    },
+    {
+      "id": "open5e-srd-2024:srd-2024_spell-scroll",
+      "source_rarity": "varies",
+      "effective_rarity_mode": "varies",
+      "quote_status": "reference_value",
+      "index_rarity": "Varies",
+      "index_rarity_key": "varies",
+      "effective_value_cp": 3000
+    }
+  ],
+  "no_player_state_tables": true,
+  "native_evidence_status": "Prior54-case-per-architecture evidence remains archived on prior3a31DB; root is replaying native tests for this finala3fdDB. This architecture verdict does not claim the replay is complete.",
+  "limits": [
+    "Custom saved requirement retirement remains unsupported without a state migration/two-generation fixture; shipped requirements use retained standard vocabulary.",
+    "Future class/spell/effect schemas remain extension seams, not complete implementations.",
+    "PhysicalSM-T290/API23/TalkBack/iOS and final root broad regression/native replay are outside this read-only targeted recheck."
+  ],
+  "all_source_item_rows_byte_preserved": 3352,
+  "all_effective_varies_modes": [
+    {
+      "id": "open5e-srd-2024:srd-2024_horn-of-valhalla",
+      "source_rarity": "varies",
+      "mode": "varies",
+      "quote_status": "reference_value",
+      "index_rarity": "Varies",
+      "index_key": "varies"
+    },
+    {
+      "id": "open5e-srd-2024:srd-2024_ioun-stone",
+      "source_rarity": "varies",
+      "mode": "varies",
+      "quote_status": "reference_value",
+      "index_rarity": "Varies",
+      "index_key": "varies"
+    },
+    {
+      "id": "open5e-srd-2024:srd-2024_potion-of-giant-strength",
+      "source_rarity": null,
+      "mode": "varies",
+      "quote_status": "requires_variant",
+      "index_rarity": "Varies",
+      "index_key": "varies"
+    },
+    {
+      "id": "open5e-srd-2024:srd-2024_potions-of-healing",
+      "source_rarity": "varies",
+      "mode": "varies",
+      "quote_status": "reference_value",
+      "index_rarity": "Varies",
+      "index_key": "varies"
+    },
+    {
+      "id": "open5e-srd-2024:srd-2024_spell-scroll",
+      "source_rarity": "varies",
+      "mode": "varies",
+      "quote_status": "reference_value",
+      "index_rarity": "Varies",
+      "index_key": "varies"
+    }
+  ]
+}

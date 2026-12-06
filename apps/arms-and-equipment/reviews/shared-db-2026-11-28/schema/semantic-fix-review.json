@@ -1,0 +1,48 @@
+{
+  "personality": "D&D Schema Expert",
+  "phase": "Implemented semantic validation and universal-price index correction",
+  "verdict": "source_and_isolated_database_checks_passed_runtime_pending",
+  "findings": [
+    {
+      "id": "SCHEMA-004",
+      "status": "fixed_in_source_and_isolated_recheck",
+      "issue": "Variant-parent ruleset mismatch and normalized/canonical projections could diverge while integrity/FK checks passed.",
+      "resolution": "validate_database checks canonicalitem/recipe/process/requirement/source/merchant/location/taxonomy/variant/value/card projections, exactsource-first money, typed componentunits and explicitfamily semantics."
+    },
+    {
+      "id": "SCHEMA-005",
+      "status": "fixed_in_source_and_isolated_recheck",
+      "issue": "Legacy neutral-buy multiplier persisted in budget index despite universal guide shopquotes.",
+      "resolution": "Allitem_cards price_copper andbuy_copper track effective_value_cp; familyquotes remainNULL andrawprice/economy metadata remains unchanged."
+    }
+  ],
+  "tests": {
+    "independent_semantics": 18,
+    "existing_builder": 9,
+    "results": "passed",
+    "combined_discovery_note": "Adminoperations tests found oldmaster17db fixture stale afternewpricepolicy; rootrebuild requested, not a generatedpack failure."
+  },
+  "evidence": [
+    {
+      "path": "tests/test_shared_content_semantics.py",
+      "sha256": "15561b44383fd22fd7abe81525f06aed7954b48271421f41f74bf3c33ad23c68"
+    },
+    {
+      "path": "outputs/shared-db-2026-11-28/schema/semantic-tests.log",
+      "sha256": "a155fcc3e3a0c2121897338c756828403df56c0b1135d0f07b0f989898f297ab"
+    },
+    {
+      "path": "outputs/shared-db-2026-11-28/schema/builder-compat-tests.log",
+      "sha256": "c6da1b7d9c624458e10df8240271a932177f4ca0613a94055e5cde9e2719d1e2"
+    },
+    {
+      "path": "outputs/shared-db-2026-11-28/schema/variant-ruleset-mutation.json",
+      "sha256": "bb7e892f6ec508fe258231295d56fec6be4575dbaf8ee01d3527d9dd12bfae34"
+    }
+  ],
+  "limits": [
+    "Finalsharedmasterhash/APKs notyetrechecked after sourcefix.",
+    "Native update/read/access safety and actualUI/transfer regressions belong to remaining integratedchecks.",
+    "No fullsourcebook/manualall3352reconciliationclaim."
+  ]
+}

@@ -1,0 +1,2238 @@
+{
+  "source_id": "tomb-annihilation",
+  "resource_id": "tomb-annihilation",
+  "label": "Tomb of Annihilation",
+  "entity_id": "publication:tomb-annihilation",
+  "setting_id": "forgotten-realms",
+  "region": "Chult",
+  "ruleset": "dnd-2014",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/toa",
+  "supplementary_sources": {
+    "errata": "https://media.wizards.com/2020/dnd/downloads/ToA-Errata.pdf",
+    "organized_play_primer": "https://media.wizards.com/2017/dnd/downloads/ToAPrimerv1.pdf",
+    "adventurers_league": "https://media.dndbeyond.com/compendium-images/ddal/reference-docs/03-2024/d%26d-adventurers-league-adaptation-guides-v2.4.pdf",
+    "adventurers_league_v2026_2": "https://wizardsprod.a.bigcontent.io/v1/static/D%26D%20Adventurers%20League%20Adaptation%20Guide%20v2026.2"
+  },
+  "coverage": "Selected page-checked original 2017 book appearances across the introduction, all five chapters and appendices B–D. Includes all seven Appendix C magic items and all nine trickster-god vessels. Repeated ordinary loot is sampled. The three approved records are in the 2024 fixture. Source prices describe original venue prices or treasure values.",
+  "records": [
+    {
+      "name": "Hlang",
+      "source_type": "armor",
+      "magic": false,
+      "url": "https://online.anyflip.com/tqblu/jphj/files/basic-html/page13.html",
+      "evidence_kind": "original-book-ocr",
+      "original_book_verified": true,
+      "locator": {
+        "section": "Welcome to Chult and Chapter 1, Port Nyanzaru",
+        "printed_page": 12
+      },
+      "source_note": "A traditional Chultan shield made of hardened dinosaur hide. The text assigns it ordinary shield rules.",
+      "armory_disposition": "cultural-variant"
+    },
+    {
+      "name": "Ekene-Afa’s Flint Dagger",
+      "source_type": "weapon",
+      "magic": false,
+      "url": "https://online.anyflip.com/tqblu/jphj/files/basic-html/page26.html",
+      "evidence_kind": "original-book-ocr",
+      "original_book_verified": true,
+      "locator": {
+        "section": "Welcome to Chult and Chapter 1, Port Nyanzaru",
+        "printed_page": 25
+      },
+      "source_note": "Flint daggers are characteristic of the merchant prince’s inventory and can use the standard dagger profile.",
+      "armory_disposition": "cultural-variant"
+    },
+    {
+      "name": "Ekene-Afa’s +1 Dagger",
+      "source_type": "weapon",
+      "magic": true,
+      "url": "https://online.anyflip.com/tqblu/jphj/files/basic-html/page26.html",
+      "evidence_kind": "original-book-ocr",
+      "original_book_verified": true,
+      "locator": {
+        "section": "Welcome to Chult and Chapter 1, Port Nyanzaru",
+        "printed_page": 25
+      },
+      "source_note": "The merchant list gives the same price for a +1 dagger and a +1 yklwa.",
+      "armory_disposition": "link-existing",
+      "source_price": {
+        "amount": 500,
+        "currency": "gp",
+        "basis": "Port Nyanzaru retail"
+      }
+    },
+    {
+      "name": "Ekene-Afa’s +1 Ammunition",
+      "source_type": "weapon",
+      "magic": true,
+      "url": "https://online.anyflip.com/tqblu/jphj/files/basic-html/page26.html",
+      "evidence_kind": "original-book-ocr",
+      "original_book_verified": true,
+      "locator": {
+        "section": "Welcome to Chult and Chapter 1, Port Nyanzaru",
+        "printed_page": 25
+      },
+      "source_note": "The merchant sells this ammunition by the piece.",
+      "armory_disposition": "link-existing",
+      "source_price": {
+        "amount": 50,
+        "currency": "gp",
+        "basis": "Port Nyanzaru retail per piece"
+      }
+    },
+    {
+      "name": "Ekene-Afa’s Wooden Shield +1",
+      "source_type": "armor",
+      "magic": true,
+      "url": "https://online.anyflip.com/tqblu/jphj/files/basic-html/page26.html",
+      "evidence_kind": "original-book-ocr",
+      "original_book_verified": true,
+      "locator": {
+        "section": "Welcome to Chult and Chapter 1, Port Nyanzaru",
+        "printed_page": 25
+      },
+      "source_note": "The merchant sells a wooden +1 shield. Use an existing enhanced shield profile and retain the item’s material and location.",
+      "armory_disposition": "cultural-variant",
+      "source_price": {
+        "amount": 450,
+        "currency": "gp",
+        "basis": "Port Nyanzaru retail"
+      }
+    },
+    {
+      "name": "Yklwa +1",
+      "source_type": "weapon",
+      "magic": true,
+      "url": "https://online.anyflip.com/tqblu/jphj/files/basic-html/page26.html",
+      "evidence_kind": "original-book-ocr",
+      "original_book_verified": true,
+      "locator": {
+        "section": "Welcome to Chult and Chapter 1, Port Nyanzaru",
+        "printed_page": 25
+      },
+      "source_note": "Ekene-Afa sells the standard enhanced form at this price. Another specimen is carried by Sephirius in the Tomb of the Nine Gods, p. 148. Link to the base yklwa and standard +1 mechanics.",
+      "armory_disposition": "link-existing",
+      "source_price": {
+        "amount": 500,
+        "currency": "gp",
+        "basis": "Port Nyanzaru retail"
+      }
+    },
+    {
+      "name": "Ekene-Afa’s Saddles",
+      "source_type": "gear",
+      "magic": false,
+      "url": "https://online.anyflip.com/tqblu/jphj/files/basic-html/page26.html",
+      "evidence_kind": "original-book-ocr",
+      "original_book_verified": true,
+      "locator": {
+        "section": "Welcome to Chult and Chapter 1, Port Nyanzaru",
+        "printed_page": 25
+      },
+      "source_note": "Saddles are part of the merchant prince’s listed trade. The paragraph does not give a separate saddle profile.",
+      "armory_disposition": "link-existing"
+    },
+    {
+      "name": "Kwayothé’s Fire Resistance Ring",
+      "source_type": "magic-item",
+      "magic": true,
+      "url": "https://online.anyflip.com/tqblu/jphj/files/basic-html/page27.html",
+      "evidence_kind": "original-book-ocr",
+      "original_book_verified": true,
+      "locator": {
+        "section": "Chapter 1, Port Nyanzaru, Merchant Princes",
+        "printed_page": 26
+      },
+      "source_note": "Kwayothé wears a fire resistance variant of the Ring of Resistance.",
+      "armory_disposition": "link-existing"
+    },
+    {
+      "name": "Wakanga O’tamu’s Reward Spellbook",
+      "source_type": "gear",
+      "magic": false,
+      "url": "https://online.anyflip.com/tqblu/jphj/files/basic-html/page28.html",
+      "evidence_kind": "original-book-ocr",
+      "original_book_verified": true,
+      "locator": {
+        "section": "Chapter 1, Port Nyanzaru, Merchant Princes",
+        "printed_page": 27
+      },
+      "source_note": "Wakanga offers a spellbook containing fifteen randomly selected spells for recovering Vorn and its control amulet. Treat this as a populated spellbook with a roll procedure.",
+      "armory_disposition": "adventure-variant"
+    },
+    {
+      "name": "Ytepka Iron Token",
+      "source_type": "story-item",
+      "magic": false,
+      "url": "https://online.anyflip.com/tqblu/jphj/files/basic-html/page32.html",
+      "evidence_kind": "original-book-ocr",
+      "original_book_verified": true,
+      "locator": {
+        "section": "Welcome to Chult and Chapter 1, Port Nyanzaru",
+        "printed_page": 31
+      },
+      "source_note": "A token of the Ytepka Society carries a warning. The source describes misuse and counterfeits.",
+      "armory_disposition": "story-reference"
+    },
+    {
+      "name": "Chultan Canoe",
+      "source_type": "vehicle",
+      "magic": false,
+      "url": "https://online.anyflip.com/tqblu/jphj/files/basic-html/page32.html",
+      "evidence_kind": "original-book-ocr",
+      "original_book_verified": true,
+      "locator": {
+        "section": "Welcome to Chult and Chapter 1, Port Nyanzaru",
+        "printed_page": 31
+      },
+      "source_note": "Carries up to six Medium creatures and moves at up to 2 miles per hour. The adventure inherits the rest of the rowboat rules.",
+      "armory_disposition": "review-queued",
+      "source_price": {
+        "amount": 50,
+        "currency": "gp",
+        "basis": "Port Nyanzaru retail"
+      }
+    },
+    {
+      "name": "Yklwa",
+      "source_type": "weapon",
+      "magic": false,
+      "url": "https://online.anyflip.com/tqblu/jphj/files/basic-html/page33.html",
+      "evidence_kind": "original-book-ocr",
+      "original_book_verified": true,
+      "locator": {
+        "section": "Welcome to Chult and Chapter 1, Port Nyanzaru",
+        "printed_page": 32
+      },
+      "source_note": "Traditional Chultan simple melee weapon, 1d8 piercing, with thrown range 10/30 feet. Ekene-Afa also sells obsidian-tipped examples on p. 25.",
+      "armory_disposition": "2024-campaign-conversion",
+      "source_price": {
+        "amount": 1,
+        "currency": "gp",
+        "basis": "Port Nyanzaru retail"
+      },
+      "conversion_review": {
+        "status": "proposed",
+        "changes": [
+          "Add Sap as the 2024 Weapon Mastery property, following the spear. Preserve the published damage, thrown range, classification, and Chultan price."
+        ],
+        "comparison_url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment/"
+      },
+      "verification_scope": "The item name and listed legacy rules were checked against the linked printed page."
+    },
+    {
+      "name": "Chultan Insect-Repellent Incense",
+      "source_type": "gear",
+      "magic": false,
+      "url": "https://online.anyflip.com/tqblu/jphj/files/basic-html/page33.html",
+      "evidence_kind": "original-book-ocr",
+      "original_book_verified": true,
+      "locator": {
+        "section": "Welcome to Chult and Chapter 1, Port Nyanzaru",
+        "printed_page": 32
+      },
+      "source_note": "One block protects against ordinary insects in a 20-foot radius for 8 hours when lit.",
+      "armory_disposition": "review-queued",
+      "source_price": {
+        "amount": 1,
+        "currency": "sp",
+        "basis": "Port Nyanzaru retail per block"
+      }
+    },
+    {
+      "name": "Chultan Insect-Repellent Salve",
+      "source_type": "gear",
+      "magic": false,
+      "url": "https://online.anyflip.com/tqblu/jphj/files/basic-html/page33.html",
+      "evidence_kind": "original-book-ocr",
+      "original_book_verified": true,
+      "locator": {
+        "section": "Welcome to Chult and Chapter 1, Port Nyanzaru",
+        "printed_page": 32
+      },
+      "source_note": "A 20-application waterproof container. One application protects the wearer from ordinary insects for 24 hours.",
+      "armory_disposition": "review-queued",
+      "source_price": {
+        "amount": 1,
+        "currency": "gp",
+        "basis": "Port Nyanzaru retail per container"
+      }
+    },
+    {
+      "name": "Chultan Rain Catcher",
+      "source_type": "gear",
+      "magic": false,
+      "url": "https://online.anyflip.com/tqblu/jphj/files/basic-html/page33.html",
+      "evidence_kind": "original-book-ocr",
+      "original_book_verified": true,
+      "locator": {
+        "section": "Welcome to Chult and Chapter 1, Port Nyanzaru",
+        "printed_page": 32
+      },
+      "source_note": "The 5-pound folding frame collects 2 gallons per inch of rainfall and holds up to 8 gallons.",
+      "armory_disposition": "review-queued",
+      "source_price": {
+        "amount": 1,
+        "currency": "gp",
+        "basis": "Port Nyanzaru retail"
+      }
+    },
+    {
+      "name": "Tej",
+      "source_type": "gear",
+      "magic": false,
+      "url": "https://online.anyflip.com/tqblu/jphj/files/basic-html/page33.html",
+      "evidence_kind": "original-book-ocr",
+      "original_book_verified": true,
+      "locator": {
+        "section": "Welcome to Chult and Chapter 1, Port Nyanzaru",
+        "printed_page": 32
+      },
+      "source_note": "Chultan fermented honey drink with different prices in the two settlements. A cask costs 2 sp in Port Nyanzaru and 3 sp in Fort Beluarian.",
+      "armory_disposition": "cultural-variant",
+      "source_price": {
+        "amount": 4,
+        "currency": "cp",
+        "basis": "Port Nyanzaru retail per mug"
+      }
+    },
+    {
+      "name": "Camp Righteous Silver Holy Symbol of Torm",
+      "source_type": "gear",
+      "magic": false,
+      "url": "https://online.anyflip.com/tqblu/jphj/files/basic-html/page46.html",
+      "evidence_kind": "original-book-ocr",
+      "original_book_verified": true,
+      "locator": {
+        "section": "Chapter 2, The Land of Chult",
+        "printed_page": 45
+      },
+      "source_note": "A silver holy symbol is recoverable at the camp. Preserve material and value as a holy symbol variant.",
+      "armory_disposition": "cultural-variant",
+      "source_price": {
+        "amount": 25,
+        "currency": "gp",
+        "basis": "published treasure value"
+      }
+    },
+    {
+      "name": "Camp Righteous Alchemy Jug",
+      "source_type": "magic-item",
+      "magic": true,
+      "url": "https://online.anyflip.com/tqblu/jphj/files/basic-html/page47.html",
+      "evidence_kind": "original-book-ocr",
+      "original_book_verified": true,
+      "locator": {
+        "section": "Chapter 2, The Land of Chult",
+        "printed_page": 46
+      },
+      "source_note": "An Alchemy Jug is the reward at the House of the Man and Crocodile.",
+      "armory_disposition": "link-existing"
+    },
+    {
+      "name": "Krr’ook’s Marvelous Pigments",
+      "source_type": "magic-item",
+      "magic": true,
+      "url": "https://online.anyflip.com/tqblu/jphj/files/basic-html/page52.html",
+      "evidence_kind": "original-book-ocr",
+      "original_book_verified": true,
+      "locator": {
+        "section": "Chapter 2, The Land of Chult",
+        "printed_page": 51
+      },
+      "source_note": "The grung priest offers Nolzur’s Marvelous Pigments as a reward in Dungrunglung. Check the official errata when using the ritual encounter.",
+      "armory_disposition": "link-existing"
+    },
+    {
+      "name": "Firefinger Commune with Nature Scroll",
+      "source_type": "magic-item",
+      "magic": true,
+      "url": "https://online.anyflip.com/tqblu/jphj/files/basic-html/page55.html",
+      "evidence_kind": "original-book-ocr",
+      "original_book_verified": true,
+      "locator": {
+        "section": "Chapter 2, The Land of Chult",
+        "printed_page": 54
+      },
+      "source_note": "A scroll of Commune with Nature is among the upper tower’s treasure.",
+      "armory_disposition": "link-existing"
+    },
+    {
+      "name": "Fort Beluarian Bowl of Commanding Water Elementals",
+      "source_type": "magic-item",
+      "magic": true,
+      "url": "https://online.anyflip.com/tqblu/jphj/files/basic-html/page58.html",
+      "evidence_kind": "original-book-ocr",
+      "original_book_verified": true,
+      "locator": {
+        "section": "Chapter 2, The Land of Chult",
+        "printed_page": 57
+      },
+      "source_note": "This standard item is held in the fort’s storeroom for defense.",
+      "armory_disposition": "link-existing"
+    },
+    {
+      "name": "Fort Beluarian +1 Arrows",
+      "source_type": "weapon",
+      "magic": true,
+      "url": "https://online.anyflip.com/tqblu/jphj/files/basic-html/page58.html",
+      "evidence_kind": "original-book-ocr",
+      "original_book_verified": true,
+      "locator": {
+        "section": "Chapter 2, The Land of Chult",
+        "printed_page": 57
+      },
+      "source_note": "Five enhanced arrows are in the storeroom quiver.",
+      "armory_disposition": "link-existing"
+    },
+    {
+      "name": "Fort Beluarian Potions of Healing",
+      "source_type": "magic-item",
+      "magic": true,
+      "url": "https://online.anyflip.com/tqblu/jphj/files/basic-html/page58.html",
+      "evidence_kind": "original-book-ocr",
+      "original_book_verified": true,
+      "locator": {
+        "section": "Chapter 2, The Land of Chult",
+        "printed_page": 57
+      },
+      "source_note": "Four standard healing potions are stored here.",
+      "armory_disposition": "link-existing"
+    },
+    {
+      "name": "Fort Beluarian Lesser Restoration Scrolls",
+      "source_type": "magic-item",
+      "magic": true,
+      "url": "https://online.anyflip.com/tqblu/jphj/files/basic-html/page58.html",
+      "evidence_kind": "original-book-ocr",
+      "original_book_verified": true,
+      "locator": {
+        "section": "Chapter 2, The Land of Chult",
+        "printed_page": 57
+      },
+      "source_note": "Two copies are stored here.",
+      "armory_disposition": "link-existing"
+    },
+    {
+      "name": "Fort Beluarian Purify Food and Drink Scrolls",
+      "source_type": "magic-item",
+      "magic": true,
+      "url": "https://online.anyflip.com/tqblu/jphj/files/basic-html/page58.html",
+      "evidence_kind": "original-book-ocr",
+      "original_book_verified": true,
+      "locator": {
+        "section": "Chapter 2, The Land of Chult",
+        "printed_page": 57
+      },
+      "source_note": "Two copies are stored here.",
+      "armory_disposition": "link-existing"
+    },
+    {
+      "name": "Hrakhamar Adamantine Ingot",
+      "source_type": "material",
+      "magic": false,
+      "url": "https://online.anyflip.com/tqblu/jphj/files/basic-html/page64.html",
+      "evidence_kind": "original-book-ocr",
+      "original_book_verified": true,
+      "locator": {
+        "section": "Chapter 2, The Land of Chult",
+        "printed_page": 63
+      },
+      "source_note": "The treasury values an adamantine ingot at 10 gp and gives its weight as 1 pound. Treat as raw material, with no automatic adamantine weapon or armor benefits.",
+      "armory_disposition": "review-queued",
+      "source_price": {
+        "amount": 10,
+        "currency": "gp",
+        "basis": "published treasury value per ingot"
+      }
+    },
+    {
+      "name": "Hrakhamar Iron Ingot",
+      "source_type": "material",
+      "magic": false,
+      "url": "https://online.anyflip.com/tqblu/jphj/files/basic-html/page64.html",
+      "evidence_kind": "original-book-ocr",
+      "original_book_verified": true,
+      "locator": {
+        "section": "Chapter 2, The Land of Chult",
+        "printed_page": 63
+      },
+      "source_note": "The treasury values an iron ingot at 1 gp and gives its weight as 10 pounds.",
+      "armory_disposition": "link-existing",
+      "source_price": {
+        "amount": 1,
+        "currency": "gp",
+        "basis": "published treasury value per ingot"
+      }
+    },
+    {
+      "name": "Moradin’s Gauntlet",
+      "source_type": "gear",
+      "magic": false,
+      "url": "https://online.anyflip.com/tqblu/jphj/files/basic-html/page64.html",
+      "evidence_kind": "original-book-ocr",
+      "original_book_verified": true,
+      "locator": {
+        "section": "Chapter 2, The Land of Chult",
+        "printed_page": 63
+      },
+      "source_note": "Golden regalia worn by Hrakhamar’s overseers. Listed value is 2,500 gp, with certain wealthy collectors potentially paying twice that.",
+      "armory_disposition": "cultural-variant",
+      "source_price": {
+        "amount": 2500,
+        "currency": "gp",
+        "basis": "published treasure value"
+      }
+    },
+    {
+      "name": "Captain Laskilar’s Cape of the Mountebank",
+      "source_type": "magic-item",
+      "magic": true,
+      "url": "https://online.anyflip.com/tqblu/jphj/files/basic-html/page68.html",
+      "evidence_kind": "original-book-ocr",
+      "original_book_verified": true,
+      "locator": {
+        "section": "Chapter 2, The Land of Chult",
+        "printed_page": 67
+      },
+      "source_note": "The pirate captain wears the standard cape in Jahaka Anchorage.",
+      "armory_disposition": "link-existing"
+    },
+    {
+      "name": "Zaroum Al-Saryak’s Jeweled Scimitar",
+      "source_type": "weapon",
+      "magic": false,
+      "url": "https://online.anyflip.com/tqblu/jphj/files/basic-html/page68.html",
+      "evidence_kind": "original-book-ocr",
+      "original_book_verified": true,
+      "locator": {
+        "section": "Chapter 2, The Land of Chult",
+        "printed_page": 67
+      },
+      "source_note": "An ordinary scimitar with a gem-set hilt. Its published 1,250 gp value comes from ornamentation.",
+      "armory_disposition": "cultural-variant",
+      "source_price": {
+        "amount": 1250,
+        "currency": "gp",
+        "basis": "published treasure value"
+      }
+    },
+    {
+      "name": "Zaroum Al-Saryak’s Jeweled Coat",
+      "source_type": "gear",
+      "magic": false,
+      "url": "https://online.anyflip.com/tqblu/jphj/files/basic-html/page68.html",
+      "evidence_kind": "original-book-ocr",
+      "original_book_verified": true,
+      "locator": {
+        "section": "Chapter 2, The Land of Chult",
+        "printed_page": 67
+      },
+      "source_note": "A Calishite pirate captain’s coat with gems sewn into it.",
+      "armory_disposition": "cultural-variant",
+      "source_price": {
+        "amount": 750,
+        "currency": "gp",
+        "basis": "published treasure value"
+      }
+    },
+    {
+      "name": "Al-Saryak’s Treasure-Finding Eye",
+      "source_type": "magic-item",
+      "magic": true,
+      "url": "https://online.anyflip.com/tqblu/jphj/files/basic-html/page68.html",
+      "evidence_kind": "original-book-ocr",
+      "original_book_verified": true,
+      "locator": {
+        "section": "Chapter 2, The Land of Chult",
+        "printed_page": 67
+      },
+      "source_note": "A magical gemstone replacing his eye, showing him paths to treasure. The published effect is personal to Al-Saryak.",
+      "armory_disposition": "story-reference"
+    },
+    {
+      "name": "Al-Saryak and Liara Portyr’s Sending Stones",
+      "source_type": "magic-item",
+      "magic": true,
+      "url": "https://online.anyflip.com/tqblu/jphj/files/basic-html/page68.html",
+      "evidence_kind": "original-book-ocr",
+      "original_book_verified": true,
+      "locator": {
+        "section": "Chapter 2, The Land of Chult",
+        "printed_page": 67
+      },
+      "source_note": "The captain carries the mate to Liara Portyr’s Sending Stone. This is a separate source appearance from Ras Nsi’s pair.",
+      "armory_disposition": "link-existing"
+    },
+    {
+      "name": "Jahaka Anchorage Watchtower Ballista",
+      "source_type": "weapon",
+      "magic": false,
+      "url": "https://online.anyflip.com/tqblu/jphj/files/basic-html/page68.html",
+      "evidence_kind": "original-book-ocr",
+      "original_book_verified": true,
+      "locator": {
+        "section": "Chapter 2, The Land of Chult",
+        "printed_page": 67
+      },
+      "source_note": "A ballista is installed for harbor and wall defense. Link to the existing siege engine, and retain the fixture as a location reference.",
+      "armory_disposition": "link-existing"
+    },
+    {
+      "name": "Bosco Daggerhand’s Ring of Animal Influence",
+      "source_type": "magic-item",
+      "magic": true,
+      "url": "https://online.anyflip.com/tqblu/jphj/files/basic-html/page69.html",
+      "evidence_kind": "original-book-ocr",
+      "original_book_verified": true,
+      "locator": {
+        "section": "Chapter 2, The Land of Chult",
+        "printed_page": 68
+      },
+      "source_note": "The proprietor of Bosco’s Bilge wears the ring in Jahaka Anchorage.",
+      "armory_disposition": "link-existing"
+    },
+    {
+      "name": "Mwaxanaré’s Chultan Opal and Amber Jewelry",
+      "source_type": "gear",
+      "magic": false,
+      "url": "https://online.anyflip.com/tqblu/jphj/files/basic-html/page73.html",
+      "evidence_kind": "original-book-ocr",
+      "original_book_verified": true,
+      "locator": {
+        "section": "Chapter 2, The Land of Chult",
+        "printed_page": 72
+      },
+      "source_note": "Rings and necklaces are part of the princess’s collection. The book gives a value for the entire lot of trinkets, so the lot price cannot be applied to a single piece.",
+      "armory_disposition": "cultural-variant"
+    },
+    {
+      "name": "Nangalore Folding Boat",
+      "source_type": "magic-item",
+      "magic": true,
+      "url": "https://online.anyflip.com/tqblu/jphj/files/basic-html/page78.html",
+      "evidence_kind": "original-book-ocr",
+      "original_book_verified": true,
+      "locator": {
+        "section": "Chapter 2, The Land of Chult",
+        "printed_page": 77
+      },
+      "source_note": "A Folding Boat is found on a dead explorer at Nangalore.",
+      "armory_disposition": "link-existing"
+    },
+    {
+      "name": "Nangalore Scroll of Protection from Undead",
+      "source_type": "magic-item",
+      "magic": true,
+      "url": "https://online.anyflip.com/tqblu/jphj/files/basic-html/page80.html",
+      "evidence_kind": "original-book-ocr",
+      "original_book_verified": true,
+      "locator": {
+        "section": "Chapter 2, The Land of Chult",
+        "printed_page": 79
+      },
+      "source_note": "The scroll in the treasure uses the undead version of Scroll of Protection.",
+      "armory_disposition": "link-existing"
+    },
+    {
+      "name": "Nangalore Black Orchid",
+      "source_type": "material",
+      "magic": false,
+      "url": "https://online.anyflip.com/tqblu/jphj/files/basic-html/page80.html",
+      "evidence_kind": "original-book-ocr",
+      "original_book_verified": true,
+      "locator": {
+        "section": "Chapter 2, The Land of Chult",
+        "printed_page": 79
+      },
+      "source_note": "A specific ingredient requested for Asharra’s ritual in Kir Sabal. Record the ritual connection alongside the source chapter.",
+      "armory_disposition": "adventure-variant"
+    },
+    {
+      "name": "Needle’s Wand of Fear",
+      "source_type": "magic-item",
+      "magic": true,
+      "url": "https://online.anyflip.com/tqblu/jphj/files/basic-html/page81.html",
+      "evidence_kind": "original-book-ocr",
+      "original_book_verified": true,
+      "locator": {
+        "section": "Chapter 2, The Land of Chult",
+        "printed_page": 80
+      },
+      "source_note": "A Wand of Fear is cached in a box in the secret alcove at Needle’s Bones.",
+      "armory_disposition": "link-existing"
+    },
+    {
+      "name": "Needle’s +1 Sling Bullets",
+      "source_type": "weapon",
+      "magic": true,
+      "url": "https://online.anyflip.com/tqblu/jphj/files/basic-html/page81.html",
+      "evidence_kind": "original-book-ocr",
+      "original_book_verified": true,
+      "locator": {
+        "section": "Chapter 2, The Land of Chult",
+        "printed_page": 80
+      },
+      "source_note": "Five enhanced sling bullets are cached together at Needle’s Bones.",
+      "armory_disposition": "link-existing"
+    },
+    {
+      "name": "Zalkoré’s Dreaming Tincture",
+      "source_type": "gear",
+      "magic": false,
+      "url": "https://online.anyflip.com/tqblu/jphj/files/basic-html/page81.html",
+      "evidence_kind": "original-book-ocr",
+      "original_book_verified": true,
+      "locator": {
+        "section": "Chapter 2, The Land of Chult",
+        "printed_page": 80
+      },
+      "source_note": "A Chultan adventure consumable that induces temporary sensory illusions on a failed save. The text gives a local resale figure.",
+      "armory_disposition": "review-queued",
+      "source_price": {
+        "amount": 10,
+        "currency": "gp",
+        "basis": "Port Nyanzaru resale per vial"
+      }
+    },
+    {
+      "name": "Zalkoré’s Feathered Dress",
+      "source_type": "gear",
+      "magic": false,
+      "url": "https://online.anyflip.com/tqblu/jphj/files/basic-html/page81.html",
+      "evidence_kind": "original-book-ocr",
+      "original_book_verified": true,
+      "locator": {
+        "section": "Chapter 2, The Land of Chult",
+        "printed_page": 80
+      },
+      "source_note": "A dress with a 50 gp listed value if recovered in good condition.",
+      "armory_disposition": "cultural-variant",
+      "source_price": {
+        "amount": 50,
+        "currency": "gp",
+        "basis": "published value of the intact dress"
+      }
+    },
+    {
+      "name": "Vorn’s Adamantine Breastplate",
+      "source_type": "armor",
+      "magic": null,
+      "url": "https://online.anyflip.com/tqblu/jphj/files/basic-html/page84.html",
+      "evidence_kind": "original-book-ocr",
+      "original_book_verified": true,
+      "locator": {
+        "section": "Chapter 2, The Land of Chult",
+        "printed_page": 83
+      },
+      "source_note": "The breastplate is part of the description of the shield guardian in the jungle. The encounter supplies no separate wearable armor rule.",
+      "armory_disposition": "story-reference"
+    },
+    {
+      "name": "King Toba’s Shell Crystals",
+      "source_type": "gear",
+      "magic": false,
+      "url": "https://online.anyflip.com/tqblu/jphj/files/basic-html/page84.html",
+      "evidence_kind": "original-book-ocr",
+      "original_book_verified": true,
+      "locator": {
+        "section": "Chapter 2, The Land of Chult",
+        "printed_page": 83
+      },
+      "source_note": "Sixty recoverable crystals can be sold separately. The protection against magic is described for the living turtle; the detached crystals have a listed resale value.",
+      "armory_disposition": "review-queued",
+      "source_price": {
+        "amount": 10,
+        "currency": "gp",
+        "basis": "listed resale per crystal"
+      }
+    },
+    {
+      "name": "Vorn’s Control Amulet",
+      "source_type": "magic-item",
+      "magic": true,
+      "url": "https://online.anyflip.com/tqblu/jphj/files/basic-html/page85.html",
+      "evidence_kind": "original-book-ocr",
+      "original_book_verified": true,
+      "locator": {
+        "section": "Chapter 2, The Land of Chult",
+        "printed_page": 84
+      },
+      "source_note": "Controls the shield guardian Vorn. The construct is described here and the amulet itself is at Yellyark on p. 90. Use a linked guardian rules reference.",
+      "armory_disposition": "review-queued"
+    },
+    {
+      "name": "Bob",
+      "source_type": "weapon",
+      "magic": true,
+      "url": "https://online.anyflip.com/tqblu/jphj/files/basic-html/page90.html",
+      "evidence_kind": "original-book-ocr",
+      "original_book_verified": true,
+      "locator": {
+        "section": "Chapter 2, The Land of Chult",
+        "printed_page": 89
+      },
+      "source_note": "A dwarven +1 battleaxe in Tinder’s hoard. It floats on liquids and grants Advantage on Strength (Athletics) checks to swim. The Adventurers League supplement lists it as uncommon.",
+      "armory_disposition": "2024-campaign-conversion",
+      "verification_scope": "The item name and listed legacy rules were checked against the linked printed page."
+    },
+    {
+      "name": "Tinder’s Gold-Embroidered Scabbard",
+      "source_type": "gear",
+      "magic": false,
+      "url": "https://online.anyflip.com/tqblu/jphj/files/basic-html/page90.html",
+      "evidence_kind": "original-book-ocr",
+      "original_book_verified": true,
+      "locator": {
+        "section": "Chapter 2, The Land of Chult",
+        "printed_page": 89
+      },
+      "source_note": "A decorated scabbard from the Wyrmheart Mine hoard.",
+      "armory_disposition": "cultural-variant",
+      "source_price": {
+        "amount": 25,
+        "currency": "gp",
+        "basis": "published treasure value"
+      }
+    },
+    {
+      "name": "Tinder’s Jade-Inlaid Copper Mug",
+      "source_type": "gear",
+      "magic": false,
+      "url": "https://online.anyflip.com/tqblu/jphj/files/basic-html/page90.html",
+      "evidence_kind": "original-book-ocr",
+      "original_book_verified": true,
+      "locator": {
+        "section": "Chapter 2, The Land of Chult",
+        "printed_page": 89
+      },
+      "source_note": "An inlaid mug from the Wyrmheart Mine hoard.",
+      "armory_disposition": "cultural-variant",
+      "source_price": {
+        "amount": 100,
+        "currency": "gp",
+        "basis": "published treasure value"
+      }
+    },
+    {
+      "name": "Tinder’s Potion of Greater Healing",
+      "source_type": "magic-item",
+      "magic": true,
+      "url": "https://online.anyflip.com/tqblu/jphj/files/basic-html/page90.html",
+      "evidence_kind": "original-book-ocr",
+      "original_book_verified": true,
+      "locator": {
+        "section": "Chapter 2, The Land of Chult",
+        "printed_page": 89
+      },
+      "source_note": "A second documented Greater Healing appearance, this time in Wyrmheart Mine.",
+      "armory_disposition": "link-existing"
+    },
+    {
+      "name": "Omu Red Wizard Spellbooks",
+      "source_type": "gear",
+      "magic": false,
+      "url": "https://online.anyflip.com/tqblu/jphj/files/basic-html/page95.html",
+      "evidence_kind": "original-book-ocr",
+      "original_book_verified": true,
+      "locator": {
+        "section": "Chapter 3, Dwellers of the Forbidden City",
+        "printed_page": 94
+      },
+      "source_note": "Four Red Wizards carry spellbooks with their prepared spells. The Season 7 primer explicitly allows characters to retain them under its treasure rules.",
+      "armory_disposition": "adventure-variant"
+    },
+    {
+      "name": "Omuan Puzzle Cubes",
+      "source_type": "story-item",
+      "magic": true,
+      "url": "https://online.anyflip.com/tqblu/jphj/files/basic-html/page97.html",
+      "evidence_kind": "original-book-ocr",
+      "original_book_verified": true,
+      "locator": {
+        "section": "Chapter 3, Dwellers of the Forbidden City",
+        "printed_page": 96
+      },
+      "source_note": "The nine shrines supply keyed cubes for access to the Tomb of the Nine Gods. This is one family of adventure keys.",
+      "armory_disposition": "story-reference"
+    },
+    {
+      "name": "Bag of Nails’ Midnight Tears",
+      "source_type": "gear",
+      "magic": false,
+      "url": "https://online.anyflip.com/tqblu/jphj/files/basic-html/page103.html",
+      "evidence_kind": "original-book-ocr",
+      "original_book_verified": true,
+      "locator": {
+        "section": "Chapter 3, Dwellers of the Forbidden City",
+        "printed_page": 102
+      },
+      "source_note": "The hunter uses the existing Midnight Tears poison in his Omu encounter.",
+      "armory_disposition": "link-existing"
+    },
+    {
+      "name": "Wongo’s Shrine Helm of Telepathy",
+      "source_type": "magic-item",
+      "magic": true,
+      "url": "https://online.anyflip.com/tqblu/jphj/files/basic-html/page107.html",
+      "evidence_kind": "original-book-ocr",
+      "original_book_verified": true,
+      "locator": {
+        "section": "Chapter 3, Dwellers of the Forbidden City",
+        "printed_page": 106
+      },
+      "source_note": "A Helm of Telepathy is among the shrine’s treasures.",
+      "armory_disposition": "link-existing"
+    },
+    {
+      "name": "Kobold Treasure Potion of Greater Healing",
+      "source_type": "magic-item",
+      "magic": true,
+      "url": "https://online.anyflip.com/tqblu/jphj/files/basic-html/page108.html",
+      "evidence_kind": "original-book-ocr",
+      "original_book_verified": true,
+      "locator": {
+        "section": "Chapter 3, Dwellers of the Forbidden City",
+        "printed_page": 107
+      },
+      "source_note": "A Potion of Greater Healing appears in the kobolds’ hoard in Omu.",
+      "armory_disposition": "link-existing"
+    },
+    {
+      "name": "Voj’s Immovable Rod",
+      "source_type": "magic-item",
+      "magic": true,
+      "url": "https://online.anyflip.com/tqblu/jphj/files/basic-html/page111.html",
+      "evidence_kind": "original-book-ocr",
+      "original_book_verified": true,
+      "locator": {
+        "section": "Chapter 3, Dwellers of the Forbidden City",
+        "printed_page": 110
+      },
+      "source_note": "Voj carries an Immovable Rod at the amphitheater.",
+      "armory_disposition": "link-existing"
+    },
+    {
+      "name": "Voj’s Red Leather Spellbook",
+      "source_type": "gear",
+      "magic": false,
+      "url": "https://online.anyflip.com/tqblu/jphj/files/basic-html/page111.html",
+      "evidence_kind": "original-book-ocr",
+      "original_book_verified": true,
+      "locator": {
+        "section": "Chapter 3, Dwellers of the Forbidden City",
+        "printed_page": 110
+      },
+      "source_note": "A spellbook whose contents are defined by Voj’s prepared spells. Track the NPC spell list as source data.",
+      "armory_disposition": "adventure-variant"
+    },
+    {
+      "name": "Opal in the Hall of War Relief",
+      "source_type": "story-item",
+      "magic": false,
+      "url": "https://online.anyflip.com/tqblu/jphj/files/basic-html/page117.html",
+      "evidence_kind": "original-book-ocr",
+      "original_book_verified": true,
+      "locator": {
+        "section": "Chapter 4, Fane of the Night Serpent",
+        "printed_page": 116
+      },
+      "source_note": "The black opal depicted on Ras Nsi’s crown is a button in the stone relief and activates the room’s hazard. It is a fixture of the temple.",
+      "armory_disposition": "story-reference"
+    },
+    {
+      "name": "Sekelok’s Tortoise-Shell Shield",
+      "source_type": "armor",
+      "magic": true,
+      "url": "https://online.anyflip.com/tqblu/jphj/files/basic-html/page118.html",
+      "evidence_kind": "original-book-ocr",
+      "original_book_verified": true,
+      "locator": {
+        "section": "Chapter 4, Fane of the Night Serpent",
+        "printed_page": 117
+      },
+      "source_note": "This shield radiates transmutation. The bearer’s speech sounds ten times louder than normal. The hardcover assigns no AC bonus beyond the shield. The v2026.2 league guide separately offers a mundane tortoise-shell shield at the normal shield price.",
+      "armory_disposition": "review-queued",
+      "supplementary_evidence": [
+        {
+          "url": "https://wizardsprod.a.bigcontent.io/v1/static/D%26D%20Adventurers%20League%20Adaptation%20Guide%20v2026.2",
+          "scope": "Organized-play mundane shield purchase option, p. 25"
+        }
+      ]
+    },
+    {
+      "name": "Fenthaza’s Holy Symbol of Dendar",
+      "source_type": "gear",
+      "magic": false,
+      "url": "https://online.anyflip.com/tqblu/jphj/files/basic-html/page118.html",
+      "evidence_kind": "original-book-ocr",
+      "original_book_verified": true,
+      "locator": {
+        "section": "Chapter 4, Fane of the Night Serpent",
+        "printed_page": 117
+      },
+      "source_note": "A religious symbol worn by Fenthaza. The adventure lists a value for the symbol.",
+      "armory_disposition": "cultural-variant",
+      "source_price": {
+        "amount": 25,
+        "currency": "gp",
+        "basis": "published treasure value"
+      }
+    },
+    {
+      "name": "Fenthaza’s Air Elemental Urn",
+      "source_type": "magic-item",
+      "magic": true,
+      "url": "https://online.anyflip.com/tqblu/jphj/files/basic-html/page118.html",
+      "evidence_kind": "original-book-ocr",
+      "original_book_verified": true,
+      "locator": {
+        "section": "Chapter 4, Fane of the Night Serpent",
+        "printed_page": 117
+      },
+      "source_note": "A 250-pound stone urn with a 25-pound lid contains an air elemental that obeys Fenthaza. Opening it as someone else releases the creature to attack.",
+      "armory_disposition": "story-reference"
+    },
+    {
+      "name": "Ras Nsi’s Flame Tongue Longsword",
+      "source_type": "weapon",
+      "magic": true,
+      "url": "https://online.anyflip.com/tqblu/jphj/files/basic-html/page122.html",
+      "evidence_kind": "original-book-ocr",
+      "original_book_verified": true,
+      "locator": {
+        "section": "Chapter 4, Fane of the Night Serpent",
+        "printed_page": 121
+      },
+      "source_note": "A Flame Tongue longsword carried by Ras Nsi. The encounter gives it no additional item power.",
+      "armory_disposition": "link-existing"
+    },
+    {
+      "name": "Ras Nsi and Salida’s Sending Stones",
+      "source_type": "magic-item",
+      "magic": true,
+      "url": "https://online.anyflip.com/tqblu/jphj/files/basic-html/page122.html",
+      "evidence_kind": "original-book-ocr",
+      "original_book_verified": true,
+      "locator": {
+        "section": "Chapter 4, Fane of the Night Serpent",
+        "printed_page": 121
+      },
+      "source_note": "Ras Nsi carries one stone and Salida carries the mate. Keep the existing paired item rules.",
+      "armory_disposition": "link-existing"
+    },
+    {
+      "name": "Gilded Moonshae Harp",
+      "source_type": "gear",
+      "magic": false,
+      "url": "https://online.anyflip.com/tqblu/jphj/files/basic-html/page122.html",
+      "evidence_kind": "original-book-ocr",
+      "original_book_verified": true,
+      "locator": {
+        "section": "Chapter 4, Fane of the Night Serpent",
+        "printed_page": 121
+      },
+      "source_note": "A gilded example kept among Ras Nsi’s imported treasures.",
+      "armory_disposition": "cultural-variant",
+      "source_price": {
+        "amount": 250,
+        "currency": "gp",
+        "basis": "listed treasure value"
+      }
+    },
+    {
+      "name": "Ras Nsi’s Cormyrean Cloak",
+      "source_type": "gear",
+      "magic": false,
+      "url": "https://online.anyflip.com/tqblu/jphj/files/basic-html/page122.html",
+      "evidence_kind": "original-book-ocr",
+      "original_book_verified": true,
+      "locator": {
+        "section": "Chapter 4, Fane of the Night Serpent",
+        "printed_page": 121
+      },
+      "source_note": "A fine imported cloak with a listed treasure value and no stated enchantment.",
+      "armory_disposition": "cultural-variant",
+      "source_price": {
+        "amount": 100,
+        "currency": "gp",
+        "basis": "listed treasure value"
+      }
+    },
+    {
+      "name": "Ras Nsi’s Flying Shields",
+      "source_type": "armor",
+      "magic": true,
+      "url": "https://online.anyflip.com/tqblu/jphj/files/basic-html/page122.html",
+      "evidence_kind": "original-book-ocr",
+      "original_book_verified": true,
+      "locator": {
+        "section": "Chapter 4, Fane of the Night Serpent",
+        "printed_page": 121
+      },
+      "source_note": "Five activated room shields defend Ras Nsi. Only he can command them and the effect is confined to his lair.",
+      "armory_disposition": "story-reference"
+    },
+    {
+      "name": "Ras Nsi’s Spellbook",
+      "source_type": "gear",
+      "magic": false,
+      "url": "https://online.anyflip.com/tqblu/jphj/files/basic-html/page122.html",
+      "evidence_kind": "original-book-ocr",
+      "original_book_verified": true,
+      "locator": {
+        "section": "Chapter 4, Fane of the Night Serpent",
+        "printed_page": 121
+      },
+      "source_note": "A leather-bound spellbook hidden among cushions. Its spell inventory is keyed to Ras Nsi’s prepared spells in Appendix D.",
+      "armory_disposition": "adventure-variant"
+    },
+    {
+      "name": "Black Opal Crown",
+      "source_type": "story-item",
+      "magic": null,
+      "url": "https://online.anyflip.com/tqblu/jphj/files/basic-html/page128.html",
+      "evidence_kind": "original-book-ocr",
+      "original_book_verified": true,
+      "locator": {
+        "section": "Chapter 5, Tomb of the Nine Gods",
+        "printed_page": 127
+      },
+      "source_note": "Fenthaza believes the crown can awaken Dendar. The hardcover presents a fabled treasure and a plot claim without a standalone activation rule. Area 49 values it at 5,000 gp on p. 162.",
+      "armory_disposition": "story-reference"
+    },
+    {
+      "name": "Eye of Zaltec",
+      "source_type": "story-item",
+      "magic": null,
+      "url": "https://online.anyflip.com/tqblu/jphj/files/basic-html/page128.html",
+      "evidence_kind": "original-book-ocr",
+      "original_book_verified": true,
+      "locator": {
+        "section": "Chapter 5, Tomb of the Nine Gods",
+        "printed_page": 127
+      },
+      "source_note": "Maztican relic reputed to restore life. The hardcover supplies a treasure encounter in area 62 and gives 5,000 gp on p. 173.",
+      "armory_disposition": "story-reference"
+    },
+    {
+      "name": "Navel of the Moon",
+      "source_type": "story-item",
+      "magic": null,
+      "url": "https://online.anyflip.com/tqblu/jphj/files/basic-html/page129.html",
+      "evidence_kind": "original-book-ocr",
+      "original_book_verified": true,
+      "locator": {
+        "section": "Chapter 5, Tomb of the Nine Gods",
+        "printed_page": 128
+      },
+      "source_note": "A fabled stone said to guide its bearer home. Area 56 places it in a clock pendulum on p. 168.",
+      "armory_disposition": "story-reference"
+    },
+    {
+      "name": "Skull Chalice of Ch’gakare",
+      "source_type": "story-item",
+      "magic": false,
+      "url": "https://online.anyflip.com/tqblu/jphj/files/basic-html/page129.html",
+      "evidence_kind": "original-book-ocr",
+      "original_book_verified": true,
+      "locator": {
+        "section": "Chapter 5, Tomb of the Nine Gods",
+        "printed_page": 128
+      },
+      "source_note": "Omuan royal regalia sought by Princess Mwaxanaré. Area 67 is the encounter locator on p. 176.",
+      "armory_disposition": "story-reference"
+    },
+    {
+      "name": "Obo’laka’s Ring of Protection",
+      "source_type": "magic-item",
+      "magic": true,
+      "url": "https://online.anyflip.com/tqblu/jphj/files/basic-html/page137.html",
+      "evidence_kind": "original-book-ocr",
+      "original_book_verified": true,
+      "locator": {
+        "section": "Chapter 5, Tomb of the Nine Gods",
+        "printed_page": 136
+      },
+      "source_note": "The enchanted ring contains the spirit of Obo’laka in area 10.",
+      "armory_disposition": "adventure-variant"
+    },
+    {
+      "name": "Moa’s Staff of the Python",
+      "source_type": "magic-item",
+      "magic": true,
+      "url": "https://online.anyflip.com/tqblu/jphj/files/basic-html/page138.html",
+      "evidence_kind": "original-book-ocr",
+      "original_book_verified": true,
+      "locator": {
+        "section": "Chapter 5, Tomb of the Nine Gods",
+        "printed_page": 137
+      },
+      "source_note": "The staff in area 14 holds Moa’s spirit.",
+      "armory_disposition": "adventure-variant"
+    },
+    {
+      "name": "Tomb Scroll of Remove Curse",
+      "source_type": "magic-item",
+      "magic": true,
+      "url": "https://online.anyflip.com/tqblu/jphj/files/basic-html/page138.html",
+      "evidence_kind": "original-book-ocr",
+      "original_book_verified": true,
+      "locator": {
+        "section": "Chapter 5, Tomb of the Nine Gods",
+        "printed_page": 137
+      },
+      "source_note": "The adventure places this spell scroll in a bone tube.",
+      "armory_disposition": "link-existing"
+    },
+    {
+      "name": "Wongo’s Mace of Terror",
+      "source_type": "magic-item",
+      "magic": true,
+      "url": "https://online.anyflip.com/tqblu/jphj/files/basic-html/page140.html",
+      "evidence_kind": "original-book-ocr",
+      "original_book_verified": true,
+      "locator": {
+        "section": "Chapter 5, Tomb of the Nine Gods",
+        "printed_page": 139
+      },
+      "source_note": "The mace holds Wongo’s spirit in area 16. The tomb conclusion on p. 189 supplies common restrictions for all nine spirit vessels.",
+      "armory_disposition": "adventure-variant"
+    },
+    {
+      "name": "Devlin’s Staff of Striking",
+      "source_type": "magic-item",
+      "magic": true,
+      "url": "https://online.anyflip.com/tqblu/jphj/files/basic-html/page142.html",
+      "evidence_kind": "original-book-ocr",
+      "original_book_verified": true,
+      "locator": {
+        "section": "Chapter 5, Tomb of the Nine Gods",
+        "printed_page": 141
+      },
+      "source_note": "This Staff of Striking slowly transforms an attuned non-tiefling into a goatlike humanoid. Weapon use and spellcasting still work. Ordinary curse removal can restore the bearer’s appearance; permanently cleansing the staff requires Wish.",
+      "armory_disposition": "review-queued"
+    },
+    {
+      "name": "Papazotl’s Amulet of Health",
+      "source_type": "magic-item",
+      "magic": true,
+      "url": "https://online.anyflip.com/tqblu/jphj/files/basic-html/page143.html",
+      "evidence_kind": "original-book-ocr",
+      "original_book_verified": true,
+      "locator": {
+        "section": "Chapter 5, Tomb of the Nine Gods",
+        "printed_page": 142
+      },
+      "source_note": "The amulet in area 22 holds Papazotl’s spirit.",
+      "armory_disposition": "adventure-variant"
+    },
+    {
+      "name": "Nangnang’s Pearl of Power",
+      "source_type": "magic-item",
+      "magic": true,
+      "url": "https://online.anyflip.com/tqblu/jphj/files/basic-html/page144.html",
+      "evidence_kind": "original-book-ocr",
+      "original_book_verified": true,
+      "locator": {
+        "section": "Chapter 5, Tomb of the Nine Gods",
+        "printed_page": 143
+      },
+      "source_note": "The egg in area 24 functions as a Pearl of Power and grants its attuned bearer Resistance to poison damage. It holds Nangnang’s spirit.",
+      "armory_disposition": "adventure-variant"
+    },
+    {
+      "name": "Nangnang Tomb Potion of Poison",
+      "source_type": "magic-item",
+      "magic": true,
+      "url": "https://online.anyflip.com/tqblu/jphj/files/basic-html/page144.html",
+      "evidence_kind": "original-book-ocr",
+      "original_book_verified": true,
+      "locator": {
+        "section": "Chapter 5, Tomb of the Nine Gods",
+        "printed_page": 143
+      },
+      "source_note": "The legacy potion is disguised as a Potion of Supreme Healing.",
+      "armory_disposition": "link-existing"
+    },
+    {
+      "name": "Starfallen’s Ghost Lantern",
+      "source_type": "magic-item",
+      "magic": true,
+      "url": "https://online.anyflip.com/tqblu/jphj/files/basic-html/page146.html",
+      "evidence_kind": "original-book-ocr",
+      "original_book_verified": true,
+      "locator": {
+        "section": "Chapter 5, Tomb of the Nine Gods",
+        "printed_page": 145
+      },
+      "source_note": "The ghost lantern in area 28 contains Starfallen. Use the Appendix C item with its adventure-specific occupant.",
+      "armory_disposition": "adventure-variant"
+    },
+    {
+      "name": "Withers’ Manual of Clay Golems",
+      "source_type": "magic-item",
+      "magic": true,
+      "url": "https://online.anyflip.com/tqblu/jphj/files/basic-html/page147.html",
+      "evidence_kind": "original-book-ocr",
+      "original_book_verified": true,
+      "locator": {
+        "section": "Chapter 5, Tomb of the Nine Gods",
+        "printed_page": 146
+      },
+      "source_note": "The office contains a Manual of Golems for clay golems. Its creation rules belong to the linked item.",
+      "armory_disposition": "link-existing"
+    },
+    {
+      "name": "Withers’ Spellbook",
+      "source_type": "gear",
+      "magic": false,
+      "url": "https://online.anyflip.com/tqblu/jphj/files/basic-html/page147.html",
+      "evidence_kind": "original-book-ocr",
+      "original_book_verified": true,
+      "locator": {
+        "section": "Chapter 5, Tomb of the Nine Gods",
+        "printed_page": 146
+      },
+      "source_note": "Withers’ office holds a spellbook alongside the golem manual. Its contents follow the spells Withers has prepared.",
+      "armory_disposition": "adventure-variant"
+    },
+    {
+      "name": "Withers’ Slaad Control Gem",
+      "source_type": "magic-item",
+      "magic": true,
+      "url": "https://online.anyflip.com/tqblu/jphj/files/basic-html/page147.html",
+      "evidence_kind": "original-book-ocr",
+      "original_book_verified": true,
+      "locator": {
+        "section": "Chapter 5, Tomb of the Nine Gods",
+        "printed_page": 146
+      },
+      "source_note": "An enchanted gray gem is specifically linked to the gray slaad in area 24. Consult the relevant Slaad rules for the control effects.",
+      "armory_disposition": "adventure-variant"
+    },
+    {
+      "name": "Withers’ Bronze Mask",
+      "source_type": "gear",
+      "magic": false,
+      "url": "https://online.anyflip.com/tqblu/jphj/files/basic-html/page147.html",
+      "evidence_kind": "original-book-ocr",
+      "original_book_verified": true,
+      "locator": {
+        "section": "Chapter 5, Tomb of the Nine Gods",
+        "printed_page": 146
+      },
+      "source_note": "The bronze mask is mundane equipment with a published 25 gp value.",
+      "armory_disposition": "cultural-variant",
+      "source_price": {
+        "amount": 25,
+        "currency": "gp",
+        "basis": "published treasure value"
+      }
+    },
+    {
+      "name": "Crystal Eyes of the Beholder’s Vault",
+      "source_type": "story-item",
+      "magic": false,
+      "url": "https://online.anyflip.com/tqblu/jphj/files/basic-html/page149.html",
+      "evidence_kind": "original-book-ocr",
+      "original_book_verified": true,
+      "locator": {
+        "section": "Chapter 5, Tomb of the Nine Gods",
+        "printed_page": 148
+      },
+      "source_note": "The original explicitly calls the eye on Sephirius nonmagical. It is one of ten keys for area 44. Index the keys as one functional set.",
+      "armory_disposition": "story-reference"
+    },
+    {
+      "name": "I’jin’s Wand of Wonder",
+      "source_type": "magic-item",
+      "magic": true,
+      "url": "https://online.anyflip.com/tqblu/jphj/files/basic-html/page151.html",
+      "evidence_kind": "original-book-ocr",
+      "original_book_verified": true,
+      "locator": {
+        "section": "Chapter 5, Tomb of the Nine Gods",
+        "printed_page": 150
+      },
+      "source_note": "The horn-shaped wand of area 35 holds I’jin’s spirit. See the common restrictions on p. 189.",
+      "armory_disposition": "adventure-variant"
+    },
+    {
+      "name": "Yaka the Golden Skull",
+      "source_type": "story-item",
+      "magic": true,
+      "url": "https://online.anyflip.com/tqblu/jphj/files/basic-html/page155.html",
+      "evidence_kind": "original-book-ocr",
+      "original_book_verified": true,
+      "locator": {
+        "section": "Chapter 5, Tomb of the Nine Gods",
+        "printed_page": 154
+      },
+      "source_note": "A cursed, floating skull follows a character it binds to and hampers ability checks while its comments are audible.",
+      "armory_disposition": "story-reference"
+    },
+    {
+      "name": "Kubazan’s Brittle Arrows",
+      "source_type": "weapon",
+      "magic": false,
+      "url": "https://online.anyflip.com/tqblu/jphj/files/basic-html/page156.html",
+      "evidence_kind": "original-book-ocr",
+      "original_book_verified": true,
+      "locator": {
+        "section": "Chapter 5, Tomb of the Nine Gods",
+        "printed_page": 155
+      },
+      "source_note": "Twenty brittle arrows shatter on impact and deal only 1 piercing damage on a hit under the room’s special rules.",
+      "armory_disposition": "adventure-variant"
+    },
+    {
+      "name": "Kubazan’s Bracers of Archery",
+      "source_type": "magic-item",
+      "magic": true,
+      "url": "https://online.anyflip.com/tqblu/jphj/files/basic-html/page156.html",
+      "evidence_kind": "original-book-ocr",
+      "original_book_verified": true,
+      "locator": {
+        "section": "Chapter 5, Tomb of the Nine Gods",
+        "printed_page": 155
+      },
+      "source_note": "The froghemoth-carved bracers in area 42 hold Kubazan’s spirit and keep the attuned wearer’s skin moist.",
+      "armory_disposition": "adventure-variant"
+    },
+    {
+      "name": "Tomb Potion of Diminution",
+      "source_type": "magic-item",
+      "magic": true,
+      "url": "https://online.anyflip.com/tqblu/jphj/files/basic-html/page158.html",
+      "evidence_kind": "original-book-ocr",
+      "original_book_verified": true,
+      "locator": {
+        "section": "Chapter 5, Tomb of the Nine Gods",
+        "printed_page": 157
+      },
+      "source_note": "This potion appears among the objects in area 43, Veils of Fear.",
+      "armory_disposition": "link-existing"
+    },
+    {
+      "name": "Tomb Bead of Force",
+      "source_type": "magic-item",
+      "magic": true,
+      "url": "https://online.anyflip.com/tqblu/jphj/files/basic-html/page158.html",
+      "evidence_kind": "original-book-ocr",
+      "original_book_verified": true,
+      "locator": {
+        "section": "Chapter 5, Tomb of the Nine Gods",
+        "printed_page": 157
+      },
+      "source_note": "This bead appears among the objects in area 43, Veils of Fear.",
+      "armory_disposition": "link-existing"
+    },
+    {
+      "name": "Shagambi’s Instrument of the Bards",
+      "source_type": "magic-item",
+      "magic": true,
+      "url": "https://online.anyflip.com/tqblu/jphj/files/basic-html/page162.html",
+      "evidence_kind": "original-book-ocr",
+      "original_book_verified": true,
+      "locator": {
+        "section": "Chapter 5, Tomb of the Nine Gods",
+        "printed_page": 161
+      },
+      "source_note": "The Canaith mandolin in area 48 holds Shagambi’s spirit. See the tomb-specific restrictions on p. 189.",
+      "armory_disposition": "adventure-variant"
+    },
+    {
+      "name": "Shagambi’s Coffin Music Box",
+      "source_type": "gear",
+      "magic": false,
+      "url": "https://online.anyflip.com/tqblu/jphj/files/basic-html/page162.html",
+      "evidence_kind": "original-book-ocr",
+      "original_book_verified": true,
+      "locator": {
+        "section": "Chapter 5, Tomb of the Nine Gods",
+        "printed_page": 161
+      },
+      "source_note": "The box activates when its coffin is opened and alerts terracotta warriors that hear it. It has a separate treasure value from the magical music box in the Red Library.",
+      "armory_disposition": "adventure-variant",
+      "source_price": {
+        "amount": 250,
+        "currency": "gp",
+        "basis": "published treasure value"
+      }
+    },
+    {
+      "name": "Tomb Mirror of Life Trapping",
+      "source_type": "magic-item",
+      "magic": true,
+      "url": "https://online.anyflip.com/tqblu/jphj/files/basic-html/page164.html",
+      "evidence_kind": "original-book-ocr",
+      "original_book_verified": true,
+      "locator": {
+        "section": "Chapter 5, Tomb of the Nine Gods",
+        "printed_page": 163
+      },
+      "source_note": "The mirror in area 50 holds a specific roster of prisoners and is fixed to the wall with Sovereign Glue.",
+      "armory_disposition": "adventure-variant"
+    },
+    {
+      "name": "Sovereign Glue in the Tomb",
+      "source_type": "magic-item",
+      "magic": true,
+      "url": "https://online.anyflip.com/tqblu/jphj/files/basic-html/page164.html",
+      "evidence_kind": "original-book-ocr",
+      "original_book_verified": true,
+      "locator": {
+        "section": "Chapter 5, Tomb of the Nine Gods",
+        "printed_page": 163
+      },
+      "source_note": "Examples include the fixed mirror in area 50. Record where it was used. The site does not provide a take-home jar.",
+      "armory_disposition": "story-reference"
+    },
+    {
+      "name": "Acererak’s Throne Scepter",
+      "source_type": "weapon",
+      "magic": false,
+      "url": "https://online.anyflip.com/tqblu/jphj/files/basic-html/page165.html",
+      "evidence_kind": "original-book-ocr",
+      "original_book_verified": true,
+      "locator": {
+        "section": "Chapter 5, Tomb of the Nine Gods",
+        "printed_page": 164
+      },
+      "source_note": "A 12-pound mundane scepter with an adamantine head that can be wielded as a mace. Its magical counterpart is the scepter in Napaka’s tomb.",
+      "armory_disposition": "cultural-variant"
+    },
+    {
+      "name": "Napaka’s Cursed Necklace of Fireballs",
+      "source_type": "magic-item",
+      "magic": true,
+      "url": "https://online.anyflip.com/tqblu/jphj/files/basic-html/page166.html",
+      "evidence_kind": "original-book-ocr",
+      "original_book_verified": true,
+      "locator": {
+        "section": "Chapter 5, Tomb of the Nine Gods",
+        "printed_page": 165
+      },
+      "source_note": "Eight beads detonate at once when the cursed necklace is donned. The blast is a 20-foot-radius 16d6 fire effect with a DC 15 Dexterity save for half. The wearer automatically fails. See Identify and Remove Curse in the encounter.",
+      "armory_disposition": "review-queued"
+    },
+    {
+      "name": "Napaka’s Adamantine-Headed Scepter",
+      "source_type": "magic-item",
+      "magic": true,
+      "url": "https://online.anyflip.com/tqblu/jphj/files/basic-html/page166.html",
+      "evidence_kind": "original-book-ocr",
+      "original_book_verified": true,
+      "locator": {
+        "section": "Chapter 5, Tomb of the Nine Gods",
+        "printed_page": 165
+      },
+      "source_note": "The genuine scepter can destroy the stone juggernaut in area 62. The encounter distinguishes striking it while inert from making an attack after it awakens.",
+      "armory_disposition": "story-reference"
+    },
+    {
+      "name": "Unkh’s Robe of Scintillating Colors",
+      "source_type": "magic-item",
+      "magic": true,
+      "url": "https://online.anyflip.com/tqblu/jphj/files/basic-html/page168.html",
+      "evidence_kind": "original-book-ocr",
+      "original_book_verified": true,
+      "locator": {
+        "section": "Chapter 5, Tomb of the Nine Gods",
+        "printed_page": 167
+      },
+      "source_note": "The robe in area 55 holds Unkh’s spirit.",
+      "armory_disposition": "adventure-variant"
+    },
+    {
+      "name": "Unkh’s Colored Crystal Keys",
+      "source_type": "story-item",
+      "magic": null,
+      "url": "https://online.anyflip.com/tqblu/jphj/files/basic-html/page168.html",
+      "evidence_kind": "original-book-ocr",
+      "original_book_verified": true,
+      "locator": {
+        "section": "Chapter 5, Tomb of the Nine Gods",
+        "printed_page": 167
+      },
+      "source_note": "Six key colors from the maze open the sarcophagus lock and produce different supernatural gifts. Record the individual outcomes on the same encounter reference.",
+      "armory_disposition": "story-reference"
+    },
+    {
+      "name": "Lord Brixton’s Draconic Longsword",
+      "source_type": "weapon",
+      "magic": true,
+      "url": "https://online.anyflip.com/tqblu/jphj/files/basic-html/page174.html",
+      "evidence_kind": "original-book-ocr",
+      "original_book_verified": true,
+      "locator": {
+        "section": "Chapter 5, Tomb of the Nine Gods",
+        "printed_page": 173
+      },
+      "source_note": "A longsword with a dragon-shaped hilt whose bearer can speak and understand Draconic. The encounter gives no numeric weapon enhancement.",
+      "armory_disposition": "review-queued"
+    },
+    {
+      "name": "Armillary Sphere",
+      "source_type": "story-item",
+      "magic": true,
+      "url": "https://online.anyflip.com/tqblu/jphj/files/basic-html/page179.html",
+      "evidence_kind": "original-book-ocr",
+      "original_book_verified": true,
+      "locator": {
+        "section": "Chapter 5, Tomb of the Nine Gods",
+        "printed_page": 178
+      },
+      "source_note": "A fixed magical apparatus with a randomized conjunction table. Its outcomes include some treasure and permanent changes. The league supplement uses its own story-item treatment.",
+      "armory_disposition": "story-reference"
+    },
+    {
+      "name": "Armillary Sphere Gem of Brightness",
+      "source_type": "magic-item",
+      "magic": true,
+      "url": "https://online.anyflip.com/tqblu/jphj/files/basic-html/page179.html",
+      "evidence_kind": "original-book-ocr",
+      "original_book_verified": true,
+      "locator": {
+        "section": "Chapter 5, Tomb of the Nine Gods",
+        "printed_page": 178
+      },
+      "source_note": "A possible conjured treasure on the conjunction table in area 70. Link to the existing item.",
+      "armory_disposition": "link-existing"
+    },
+    {
+      "name": "Armillary Sphere Nycaloth’s Greataxe",
+      "source_type": "weapon",
+      "magic": null,
+      "url": "https://online.anyflip.com/tqblu/jphj/files/basic-html/page179.html",
+      "evidence_kind": "original-book-ocr",
+      "original_book_verified": true,
+      "locator": {
+        "section": "Chapter 5, Tomb of the Nine Gods",
+        "printed_page": 178
+      },
+      "source_note": "This nycaloth can decapitate on a natural 20 with its greataxe. The result has target exceptions. The book assigns the action to this creature and does not establish a portable Vorpal item.",
+      "armory_disposition": "story-reference"
+    },
+    {
+      "name": "Sewn Sisters’ Heartstones",
+      "source_type": "magic-item",
+      "magic": true,
+      "url": "https://online.anyflip.com/tqblu/jphj/files/basic-html/page181.html",
+      "evidence_kind": "original-book-ocr",
+      "original_book_verified": true,
+      "locator": {
+        "section": "Chapter 5, Tomb of the Nine Gods",
+        "printed_page": 180
+      },
+      "source_note": "Each night hag carries a heartstone. Link to the night hag item rules.",
+      "armory_disposition": "link-existing"
+    },
+    {
+      "name": "Sewn Sisters’ Soul Bags",
+      "source_type": "magic-item",
+      "magic": true,
+      "url": "https://online.anyflip.com/tqblu/jphj/files/basic-html/page181.html",
+      "evidence_kind": "original-book-ocr",
+      "original_book_verified": true,
+      "locator": {
+        "section": "Chapter 5, Tomb of the Nine Gods",
+        "printed_page": 180
+      },
+      "source_note": "The three night hags carry soul bags. Link to the night hag item rules.",
+      "armory_disposition": "link-existing"
+    },
+    {
+      "name": "Sewn Sisters’ Hag Eye",
+      "source_type": "magic-item",
+      "magic": true,
+      "url": "https://online.anyflip.com/tqblu/jphj/files/basic-html/page184.html",
+      "evidence_kind": "original-book-ocr",
+      "original_book_verified": true,
+      "locator": {
+        "section": "Chapter 5, Tomb of the Nine Gods",
+        "printed_page": 183
+      },
+      "source_note": "The coven’s hag eye is an encounter treasure and surveillance object. Link to the hag eye rules.",
+      "armory_disposition": "link-existing"
+    },
+    {
+      "name": "Soulmonger",
+      "source_type": "story-item",
+      "magic": true,
+      "url": "https://online.anyflip.com/tqblu/jphj/files/basic-html/page186.html",
+      "evidence_kind": "original-book-ocr",
+      "original_book_verified": true,
+      "locator": {
+        "section": "Chapter 5, Tomb of the Nine Gods",
+        "printed_page": 185
+      },
+      "source_note": "A Huge artifact with encounter-specific statistics. It anchors the death curse and is installed in the nursery.",
+      "armory_disposition": "story-reference"
+    },
+    {
+      "name": "Acererak’s Sphere of Annihilation",
+      "source_type": "magic-item",
+      "magic": true,
+      "url": "https://online.anyflip.com/tqblu/jphj/files/basic-html/page187.html",
+      "evidence_kind": "original-book-ocr",
+      "original_book_verified": true,
+      "locator": {
+        "section": "Chapter 5, Tomb of the Nine Gods",
+        "printed_page": 186
+      },
+      "source_note": "The lich brings a Sphere of Annihilation to the final encounter. Link to existing item rules and keep encounter tactics separate.",
+      "armory_disposition": "link-existing"
+    },
+    {
+      "name": "Acererak’s Talisman of the Sphere",
+      "source_type": "magic-item",
+      "magic": true,
+      "url": "https://online.anyflip.com/tqblu/jphj/files/basic-html/page187.html",
+      "evidence_kind": "original-book-ocr",
+      "original_book_verified": true,
+      "locator": {
+        "section": "Chapter 5, Tomb of the Nine Gods",
+        "printed_page": 186
+      },
+      "source_note": "The lich wears the separate item that helps him control the sphere.",
+      "armory_disposition": "link-existing"
+    },
+    {
+      "name": "Red Library Music Box",
+      "source_type": "magic-item",
+      "magic": true,
+      "url": "https://online.anyflip.com/tqblu/jphj/files/basic-html/page189.html",
+      "evidence_kind": "original-book-ocr",
+      "original_book_verified": true,
+      "locator": {
+        "section": "Chapter 5, Tomb of the Nine Gods",
+        "printed_page": 188
+      },
+      "source_note": "A gold-filigree box plays one of five instruments audible up to 60 feet. A creature touching it can start or stop the music with an action.",
+      "armory_disposition": "review-queued",
+      "source_price": {
+        "amount": 750,
+        "currency": "gp",
+        "basis": "published treasure value"
+      }
+    },
+    {
+      "name": "Ygga Raxyg’s Horn-Rimmed Spectacles",
+      "source_type": "story-item",
+      "magic": false,
+      "url": "https://online.anyflip.com/tqblu/jphj/files/basic-html/page189.html",
+      "evidence_kind": "original-book-ocr",
+      "original_book_verified": true,
+      "locator": {
+        "section": "Chapter 5, Tomb of the Nine Gods",
+        "printed_page": 188
+      },
+      "source_note": "Ordinary spectacles valued at 250 gp also serve as a gate key for a two-way Sigil–Arcadia portal. A wizard or sage who learns the connection may pay up to 2,500 gp.",
+      "armory_disposition": "story-reference",
+      "source_price": {
+        "amount": 250,
+        "currency": "gp",
+        "basis": "published ordinary value"
+      }
+    },
+    {
+      "name": "Red Library Create Undead Scroll",
+      "source_type": "magic-item",
+      "magic": true,
+      "url": "https://online.anyflip.com/tqblu/jphj/files/basic-html/page189.html",
+      "evidence_kind": "original-book-ocr",
+      "original_book_verified": true,
+      "locator": {
+        "section": "Chapter 5, Tomb of the Nine Gods",
+        "printed_page": 188
+      },
+      "source_note": "A spell scroll with Create Undead is among the Red Library treasures.",
+      "armory_disposition": "link-existing"
+    },
+    {
+      "name": "Red Library Fabricate Scroll",
+      "source_type": "magic-item",
+      "magic": true,
+      "url": "https://online.anyflip.com/tqblu/jphj/files/basic-html/page189.html",
+      "evidence_kind": "original-book-ocr",
+      "original_book_verified": true,
+      "locator": {
+        "section": "Chapter 5, Tomb of the Nine Gods",
+        "printed_page": 188
+      },
+      "source_note": "A spell scroll with Fabricate is among the Red Library treasures.",
+      "armory_disposition": "link-existing"
+    },
+    {
+      "name": "Red Library Resurrection Scroll",
+      "source_type": "magic-item",
+      "magic": true,
+      "url": "https://online.anyflip.com/tqblu/jphj/files/basic-html/page189.html",
+      "evidence_kind": "original-book-ocr",
+      "original_book_verified": true,
+      "locator": {
+        "section": "Chapter 5, Tomb of the Nine Gods",
+        "printed_page": 188
+      },
+      "source_note": "A spell scroll with Resurrection is among the Red Library treasures.",
+      "armory_disposition": "link-existing"
+    },
+    {
+      "name": "X the Mystic’s Arcane Grimoire",
+      "source_type": "gear",
+      "magic": false,
+      "url": "https://online.anyflip.com/tqblu/jphj/files/basic-html/page189.html",
+      "evidence_kind": "original-book-ocr",
+      "original_book_verified": true,
+      "locator": {
+        "section": "Chapter 5, Tomb of the Nine Gods",
+        "printed_page": 188
+      },
+      "source_note": "A named populated spellbook containing randomly determined spells of levels 7–9.",
+      "armory_disposition": "adventure-variant"
+    },
+    {
+      "name": "Chultan Obsidian Knife",
+      "source_type": "weapon",
+      "magic": false,
+      "url": "https://online.anyflip.com/tqblu/jphj/files/basic-html/page198.html",
+      "evidence_kind": "original-book-ocr",
+      "original_book_verified": true,
+      "locator": {
+        "section": "Appendix B, Random Encounters, Treasure Drops",
+        "printed_page": 197
+      },
+      "source_note": "The random table values this specimen at 25 gp. Compare to the standard dagger chassis and retain the stone and price as source facts.",
+      "armory_disposition": "cultural-variant",
+      "source_price": {
+        "amount": 25,
+        "currency": "gp",
+        "basis": "published treasure value"
+      }
+    },
+    {
+      "name": "Maze-Carved Onyx Focus",
+      "source_type": "gear",
+      "magic": false,
+      "url": "https://online.anyflip.com/tqblu/jphj/files/basic-html/page198.html",
+      "evidence_kind": "original-book-ocr",
+      "original_book_verified": true,
+      "locator": {
+        "section": "Appendix B, Random Encounters, Treasure Drops",
+        "printed_page": 197
+      },
+      "source_note": "A small onyx orb functions as either an Arcane Focus or a Druidic Focus. The text lists a 75 gp value.",
+      "armory_disposition": "cultural-variant",
+      "source_price": {
+        "amount": 75,
+        "currency": "gp",
+        "basis": "published treasure value"
+      }
+    },
+    {
+      "name": "Gem-Set Batiri Mask",
+      "source_type": "gear",
+      "magic": false,
+      "url": "https://online.anyflip.com/tqblu/jphj/files/basic-html/page198.html",
+      "evidence_kind": "original-book-ocr",
+      "original_book_verified": true,
+      "locator": {
+        "section": "Appendix B, Random Encounters, Treasure Drops",
+        "printed_page": 197
+      },
+      "source_note": "Painted wood set with nine 10 gp gems. Use as a named cultural variant of Batiri mask.",
+      "armory_disposition": "cultural-variant"
+    },
+    {
+      "name": "Fine Chultan Lock",
+      "source_type": "gear",
+      "magic": false,
+      "url": "https://online.anyflip.com/tqblu/jphj/files/basic-html/page198.html",
+      "evidence_kind": "original-book-ocr",
+      "original_book_verified": true,
+      "locator": {
+        "section": "Appendix B, Random Encounters, Treasure Drops",
+        "printed_page": 197
+      },
+      "source_note": "Picking this lock requires a DC 20 Dexterity check using Thieves’ Tools. The key is missing.",
+      "armory_disposition": "review-queued",
+      "source_price": {
+        "amount": 50,
+        "currency": "gp",
+        "basis": "published treasure value"
+      }
+    },
+    {
+      "name": "Chult Treasure Drops Silvered Arrows",
+      "source_type": "weapon",
+      "magic": false,
+      "url": "https://online.anyflip.com/tqblu/jphj/files/basic-html/page198.html",
+      "evidence_kind": "original-book-ocr",
+      "original_book_verified": true,
+      "locator": {
+        "section": "Appendix B, Random Encounters, Treasure Drops",
+        "printed_page": 197
+      },
+      "source_note": "The random table can produce a rotting quiver holding 1d10 silvered arrows. Confirm 2024 silvered ammunition mapping before exposing the appearance.",
+      "armory_disposition": "link-existing"
+    },
+    {
+      "name": "Chult Treasure Drops Potion of Animal Friendship",
+      "source_type": "magic-item",
+      "magic": true,
+      "url": "https://online.anyflip.com/tqblu/jphj/files/basic-html/page198.html",
+      "evidence_kind": "original-book-ocr",
+      "original_book_verified": true,
+      "locator": {
+        "section": "Appendix B, Random Encounters, Treasure Drops",
+        "printed_page": 197
+      },
+      "source_note": "A possible standard potion result on the random table.",
+      "armory_disposition": "link-existing"
+    },
+    {
+      "name": "Chult Treasure Drops Potion of Vitality",
+      "source_type": "magic-item",
+      "magic": true,
+      "url": "https://online.anyflip.com/tqblu/jphj/files/basic-html/page198.html",
+      "evidence_kind": "original-book-ocr",
+      "original_book_verified": true,
+      "locator": {
+        "section": "Appendix B, Random Encounters, Treasure Drops",
+        "printed_page": 197
+      },
+      "source_note": "A possible standard potion result on the random table.",
+      "armory_disposition": "link-existing"
+    },
+    {
+      "name": "Chult Treasure Drops Keoghtom’s Ointment",
+      "source_type": "magic-item",
+      "magic": true,
+      "url": "https://online.anyflip.com/tqblu/jphj/files/basic-html/page198.html",
+      "evidence_kind": "original-book-ocr",
+      "original_book_verified": true,
+      "locator": {
+        "section": "Appendix B, Random Encounters, Treasure Drops",
+        "printed_page": 197
+      },
+      "source_note": "A jar of the standard ointment is a random treasure result.",
+      "armory_disposition": "link-existing"
+    },
+    {
+      "name": "Chult Treasure Drops Horn of Blasting",
+      "source_type": "magic-item",
+      "magic": true,
+      "url": "https://online.anyflip.com/tqblu/jphj/files/basic-html/page198.html",
+      "evidence_kind": "original-book-ocr",
+      "original_book_verified": true,
+      "locator": {
+        "section": "Appendix B, Random Encounters, Treasure Drops",
+        "printed_page": 197
+      },
+      "source_note": "The standard Horn of Blasting is a random treasure result.",
+      "armory_disposition": "link-existing"
+    },
+    {
+      "name": "Chult Treasure Drops Wand of Secrets",
+      "source_type": "magic-item",
+      "magic": true,
+      "url": "https://online.anyflip.com/tqblu/jphj/files/basic-html/page198.html",
+      "evidence_kind": "original-book-ocr",
+      "original_book_verified": true,
+      "locator": {
+        "section": "Appendix B, Random Encounters, Treasure Drops",
+        "printed_page": 197
+      },
+      "source_note": "The standard Wand of Secrets is a random treasure result.",
+      "armory_disposition": "link-existing"
+    },
+    {
+      "name": "Dancing Monkey Fruit",
+      "source_type": "gear",
+      "magic": true,
+      "url": "https://online.anyflip.com/tqblu/jphj/files/basic-html/page206.html",
+      "evidence_kind": "original-book-ocr",
+      "original_book_verified": true,
+      "locator": {
+        "section": "Appendix C, Discoveries",
+        "printed_page": 205
+      },
+      "source_note": "Magical Chultan fruit that forces a dance on a failed Constitution save and can impose the poisoned condition afterward.",
+      "armory_disposition": "review-queued",
+      "source_price": {
+        "amount": 5,
+        "currency": "gp",
+        "basis": "Chultan market per fruit"
+      }
+    },
+    {
+      "name": "Menga Leaves",
+      "source_type": "gear",
+      "magic": false,
+      "url": "https://online.anyflip.com/tqblu/jphj/files/basic-html/page206.html",
+      "evidence_kind": "original-book-ocr",
+      "original_book_verified": true,
+      "locator": {
+        "section": "Appendix C, Discoveries",
+        "printed_page": 205
+      },
+      "source_note": "A local medicinal preparation with healing and overuse rules in the book.",
+      "armory_disposition": "review-queued",
+      "source_price": {
+        "amount": 2,
+        "currency": "gp",
+        "basis": "Chultan market per ounce"
+      }
+    },
+    {
+      "name": "Ryath Root",
+      "source_type": "gear",
+      "magic": false,
+      "url": "https://online.anyflip.com/tqblu/jphj/files/basic-html/page206.html",
+      "evidence_kind": "original-book-ocr",
+      "original_book_verified": true,
+      "locator": {
+        "section": "Appendix C, Discoveries",
+        "printed_page": 205
+      },
+      "source_note": "An edible root that grants temporary Hit Points and carries a repeated-use drawback.",
+      "armory_disposition": "review-queued",
+      "source_price": {
+        "amount": 50,
+        "currency": "gp",
+        "basis": "Chultan market per root"
+      }
+    },
+    {
+      "name": "Sinda Berries",
+      "source_type": "gear",
+      "magic": false,
+      "url": "https://online.anyflip.com/tqblu/jphj/files/basic-html/page206.html",
+      "evidence_kind": "original-book-ocr",
+      "original_book_verified": true,
+      "locator": {
+        "section": "Appendix C, Discoveries",
+        "printed_page": 205
+      },
+      "source_note": "Ten fresh berries give 24 hours of Advantage on saves against disease and poison. The berries lose efficacy after 24 hours.",
+      "armory_disposition": "review-queued",
+      "source_price": {
+        "amount": 5,
+        "currency": "gp",
+        "basis": "Chultan market per ten berries"
+      }
+    },
+    {
+      "name": "Wildroot",
+      "source_type": "gear",
+      "magic": false,
+      "url": "https://online.anyflip.com/tqblu/jphj/files/basic-html/page206.html",
+      "evidence_kind": "original-book-ocr",
+      "original_book_verified": true,
+      "locator": {
+        "section": "Appendix C, Discoveries",
+        "printed_page": 205
+      },
+      "source_note": "A use of this consumable ends the poisoned condition under the adventure’s rules.",
+      "armory_disposition": "review-queued",
+      "source_price": {
+        "amount": 25,
+        "currency": "gp",
+        "basis": "Chultan market per root"
+      }
+    },
+    {
+      "name": "Wukka Nut",
+      "source_type": "gear",
+      "magic": true,
+      "url": "https://online.anyflip.com/tqblu/jphj/files/basic-html/page206.html",
+      "evidence_kind": "original-book-ocr",
+      "original_book_verified": true,
+      "locator": {
+        "section": "Appendix C, Discoveries",
+        "printed_page": 205
+      },
+      "source_note": "Shaking a nut generates light for one minute. Breaking it destroys its light-producing property.",
+      "armory_disposition": "review-queued",
+      "source_price": {
+        "amount": 1,
+        "currency": "gp",
+        "basis": "Chultan market per nut"
+      }
+    },
+    {
+      "name": "Yahcha",
+      "source_type": "gear",
+      "magic": false,
+      "url": "https://online.anyflip.com/tqblu/jphj/files/basic-html/page206.html",
+      "evidence_kind": "original-book-ocr",
+      "original_book_verified": true,
+      "locator": {
+        "section": "Appendix C, Discoveries",
+        "printed_page": 205
+      },
+      "source_note": "A local remedy specifically for blue mist fever. Wizards’ errata changes the disease name in the older printing.",
+      "armory_disposition": "review-queued",
+      "source_price": {
+        "amount": 1,
+        "currency": "gp",
+        "basis": "Chultan market per portion"
+      }
+    },
+    {
+      "name": "Zabou",
+      "source_type": "gear",
+      "magic": false,
+      "url": "https://online.anyflip.com/tqblu/jphj/files/basic-html/page206.html",
+      "evidence_kind": "original-book-ocr",
+      "original_book_verified": true,
+      "locator": {
+        "section": "Appendix C, Discoveries",
+        "printed_page": 205
+      },
+      "source_note": "Chultan fungus with a short-range area effect when broken; keep its throwable range and saving throw on the eventual card.",
+      "armory_disposition": "review-queued",
+      "source_price": {
+        "amount": 10,
+        "currency": "gp",
+        "basis": "Chultan market per specimen"
+      }
+    },
+    {
+      "name": "Amulet of the Black Skull",
+      "source_type": "magic-item",
+      "magic": true,
+      "url": "https://online.anyflip.com/tqblu/jphj/files/basic-html/page207.html",
+      "evidence_kind": "original-book-ocr",
+      "original_book_verified": true,
+      "locator": {
+        "section": "Appendix C, Discoveries",
+        "printed_page": 206
+      },
+      "source_note": "Very rare, attuned item with short-range teleportation and a transformation table. The item is a specific exception to the tomb’s teleportation restrictions.",
+      "armory_disposition": "review-queued"
+    },
+    {
+      "name": "Bookmark",
+      "source_type": "weapon",
+      "magic": true,
+      "url": "https://online.anyflip.com/tqblu/jphj/files/basic-html/page207.html",
+      "evidence_kind": "original-book-ocr",
+      "original_book_verified": true,
+      "locator": {
+        "section": "Appendix C, Discoveries",
+        "printed_page": 206
+      },
+      "source_note": "Artus Cimber’s legendary, attuned +3 dagger. Its four options are light, compass, Dimension Door, and a modified Compulsion that targets Beast spiders only. The two spells each renew at dawn.",
+      "armory_disposition": "review-queued"
+    },
+    {
+      "name": "Ghost Lantern",
+      "source_type": "magic-item",
+      "magic": true,
+      "url": "https://online.anyflip.com/tqblu/jphj/files/basic-html/page207.html",
+      "evidence_kind": "original-book-ocr",
+      "original_book_verified": true,
+      "locator": {
+        "section": "Appendix C, Discoveries",
+        "printed_page": 206
+      },
+      "source_note": "Rare, attuned lantern with commanded light, a spectral Mage Hand effect, and stabilization of its unconscious bearer within 10 feet. Releasing the spirit ends the enchantment.",
+      "armory_disposition": "review-queued"
+    },
+    {
+      "name": "Mask of the Beast",
+      "source_type": "magic-item",
+      "magic": true,
+      "url": "https://online.anyflip.com/tqblu/jphj/files/basic-html/page208.html",
+      "evidence_kind": "original-book-ocr",
+      "original_book_verified": true,
+      "locator": {
+        "section": "Appendix C, Discoveries",
+        "printed_page": 207
+      },
+      "source_note": "Uncommon mask with charges to cast Animal Friendship. Preserve its printed save DC and recharge.",
+      "armory_disposition": "review-queued"
+    },
+    {
+      "name": "Ring of Winter",
+      "source_type": "magic-item",
+      "magic": true,
+      "url": "https://online.anyflip.com/tqblu/jphj/files/basic-html/page208.html",
+      "evidence_kind": "original-book-ocr",
+      "original_book_verified": true,
+      "locator": {
+        "section": "Appendix C, Discoveries",
+        "printed_page": 207
+      },
+      "source_note": "Sentient artifact associated with Artus Cimber. Includes cold protection, resistance to divination, charge-driven cold magic and control of its bearer.",
+      "armory_disposition": "review-queued"
+    },
+    {
+      "name": "Scorpion Armor",
+      "source_type": "armor",
+      "magic": true,
+      "url": "https://online.anyflip.com/tqblu/jphj/files/basic-html/page209.html",
+      "evidence_kind": "original-book-ocr",
+      "original_book_verified": true,
+      "locator": {
+        "section": "Appendix C, Discoveries",
+        "printed_page": 208
+      },
+      "source_note": "Rare, attuned chitin plate with +5 Initiative unless Incapacitated and exceptions to Stealth and extreme-heat drawbacks. Donning or doffing triggers a DC 15 Constitution save against 10d10 + 45 poison damage, half on success. Only Wish removes the curse.",
+      "armory_disposition": "2024-campaign-conversion",
+      "verification_scope": "The item name and listed legacy rules were checked against the linked printed page."
+    },
+    {
+      "name": "Staff of the Forgotten One",
+      "source_type": "magic-item",
+      "magic": true,
+      "url": "https://online.anyflip.com/tqblu/jphj/files/basic-html/page209.html",
+      "evidence_kind": "original-book-ocr",
+      "original_book_verified": true,
+      "locator": {
+        "section": "Appendix C, Discoveries",
+        "printed_page": 208
+      },
+      "source_note": "Artifact with class-limited attunement, a trapped archmage, offensive properties, and specific destruction rules.",
+      "armory_disposition": "review-queued"
+    },
+    {
+      "name": "Dragonbait’s Holy Avenger",
+      "source_type": "weapon",
+      "magic": true,
+      "url": "https://online.anyflip.com/tqblu/jphj/files/basic-html/page219.html",
+      "evidence_kind": "original-book-ocr",
+      "original_book_verified": true,
+      "locator": {
+        "section": "Appendix D, Monsters and NPCs",
+        "printed_page": 218
+      },
+      "source_note": "Dragonbait wields a +3 longsword with the properties of a Holy Avenger. Link to the item and keep NPC attack modifiers in the NPC rules.",
+      "armory_disposition": "link-existing"
+    },
+    {
+      "name": "Intact Flail Snail Shell",
+      "source_type": "gear",
+      "magic": false,
+      "url": "https://online.anyflip.com/tqblu/jphj/files/basic-html/page221.html",
+      "evidence_kind": "original-book-ocr",
+      "original_book_verified": true,
+      "locator": {
+        "section": "Appendix D, Monsters and NPCs",
+        "printed_page": 220
+      },
+      "source_note": "The monster entry gives a weight of approximately 250 pounds and a value of 2,500 gp. This is a valuable monster part. The living snail’s antimagic effect is a creature trait.",
+      "armory_disposition": "review-queued",
+      "source_price": {
+        "amount": 2500,
+        "currency": "gp",
+        "basis": "listed value for intact shell"
+      }
+    }
+  ],
+  "retrieved_at": "2026-11-15"
+}

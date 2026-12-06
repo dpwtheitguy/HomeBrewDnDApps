@@ -1,0 +1,590 @@
+{
+  "reviewed_app_version": "0.6.0",
+  "date": "2026-11-26",
+  "source_refs": {
+    "dnd-equipment": {
+      "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+      "kind": "official2024rules"
+    },
+    "dnd-magic": {
+      "url": "https://www.dndbeyond.com/sources/dnd/br-2024/magic-items",
+      "kind": "official2024rules"
+    },
+    "dnd-crafting-guide": {
+      "url": "https://www.dndbeyond.com/posts/1836-help-your-players-get-crafty-with-the-2024-dungeon",
+      "kind": "official2024explanation"
+    },
+    "dnd-bastions": {
+      "url": "https://www.dndbeyond.com/posts/1828-exploring-bastions-from-the-2024-dungeon-masters",
+      "kind": "official2024explanation"
+    },
+    "bg3-alchemy": {
+      "url": "https://bg3.wiki/wiki/Alchemy",
+      "kind": "community-game-reference"
+    },
+    "bg3-combining": {
+      "url": "https://bg3.wiki/wiki/Combining",
+      "kind": "community-game-reference"
+    },
+    "bg3-dyes": {
+      "url": "https://bg3.wiki/wiki/Dyes",
+      "kind": "community-game-reference"
+    },
+    "design": {
+      "url": null,
+      "kind": "authored-design-proposal; not a published rule"
+    }
+  },
+  "features": [
+    {
+      "id": "F01",
+      "group": "Official crafting coverage",
+      "feature": "Qualified assistants",
+      "basis": "D&D 2024",
+      "current_gap_and_acceptance_target": "Track each helper’s required proficiencies and divide eligible work time; current rules_policy is solo-only.",
+      "priority": "P1",
+      "source_ref": "dnd-magic",
+      "source_url": "https://www.dndbeyond.com/sources/dnd/br-2024/magic-items",
+      "status": "proposed; not implemented"
+    },
+    {
+      "id": "F02",
+      "group": "Official crafting coverage",
+      "feature": "Daily spell preparation",
+      "basis": "D&D 2024",
+      "current_gap_and_acceptance_target": "Require the spells actually cast by an item on every crafting day; generic Arcana and tool checkboxes do not establish this.",
+      "priority": "P1",
+      "source_ref": "dnd-magic",
+      "source_url": "https://www.dndbeyond.com/sources/dnd/br-2024/magic-items",
+      "status": "proposed; not implemented"
+    },
+    {
+      "id": "F03",
+      "group": "Official crafting coverage",
+      "feature": "Spell Scroll recipes, cantrip through level 9",
+      "basis": "D&D 2024",
+      "current_gap_and_acceptance_target": "Add level-specific scribing time, cost, spell access and source qualifiers; current pack has no scribing recipes.",
+      "priority": "P1",
+      "source_ref": "dnd-equipment",
+      "source_url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+      "status": "proposed; not implemented"
+    },
+    {
+      "id": "F04",
+      "group": "Official crafting coverage",
+      "feature": "Full wand crafting",
+      "basis": "D&D 2024",
+      "current_gap_and_acceptance_target": "Support wand construction, spell prerequisites, attunement, charges, recharge and final-charge risks.",
+      "priority": "P1",
+      "source_ref": "dnd-magic",
+      "source_url": "https://www.dndbeyond.com/sources/dnd/br-2024/magic-items",
+      "status": "proposed; not implemented"
+    },
+    {
+      "id": "F05",
+      "group": "Official crafting coverage",
+      "feature": "Rings, rods, staffs and wondrous items",
+      "basis": "D&D 2024",
+      "current_gap_and_acceptance_target": "Expand beyond current equipment upgrades and healing recipes using category-specific tools and complete individual powers.",
+      "priority": "P1",
+      "source_ref": "dnd-magic",
+      "source_url": "https://www.dndbeyond.com/sources/dnd/br-2024/magic-items",
+      "status": "proposed; not implemented"
+    },
+    {
+      "id": "F06",
+      "group": "Official crafting coverage",
+      "feature": "Higher-rarity equipment upgrades",
+      "basis": "D&D 2024",
+      "current_gap_and_acceptance_target": "Add +2/+3 equipment with the correct weapon/armor rarity differences and preserve the owned item's identity.",
+      "priority": "P2",
+      "source_ref": "dnd-magic",
+      "source_url": "https://www.dndbeyond.com/sources/dnd/br-2024/magic-items",
+      "status": "proposed; not implemented"
+    },
+    {
+      "id": "F07",
+      "group": "Official crafting coverage",
+      "feature": "Consumable-specific cost rules",
+      "basis": "D&D 2024",
+      "current_gap_and_acceptance_target": "Centralize rarity time/cost and applicable consumable reductions, keeping Spell Scrolls on their separate schedule.",
+      "priority": "P1",
+      "source_ref": "dnd-magic",
+      "source_url": "https://www.dndbeyond.com/sources/dnd/br-2024/magic-items",
+      "status": "proposed; not implemented"
+    },
+    {
+      "id": "F08",
+      "group": "Official crafting coverage",
+      "feature": "Settlement material-availability checks",
+      "basis": "D&D 2024",
+      "current_gap_and_acceptance_target": "Record actual availability decisions, settlement context and seven-day retries; current shop stock and explanatory note do not perform this check.",
+      "priority": "P2",
+      "source_ref": "dnd-magic",
+      "source_url": "https://www.dndbeyond.com/sources/dnd/br-2024/magic-items",
+      "status": "proposed; not implemented"
+    },
+    {
+      "id": "F09",
+      "group": "Official crafting coverage",
+      "feature": "Complete artisan-tool product catalog",
+      "basis": "D&D 2024",
+      "current_gap_and_acceptance_target": "Add source-backed products for all artisan tools, rather than treating a proficiency checkbox as full recipe coverage.",
+      "priority": "P2",
+      "source_ref": "dnd-equipment",
+      "source_url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+      "status": "proposed; not implemented"
+    },
+    {
+      "id": "F10",
+      "group": "Official crafting coverage",
+      "feature": "Hireling assistance contracts",
+      "basis": "D&D 2024 plus campaign policy",
+      "current_gap_and_acceptance_target": "Track qualified hired assistants, agreed wages, assigned days and ownership; wages must be sourced or explicitly estimated.",
+      "priority": "P2",
+      "source_ref": "dnd-crafting-guide",
+      "source_url": "https://www.dndbeyond.com/posts/1836-help-your-players-get-crafty-with-the-2024-dungeon",
+      "status": "proposed; not implemented"
+    },
+    {
+      "id": "F11",
+      "group": "BG3 crafting experience",
+      "feature": "Remaining native alchemy recipes",
+      "basis": "BG3",
+      "current_gap_and_acceptance_target": "Reconcile the full pinned Alchemy list against our 13 finished native brews and their extraction dependencies.",
+      "priority": "P1",
+      "source_ref": "bg3-alchemy",
+      "source_url": "https://bg3.wiki/wiki/Alchemy",
+      "status": "proposed; not implemented"
+    },
+    {
+      "id": "F12",
+      "group": "BG3 crafting experience",
+      "feature": "Recipe discovery and knowledge",
+      "basis": "BG3",
+      "current_gap_and_acceptance_target": "Track which recipes are known instead of assuming all catalog recipes are already discovered.",
+      "priority": "P2",
+      "source_ref": "bg3-alchemy",
+      "source_url": "https://bg3.wiki/wiki/Alchemy",
+      "status": "proposed; not implemented"
+    },
+    {
+      "id": "F13",
+      "group": "BG3 crafting experience",
+      "feature": "Extract-all with a consumption preview",
+      "basis": "BG3-inspired UI",
+      "current_gap_and_acceptance_target": "Offer a single reviewed extraction batch that respects protected stock and shows every ingredient consumed before committing.",
+      "priority": "P2",
+      "source_ref": "bg3-alchemy",
+      "source_url": "https://bg3.wiki/wiki/Alchemy",
+      "status": "proposed; not implemented"
+    },
+    {
+      "id": "F14",
+      "group": "BG3 crafting experience",
+      "feature": "Dedicated alchemy pouch",
+      "basis": "BG3-inspired UI",
+      "current_gap_and_acceptance_target": "Provide extract-family and raw-ingredient organization without mixing their quantities or source rulesets.",
+      "priority": "P2",
+      "source_ref": "bg3-alchemy",
+      "source_url": "https://bg3.wiki/wiki/Alchemy",
+      "status": "proposed; not implemented"
+    },
+    {
+      "id": "F15",
+      "group": "BG3 crafting experience",
+      "feature": "Extraction-based recipe unlocks",
+      "basis": "BG3",
+      "current_gap_and_acceptance_target": "Connect verified ingredient extraction to its specific recipe-discovery event; do not invent unlocks for every ingredient.",
+      "priority": "P2",
+      "source_ref": "bg3-alchemy",
+      "source_url": "https://bg3.wiki/wiki/Alchemy",
+      "status": "proposed; not implemented"
+    },
+    {
+      "id": "F16",
+      "group": "BG3 crafting experience",
+      "feature": "Location-specific crafting stations",
+      "basis": "BG3",
+      "current_gap_and_acceptance_target": "Enforce forge or other environmental-object requirements on recipes that require them.",
+      "priority": "P1",
+      "source_ref": "bg3-combining",
+      "source_url": "https://bg3.wiki/wiki/Combining",
+      "status": "proposed; not implemented"
+    },
+    {
+      "id": "F17",
+      "group": "BG3 crafting experience",
+      "feature": "Reusable moulds and nonconsumed tooling",
+      "basis": "BG3",
+      "current_gap_and_acceptance_target": "Distinguish retained moulds and tools from ingredients that disappear during crafting.",
+      "priority": "P1",
+      "source_ref": "bg3-combining",
+      "source_url": "https://bg3.wiki/wiki/Combining",
+      "status": "proposed; not implemented"
+    },
+    {
+      "id": "F18",
+      "group": "BG3 crafting experience",
+      "feature": "Finite special-resource tracking",
+      "basis": "BG3",
+      "current_gap_and_acceptance_target": "Track limited ore and other quest resources per campaign rather than replenishing them through ordinary daily shop stock.",
+      "priority": "P2",
+      "source_ref": "bg3-combining",
+      "source_url": "https://bg3.wiki/wiki/Combining",
+      "status": "proposed; not implemented"
+    },
+    {
+      "id": "F19",
+      "group": "BG3 crafting experience",
+      "feature": "Relic assembly from named fragments",
+      "basis": "BG3",
+      "current_gap_and_acceptance_target": "Support constructions such as Mourning Frost and Vision of the Absolute from their verified parts.",
+      "priority": "P1",
+      "source_ref": "bg3-combining",
+      "source_url": "https://bg3.wiki/wiki/Combining",
+      "status": "proposed; not implemented"
+    },
+    {
+      "id": "F20",
+      "group": "BG3 crafting experience",
+      "feature": "Equipment dyes and dye removal",
+      "basis": "BG3",
+      "current_gap_and_acceptance_target": "Change one owned item's appearance, consume the dye, replace previous dye correctly and retain all gameplay properties.",
+      "priority": "P1",
+      "source_ref": "bg3-dyes",
+      "source_url": "https://bg3.wiki/wiki/Dyes",
+      "status": "proposed; not implemented"
+    },
+    {
+      "id": "F21",
+      "group": "Composable custom crafting",
+      "feature": "Custom base-item editor",
+      "basis": "Original app feature",
+      "current_gap_and_acceptance_target": "Create a new physical base with explicit form, weight, cost, tool route and gameplay profile instead of faking a canonical catalog identity.",
+      "priority": "P1",
+      "source_ref": "design",
+      "source_url": null,
+      "status": "proposed; not implemented"
+    },
+    {
+      "id": "F22",
+      "group": "Composable custom crafting",
+      "feature": "Power-package editor",
+      "basis": "Homebrew design",
+      "current_gap_and_acceptance_target": "Define triggers, actions, targets, range, saves, duration, charges, recharge and exclusions for custom enchantments.",
+      "priority": "P1",
+      "source_ref": "design",
+      "source_url": null,
+      "status": "proposed; not implemented"
+    },
+    {
+      "id": "F23",
+      "group": "Composable custom crafting",
+      "feature": "Inspiration-to-new-form transformations",
+      "basis": "Homebrew design",
+      "current_gap_and_acceptance_target": "Keep an Excalibur inspiration reference while deliberately changing its chassis to a club; do not silently inherit sword statistics.",
+      "priority": "P1",
+      "source_ref": "design",
+      "source_url": null,
+      "status": "proposed; not implemented"
+    },
+    {
+      "id": "F24",
+      "group": "Composable custom crafting",
+      "feature": "Cosmetics and ornamentation ledger",
+      "basis": "Original app feature",
+      "current_gap_and_acceptance_target": "Track paint, finish, diamonds and engraving separately from combat powers, including their independent material and labor costs.",
+      "priority": "P1",
+      "source_ref": "design",
+      "source_url": null,
+      "status": "proposed; not implemented"
+    },
+    {
+      "id": "F25",
+      "group": "Composable custom crafting",
+      "feature": "Combined-power balance review",
+      "basis": "Homebrew design",
+      "current_gap_and_acceptance_target": "Require a whole-item rarity and action-economy review; adding two Rare powers does not automatically yield an officially priced Rare item.",
+      "priority": "P1",
+      "source_ref": "design",
+      "source_url": null,
+      "status": "proposed; not implemented"
+    },
+    {
+      "id": "F26",
+      "group": "Composable custom crafting",
+      "feature": "Versioned recipe editor",
+      "basis": "Original app feature",
+      "current_gap_and_acceptance_target": "Copy and amend a recipe under a new identity while preserving the source version, authored changes and existing project agreements.",
+      "priority": "P1",
+      "source_ref": "design",
+      "source_url": null,
+      "status": "proposed; not implemented"
+    },
+    {
+      "id": "F27",
+      "group": "Composable custom crafting",
+      "feature": "Additional modification families",
+      "basis": "Homebrew design",
+      "current_gap_and_acceptance_target": "Expand beyond armor spikes to compatible shield, weapon, scabbard and utility modifications with explicit use rules.",
+      "priority": "P2",
+      "source_ref": "design",
+      "source_url": null,
+      "status": "proposed; not implemented"
+    },
+    {
+      "id": "F28",
+      "group": "Composable custom crafting",
+      "feature": "Modification removal and replacement",
+      "basis": "Homebrew design",
+      "current_gap_and_acceptance_target": "Specify labor, damage, salvage and refund policies instead of assuming installations can be removed for free.",
+      "priority": "P2",
+      "source_ref": "design",
+      "source_url": null,
+      "status": "proposed; not implemented"
+    },
+    {
+      "id": "F29",
+      "group": "Composable custom crafting",
+      "feature": "Modification conflicts and stacking groups",
+      "basis": "Original app feature",
+      "current_gap_and_acceptance_target": "Make compatibility, installation slots, mutually exclusive effects and shared trigger limits machine-checkable.",
+      "priority": "P1",
+      "source_ref": "design",
+      "source_url": null,
+      "status": "proposed; not implemented"
+    },
+    {
+      "id": "F30",
+      "group": "Composable custom crafting",
+      "feature": "Gem sockets and rune systems",
+      "basis": "Original fantasy extension",
+      "current_gap_and_acceptance_target": "Offer an optional authored system with slot budgets and replacement costs; neither BG3 nor core 2024 provides a universal socket system.",
+      "priority": "P3",
+      "source_ref": "design",
+      "source_url": null,
+      "status": "proposed; not implemented"
+    },
+    {
+      "id": "F31",
+      "group": "Production and world building",
+      "feature": "Harvest-to-material routes",
+      "basis": "Source-specific or homebrew",
+      "current_gap_and_acceptance_target": "Model harvesting permissions, checks, yields and processing instead of assuming every defeated monster creates a usable reagent.",
+      "priority": "P2",
+      "source_ref": "design",
+      "source_url": null,
+      "status": "proposed; not implemented"
+    },
+    {
+      "id": "F32",
+      "group": "Production and world building",
+      "feature": "Refining and intermediate materials",
+      "basis": "Original fantasy extension",
+      "current_gap_and_acceptance_target": "Support smelting, alloying, tanning, weaving and component fabrication with explicit yields and losses.",
+      "priority": "P2",
+      "source_ref": "design",
+      "source_url": null,
+      "status": "proposed; not implemented"
+    },
+    {
+      "id": "F33",
+      "group": "Production and world building",
+      "feature": "Station capacity and production batches",
+      "basis": "Original fantasy extension",
+      "current_gap_and_acceptance_target": "Track shared furnaces, benches, capacity and work-in-progress without cloning tools or reserved ingredients.",
+      "priority": "P3",
+      "source_ref": "design",
+      "source_url": null,
+      "status": "proposed; not implemented"
+    },
+    {
+      "id": "F34",
+      "group": "Production and world building",
+      "feature": "Bastion workshop facilities",
+      "basis": "D&D 2024",
+      "current_gap_and_acceptance_target": "Represent the actual facility prerequisites and permitted crafting options rather than treating any owned building as a universal forge.",
+      "priority": "P2",
+      "source_ref": "dnd-bastions",
+      "source_url": "https://www.dndbeyond.com/posts/1828-exploring-bastions-from-the-2024-dungeon-masters",
+      "status": "proposed; not implemented"
+    },
+    {
+      "id": "F35",
+      "group": "Production and world building",
+      "feature": "Bastion turns and production orders",
+      "basis": "D&D 2024",
+      "current_gap_and_acceptance_target": "Track facility orders on their own published cadence instead of equating a Bastion turn with one ordinary crafting day.",
+      "priority": "P2",
+      "source_ref": "dnd-bastions",
+      "source_url": "https://www.dndbeyond.com/posts/1828-exploring-bastions-from-the-2024-dungeon-masters",
+      "status": "proposed; not implemented"
+    },
+    {
+      "id": "F36",
+      "group": "Production and world building",
+      "feature": "Bastion hireling production",
+      "basis": "D&D 2024",
+      "current_gap_and_acceptance_target": "Allocate the relevant hirelings and enforce when the player must personally prepare spells and participate.",
+      "priority": "P2",
+      "source_ref": "dnd-crafting-guide",
+      "source_url": "https://www.dndbeyond.com/posts/1836-help-your-players-get-crafty-with-the-2024-dungeon",
+      "status": "proposed; not implemented"
+    },
+    {
+      "id": "F37",
+      "group": "Production and world building",
+      "feature": "Camps and fortification projects",
+      "basis": "Homebrew construction extension",
+      "current_gap_and_acceptance_target": "Break tents, palisades, gates and forts into material quantities, labor and completed stages.",
+      "priority": "P3",
+      "source_ref": "design",
+      "source_url": null,
+      "status": "proposed; not implemented"
+    },
+    {
+      "id": "F38",
+      "group": "Production and world building",
+      "feature": "Siege engines and their ammunition",
+      "basis": "Source-specific or homebrew",
+      "current_gap_and_acceptance_target": "Build complete engines separately from their ammunition with crew, loading, operation and deployment rules.",
+      "priority": "P3",
+      "source_ref": "design",
+      "source_url": null,
+      "status": "proposed; not implemented"
+    },
+    {
+      "id": "F39",
+      "group": "Production and world building",
+      "feature": "Vehicles, boats and mount equipment",
+      "basis": "Source-specific or homebrew",
+      "current_gap_and_acceptance_target": "Support assembly stages, fitting, carrying capacity and crew-specific operation rather than a single generic equipment recipe.",
+      "priority": "P3",
+      "source_ref": "design",
+      "source_url": null,
+      "status": "proposed; not implemented"
+    },
+    {
+      "id": "F40",
+      "group": "Production and world building",
+      "feature": "Food, brewing and preservation",
+      "basis": "Source-specific or homebrew",
+      "current_gap_and_acceptance_target": "Add cooking and preservation products; do not mislabel BG3 camp-supply consumption as a native meal-crafting system.",
+      "priority": "P3",
+      "source_ref": "design",
+      "source_url": null,
+      "status": "proposed; not implemented"
+    },
+    {
+      "id": "F41",
+      "group": "Campaign and suite usability",
+      "feature": "Multiple character and campaign workshops",
+      "basis": "Original app feature",
+      "current_gap_and_acceptance_target": "Separate inventories, proficiencies, calendars, permissions and house rules while sharing the read-only recipe library.",
+      "priority": "P1",
+      "source_ref": "design",
+      "source_url": null,
+      "status": "proposed; not implemented"
+    },
+    {
+      "id": "F42",
+      "group": "Campaign and suite usability",
+      "feature": "Party-owned projects and contributions",
+      "basis": "Original app feature",
+      "current_gap_and_acceptance_target": "Record who owns each material and finished item; existing local receipts do not establish authenticated multiplayer ownership.",
+      "priority": "P2",
+      "source_ref": "design",
+      "source_url": null,
+      "status": "proposed; not implemented"
+    },
+    {
+      "id": "F43",
+      "group": "Campaign and suite usability",
+      "feature": "Customized-item transfer protocol",
+      "basis": "Original app feature",
+      "current_gap_and_acceptance_target": "Move the full owned-instance definition, modifications, name and notes without flattening it to an ordinary catalog quantity.",
+      "priority": "P1",
+      "source_ref": "design",
+      "source_url": null,
+      "status": "proposed; not implemented"
+    },
+    {
+      "id": "F44",
+      "group": "Campaign and suite usability",
+      "feature": "Crafting PDFs and commission sheets",
+      "basis": "Original app feature",
+      "current_gap_and_acceptance_target": "Print the approved blueprint, cost ledger, dependencies, progress and finished-item rules; current backup sharing is not PDF export.",
+      "priority": "P2",
+      "source_ref": "design",
+      "source_url": null,
+      "status": "proposed; not implemented"
+    },
+    {
+      "id": "F45",
+      "group": "Campaign and suite usability",
+      "feature": "NPC commissions and labor quotes",
+      "basis": "Original app feature",
+      "current_gap_and_acceptance_target": "Separate buying materials from hiring a maker, with agreed labor, deadlines, deposits and delivery ownership.",
+      "priority": "P2",
+      "source_ref": "design",
+      "source_url": null,
+      "status": "proposed; not implemented"
+    },
+    {
+      "id": "F46",
+      "group": "Campaign and suite usability",
+      "feature": "Blueprint research journal",
+      "basis": "Original app feature",
+      "current_gap_and_acceptance_target": "Connect experiments, source references, DM rulings and discovered plans without overwriting canonical recipes.",
+      "priority": "P2",
+      "source_ref": "design",
+      "source_url": null,
+      "status": "proposed; not implemented"
+    },
+    {
+      "id": "F47",
+      "group": "Campaign and suite usability",
+      "feature": "Campaign-day work budgets",
+      "basis": "Original app feature",
+      "current_gap_and_acceptance_target": "Record workdays, prepared spells and assistant availability; manual hour logging currently does not enforce a campaign calendar.",
+      "priority": "P2",
+      "source_ref": "design",
+      "source_url": null,
+      "status": "proposed; not implemented"
+    },
+    {
+      "id": "F48",
+      "group": "Campaign and suite usability",
+      "feature": "Optional repair and salvage policy",
+      "basis": "Homebrew or item-specific rules",
+      "current_gap_and_acceptance_target": "Make breakage, repair, disassembly and material recovery explicit; core 2024 has no universal equipment durability meter.",
+      "priority": "P3",
+      "source_ref": "design",
+      "source_url": null,
+      "status": "proposed; not implemented"
+    },
+    {
+      "id": "F49",
+      "group": "Campaign and suite usability",
+      "feature": "Charged-item and consumable lifecycle",
+      "basis": "Source-specific rules",
+      "current_gap_and_acceptance_target": "Track the crafted item's actual uses, recharge and destruction rules after completion instead of only storing its quantity.",
+      "priority": "P1",
+      "source_ref": "dnd-magic",
+      "source_url": "https://www.dndbeyond.com/sources/dnd/br-2024/magic-items",
+      "status": "proposed; not implemented"
+    },
+    {
+      "id": "F50",
+      "group": "Campaign and suite usability",
+      "feature": "Source-to-recipe coverage dashboard",
+      "basis": "Original app feature",
+      "current_gap_and_acceptance_target": "Show which sourced items have complete construction plans, known blockers, conversion approval and actual gameplay review.",
+      "priority": "P1",
+      "source_ref": "design",
+      "source_url": null,
+      "status": "proposed; not implemented"
+    }
+  ]
+}

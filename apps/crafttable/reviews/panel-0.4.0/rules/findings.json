@@ -1,0 +1,88 @@
+[
+  {
+    "id": "RULES-SHIELD-TRAINING",
+    "severity": "P1",
+    "classification": "observed packaged rule omission",
+    "roles": [
+      "Player",
+      "DM",
+      "Rules Lawyer",
+      "D&D 2024 Purist"
+    ],
+    "affected_ids": [
+      "srd:shield",
+      "srd:shield-plus-1"
+    ],
+    "initial_state": "Read a packaged Shield or Shield+1 card as a character without Shield training.",
+    "actions": "Inspect the item and apply the stated holding-only AC benefit.",
+    "expected": "Shield training is required for the normal shield AC benefit; the +1 card must preserve the qualification rather than imply that any holder gets +3 AC.",
+    "actual": "Shield use says hold shield to gain its AC bonus and omits the training prerequisite; both summaries omit training.",
+    "evidence": "initial-apk-evidence.json captures the packaged Shield+1 sections.",
+    "source": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment#ArmorTraining",
+    "source_locator": "Armor Training > Shield: gain AC benefit only with training.",
+    "lesson": {
+      "onboarding": "Inherited item handling must include type-specific training restrictions; a subtype cannot use the suit-of-armor restriction as a substitute.",
+      "reviewer": "Read both the trained and untrained Shield case on the actual final card and summary.",
+      "regression": "Assert Shield and Shield+1 cards and summaries require Shield training, retain +2/+3, and do not assign absolute AC3."
+    }
+  },
+  {
+    "id": "RULES-FIREARM-TOOL",
+    "severity": "P2",
+    "classification": "observed source assignment error",
+    "roles": [
+      "DM",
+      "Rules Lawyer",
+      "D&D 2024 Purist"
+    ],
+    "affected_ids": [
+      "recipe:enchant-pistol",
+      "recipe:enchant-musket"
+    ],
+    "initial_state": "Own a mundane Pistol or Musket, 200gp materials, Arcana and Smith’s Tools only.",
+    "actions": "Plan the +1 enhancement.",
+    "expected": "Flag the source-table gap and require an explicit DM-approved firearm enchanting tool route; the ordinary firearm route remains Tinker’s Tools.",
+    "actual": "Onboarding silently replaces Tinker’s Tools with Smith’s Tools and presents it as canonical. Smith’s crafting entry covers melee weapons, not firearms.",
+    "source": "https://www.dndbeyond.com/sources/dnd/br-2024/magic-items#CraftingMagicItems",
+    "source_locator": "Magic Item Tools Weapon row together with Equipment Smith’s Tools/Tinker’s Tools craft entries.",
+    "evidence": "Initial packaged recipes and scripts/onboard_crafting_plus_one.py substitution.",
+    "lesson": {
+      "onboarding": "Validate the selected magic-tool route against the exact ordinary tool description, not a broad metal-weapon assumption.",
+      "reviewer": "Check firearms and Shield as explicit source-table exceptions and distinguish a DM route from published rules.",
+      "regression": "Owned firearm plus Arcana+Smith only must not satisfy the exception route; selected DM-approved route must satisfy it."
+    }
+  },
+  {
+    "id": "RULES-BG3-PROCESS-LIMITS",
+    "severity": "P2",
+    "classification": "observed inconsistent disclosure",
+    "roles": [
+      "Player",
+      "DM",
+      "BG3 Tabletop Enthusiast",
+      "Rules Lawyer"
+    ],
+    "affected_ids": [
+      "recipe:extract-rogues",
+      "recipe:extract-mugwort",
+      "recipe:extract-balsam",
+      "recipe:extract-bullywug",
+      "recipe:extract-mergrass",
+      "recipe:brew-healing",
+      "recipe:brew-greater-healing",
+      "recipe:brew-antidote"
+    ],
+    "initial_state": "Open one of the eight initial BG3 recipe dialogs.",
+    "actions": "Read the process and its limits.",
+    "expected": "All26 native BG3 dialogs disclose recipe-known, out-of-combat assumptions and DM approval for tabletop use.",
+    "actual": "Initial8 recipes have empty changes; later18 explicitly disclose these limits. The general rules banner supplies DM approval but does not explain recipe-known or out-of-combat limits.",
+    "source": "https://bg3.wiki/w/index.php?title=Alchemy&oldid=408872",
+    "source_locator": "Basic process, out-of-combat Alchemy access and recipe discovery.",
+    "evidence": "Initial packaged recipe changes and crafttable.js conditional changes rendering.",
+    "lesson": {
+      "onboarding": "Shared native-BG3 process assumptions should be a mandatory common UI rule, not optional per-entry prose.",
+      "reviewer": "Include oldest baseline recipes when auditing a shared rule introduced during a later import.",
+      "regression": "Open each of26 BG3 recipe dialogs and assert the same native-game/recipe-known/out-of-combat/tabletop-approval notice."
+    }
+  }
+]

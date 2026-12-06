@@ -1,0 +1,2036 @@
+{
+  "schema_version": 1,
+  "version": "0.7.0",
+  "content_version": "2026-11-28.1",
+  "verdict": "approved",
+  "execution": "Named lens reports were collected from actual reviewer turns; original-build observations and final packaged rechecks remain separate. Agent scheduling is documented in the individual reports.",
+  "scope": {
+    "items": 156,
+    "recipes": 135,
+    "processes": 135,
+    "shops": 11,
+    "modifications": 1,
+    "save_schema_version": 3
+  },
+  "artifacts": [
+    {
+      "path": "outputs/kahns-crafttable-debug.apk",
+      "sha256": "25fcd0354a45319ff62dc75ce455feb2af80df2bed581909f030a2fa0749f0e7"
+    },
+    {
+      "path": "outputs/arms-and-equipment-guide-debug.apk",
+      "sha256": "4449cedfee47adfdb452a92a30a692db17d32944c456b9b11862b53cb156d89e"
+    },
+    {
+      "path": "catalog/crafting/crafting.json",
+      "sha256": "577d28e99c8fded5aa6514489ee13a97c576c8497d3c321f855f0e62c7c7967c"
+    },
+    {
+      "path": "outputs/shared-content/content-manifest.json",
+      "sha256": "13b5eeac5284a26a12f259a4caff68bb093abe6c0247b95777032cfb5d1a2a9e"
+    },
+    {
+      "path": "outputs/shared-content/kahns-content.zip",
+      "sha256": "9088570394280fb90d34012ee9a4f881d0b839f81c9b55c6a5739bf0c7f3dc3c"
+    }
+  ],
+  "reviews": [
+    {
+      "personality": "Builder_Custom",
+      "verdict": "passed_with_limits",
+      "reports": [
+        {
+          "path": "apps/crafttable/reviews/panel-0.7.0/builders/custom/initial-review.json",
+          "sha256": "825fcfc833212d03590a4d64c36d181c0b84e12982348d39d89b074534a3cc13"
+        },
+        {
+          "path": "apps/crafttable/reviews/panel-0.7.0/builders/custom/patch-recheck.json",
+          "sha256": "616b9bacc4be29915c3c8f5950b555ed4003711e5c3d9f89567fc28fb6b78ad9"
+        }
+      ],
+      "acceptance": {
+        "path": "apps/crafttable/reviews/panel-0.7.0/builders/custom/patch-recheck.json",
+        "sha256": "616b9bacc4be29915c3c8f5950b555ed4003711e5c3d9f89567fc28fb6b78ad9",
+        "pointer": "/per_lens_verdicts/Builder_Custom/verdict",
+        "value": "passed_with_limits"
+      },
+      "features": {
+        "discovery-filters": {
+          "status": "reviewed",
+          "reason": "Migration-focused disposition: Owned-armor search uses current label, notes and base name; creative terms are text, not gameplay filters.",
+          "method": "Shared-DB migration-focused Builder_Custom code inspection and isolated packaged-engine execution; Packaged UI renderEquipmentInstances inspection; current label/notes execution"
+        },
+        "ingredient-item-cards": {
+          "status": "reviewed",
+          "reason": "Migration-focused disposition: Literal custom labels and multiline HTML-like notes remain text; base +1 card identity is retained.",
+          "method": "Shared-DB migration-focused Builder_Custom code inspection and isolated packaged-engine execution; Packaged handler minimal-DOM probe; engine identity assertions; actual Android literal-text rendering and screenshot inspection at200%font"
+        },
+        "workshop-setup": {
+          "status": "reviewed",
+          "reason": "Migration-focused disposition: Real Smith’s Tools requirement and DM approval stay separate from names and notes.",
+          "method": "Shared-DB migration-focused Builder_Custom code inspection and isolated packaged-engine execution; startModification source inspection and equipment regression controls"
+        },
+        "inventory-protection": {
+          "status": "reviewed",
+          "reason": "Migration-focused disposition: Protected/reserved armor cannot be individualized; changing a name consumes no extra suit.",
+          "method": "Shared-DB migration-focused Builder_Custom code inspection and isolated packaged-engine execution; Isolated protected/reserved controls and two-suit ownership tests"
+        },
+        "recursive-crafting-rules": {
+          "status": "reviewed",
+          "reason": "Migration-focused disposition: Renaming an instance does not enter recursive recipe inputs or invent mechanical powers.",
+          "method": "Shared-DB migration-focused Builder_Custom code inspection and isolated packaged-engine execution; Packaged engine plan before/after creative edit; installed rules remain snapshotted"
+        },
+        "plans-gathering": {
+          "status": "reviewed",
+          "reason": "Migration-focused disposition: Cosmetic edits do not modify plan results or reserved supplies.",
+          "method": "Shared-DB migration-focused Builder_Custom code inspection and isolated packaged-engine execution; Packaged engine plan/planAll before/after assertions"
+        },
+        "timed-projects": {
+          "status": "reviewed",
+          "reason": "Old5-hour project retains16-hour/25material terms while new-generation project uses24-hour/30material terms; rollback honors both.",
+          "method": "generation-probe.cjs round1, actual packaged engine plus synthetic coherent reference revisions"
+        },
+        "regional-daily-shops": {
+          "status": "reviewed",
+          "reason": "Migration-focused disposition: Evocative Diamond/Fireproof/+99 labels do not change store stock or create shop inventory.",
+          "method": "Shared-DB migration-focused Builder_Custom code inspection and isolated packaged-engine execution; Packaged stock date/shop before/after assertion; not a full shop-date acceptance"
+        },
+        "basket-pricing": {
+          "status": "reviewed",
+          "reason": "Migration-focused disposition: Decorative text cannot alter published aggregate price or basket quote.",
+          "method": "Shared-DB migration-focused Builder_Custom code inspection and isolated packaged-engine execution; Packaged price and quoteBasket before/after assertions"
+        },
+        "history-undo": {
+          "status": "reviewed",
+          "reason": "Migration-focused disposition: Latest label edit undo preserves active work, costs and installed rules; repeated undo is denied.",
+          "method": "Shared-DB migration-focused Builder_Custom code inspection and isolated packaged-engine execution; Isolated stateful execution; 30 edit/restore loop"
+        },
+        "save-restore-lifecycle": {
+          "status": "reviewed",
+          "reason": "Freshfinalgenerationbounces andold/new agreementchecks pass; finalCFnativeeligibilityrejections preserveprivate state. Prioractualcorruption/peerrepair UI retainedsamepersonalJSONandprivateXMLbytes.",
+          "method": "11generation scenarios, generation-results.json; profile-python-validation.json validates both internally coherent candidates; actualnativepeerrepair with bothCFDBsnapshots corrupt, results.json"
+        },
+        "exchange-deep-links": {
+          "status": "reviewed",
+          "reason": "Migration-focused disposition: Individualized armor is deliberately excluded from flattened catalog transfers; names do not replace base identity.",
+          "method": "Shared-DB migration-focused Builder_Custom code inspection and isolated packaged-engine execution; prepareTransfer code review and equipment regression negative control"
+        },
+        "about-sources-credits": {
+          "status": "reviewed",
+          "reason": "Actual Sharedlibrary panel readable wide/360px, four46px-high updatebuttons, dirtydraftprotection, peer-copyconfirmation and nativepicker cancellation verified.",
+          "method": "RealWebView/nativecontrols; shared-wide.png/shared-compact.png; no DOM mocks for final UI."
+        },
+        "armor-customization": {
+          "status": "reviewed",
+          "reason": "Fresh11generationprobes on actual25fc/a3fdpack pass. Engine andcraftingJSONarebyteidentical to reviewed3a31pair. FinalnativeCFrejectsbothcoherentarmor eligibilitymutationsbeforeactivation, preservingcurrentpointerandpersonalstate.",
+          "method": "Packaged engine/verified virtual JSON; synthetic generation execution; coherent candidate validation; native import pending"
+        },
+        "shared-content-library": {
+          "status": "reviewed",
+          "reason": "Finala3fdpack is identical in bothAPKs; narrowrawvaries classification verified; actualCFnative54/54 includes bothownedarmor mutationrejects preservingpointer/private. Finalgeneration11cases pass after extraction; prioractualUIrecovery evidence remains explicitlycandidatebound.",
+          "method": "Seven actualAndroidUIcontrols with real native confirm/documentpicker and CF-reference-only corruption; screenshots inspected; private workshop bytes and state JSON compared exactly.; independently inspected final native-import-final-results.json target cases; final-current/artifact-parity.json; release-current/artifact-parity.json +raw-varies-controls.json +native-import-release-cf-results.json"
+        }
+      },
+      "limitations": [
+        "Final approval is Builder_Custom-specific. The narrow change classifies four source-rarity-varies families as magical/varies; their retained source guide/reference appraisals were observed, not independently reappraised. Explicit variant onboarding for those families remains future work. Only the authored six Giant Strength variants currently require a null parent scalar quote.",
+        "Final25fc/4449/a3fd pair was independently rechecked through current extractedengine/content generationprobes, sharedDBclassification/parity and actualCFnative54/54 evidence. SevenactualUI/recovery controls ran on preceding0.7.0candidate29f8/157c; finalAndroid/SAF/interop matrix belongs to root.",
+        "SuccessfulSAFselection harness was authored and syntaxchecked bythisreviewer; subsequentactualSAFruns are root-owned andnotclaimed as independent Builder_Customexecution.",
+        "ActualrollbackUI was not independently completed bythisreviewer; root native matrix coverslibraryoperations.",
+        "Physicalhardware,otherAndroid/WebViewversions,TalkBack andiOS remainoutside thisreview.",
+        "GenericExcalibur form/color/gem/powercomposer remainsresearch-only."
+      ]
+    },
+    {
+      "personality": "Builder_minmax",
+      "verdict": "passed_with_limits",
+      "reports": [
+        {
+          "path": "apps/crafttable/reviews/panel-0.7.0/builders/minmax/report.json",
+          "sha256": "b3c8484e523165da41589a89068d4ed929c34684f1d3c4bcef7f1fd8ffbb1135"
+        },
+        {
+          "path": "apps/crafttable/reviews/panel-0.7.0/builders/minmax/patch-recheck.json",
+          "sha256": "541e935000cd41c10280eb349e6a7847c27bd07082c216107b71d8901cfa3836"
+        }
+      ],
+      "acceptance": {
+        "path": "apps/crafttable/reviews/panel-0.7.0/builders/minmax/patch-recheck.json",
+        "sha256": "541e935000cd41c10280eb349e6a7847c27bd07082c216107b71d8901cfa3836",
+        "pointer": "/per_lens_verdicts/Builder_minmax/verdict",
+        "value": "passed for all15 reviewed feature families on final source-Varies metadata package; no open findings"
+      },
+      "features": {
+        "discovery-filters": {
+          "status": "reviewed",
+          "reason": "All3rulesetviews retained810recipe-route executions; library view never converts an ingredient edition.",
+          "method": "Exact APK engine and virtual JSON extracted from verifiedsharedDB; isolated SQL/Python/Node fixtures; native source inspection and official rules comparison. No device interaction."
+        },
+        "ingredient-item-cards": {
+          "status": "reviewed",
+          "reason": "Virtual item card/document checks;3352price-index rows and72document hashes coherent; old combat text unchanged.",
+          "method": "Exact APK engine and virtual JSON extracted from verifiedsharedDB; isolated SQL/Python/Node fixtures; native source inspection and official rules comparison. No device interaction."
+        },
+        "workshop-setup": {
+          "status": "reviewed",
+          "reason": "Strict DM approval, tools and training distinctions retained; whole-item attunement remains source card responsibility, not inferred by pricing.",
+          "method": "Exact APK engine and virtual JSON extracted from verifiedsharedDB; isolated SQL/Python/Node fixtures; native source inspection and official rules comparison. No device interaction."
+        },
+        "inventory-protection": {
+          "status": "reviewed",
+          "reason": "37novel probes retain protected/reserved materials and identified suit ownership; no quantity discounts from library storage migration.",
+          "method": "Exact APK engine and virtual JSON extracted from verifiedsharedDB; isolated SQL/Python/Node fixtures; native source inspection and official rules comparison. No device interaction."
+        },
+        "recursive-crafting-rules": {
+          "status": "reviewed",
+          "reason": "135routes at1/3batches in3modes; discovered coherent imported content may violate runtime authoring contract; Python fix verified.",
+          "method": "Exact APK engine and virtual JSON extracted from verifiedsharedDB; isolated SQL/Python/Node fixtures; native source inspection and official rules comparison. No device interaction."
+        },
+        "plans-gathering": {
+          "status": "reviewed",
+          "reason": "Competing750smith material reservations and release tested; changing view does not release plan materials.",
+          "method": "Exact APK engine and virtual JSON extracted from verifiedsharedDB; isolated SQL/Python/Node fixtures; native source inspection and official rules comparison. No device interaction."
+        },
+        "timed-projects": {
+          "status": "reviewed",
+          "reason": "All109timed recipe agreements retain old version,time,outputs after simulated live recipe repricing/doubling/output/prerequisitechange.",
+          "method": "Exact APK engine and virtual JSON extracted from verifiedsharedDB; isolated SQL/Python/Node fixtures; native source inspection and official rules comparison. No device interaction."
+        },
+        "regional-daily-shops": {
+          "status": "reviewed",
+          "reason": "All11shop deterministic stock limits; all156×11guide prices ignore oldPersuasion metadata.",
+          "method": "Exact APK engine and virtual JSON extracted from verifiedsharedDB; isolated SQL/Python/Node fixtures; native source inspection and official rules comparison. No device interaction."
+        },
+        "basket-pricing": {
+          "status": "reviewed",
+          "reason": "All3352canonical buy/base price indices equal effective universal value;144mapped item units/prices agree; variantfamily keepsNULLquote.",
+          "method": "Exact APK engine and virtual JSON extracted from verifiedsharedDB; isolated SQL/Python/Node fixtures; native source inspection and official rules comparison. No device interaction."
+        },
+        "history-undo": {
+          "status": "reviewed",
+          "reason": "Mixed armor partialwork/undo/recompletion; all144transfers debit exact2 and are not undoable; no receipt replay credits.",
+          "method": "Exact APK engine and virtual JSON extracted from verifiedsharedDB; isolated SQL/Python/Node fixtures; native source inspection and official rules comparison. No device interaction."
+        },
+        "save-restore-lifecycle": {
+          "status": "reviewed",
+          "reason": "All25armor/currentrecipe states migrate JSONexactly;109projects and25modagreements survive simulated live definitionupdate.",
+          "method": "Exact APK engine and virtual JSON extracted from verifiedsharedDB; isolated SQL/Python/Node fixtures; native source inspection and official rules comparison. No device interaction."
+        },
+        "exchange-deep-links": {
+          "status": "reviewed",
+          "reason": "All144mappings pureengine send/receive/replay/crossrules controls; native source before-debit peercheck and durablehistoricalreceipt handling inspected. No device execution.",
+          "method": "Exact APK engine and virtual JSON extracted from verifiedsharedDB; isolated SQL/Python/Node fixtures; native source inspection and official rules comparison. No device interaction."
+        },
+        "about-sources-credits": {
+          "status": "reviewed",
+          "reason": "SharedLibrary explicittrustedimport andchecksumauthorwarning inspected; official2024GiantStrengthrarities/profiles andconsumableguide basis compared.",
+          "method": "Exact APK engine and virtual JSON extracted from verifiedsharedDB; isolated SQL/Python/Node fixtures; native source inspection and official rules comparison. No device interaction."
+        },
+        "armor-customization": {
+          "status": "reviewed",
+          "reason": "All25profiles install and preserve enchantedarmor identity;25upgradeddefinition agreements retain original25gp/16h/rules; unchanged28family combattext revalidated byteequality.",
+          "method": "Exact APK engine and virtual JSON extracted from verifiedsharedDB; isolated SQL/Python/Node fixtures; native source inspection and official rules comparison. No device interaction."
+        },
+        "shared-content-library": {
+          "status": "reviewed",
+          "reason": "Final shared ZIP is byte-identical in both APKs. All72document hashes,3352priceindices,144unitmappings,6typedvariants and source-Varies4labels pass. Quotes, recipes and variant mechanics unchanged. Both actual native matrices54/54 reject all3cited candidates safely.",
+          "method": "Exact APK engine and virtual JSON extracted from verifiedsharedDB; isolated SQL/Python/Node fixtures; native source inspection and official rules comparison. No device interaction."
+        }
+      },
+      "limitations": [
+        "No physical tablet or emulator interaction; root owns upgrade/nativeimport evidence. No user state touched.",
+        "Final Crafttable0.7.0code11/Armory0.5.0code396 independently extracted and retested. Native execution performed by root; this lens verified results against exact finalDBhash.",
+        "Liveupgraderounds are pureengine simulated additive definitionchanges; they do not claim nativeinstalleraccepted those hypotheticalpacks.",
+        "Combat constraints remain writtenhomebrew/source rules; app does not execute characterattacks,attunement or potion effect stacking.",
+        "Research prototype is separate from shipped crafting and no composable power balance proof is claimed."
+      ]
+    },
+    {
+      "personality": "Apprentice Crafter",
+      "verdict": "passed_with_limits",
+      "reports": [
+        {
+          "path": "apps/crafttable/reviews/panel-0.7.0/experience/apprentice-crafter.json",
+          "sha256": "edf8ff52c3f36a050cd5d6a855e8825e214e09c03811a0f0a3e1f3bfd376a1fe"
+        },
+        {
+          "path": "apps/crafttable/reviews/panel-0.7.0/experience/patch-recheck.json",
+          "sha256": "b415f9ef9f1d8f9c90fcd5fb0761d5e03dbfc89b4a49f06402847e71a85b6809"
+        }
+      ],
+      "acceptance": {
+        "path": "apps/crafttable/reviews/panel-0.7.0/experience/patch-recheck.json",
+        "sha256": "b415f9ef9f1d8f9c90fcd5fb0761d5e03dbfc89b4a49f06402847e71a85b6809",
+        "pointer": "/per_lens_verdicts/Apprentice Crafter/verdict",
+        "value": "passed_with_limits"
+      },
+      "features": {
+        "discovery-filters": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "All 135 recipe routes remain available; all 3,352 catalog IDs are covered by the final 311 actual filter compositions. Magic+BG3 returns 1,024 and Magic+Varies returns five. Family index/metadata now agree."
+        },
+        "ingredient-item-cards": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "The identical database retains 149 offline crafting cards and 3,352 frozen source records. All 6,704 wide/compact rendered-record captures passed; 32 separately bound representative PNGs were manually inspected. Canonical and five local gear cards remain distinct."
+        },
+        "workshop-setup": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "Actual Android setup/draft/error-retry controls and all tool/physical-material gates passed. Dirty workshop fields block library actions without discarding typed values; crafting permission does not imply armor training."
+        },
+        "inventory-protection": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "Own isolated controls cover protected/reserved bases and materials across all 25 supported armor profiles. Current native/UI regressions preserve stack-to-instance conservation; immutable reference tables never own player inventory."
+        },
+        "recursive-crafting-rules": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "Own extracted final-engine controls pass all 135 positive and empty-ledger negative routes. Prepared launcher takes 64 hours and recursive chain 104. All 26 native BG3 dialogs preserve recipe-known/out-of-combat/tabletop approval boundaries."
+        },
+        "plans-gathering": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "Saved goals allocate shared stock once; 51 upgrade routes and competing launcher goals conserve their chassis. Final actual Android planning/gathering/shopping controls and both end-to-end crafting journeys passed."
+        },
+        "timed-projects": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "Current engine controls preserve original output/time/source agreements, install armor once at 16 hours and reject repeat completion. Three-batch controls across 51 enchantments yield exactly 153 outputs. Actual interrupted projects and restored backups passed."
+        },
+        "regional-daily-shops": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "All 11 shops retain regional selection and date-keyed inventory. Own Nov28 fixture reconciles 221 offers and 1–3 rotating finds per shop; actual regional/default/filter controls passed without changing the device clock."
+        },
+        "basket-pricing": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "All 156 effective crafting values and 144 canonical mappings reconcile. All 3,352 original price_json blobs remain byte-identical, separately from universal guide quotes. Typed Giant variants have explicit estimates; the unselected parent has no scalar quote."
+        },
+        "history-undo": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "Own completion→undo→completion and durable-receipt/history-compaction controls conserve ownership. Actual UI correction, old journal replay and process-death persistence passed; transfers do not become repeatable rewards."
+        },
+        "save-restore-lifecycle": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "Actual old-public-APK upgrade preserves seven private snapshots byte-for-byte; pending ordinary/armor progress and old receipts remain usable. Own populated published-v2 engine migration also preserves purchases, protection, plans and receipts. Final native updates leave private state untouched."
+        },
+        "exchange-deep-links": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "Final native interoperability covers every 3,352 ID: 144 supported identities transfer both ways, 3,208 unsupported identities reject safely, replay grants nothing and 288 transport receipts survive restart. Two real UI/native-confirmation journeys supplement bulk bridge checks."
+        },
+        "about-sources-credits": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "All 72 virtual documents/credits agree across APKs. Shared-library controls explain trust and compatibility; real SAF import, cancel, peer copy, rollback and recovery passed. Actual native Copy/PDF retains six estimates and notes; existing plain-text export polish limits remain explicit."
+        },
+        "armor-customization": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "All 25 supported profiles preserve one named owned suit, base enchantment, notes and source/rule snapshots. Native coherent Samurai armor-kind/category changes now reject before activation; fresh-engine validity alone no longer permits breaking old owned saves."
+        },
+        "shared-content-library": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "Both final APKs contain identical a3fd26 reference databases. Actual native 54-case admission/update tests pass in EACH app, including typed projections, real-engine authoring, ownership eligibility, leases, rollback and fault handling. SAF and real UI mismatch/sync/rollback/repair preserve private state; before-debit and provider-signature guards pass."
+        }
+      },
+      "limitations": [
+        "One delegated agent applied these fifteen named lenses sequentially; this is not fifteen independent agents. Root/dedicated Builder_Custom operated Android; this reviewer independently inspected their evidence plus own packaged/source/SQL/engine fixtures.",
+        "Physical Galaxy Tab A SM-T290/LineageOS, minimumAPI23 runtime, TalkBack, low-memory hardware performance and iOS remain unverified.",
+        "All3,352frozen source records and price metadata were compared byte-for-byte; this was not a fresh audit of3,352source webpages. The crafting library remains156items/135recipes with144canonical mappings, not3,352supportedcraftables.",
+        "All6,704rendered-record captures were checked automatically;32representative bound PNGs and the single PDF page were manually inspected. Other scroll positions and every accessibility configuration were not manually inspected.",
+        "Native PDF remains plain-text export: the original source table uses literal pipes and a technical Source transcription unverified line remains. Readability/variant quotes/notes passed; polished tabular layout and source-status copy are existing future presentation work.",
+        "Arbitrary custom campaign requirement retirement is unsupported: a custom proficiency string saved from an imported generation must not disappear without an explicit future compatibility/save-migration policy. Current shipped vocabulary is retained; add a two-generation import/select/retire negative test before supporting that operation.",
+        "Owned customized instances cannot flatten into ordinary canonical transfers; removal/salvage and a general custom recipe composer remain outside this release. Save-budget tests are bounded, not proof of unlimited storage."
+      ]
+    },
+    {
+      "personality": "Device & Platform Reviewer",
+      "verdict": "passed_with_limits",
+      "reports": [
+        {
+          "path": "apps/crafttable/reviews/panel-0.7.0/experience/device-platform.json",
+          "sha256": "37aa2c63220677c091a1542d7b39c0edd49582f18edaa562995f173b1cb44478"
+        },
+        {
+          "path": "apps/crafttable/reviews/panel-0.7.0/experience/patch-recheck.json",
+          "sha256": "b415f9ef9f1d8f9c90fcd5fb0761d5e03dbfc89b4a49f06402847e71a85b6809"
+        }
+      ],
+      "acceptance": {
+        "path": "apps/crafttable/reviews/panel-0.7.0/experience/patch-recheck.json",
+        "sha256": "b415f9ef9f1d8f9c90fcd5fb0761d5e03dbfc89b4a49f06402847e71a85b6809",
+        "pointer": "/per_lens_verdicts/Device & Platform Reviewer/verdict",
+        "value": "passed_with_limits"
+      },
+      "features": {
+        "discovery-filters": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "All 135 recipe routes remain available; all 3,352 catalog IDs are covered by the final 311 actual filter compositions. Magic+BG3 returns 1,024 and Magic+Varies returns five. Family index/metadata now agree."
+        },
+        "ingredient-item-cards": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "The identical database retains 149 offline crafting cards and 3,352 frozen source records. All 6,704 wide/compact rendered-record captures passed; 32 separately bound representative PNGs were manually inspected. Canonical and five local gear cards remain distinct."
+        },
+        "workshop-setup": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "Actual Android setup/draft/error-retry controls and all tool/physical-material gates passed. Dirty workshop fields block library actions without discarding typed values; crafting permission does not imply armor training."
+        },
+        "inventory-protection": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "Own isolated controls cover protected/reserved bases and materials across all 25 supported armor profiles. Current native/UI regressions preserve stack-to-instance conservation; immutable reference tables never own player inventory."
+        },
+        "recursive-crafting-rules": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "Own extracted final-engine controls pass all 135 positive and empty-ledger negative routes. Prepared launcher takes 64 hours and recursive chain 104. All 26 native BG3 dialogs preserve recipe-known/out-of-combat/tabletop approval boundaries."
+        },
+        "plans-gathering": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "Saved goals allocate shared stock once; 51 upgrade routes and competing launcher goals conserve their chassis. Final actual Android planning/gathering/shopping controls and both end-to-end crafting journeys passed."
+        },
+        "timed-projects": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "Current engine controls preserve original output/time/source agreements, install armor once at 16 hours and reject repeat completion. Three-batch controls across 51 enchantments yield exactly 153 outputs. Actual interrupted projects and restored backups passed."
+        },
+        "regional-daily-shops": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "All 11 shops retain regional selection and date-keyed inventory. Own Nov28 fixture reconciles 221 offers and 1–3 rotating finds per shop; actual regional/default/filter controls passed without changing the device clock."
+        },
+        "basket-pricing": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "All 156 effective crafting values and 144 canonical mappings reconcile. All 3,352 original price_json blobs remain byte-identical, separately from universal guide quotes. Typed Giant variants have explicit estimates; the unselected parent has no scalar quote."
+        },
+        "history-undo": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "Own completion→undo→completion and durable-receipt/history-compaction controls conserve ownership. Actual UI correction, old journal replay and process-death persistence passed; transfers do not become repeatable rewards."
+        },
+        "save-restore-lifecycle": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "Actual old-public-APK upgrade preserves seven private snapshots byte-for-byte; pending ordinary/armor progress and old receipts remain usable. Own populated published-v2 engine migration also preserves purchases, protection, plans and receipts. Final native updates leave private state untouched."
+        },
+        "exchange-deep-links": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "Final native interoperability covers every 3,352 ID: 144 supported identities transfer both ways, 3,208 unsupported identities reject safely, replay grants nothing and 288 transport receipts survive restart. Two real UI/native-confirmation journeys supplement bulk bridge checks."
+        },
+        "about-sources-credits": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "All 72 virtual documents/credits agree across APKs. Shared-library controls explain trust and compatibility; real SAF import, cancel, peer copy, rollback and recovery passed. Actual native Copy/PDF retains six estimates and notes; existing plain-text export polish limits remain explicit."
+        },
+        "armor-customization": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "All 25 supported profiles preserve one named owned suit, base enchantment, notes and source/rule snapshots. Native coherent Samurai armor-kind/category changes now reject before activation; fresh-engine validity alone no longer permits breaking old owned saves."
+        },
+        "shared-content-library": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "Both final APKs contain identical a3fd26 reference databases. Actual native 54-case admission/update tests pass in EACH app, including typed projections, real-engine authoring, ownership eligibility, leases, rollback and fault handling. SAF and real UI mismatch/sync/rollback/repair preserve private state; before-debit and provider-signature guards pass."
+        }
+      },
+      "limitations": [
+        "One delegated agent applied these fifteen named lenses sequentially; this is not fifteen independent agents. Root/dedicated Builder_Custom operated Android; this reviewer independently inspected their evidence plus own packaged/source/SQL/engine fixtures.",
+        "Physical Galaxy Tab A SM-T290/LineageOS, minimumAPI23 runtime, TalkBack, low-memory hardware performance and iOS remain unverified.",
+        "All3,352frozen source records and price metadata were compared byte-for-byte; this was not a fresh audit of3,352source webpages. The crafting library remains156items/135recipes with144canonical mappings, not3,352supportedcraftables.",
+        "All6,704rendered-record captures were checked automatically;32representative bound PNGs and the single PDF page were manually inspected. Other scroll positions and every accessibility configuration were not manually inspected.",
+        "Native PDF remains plain-text export: the original source table uses literal pipes and a technical Source transcription unverified line remains. Readability/variant quotes/notes passed; polished tabular layout and source-status copy are existing future presentation work.",
+        "Arbitrary custom campaign requirement retirement is unsupported: a custom proficiency string saved from an imported generation must not disappear without an explicit future compatibility/save-migration policy. Current shipped vocabulary is retained; add a two-generation import/select/retire negative test before supporting that operation.",
+        "Owned customized instances cannot flatten into ordinary canonical transfers; removal/salvage and a general custom recipe composer remain outside this release. Save-budget tests are bounded, not proof of unlimited storage."
+      ]
+    },
+    {
+      "personality": "Distracted Player",
+      "verdict": "passed_with_limits",
+      "reports": [
+        {
+          "path": "apps/crafttable/reviews/panel-0.7.0/experience/distracted-player.json",
+          "sha256": "9a68b417c93833f90d9def5b7593a680c333da6fbb578bbe15d35fd61038075f"
+        },
+        {
+          "path": "apps/crafttable/reviews/panel-0.7.0/experience/patch-recheck.json",
+          "sha256": "b415f9ef9f1d8f9c90fcd5fb0761d5e03dbfc89b4a49f06402847e71a85b6809"
+        }
+      ],
+      "acceptance": {
+        "path": "apps/crafttable/reviews/panel-0.7.0/experience/patch-recheck.json",
+        "sha256": "b415f9ef9f1d8f9c90fcd5fb0761d5e03dbfc89b4a49f06402847e71a85b6809",
+        "pointer": "/per_lens_verdicts/Distracted Player/verdict",
+        "value": "passed_with_limits"
+      },
+      "features": {
+        "discovery-filters": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "All 135 recipe routes remain available; all 3,352 catalog IDs are covered by the final 311 actual filter compositions. Magic+BG3 returns 1,024 and Magic+Varies returns five. Family index/metadata now agree."
+        },
+        "ingredient-item-cards": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "The identical database retains 149 offline crafting cards and 3,352 frozen source records. All 6,704 wide/compact rendered-record captures passed; 32 separately bound representative PNGs were manually inspected. Canonical and five local gear cards remain distinct."
+        },
+        "workshop-setup": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "Actual Android setup/draft/error-retry controls and all tool/physical-material gates passed. Dirty workshop fields block library actions without discarding typed values; crafting permission does not imply armor training."
+        },
+        "inventory-protection": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "Own isolated controls cover protected/reserved bases and materials across all 25 supported armor profiles. Current native/UI regressions preserve stack-to-instance conservation; immutable reference tables never own player inventory."
+        },
+        "recursive-crafting-rules": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "Own extracted final-engine controls pass all 135 positive and empty-ledger negative routes. Prepared launcher takes 64 hours and recursive chain 104. All 26 native BG3 dialogs preserve recipe-known/out-of-combat/tabletop approval boundaries."
+        },
+        "plans-gathering": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "Saved goals allocate shared stock once; 51 upgrade routes and competing launcher goals conserve their chassis. Final actual Android planning/gathering/shopping controls and both end-to-end crafting journeys passed."
+        },
+        "timed-projects": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "Current engine controls preserve original output/time/source agreements, install armor once at 16 hours and reject repeat completion. Three-batch controls across 51 enchantments yield exactly 153 outputs. Actual interrupted projects and restored backups passed."
+        },
+        "regional-daily-shops": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "All 11 shops retain regional selection and date-keyed inventory. Own Nov28 fixture reconciles 221 offers and 1–3 rotating finds per shop; actual regional/default/filter controls passed without changing the device clock."
+        },
+        "basket-pricing": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "All 156 effective crafting values and 144 canonical mappings reconcile. All 3,352 original price_json blobs remain byte-identical, separately from universal guide quotes. Typed Giant variants have explicit estimates; the unselected parent has no scalar quote."
+        },
+        "history-undo": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "Own completion→undo→completion and durable-receipt/history-compaction controls conserve ownership. Actual UI correction, old journal replay and process-death persistence passed; transfers do not become repeatable rewards."
+        },
+        "save-restore-lifecycle": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "Actual old-public-APK upgrade preserves seven private snapshots byte-for-byte; pending ordinary/armor progress and old receipts remain usable. Own populated published-v2 engine migration also preserves purchases, protection, plans and receipts. Final native updates leave private state untouched."
+        },
+        "exchange-deep-links": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "Final native interoperability covers every 3,352 ID: 144 supported identities transfer both ways, 3,208 unsupported identities reject safely, replay grants nothing and 288 transport receipts survive restart. Two real UI/native-confirmation journeys supplement bulk bridge checks."
+        },
+        "about-sources-credits": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "All 72 virtual documents/credits agree across APKs. Shared-library controls explain trust and compatibility; real SAF import, cancel, peer copy, rollback and recovery passed. Actual native Copy/PDF retains six estimates and notes; existing plain-text export polish limits remain explicit."
+        },
+        "armor-customization": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "All 25 supported profiles preserve one named owned suit, base enchantment, notes and source/rule snapshots. Native coherent Samurai armor-kind/category changes now reject before activation; fresh-engine validity alone no longer permits breaking old owned saves."
+        },
+        "shared-content-library": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "Both final APKs contain identical a3fd26 reference databases. Actual native 54-case admission/update tests pass in EACH app, including typed projections, real-engine authoring, ownership eligibility, leases, rollback and fault handling. SAF and real UI mismatch/sync/rollback/repair preserve private state; before-debit and provider-signature guards pass."
+        }
+      },
+      "limitations": [
+        "One delegated agent applied these fifteen named lenses sequentially; this is not fifteen independent agents. Root/dedicated Builder_Custom operated Android; this reviewer independently inspected their evidence plus own packaged/source/SQL/engine fixtures.",
+        "Physical Galaxy Tab A SM-T290/LineageOS, minimumAPI23 runtime, TalkBack, low-memory hardware performance and iOS remain unverified.",
+        "All3,352frozen source records and price metadata were compared byte-for-byte; this was not a fresh audit of3,352source webpages. The crafting library remains156items/135recipes with144canonical mappings, not3,352supportedcraftables.",
+        "All6,704rendered-record captures were checked automatically;32representative bound PNGs and the single PDF page were manually inspected. Other scroll positions and every accessibility configuration were not manually inspected.",
+        "Native PDF remains plain-text export: the original source table uses literal pipes and a technical Source transcription unverified line remains. Readability/variant quotes/notes passed; polished tabular layout and source-status copy are existing future presentation work.",
+        "Arbitrary custom campaign requirement retirement is unsupported: a custom proficiency string saved from an imported generation must not disappear without an explicit future compatibility/save-migration policy. Current shipped vocabulary is retained; add a two-generation import/select/retire negative test before supporting that operation.",
+        "Owned customized instances cannot flatten into ordinary canonical transfers; removal/salvage and a general custom recipe composer remain outside this release. Save-budget tests are bounded, not proof of unlimited storage."
+      ]
+    },
+    {
+      "personality": "Visual Presentation",
+      "verdict": "passed_with_limits",
+      "reports": [
+        {
+          "path": "apps/crafttable/reviews/panel-0.7.0/experience/visual-presentation.json",
+          "sha256": "c2c57d2073e600ea062d3bcf9e845c7c1cd9636570626e5ca595eff7e468866a"
+        },
+        {
+          "path": "apps/crafttable/reviews/panel-0.7.0/experience/patch-recheck.json",
+          "sha256": "b415f9ef9f1d8f9c90fcd5fb0761d5e03dbfc89b4a49f06402847e71a85b6809"
+        }
+      ],
+      "acceptance": {
+        "path": "apps/crafttable/reviews/panel-0.7.0/experience/patch-recheck.json",
+        "sha256": "b415f9ef9f1d8f9c90fcd5fb0761d5e03dbfc89b4a49f06402847e71a85b6809",
+        "pointer": "/per_lens_verdicts/Visual Presentation/verdict",
+        "value": "passed_with_limits"
+      },
+      "features": {
+        "discovery-filters": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "All 135 recipe routes remain available; all 3,352 catalog IDs are covered by the final 311 actual filter compositions. Magic+BG3 returns 1,024 and Magic+Varies returns five. Family index/metadata now agree."
+        },
+        "ingredient-item-cards": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "The identical database retains 149 offline crafting cards and 3,352 frozen source records. All 6,704 wide/compact rendered-record captures passed; 32 separately bound representative PNGs were manually inspected. Canonical and five local gear cards remain distinct."
+        },
+        "workshop-setup": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "Actual Android setup/draft/error-retry controls and all tool/physical-material gates passed. Dirty workshop fields block library actions without discarding typed values; crafting permission does not imply armor training."
+        },
+        "inventory-protection": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "Own isolated controls cover protected/reserved bases and materials across all 25 supported armor profiles. Current native/UI regressions preserve stack-to-instance conservation; immutable reference tables never own player inventory."
+        },
+        "recursive-crafting-rules": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "Own extracted final-engine controls pass all 135 positive and empty-ledger negative routes. Prepared launcher takes 64 hours and recursive chain 104. All 26 native BG3 dialogs preserve recipe-known/out-of-combat/tabletop approval boundaries."
+        },
+        "plans-gathering": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "Saved goals allocate shared stock once; 51 upgrade routes and competing launcher goals conserve their chassis. Final actual Android planning/gathering/shopping controls and both end-to-end crafting journeys passed."
+        },
+        "timed-projects": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "Current engine controls preserve original output/time/source agreements, install armor once at 16 hours and reject repeat completion. Three-batch controls across 51 enchantments yield exactly 153 outputs. Actual interrupted projects and restored backups passed."
+        },
+        "regional-daily-shops": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "All 11 shops retain regional selection and date-keyed inventory. Own Nov28 fixture reconciles 221 offers and 1–3 rotating finds per shop; actual regional/default/filter controls passed without changing the device clock."
+        },
+        "basket-pricing": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "All 156 effective crafting values and 144 canonical mappings reconcile. All 3,352 original price_json blobs remain byte-identical, separately from universal guide quotes. Typed Giant variants have explicit estimates; the unselected parent has no scalar quote."
+        },
+        "history-undo": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "Own completion→undo→completion and durable-receipt/history-compaction controls conserve ownership. Actual UI correction, old journal replay and process-death persistence passed; transfers do not become repeatable rewards."
+        },
+        "save-restore-lifecycle": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "Actual old-public-APK upgrade preserves seven private snapshots byte-for-byte; pending ordinary/armor progress and old receipts remain usable. Own populated published-v2 engine migration also preserves purchases, protection, plans and receipts. Final native updates leave private state untouched."
+        },
+        "exchange-deep-links": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "Final native interoperability covers every 3,352 ID: 144 supported identities transfer both ways, 3,208 unsupported identities reject safely, replay grants nothing and 288 transport receipts survive restart. Two real UI/native-confirmation journeys supplement bulk bridge checks."
+        },
+        "about-sources-credits": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "All 72 virtual documents/credits agree across APKs. Shared-library controls explain trust and compatibility; real SAF import, cancel, peer copy, rollback and recovery passed. Actual native Copy/PDF retains six estimates and notes; existing plain-text export polish limits remain explicit."
+        },
+        "armor-customization": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "All 25 supported profiles preserve one named owned suit, base enchantment, notes and source/rule snapshots. Native coherent Samurai armor-kind/category changes now reject before activation; fresh-engine validity alone no longer permits breaking old owned saves."
+        },
+        "shared-content-library": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "Both final APKs contain identical a3fd26 reference databases. Actual native 54-case admission/update tests pass in EACH app, including typed projections, real-engine authoring, ownership eligibility, leases, rollback and fault handling. SAF and real UI mismatch/sync/rollback/repair preserve private state; before-debit and provider-signature guards pass."
+        }
+      },
+      "limitations": [
+        "One delegated agent applied these fifteen named lenses sequentially; this is not fifteen independent agents. Root/dedicated Builder_Custom operated Android; this reviewer independently inspected their evidence plus own packaged/source/SQL/engine fixtures.",
+        "Physical Galaxy Tab A SM-T290/LineageOS, minimumAPI23 runtime, TalkBack, low-memory hardware performance and iOS remain unverified.",
+        "All3,352frozen source records and price metadata were compared byte-for-byte; this was not a fresh audit of3,352source webpages. The crafting library remains156items/135recipes with144canonical mappings, not3,352supportedcraftables.",
+        "All6,704rendered-record captures were checked automatically;32representative bound PNGs and the single PDF page were manually inspected. Other scroll positions and every accessibility configuration were not manually inspected.",
+        "Native PDF remains plain-text export: the original source table uses literal pipes and a technical Source transcription unverified line remains. Readability/variant quotes/notes passed; polished tabular layout and source-status copy are existing future presentation work.",
+        "Arbitrary custom campaign requirement retirement is unsupported: a custom proficiency string saved from an imported generation must not disappear without an explicit future compatibility/save-migration policy. Current shipped vocabulary is retained; add a two-generation import/select/retire negative test before supporting that operation.",
+        "Owned customized instances cannot flatten into ordinary canonical transfers; removal/salvage and a general custom recipe composer remain outside this release. Save-budget tests are bounded, not proof of unlimited storage."
+      ]
+    },
+    {
+      "personality": "Campaign Tinkerer",
+      "verdict": "passed_with_limits",
+      "reports": [
+        {
+          "path": "apps/crafttable/reviews/panel-0.7.0/integrity/campaign-tinkerer.json",
+          "sha256": "dddec68543a417c07ffbd9eecaf0abd749786f81898554b5bf32238bb83f4050"
+        },
+        {
+          "path": "apps/crafttable/reviews/panel-0.7.0/integrity/patch-recheck.json",
+          "sha256": "68841f9e16dee636cfe850fc09f4c1899fff90cd78657809387ed708df6b1bf7"
+        }
+      ],
+      "acceptance": {
+        "path": "apps/crafttable/reviews/panel-0.7.0/integrity/patch-recheck.json",
+        "sha256": "68841f9e16dee636cfe850fc09f4c1899fff90cd78657809387ed708df6b1bf7",
+        "pointer": "/per_lens_verdicts/Campaign Tinkerer/verdict",
+        "value": "passed_with_limits"
+      },
+      "features": {
+        "discovery-filters": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "All 135 recipe routes remain available; all 3,352 catalog IDs are covered by the final 311 actual filter compositions. Magic+BG3 returns 1,024 and Magic+Varies returns five. Family index/metadata now agree."
+        },
+        "ingredient-item-cards": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "The identical database retains 149 offline crafting cards and 3,352 frozen source records. All 6,704 wide/compact rendered-record captures passed; 32 separately bound representative PNGs were manually inspected. Canonical and five local gear cards remain distinct."
+        },
+        "workshop-setup": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "Actual Android setup/draft/error-retry controls and all tool/physical-material gates passed. Dirty workshop fields block library actions without discarding typed values; crafting permission does not imply armor training."
+        },
+        "inventory-protection": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "Own isolated controls cover protected/reserved bases and materials across all 25 supported armor profiles. Current native/UI regressions preserve stack-to-instance conservation; immutable reference tables never own player inventory."
+        },
+        "recursive-crafting-rules": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "Own extracted final-engine controls pass all 135 positive and empty-ledger negative routes. Prepared launcher takes 64 hours and recursive chain 104. All 26 native BG3 dialogs preserve recipe-known/out-of-combat/tabletop approval boundaries."
+        },
+        "plans-gathering": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "Saved goals allocate shared stock once; 51 upgrade routes and competing launcher goals conserve their chassis. Final actual Android planning/gathering/shopping controls and both end-to-end crafting journeys passed."
+        },
+        "timed-projects": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "Current engine controls preserve original output/time/source agreements, install armor once at 16 hours and reject repeat completion. Three-batch controls across 51 enchantments yield exactly 153 outputs. Actual interrupted projects and restored backups passed."
+        },
+        "regional-daily-shops": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "All 11 shops retain regional selection and date-keyed inventory. Own Nov28 fixture reconciles 221 offers and 1–3 rotating finds per shop; actual regional/default/filter controls passed without changing the device clock."
+        },
+        "basket-pricing": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "All 156 effective crafting values and 144 canonical mappings reconcile. All 3,352 original price_json blobs remain byte-identical, separately from universal guide quotes. Typed Giant variants have explicit estimates; the unselected parent has no scalar quote."
+        },
+        "history-undo": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "Own completion→undo→completion and durable-receipt/history-compaction controls conserve ownership. Actual UI correction, old journal replay and process-death persistence passed; transfers do not become repeatable rewards."
+        },
+        "save-restore-lifecycle": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "Actual old-public-APK upgrade preserves seven private snapshots byte-for-byte; pending ordinary/armor progress and old receipts remain usable. Own populated published-v2 engine migration also preserves purchases, protection, plans and receipts. Final native updates leave private state untouched."
+        },
+        "exchange-deep-links": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "Final native interoperability covers every 3,352 ID: 144 supported identities transfer both ways, 3,208 unsupported identities reject safely, replay grants nothing and 288 transport receipts survive restart. Two real UI/native-confirmation journeys supplement bulk bridge checks."
+        },
+        "about-sources-credits": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "All 72 virtual documents/credits agree across APKs. Shared-library controls explain trust and compatibility; real SAF import, cancel, peer copy, rollback and recovery passed. Actual native Copy/PDF retains six estimates and notes; existing plain-text export polish limits remain explicit."
+        },
+        "armor-customization": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "All 25 supported profiles preserve one named owned suit, base enchantment, notes and source/rule snapshots. Native coherent Samurai armor-kind/category changes now reject before activation; fresh-engine validity alone no longer permits breaking old owned saves."
+        },
+        "shared-content-library": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "Both final APKs contain identical a3fd26 reference databases. Actual native 54-case admission/update tests pass in EACH app, including typed projections, real-engine authoring, ownership eligibility, leases, rollback and fault handling. SAF and real UI mismatch/sync/rollback/repair preserve private state; before-debit and provider-signature guards pass."
+        }
+      },
+      "limitations": [
+        "One delegated agent applied these fifteen named lenses sequentially; this is not fifteen independent agents. Root/dedicated Builder_Custom operated Android; this reviewer independently inspected their evidence plus own packaged/source/SQL/engine fixtures.",
+        "Physical Galaxy Tab A SM-T290/LineageOS, minimumAPI23 runtime, TalkBack, low-memory hardware performance and iOS remain unverified.",
+        "All3,352frozen source records and price metadata were compared byte-for-byte; this was not a fresh audit of3,352source webpages. The crafting library remains156items/135recipes with144canonical mappings, not3,352supportedcraftables.",
+        "All6,704rendered-record captures were checked automatically;32representative bound PNGs and the single PDF page were manually inspected. Other scroll positions and every accessibility configuration were not manually inspected.",
+        "Native PDF remains plain-text export: the original source table uses literal pipes and a technical Source transcription unverified line remains. Readability/variant quotes/notes passed; polished tabular layout and source-status copy are existing future presentation work.",
+        "Arbitrary custom campaign requirement retirement is unsupported: a custom proficiency string saved from an imported generation must not disappear without an explicit future compatibility/save-migration policy. Current shipped vocabulary is retained; add a two-generation import/select/retire negative test before supporting that operation.",
+        "Owned customized instances cannot flatten into ordinary canonical transfers; removal/salvage and a general custom recipe composer remain outside this release. Save-budget tests are bounded, not proof of unlimited storage."
+      ]
+    },
+    {
+      "personality": "Database Admin",
+      "verdict": "passed_with_limits",
+      "reports": [
+        {
+          "path": "apps/crafttable/reviews/panel-0.7.0/integrity/database-admin.json",
+          "sha256": "cb865017d54d16830b7a54b03336f8c10f13c242d45fd042c38077da84f86691"
+        },
+        {
+          "path": "apps/crafttable/reviews/panel-0.7.0/integrity/patch-recheck.json",
+          "sha256": "68841f9e16dee636cfe850fc09f4c1899fff90cd78657809387ed708df6b1bf7"
+        }
+      ],
+      "acceptance": {
+        "path": "apps/crafttable/reviews/panel-0.7.0/integrity/patch-recheck.json",
+        "sha256": "68841f9e16dee636cfe850fc09f4c1899fff90cd78657809387ed708df6b1bf7",
+        "pointer": "/per_lens_verdicts/Database Admin/verdict",
+        "value": "passed_with_limits"
+      },
+      "features": {
+        "discovery-filters": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "All 135 recipe routes remain available; all 3,352 catalog IDs are covered by the final 311 actual filter compositions. Magic+BG3 returns 1,024 and Magic+Varies returns five. Family index/metadata now agree."
+        },
+        "ingredient-item-cards": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "The identical database retains 149 offline crafting cards and 3,352 frozen source records. All 6,704 wide/compact rendered-record captures passed; 32 separately bound representative PNGs were manually inspected. Canonical and five local gear cards remain distinct."
+        },
+        "workshop-setup": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "Actual Android setup/draft/error-retry controls and all tool/physical-material gates passed. Dirty workshop fields block library actions without discarding typed values; crafting permission does not imply armor training."
+        },
+        "inventory-protection": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "Own isolated controls cover protected/reserved bases and materials across all 25 supported armor profiles. Current native/UI regressions preserve stack-to-instance conservation; immutable reference tables never own player inventory."
+        },
+        "recursive-crafting-rules": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "Own extracted final-engine controls pass all 135 positive and empty-ledger negative routes. Prepared launcher takes 64 hours and recursive chain 104. All 26 native BG3 dialogs preserve recipe-known/out-of-combat/tabletop approval boundaries."
+        },
+        "plans-gathering": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "Saved goals allocate shared stock once; 51 upgrade routes and competing launcher goals conserve their chassis. Final actual Android planning/gathering/shopping controls and both end-to-end crafting journeys passed."
+        },
+        "timed-projects": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "Current engine controls preserve original output/time/source agreements, install armor once at 16 hours and reject repeat completion. Three-batch controls across 51 enchantments yield exactly 153 outputs. Actual interrupted projects and restored backups passed."
+        },
+        "regional-daily-shops": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "All 11 shops retain regional selection and date-keyed inventory. Own Nov28 fixture reconciles 221 offers and 1–3 rotating finds per shop; actual regional/default/filter controls passed without changing the device clock."
+        },
+        "basket-pricing": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "All 156 effective crafting values and 144 canonical mappings reconcile. All 3,352 original price_json blobs remain byte-identical, separately from universal guide quotes. Typed Giant variants have explicit estimates; the unselected parent has no scalar quote."
+        },
+        "history-undo": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "Own completion→undo→completion and durable-receipt/history-compaction controls conserve ownership. Actual UI correction, old journal replay and process-death persistence passed; transfers do not become repeatable rewards."
+        },
+        "save-restore-lifecycle": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "Actual old-public-APK upgrade preserves seven private snapshots byte-for-byte; pending ordinary/armor progress and old receipts remain usable. Own populated published-v2 engine migration also preserves purchases, protection, plans and receipts. Final native updates leave private state untouched."
+        },
+        "exchange-deep-links": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "Final native interoperability covers every 3,352 ID: 144 supported identities transfer both ways, 3,208 unsupported identities reject safely, replay grants nothing and 288 transport receipts survive restart. Two real UI/native-confirmation journeys supplement bulk bridge checks."
+        },
+        "about-sources-credits": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "All 72 virtual documents/credits agree across APKs. Shared-library controls explain trust and compatibility; real SAF import, cancel, peer copy, rollback and recovery passed. Actual native Copy/PDF retains six estimates and notes; existing plain-text export polish limits remain explicit."
+        },
+        "armor-customization": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "All 25 supported profiles preserve one named owned suit, base enchantment, notes and source/rule snapshots. Native coherent Samurai armor-kind/category changes now reject before activation; fresh-engine validity alone no longer permits breaking old owned saves."
+        },
+        "shared-content-library": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "Both final APKs contain identical a3fd26 reference databases. Actual native 54-case admission/update tests pass in EACH app, including typed projections, real-engine authoring, ownership eligibility, leases, rollback and fault handling. SAF and real UI mismatch/sync/rollback/repair preserve private state; before-debit and provider-signature guards pass."
+        }
+      },
+      "limitations": [
+        "One delegated agent applied these fifteen named lenses sequentially; this is not fifteen independent agents. Root/dedicated Builder_Custom operated Android; this reviewer independently inspected their evidence plus own packaged/source/SQL/engine fixtures.",
+        "Physical Galaxy Tab A SM-T290/LineageOS, minimumAPI23 runtime, TalkBack, low-memory hardware performance and iOS remain unverified.",
+        "All3,352frozen source records and price metadata were compared byte-for-byte; this was not a fresh audit of3,352source webpages. The crafting library remains156items/135recipes with144canonical mappings, not3,352supportedcraftables.",
+        "All6,704rendered-record captures were checked automatically;32representative bound PNGs and the single PDF page were manually inspected. Other scroll positions and every accessibility configuration were not manually inspected.",
+        "Native PDF remains plain-text export: the original source table uses literal pipes and a technical Source transcription unverified line remains. Readability/variant quotes/notes passed; polished tabular layout and source-status copy are existing future presentation work.",
+        "Arbitrary custom campaign requirement retirement is unsupported: a custom proficiency string saved from an imported generation must not disappear without an explicit future compatibility/save-migration policy. Current shipped vocabulary is retained; add a two-generation import/select/retire negative test before supporting that operation.",
+        "Owned customized instances cannot flatten into ordinary canonical transfers; removal/salvage and a general custom recipe composer remain outside this release. Save-budget tests are bounded, not proof of unlimited storage."
+      ]
+    },
+    {
+      "personality": "Exploit Hunter",
+      "verdict": "passed_with_limits",
+      "reports": [
+        {
+          "path": "apps/crafttable/reviews/panel-0.7.0/integrity/exploit-hunter.json",
+          "sha256": "e972d08e69dfb82bbbe91ecaa53edbd15da163170237711239123771060eade5"
+        },
+        {
+          "path": "apps/crafttable/reviews/panel-0.7.0/integrity/patch-recheck.json",
+          "sha256": "68841f9e16dee636cfe850fc09f4c1899fff90cd78657809387ed708df6b1bf7"
+        }
+      ],
+      "acceptance": {
+        "path": "apps/crafttable/reviews/panel-0.7.0/integrity/patch-recheck.json",
+        "sha256": "68841f9e16dee636cfe850fc09f4c1899fff90cd78657809387ed708df6b1bf7",
+        "pointer": "/per_lens_verdicts/Exploit Hunter/verdict",
+        "value": "passed_with_limits"
+      },
+      "features": {
+        "discovery-filters": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "All 135 recipe routes remain available; all 3,352 catalog IDs are covered by the final 311 actual filter compositions. Magic+BG3 returns 1,024 and Magic+Varies returns five. Family index/metadata now agree."
+        },
+        "ingredient-item-cards": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "The identical database retains 149 offline crafting cards and 3,352 frozen source records. All 6,704 wide/compact rendered-record captures passed; 32 separately bound representative PNGs were manually inspected. Canonical and five local gear cards remain distinct."
+        },
+        "workshop-setup": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "Actual Android setup/draft/error-retry controls and all tool/physical-material gates passed. Dirty workshop fields block library actions without discarding typed values; crafting permission does not imply armor training."
+        },
+        "inventory-protection": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "Own isolated controls cover protected/reserved bases and materials across all 25 supported armor profiles. Current native/UI regressions preserve stack-to-instance conservation; immutable reference tables never own player inventory."
+        },
+        "recursive-crafting-rules": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "Own extracted final-engine controls pass all 135 positive and empty-ledger negative routes. Prepared launcher takes 64 hours and recursive chain 104. All 26 native BG3 dialogs preserve recipe-known/out-of-combat/tabletop approval boundaries."
+        },
+        "plans-gathering": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "Saved goals allocate shared stock once; 51 upgrade routes and competing launcher goals conserve their chassis. Final actual Android planning/gathering/shopping controls and both end-to-end crafting journeys passed."
+        },
+        "timed-projects": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "Current engine controls preserve original output/time/source agreements, install armor once at 16 hours and reject repeat completion. Three-batch controls across 51 enchantments yield exactly 153 outputs. Actual interrupted projects and restored backups passed."
+        },
+        "regional-daily-shops": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "All 11 shops retain regional selection and date-keyed inventory. Own Nov28 fixture reconciles 221 offers and 1–3 rotating finds per shop; actual regional/default/filter controls passed without changing the device clock."
+        },
+        "basket-pricing": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "All 156 effective crafting values and 144 canonical mappings reconcile. All 3,352 original price_json blobs remain byte-identical, separately from universal guide quotes. Typed Giant variants have explicit estimates; the unselected parent has no scalar quote."
+        },
+        "history-undo": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "Own completion→undo→completion and durable-receipt/history-compaction controls conserve ownership. Actual UI correction, old journal replay and process-death persistence passed; transfers do not become repeatable rewards."
+        },
+        "save-restore-lifecycle": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "Actual old-public-APK upgrade preserves seven private snapshots byte-for-byte; pending ordinary/armor progress and old receipts remain usable. Own populated published-v2 engine migration also preserves purchases, protection, plans and receipts. Final native updates leave private state untouched."
+        },
+        "exchange-deep-links": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "Final native interoperability covers every 3,352 ID: 144 supported identities transfer both ways, 3,208 unsupported identities reject safely, replay grants nothing and 288 transport receipts survive restart. Two real UI/native-confirmation journeys supplement bulk bridge checks."
+        },
+        "about-sources-credits": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "All 72 virtual documents/credits agree across APKs. Shared-library controls explain trust and compatibility; real SAF import, cancel, peer copy, rollback and recovery passed. Actual native Copy/PDF retains six estimates and notes; existing plain-text export polish limits remain explicit."
+        },
+        "armor-customization": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "All 25 supported profiles preserve one named owned suit, base enchantment, notes and source/rule snapshots. Native coherent Samurai armor-kind/category changes now reject before activation; fresh-engine validity alone no longer permits breaking old owned saves."
+        },
+        "shared-content-library": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "Both final APKs contain identical a3fd26 reference databases. Actual native 54-case admission/update tests pass in EACH app, including typed projections, real-engine authoring, ownership eligibility, leases, rollback and fault handling. SAF and real UI mismatch/sync/rollback/repair preserve private state; before-debit and provider-signature guards pass."
+        }
+      },
+      "limitations": [
+        "One delegated agent applied these fifteen named lenses sequentially; this is not fifteen independent agents. Root/dedicated Builder_Custom operated Android; this reviewer independently inspected their evidence plus own packaged/source/SQL/engine fixtures.",
+        "Physical Galaxy Tab A SM-T290/LineageOS, minimumAPI23 runtime, TalkBack, low-memory hardware performance and iOS remain unverified.",
+        "All3,352frozen source records and price metadata were compared byte-for-byte; this was not a fresh audit of3,352source webpages. The crafting library remains156items/135recipes with144canonical mappings, not3,352supportedcraftables.",
+        "All6,704rendered-record captures were checked automatically;32representative bound PNGs and the single PDF page were manually inspected. Other scroll positions and every accessibility configuration were not manually inspected.",
+        "Native PDF remains plain-text export: the original source table uses literal pipes and a technical Source transcription unverified line remains. Readability/variant quotes/notes passed; polished tabular layout and source-status copy are existing future presentation work.",
+        "Arbitrary custom campaign requirement retirement is unsupported: a custom proficiency string saved from an imported generation must not disappear without an explicit future compatibility/save-migration policy. Current shipped vocabulary is retained; add a two-generation import/select/retire negative test before supporting that operation.",
+        "Owned customized instances cannot flatten into ordinary canonical transfers; removal/salvage and a general custom recipe composer remain outside this release. Save-budget tests are bounded, not proof of unlimited storage."
+      ]
+    },
+    {
+      "personality": "Quartermaster",
+      "verdict": "passed_with_limits",
+      "reports": [
+        {
+          "path": "apps/crafttable/reviews/panel-0.7.0/integrity/quartermaster.json",
+          "sha256": "8292502e9c214d1653f915b73af8adf05109ffc74aa86fc62bb083d3c11ef278"
+        },
+        {
+          "path": "apps/crafttable/reviews/panel-0.7.0/integrity/patch-recheck.json",
+          "sha256": "68841f9e16dee636cfe850fc09f4c1899fff90cd78657809387ed708df6b1bf7"
+        }
+      ],
+      "acceptance": {
+        "path": "apps/crafttable/reviews/panel-0.7.0/integrity/patch-recheck.json",
+        "sha256": "68841f9e16dee636cfe850fc09f4c1899fff90cd78657809387ed708df6b1bf7",
+        "pointer": "/per_lens_verdicts/Quartermaster/verdict",
+        "value": "passed_with_limits"
+      },
+      "features": {
+        "discovery-filters": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "All 135 recipe routes remain available; all 3,352 catalog IDs are covered by the final 311 actual filter compositions. Magic+BG3 returns 1,024 and Magic+Varies returns five. Family index/metadata now agree."
+        },
+        "ingredient-item-cards": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "The identical database retains 149 offline crafting cards and 3,352 frozen source records. All 6,704 wide/compact rendered-record captures passed; 32 separately bound representative PNGs were manually inspected. Canonical and five local gear cards remain distinct."
+        },
+        "workshop-setup": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "Actual Android setup/draft/error-retry controls and all tool/physical-material gates passed. Dirty workshop fields block library actions without discarding typed values; crafting permission does not imply armor training."
+        },
+        "inventory-protection": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "Own isolated controls cover protected/reserved bases and materials across all 25 supported armor profiles. Current native/UI regressions preserve stack-to-instance conservation; immutable reference tables never own player inventory."
+        },
+        "recursive-crafting-rules": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "Own extracted final-engine controls pass all 135 positive and empty-ledger negative routes. Prepared launcher takes 64 hours and recursive chain 104. All 26 native BG3 dialogs preserve recipe-known/out-of-combat/tabletop approval boundaries."
+        },
+        "plans-gathering": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "Saved goals allocate shared stock once; 51 upgrade routes and competing launcher goals conserve their chassis. Final actual Android planning/gathering/shopping controls and both end-to-end crafting journeys passed."
+        },
+        "timed-projects": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "Current engine controls preserve original output/time/source agreements, install armor once at 16 hours and reject repeat completion. Three-batch controls across 51 enchantments yield exactly 153 outputs. Actual interrupted projects and restored backups passed."
+        },
+        "regional-daily-shops": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "All 11 shops retain regional selection and date-keyed inventory. Own Nov28 fixture reconciles 221 offers and 1–3 rotating finds per shop; actual regional/default/filter controls passed without changing the device clock."
+        },
+        "basket-pricing": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "All 156 effective crafting values and 144 canonical mappings reconcile. All 3,352 original price_json blobs remain byte-identical, separately from universal guide quotes. Typed Giant variants have explicit estimates; the unselected parent has no scalar quote."
+        },
+        "history-undo": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "Own completion→undo→completion and durable-receipt/history-compaction controls conserve ownership. Actual UI correction, old journal replay and process-death persistence passed; transfers do not become repeatable rewards."
+        },
+        "save-restore-lifecycle": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "Actual old-public-APK upgrade preserves seven private snapshots byte-for-byte; pending ordinary/armor progress and old receipts remain usable. Own populated published-v2 engine migration also preserves purchases, protection, plans and receipts. Final native updates leave private state untouched."
+        },
+        "exchange-deep-links": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "Final native interoperability covers every 3,352 ID: 144 supported identities transfer both ways, 3,208 unsupported identities reject safely, replay grants nothing and 288 transport receipts survive restart. Two real UI/native-confirmation journeys supplement bulk bridge checks."
+        },
+        "about-sources-credits": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "All 72 virtual documents/credits agree across APKs. Shared-library controls explain trust and compatibility; real SAF import, cancel, peer copy, rollback and recovery passed. Actual native Copy/PDF retains six estimates and notes; existing plain-text export polish limits remain explicit."
+        },
+        "armor-customization": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "All 25 supported profiles preserve one named owned suit, base enchantment, notes and source/rule snapshots. Native coherent Samurai armor-kind/category changes now reject before activation; fresh-engine validity alone no longer permits breaking old owned saves."
+        },
+        "shared-content-library": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "Both final APKs contain identical a3fd26 reference databases. Actual native 54-case admission/update tests pass in EACH app, including typed projections, real-engine authoring, ownership eligibility, leases, rollback and fault handling. SAF and real UI mismatch/sync/rollback/repair preserve private state; before-debit and provider-signature guards pass."
+        }
+      },
+      "limitations": [
+        "One delegated agent applied these fifteen named lenses sequentially; this is not fifteen independent agents. Root/dedicated Builder_Custom operated Android; this reviewer independently inspected their evidence plus own packaged/source/SQL/engine fixtures.",
+        "Physical Galaxy Tab A SM-T290/LineageOS, minimumAPI23 runtime, TalkBack, low-memory hardware performance and iOS remain unverified.",
+        "All3,352frozen source records and price metadata were compared byte-for-byte; this was not a fresh audit of3,352source webpages. The crafting library remains156items/135recipes with144canonical mappings, not3,352supportedcraftables.",
+        "All6,704rendered-record captures were checked automatically;32representative bound PNGs and the single PDF page were manually inspected. Other scroll positions and every accessibility configuration were not manually inspected.",
+        "Native PDF remains plain-text export: the original source table uses literal pipes and a technical Source transcription unverified line remains. Readability/variant quotes/notes passed; polished tabular layout and source-status copy are existing future presentation work.",
+        "Arbitrary custom campaign requirement retirement is unsupported: a custom proficiency string saved from an imported generation must not disappear without an explicit future compatibility/save-migration policy. Current shipped vocabulary is retained; add a two-generation import/select/retire negative test before supporting that operation.",
+        "Owned customized instances cannot flatten into ordinary canonical transfers; removal/salvage and a general custom recipe composer remain outside this release. Save-budget tests are bounded, not proof of unlimited storage."
+      ]
+    },
+    {
+      "personality": "Kahn’s Suite Architect",
+      "verdict": "passed_with_limits",
+      "reports": [
+        {
+          "path": "apps/crafttable/reviews/panel-0.7.0/integrity/suite-architect.json",
+          "sha256": "28c7e9c119de569afeeaad68b2437fb1ab46b674e19f9d6eac24b9d6f94c756a"
+        },
+        {
+          "path": "apps/crafttable/reviews/panel-0.7.0/integrity/patch-recheck.json",
+          "sha256": "68841f9e16dee636cfe850fc09f4c1899fff90cd78657809387ed708df6b1bf7"
+        }
+      ],
+      "acceptance": {
+        "path": "apps/crafttable/reviews/panel-0.7.0/integrity/patch-recheck.json",
+        "sha256": "68841f9e16dee636cfe850fc09f4c1899fff90cd78657809387ed708df6b1bf7",
+        "pointer": "/per_lens_verdicts/Kahn’s Suite Architect/verdict",
+        "value": "passed_with_limits"
+      },
+      "features": {
+        "discovery-filters": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "All 135 recipe routes remain available; all 3,352 catalog IDs are covered by the final 311 actual filter compositions. Magic+BG3 returns 1,024 and Magic+Varies returns five. Family index/metadata now agree."
+        },
+        "ingredient-item-cards": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "The identical database retains 149 offline crafting cards and 3,352 frozen source records. All 6,704 wide/compact rendered-record captures passed; 32 separately bound representative PNGs were manually inspected. Canonical and five local gear cards remain distinct."
+        },
+        "workshop-setup": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "Actual Android setup/draft/error-retry controls and all tool/physical-material gates passed. Dirty workshop fields block library actions without discarding typed values; crafting permission does not imply armor training."
+        },
+        "inventory-protection": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "Own isolated controls cover protected/reserved bases and materials across all 25 supported armor profiles. Current native/UI regressions preserve stack-to-instance conservation; immutable reference tables never own player inventory."
+        },
+        "recursive-crafting-rules": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "Own extracted final-engine controls pass all 135 positive and empty-ledger negative routes. Prepared launcher takes 64 hours and recursive chain 104. All 26 native BG3 dialogs preserve recipe-known/out-of-combat/tabletop approval boundaries."
+        },
+        "plans-gathering": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "Saved goals allocate shared stock once; 51 upgrade routes and competing launcher goals conserve their chassis. Final actual Android planning/gathering/shopping controls and both end-to-end crafting journeys passed."
+        },
+        "timed-projects": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "Current engine controls preserve original output/time/source agreements, install armor once at 16 hours and reject repeat completion. Three-batch controls across 51 enchantments yield exactly 153 outputs. Actual interrupted projects and restored backups passed."
+        },
+        "regional-daily-shops": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "All 11 shops retain regional selection and date-keyed inventory. Own Nov28 fixture reconciles 221 offers and 1–3 rotating finds per shop; actual regional/default/filter controls passed without changing the device clock."
+        },
+        "basket-pricing": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "All 156 effective crafting values and 144 canonical mappings reconcile. All 3,352 original price_json blobs remain byte-identical, separately from universal guide quotes. Typed Giant variants have explicit estimates; the unselected parent has no scalar quote."
+        },
+        "history-undo": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "Own completion→undo→completion and durable-receipt/history-compaction controls conserve ownership. Actual UI correction, old journal replay and process-death persistence passed; transfers do not become repeatable rewards."
+        },
+        "save-restore-lifecycle": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "Actual old-public-APK upgrade preserves seven private snapshots byte-for-byte; pending ordinary/armor progress and old receipts remain usable. Own populated published-v2 engine migration also preserves purchases, protection, plans and receipts. Final native updates leave private state untouched."
+        },
+        "exchange-deep-links": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "Final native interoperability covers every 3,352 ID: 144 supported identities transfer both ways, 3,208 unsupported identities reject safely, replay grants nothing and 288 transport receipts survive restart. Two real UI/native-confirmation journeys supplement bulk bridge checks."
+        },
+        "about-sources-credits": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "All 72 virtual documents/credits agree across APKs. Shared-library controls explain trust and compatibility; real SAF import, cancel, peer copy, rollback and recovery passed. Actual native Copy/PDF retains six estimates and notes; existing plain-text export polish limits remain explicit."
+        },
+        "armor-customization": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "All 25 supported profiles preserve one named owned suit, base enchantment, notes and source/rule snapshots. Native coherent Samurai armor-kind/category changes now reject before activation; fresh-engine validity alone no longer permits breaking old owned saves."
+        },
+        "shared-content-library": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "Both final APKs contain identical a3fd26 reference databases. Actual native 54-case admission/update tests pass in EACH app, including typed projections, real-engine authoring, ownership eligibility, leases, rollback and fault handling. SAF and real UI mismatch/sync/rollback/repair preserve private state; before-debit and provider-signature guards pass."
+        }
+      },
+      "limitations": [
+        "One delegated agent applied these fifteen named lenses sequentially; this is not fifteen independent agents. Root/dedicated Builder_Custom operated Android; this reviewer independently inspected their evidence plus own packaged/source/SQL/engine fixtures.",
+        "Physical Galaxy Tab A SM-T290/LineageOS, minimumAPI23 runtime, TalkBack, low-memory hardware performance and iOS remain unverified.",
+        "All3,352frozen source records and price metadata were compared byte-for-byte; this was not a fresh audit of3,352source webpages. The crafting library remains156items/135recipes with144canonical mappings, not3,352supportedcraftables.",
+        "All6,704rendered-record captures were checked automatically;32representative bound PNGs and the single PDF page were manually inspected. Other scroll positions and every accessibility configuration were not manually inspected.",
+        "Native PDF remains plain-text export: the original source table uses literal pipes and a technical Source transcription unverified line remains. Readability/variant quotes/notes passed; polished tabular layout and source-status copy are existing future presentation work.",
+        "Arbitrary custom campaign requirement retirement is unsupported: a custom proficiency string saved from an imported generation must not disappear without an explicit future compatibility/save-migration policy. Current shipped vocabulary is retained; add a two-generation import/select/retire negative test before supporting that operation.",
+        "Owned customized instances cannot flatten into ordinary canonical transfers; removal/salvage and a general custom recipe composer remain outside this release. Save-budget tests are bounded, not proof of unlimited storage."
+      ]
+    },
+    {
+      "personality": "BG3 Tabletop Enthusiast",
+      "verdict": "passed_with_limits",
+      "reports": [
+        {
+          "path": "apps/crafttable/reviews/panel-0.7.0/rules/bg3-tabletop-enthusiast.json",
+          "sha256": "d21499910afd19708954f3765441fec127192f5eca831de8a6f370bb3cf9a42c"
+        },
+        {
+          "path": "apps/crafttable/reviews/panel-0.7.0/rules/patch-recheck.json",
+          "sha256": "54dae242d7000e4d128d5df97218f1c8436732f3d63a23680b34c35fdfee2a36"
+        }
+      ],
+      "acceptance": {
+        "path": "apps/crafttable/reviews/panel-0.7.0/rules/patch-recheck.json",
+        "sha256": "54dae242d7000e4d128d5df97218f1c8436732f3d63a23680b34c35fdfee2a36",
+        "pointer": "/per_lens_verdicts/BG3 Tabletop Enthusiast/verdict",
+        "value": "passed_with_limits"
+      },
+      "features": {
+        "discovery-filters": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "All 135 recipe routes remain available; all 3,352 catalog IDs are covered by the final 311 actual filter compositions. Magic+BG3 returns 1,024 and Magic+Varies returns five. Family index/metadata now agree."
+        },
+        "ingredient-item-cards": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "The identical database retains 149 offline crafting cards and 3,352 frozen source records. All 6,704 wide/compact rendered-record captures passed; 32 separately bound representative PNGs were manually inspected. Canonical and five local gear cards remain distinct."
+        },
+        "workshop-setup": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "Actual Android setup/draft/error-retry controls and all tool/physical-material gates passed. Dirty workshop fields block library actions without discarding typed values; crafting permission does not imply armor training."
+        },
+        "inventory-protection": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "Own isolated controls cover protected/reserved bases and materials across all 25 supported armor profiles. Current native/UI regressions preserve stack-to-instance conservation; immutable reference tables never own player inventory."
+        },
+        "recursive-crafting-rules": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "Own extracted final-engine controls pass all 135 positive and empty-ledger negative routes. Prepared launcher takes 64 hours and recursive chain 104. All 26 native BG3 dialogs preserve recipe-known/out-of-combat/tabletop approval boundaries."
+        },
+        "plans-gathering": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "Saved goals allocate shared stock once; 51 upgrade routes and competing launcher goals conserve their chassis. Final actual Android planning/gathering/shopping controls and both end-to-end crafting journeys passed."
+        },
+        "timed-projects": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "Current engine controls preserve original output/time/source agreements, install armor once at 16 hours and reject repeat completion. Three-batch controls across 51 enchantments yield exactly 153 outputs. Actual interrupted projects and restored backups passed."
+        },
+        "regional-daily-shops": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "All 11 shops retain regional selection and date-keyed inventory. Own Nov28 fixture reconciles 221 offers and 1–3 rotating finds per shop; actual regional/default/filter controls passed without changing the device clock."
+        },
+        "basket-pricing": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "All 156 effective crafting values and 144 canonical mappings reconcile. All 3,352 original price_json blobs remain byte-identical, separately from universal guide quotes. Typed Giant variants have explicit estimates; the unselected parent has no scalar quote."
+        },
+        "history-undo": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "Own completion→undo→completion and durable-receipt/history-compaction controls conserve ownership. Actual UI correction, old journal replay and process-death persistence passed; transfers do not become repeatable rewards."
+        },
+        "save-restore-lifecycle": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "Actual old-public-APK upgrade preserves seven private snapshots byte-for-byte; pending ordinary/armor progress and old receipts remain usable. Own populated published-v2 engine migration also preserves purchases, protection, plans and receipts. Final native updates leave private state untouched."
+        },
+        "exchange-deep-links": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "Final native interoperability covers every 3,352 ID: 144 supported identities transfer both ways, 3,208 unsupported identities reject safely, replay grants nothing and 288 transport receipts survive restart. Two real UI/native-confirmation journeys supplement bulk bridge checks."
+        },
+        "about-sources-credits": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "All 72 virtual documents/credits agree across APKs. Shared-library controls explain trust and compatibility; real SAF import, cancel, peer copy, rollback and recovery passed. Actual native Copy/PDF retains six estimates and notes; existing plain-text export polish limits remain explicit."
+        },
+        "armor-customization": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "All 25 supported profiles preserve one named owned suit, base enchantment, notes and source/rule snapshots. Native coherent Samurai armor-kind/category changes now reject before activation; fresh-engine validity alone no longer permits breaking old owned saves."
+        },
+        "shared-content-library": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "Both final APKs contain identical a3fd26 reference databases. Actual native 54-case admission/update tests pass in EACH app, including typed projections, real-engine authoring, ownership eligibility, leases, rollback and fault handling. SAF and real UI mismatch/sync/rollback/repair preserve private state; before-debit and provider-signature guards pass."
+        }
+      },
+      "limitations": [
+        "One delegated agent applied these fifteen named lenses sequentially; this is not fifteen independent agents. Root/dedicated Builder_Custom operated Android; this reviewer independently inspected their evidence plus own packaged/source/SQL/engine fixtures.",
+        "Physical Galaxy Tab A SM-T290/LineageOS, minimumAPI23 runtime, TalkBack, low-memory hardware performance and iOS remain unverified.",
+        "All3,352frozen source records and price metadata were compared byte-for-byte; this was not a fresh audit of3,352source webpages. The crafting library remains156items/135recipes with144canonical mappings, not3,352supportedcraftables.",
+        "All6,704rendered-record captures were checked automatically;32representative bound PNGs and the single PDF page were manually inspected. Other scroll positions and every accessibility configuration were not manually inspected.",
+        "Native PDF remains plain-text export: the original source table uses literal pipes and a technical Source transcription unverified line remains. Readability/variant quotes/notes passed; polished tabular layout and source-status copy are existing future presentation work.",
+        "Arbitrary custom campaign requirement retirement is unsupported: a custom proficiency string saved from an imported generation must not disappear without an explicit future compatibility/save-migration policy. Current shipped vocabulary is retained; add a two-generation import/select/retire negative test before supporting that operation.",
+        "Owned customized instances cannot flatten into ordinary canonical transfers; removal/salvage and a general custom recipe composer remain outside this release. Save-budget tests are bounded, not proof of unlimited storage."
+      ]
+    },
+    {
+      "personality": "DM",
+      "verdict": "passed_with_limits",
+      "reports": [
+        {
+          "path": "apps/crafttable/reviews/panel-0.7.0/rules/dm.json",
+          "sha256": "a83ad58ba8f4f0221fd5469845438a0ca75875d10dc2f5ffcc542e03f85f29bc"
+        },
+        {
+          "path": "apps/crafttable/reviews/panel-0.7.0/rules/patch-recheck.json",
+          "sha256": "54dae242d7000e4d128d5df97218f1c8436732f3d63a23680b34c35fdfee2a36"
+        }
+      ],
+      "acceptance": {
+        "path": "apps/crafttable/reviews/panel-0.7.0/rules/patch-recheck.json",
+        "sha256": "54dae242d7000e4d128d5df97218f1c8436732f3d63a23680b34c35fdfee2a36",
+        "pointer": "/per_lens_verdicts/DM/verdict",
+        "value": "passed_with_limits"
+      },
+      "features": {
+        "discovery-filters": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "All 135 recipe routes remain available; all 3,352 catalog IDs are covered by the final 311 actual filter compositions. Magic+BG3 returns 1,024 and Magic+Varies returns five. Family index/metadata now agree."
+        },
+        "ingredient-item-cards": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "The identical database retains 149 offline crafting cards and 3,352 frozen source records. All 6,704 wide/compact rendered-record captures passed; 32 separately bound representative PNGs were manually inspected. Canonical and five local gear cards remain distinct."
+        },
+        "workshop-setup": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "Actual Android setup/draft/error-retry controls and all tool/physical-material gates passed. Dirty workshop fields block library actions without discarding typed values; crafting permission does not imply armor training."
+        },
+        "inventory-protection": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "Own isolated controls cover protected/reserved bases and materials across all 25 supported armor profiles. Current native/UI regressions preserve stack-to-instance conservation; immutable reference tables never own player inventory."
+        },
+        "recursive-crafting-rules": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "Own extracted final-engine controls pass all 135 positive and empty-ledger negative routes. Prepared launcher takes 64 hours and recursive chain 104. All 26 native BG3 dialogs preserve recipe-known/out-of-combat/tabletop approval boundaries."
+        },
+        "plans-gathering": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "Saved goals allocate shared stock once; 51 upgrade routes and competing launcher goals conserve their chassis. Final actual Android planning/gathering/shopping controls and both end-to-end crafting journeys passed."
+        },
+        "timed-projects": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "Current engine controls preserve original output/time/source agreements, install armor once at 16 hours and reject repeat completion. Three-batch controls across 51 enchantments yield exactly 153 outputs. Actual interrupted projects and restored backups passed."
+        },
+        "regional-daily-shops": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "All 11 shops retain regional selection and date-keyed inventory. Own Nov28 fixture reconciles 221 offers and 1–3 rotating finds per shop; actual regional/default/filter controls passed without changing the device clock."
+        },
+        "basket-pricing": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "All 156 effective crafting values and 144 canonical mappings reconcile. All 3,352 original price_json blobs remain byte-identical, separately from universal guide quotes. Typed Giant variants have explicit estimates; the unselected parent has no scalar quote."
+        },
+        "history-undo": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "Own completion→undo→completion and durable-receipt/history-compaction controls conserve ownership. Actual UI correction, old journal replay and process-death persistence passed; transfers do not become repeatable rewards."
+        },
+        "save-restore-lifecycle": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "Actual old-public-APK upgrade preserves seven private snapshots byte-for-byte; pending ordinary/armor progress and old receipts remain usable. Own populated published-v2 engine migration also preserves purchases, protection, plans and receipts. Final native updates leave private state untouched."
+        },
+        "exchange-deep-links": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "Final native interoperability covers every 3,352 ID: 144 supported identities transfer both ways, 3,208 unsupported identities reject safely, replay grants nothing and 288 transport receipts survive restart. Two real UI/native-confirmation journeys supplement bulk bridge checks."
+        },
+        "about-sources-credits": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "All 72 virtual documents/credits agree across APKs. Shared-library controls explain trust and compatibility; real SAF import, cancel, peer copy, rollback and recovery passed. Actual native Copy/PDF retains six estimates and notes; existing plain-text export polish limits remain explicit."
+        },
+        "armor-customization": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "All 25 supported profiles preserve one named owned suit, base enchantment, notes and source/rule snapshots. Native coherent Samurai armor-kind/category changes now reject before activation; fresh-engine validity alone no longer permits breaking old owned saves."
+        },
+        "shared-content-library": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "Both final APKs contain identical a3fd26 reference databases. Actual native 54-case admission/update tests pass in EACH app, including typed projections, real-engine authoring, ownership eligibility, leases, rollback and fault handling. SAF and real UI mismatch/sync/rollback/repair preserve private state; before-debit and provider-signature guards pass."
+        }
+      },
+      "limitations": [
+        "One delegated agent applied these fifteen named lenses sequentially; this is not fifteen independent agents. Root/dedicated Builder_Custom operated Android; this reviewer independently inspected their evidence plus own packaged/source/SQL/engine fixtures.",
+        "Physical Galaxy Tab A SM-T290/LineageOS, minimumAPI23 runtime, TalkBack, low-memory hardware performance and iOS remain unverified.",
+        "All3,352frozen source records and price metadata were compared byte-for-byte; this was not a fresh audit of3,352source webpages. The crafting library remains156items/135recipes with144canonical mappings, not3,352supportedcraftables.",
+        "All6,704rendered-record captures were checked automatically;32representative bound PNGs and the single PDF page were manually inspected. Other scroll positions and every accessibility configuration were not manually inspected.",
+        "Native PDF remains plain-text export: the original source table uses literal pipes and a technical Source transcription unverified line remains. Readability/variant quotes/notes passed; polished tabular layout and source-status copy are existing future presentation work.",
+        "Arbitrary custom campaign requirement retirement is unsupported: a custom proficiency string saved from an imported generation must not disappear without an explicit future compatibility/save-migration policy. Current shipped vocabulary is retained; add a two-generation import/select/retire negative test before supporting that operation.",
+        "Owned customized instances cannot flatten into ordinary canonical transfers; removal/salvage and a general custom recipe composer remain outside this release. Save-budget tests are bounded, not proof of unlimited storage."
+      ]
+    },
+    {
+      "personality": "D&D 2024 Purist",
+      "verdict": "passed_with_limits",
+      "reports": [
+        {
+          "path": "apps/crafttable/reviews/panel-0.7.0/rules/dnd2024-purist.json",
+          "sha256": "c56c32b97a692bb2d810409661289cf2c810c6da77a61bfb6ec3a180f2cf3be9"
+        },
+        {
+          "path": "apps/crafttable/reviews/panel-0.7.0/rules/patch-recheck.json",
+          "sha256": "54dae242d7000e4d128d5df97218f1c8436732f3d63a23680b34c35fdfee2a36"
+        }
+      ],
+      "acceptance": {
+        "path": "apps/crafttable/reviews/panel-0.7.0/rules/patch-recheck.json",
+        "sha256": "54dae242d7000e4d128d5df97218f1c8436732f3d63a23680b34c35fdfee2a36",
+        "pointer": "/per_lens_verdicts/D&D 2024 Purist/verdict",
+        "value": "passed_with_limits"
+      },
+      "features": {
+        "discovery-filters": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "All 135 recipe routes remain available; all 3,352 catalog IDs are covered by the final 311 actual filter compositions. Magic+BG3 returns 1,024 and Magic+Varies returns five. Family index/metadata now agree."
+        },
+        "ingredient-item-cards": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "The identical database retains 149 offline crafting cards and 3,352 frozen source records. All 6,704 wide/compact rendered-record captures passed; 32 separately bound representative PNGs were manually inspected. Canonical and five local gear cards remain distinct."
+        },
+        "workshop-setup": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "Actual Android setup/draft/error-retry controls and all tool/physical-material gates passed. Dirty workshop fields block library actions without discarding typed values; crafting permission does not imply armor training."
+        },
+        "inventory-protection": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "Own isolated controls cover protected/reserved bases and materials across all 25 supported armor profiles. Current native/UI regressions preserve stack-to-instance conservation; immutable reference tables never own player inventory."
+        },
+        "recursive-crafting-rules": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "Own extracted final-engine controls pass all 135 positive and empty-ledger negative routes. Prepared launcher takes 64 hours and recursive chain 104. All 26 native BG3 dialogs preserve recipe-known/out-of-combat/tabletop approval boundaries."
+        },
+        "plans-gathering": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "Saved goals allocate shared stock once; 51 upgrade routes and competing launcher goals conserve their chassis. Final actual Android planning/gathering/shopping controls and both end-to-end crafting journeys passed."
+        },
+        "timed-projects": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "Current engine controls preserve original output/time/source agreements, install armor once at 16 hours and reject repeat completion. Three-batch controls across 51 enchantments yield exactly 153 outputs. Actual interrupted projects and restored backups passed."
+        },
+        "regional-daily-shops": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "All 11 shops retain regional selection and date-keyed inventory. Own Nov28 fixture reconciles 221 offers and 1–3 rotating finds per shop; actual regional/default/filter controls passed without changing the device clock."
+        },
+        "basket-pricing": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "All 156 effective crafting values and 144 canonical mappings reconcile. All 3,352 original price_json blobs remain byte-identical, separately from universal guide quotes. Typed Giant variants have explicit estimates; the unselected parent has no scalar quote."
+        },
+        "history-undo": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "Own completion→undo→completion and durable-receipt/history-compaction controls conserve ownership. Actual UI correction, old journal replay and process-death persistence passed; transfers do not become repeatable rewards."
+        },
+        "save-restore-lifecycle": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "Actual old-public-APK upgrade preserves seven private snapshots byte-for-byte; pending ordinary/armor progress and old receipts remain usable. Own populated published-v2 engine migration also preserves purchases, protection, plans and receipts. Final native updates leave private state untouched."
+        },
+        "exchange-deep-links": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "Final native interoperability covers every 3,352 ID: 144 supported identities transfer both ways, 3,208 unsupported identities reject safely, replay grants nothing and 288 transport receipts survive restart. Two real UI/native-confirmation journeys supplement bulk bridge checks."
+        },
+        "about-sources-credits": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "All 72 virtual documents/credits agree across APKs. Shared-library controls explain trust and compatibility; real SAF import, cancel, peer copy, rollback and recovery passed. Actual native Copy/PDF retains six estimates and notes; existing plain-text export polish limits remain explicit."
+        },
+        "armor-customization": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "All 25 supported profiles preserve one named owned suit, base enchantment, notes and source/rule snapshots. Native coherent Samurai armor-kind/category changes now reject before activation; fresh-engine validity alone no longer permits breaking old owned saves."
+        },
+        "shared-content-library": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "Both final APKs contain identical a3fd26 reference databases. Actual native 54-case admission/update tests pass in EACH app, including typed projections, real-engine authoring, ownership eligibility, leases, rollback and fault handling. SAF and real UI mismatch/sync/rollback/repair preserve private state; before-debit and provider-signature guards pass."
+        }
+      },
+      "limitations": [
+        "One delegated agent applied these fifteen named lenses sequentially; this is not fifteen independent agents. Root/dedicated Builder_Custom operated Android; this reviewer independently inspected their evidence plus own packaged/source/SQL/engine fixtures.",
+        "Physical Galaxy Tab A SM-T290/LineageOS, minimumAPI23 runtime, TalkBack, low-memory hardware performance and iOS remain unverified.",
+        "All3,352frozen source records and price metadata were compared byte-for-byte; this was not a fresh audit of3,352source webpages. The crafting library remains156items/135recipes with144canonical mappings, not3,352supportedcraftables.",
+        "All6,704rendered-record captures were checked automatically;32representative bound PNGs and the single PDF page were manually inspected. Other scroll positions and every accessibility configuration were not manually inspected.",
+        "Native PDF remains plain-text export: the original source table uses literal pipes and a technical Source transcription unverified line remains. Readability/variant quotes/notes passed; polished tabular layout and source-status copy are existing future presentation work.",
+        "Arbitrary custom campaign requirement retirement is unsupported: a custom proficiency string saved from an imported generation must not disappear without an explicit future compatibility/save-migration policy. Current shipped vocabulary is retained; add a two-generation import/select/retire negative test before supporting that operation.",
+        "Owned customized instances cannot flatten into ordinary canonical transfers; removal/salvage and a general custom recipe composer remain outside this release. Save-budget tests are bounded, not proof of unlimited storage."
+      ]
+    },
+    {
+      "personality": "Player",
+      "verdict": "passed_with_limits",
+      "reports": [
+        {
+          "path": "apps/crafttable/reviews/panel-0.7.0/rules/player.json",
+          "sha256": "8b910ca0259a07a6e8013e031575fae28fe95296f35928bfdd4a30eac5f83d05"
+        },
+        {
+          "path": "apps/crafttable/reviews/panel-0.7.0/rules/patch-recheck.json",
+          "sha256": "54dae242d7000e4d128d5df97218f1c8436732f3d63a23680b34c35fdfee2a36"
+        }
+      ],
+      "acceptance": {
+        "path": "apps/crafttable/reviews/panel-0.7.0/rules/patch-recheck.json",
+        "sha256": "54dae242d7000e4d128d5df97218f1c8436732f3d63a23680b34c35fdfee2a36",
+        "pointer": "/per_lens_verdicts/Player/verdict",
+        "value": "passed_with_limits"
+      },
+      "features": {
+        "discovery-filters": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "All 135 recipe routes remain available; all 3,352 catalog IDs are covered by the final 311 actual filter compositions. Magic+BG3 returns 1,024 and Magic+Varies returns five. Family index/metadata now agree."
+        },
+        "ingredient-item-cards": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "The identical database retains 149 offline crafting cards and 3,352 frozen source records. All 6,704 wide/compact rendered-record captures passed; 32 separately bound representative PNGs were manually inspected. Canonical and five local gear cards remain distinct."
+        },
+        "workshop-setup": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "Actual Android setup/draft/error-retry controls and all tool/physical-material gates passed. Dirty workshop fields block library actions without discarding typed values; crafting permission does not imply armor training."
+        },
+        "inventory-protection": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "Own isolated controls cover protected/reserved bases and materials across all 25 supported armor profiles. Current native/UI regressions preserve stack-to-instance conservation; immutable reference tables never own player inventory."
+        },
+        "recursive-crafting-rules": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "Own extracted final-engine controls pass all 135 positive and empty-ledger negative routes. Prepared launcher takes 64 hours and recursive chain 104. All 26 native BG3 dialogs preserve recipe-known/out-of-combat/tabletop approval boundaries."
+        },
+        "plans-gathering": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "Saved goals allocate shared stock once; 51 upgrade routes and competing launcher goals conserve their chassis. Final actual Android planning/gathering/shopping controls and both end-to-end crafting journeys passed."
+        },
+        "timed-projects": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "Current engine controls preserve original output/time/source agreements, install armor once at 16 hours and reject repeat completion. Three-batch controls across 51 enchantments yield exactly 153 outputs. Actual interrupted projects and restored backups passed."
+        },
+        "regional-daily-shops": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "All 11 shops retain regional selection and date-keyed inventory. Own Nov28 fixture reconciles 221 offers and 1–3 rotating finds per shop; actual regional/default/filter controls passed without changing the device clock."
+        },
+        "basket-pricing": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "All 156 effective crafting values and 144 canonical mappings reconcile. All 3,352 original price_json blobs remain byte-identical, separately from universal guide quotes. Typed Giant variants have explicit estimates; the unselected parent has no scalar quote."
+        },
+        "history-undo": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "Own completion→undo→completion and durable-receipt/history-compaction controls conserve ownership. Actual UI correction, old journal replay and process-death persistence passed; transfers do not become repeatable rewards."
+        },
+        "save-restore-lifecycle": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "Actual old-public-APK upgrade preserves seven private snapshots byte-for-byte; pending ordinary/armor progress and old receipts remain usable. Own populated published-v2 engine migration also preserves purchases, protection, plans and receipts. Final native updates leave private state untouched."
+        },
+        "exchange-deep-links": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "Final native interoperability covers every 3,352 ID: 144 supported identities transfer both ways, 3,208 unsupported identities reject safely, replay grants nothing and 288 transport receipts survive restart. Two real UI/native-confirmation journeys supplement bulk bridge checks."
+        },
+        "about-sources-credits": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "All 72 virtual documents/credits agree across APKs. Shared-library controls explain trust and compatibility; real SAF import, cancel, peer copy, rollback and recovery passed. Actual native Copy/PDF retains six estimates and notes; existing plain-text export polish limits remain explicit."
+        },
+        "armor-customization": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "All 25 supported profiles preserve one named owned suit, base enchantment, notes and source/rule snapshots. Native coherent Samurai armor-kind/category changes now reject before activation; fresh-engine validity alone no longer permits breaking old owned saves."
+        },
+        "shared-content-library": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "Both final APKs contain identical a3fd26 reference databases. Actual native 54-case admission/update tests pass in EACH app, including typed projections, real-engine authoring, ownership eligibility, leases, rollback and fault handling. SAF and real UI mismatch/sync/rollback/repair preserve private state; before-debit and provider-signature guards pass."
+        }
+      },
+      "limitations": [
+        "One delegated agent applied these fifteen named lenses sequentially; this is not fifteen independent agents. Root/dedicated Builder_Custom operated Android; this reviewer independently inspected their evidence plus own packaged/source/SQL/engine fixtures.",
+        "Physical Galaxy Tab A SM-T290/LineageOS, minimumAPI23 runtime, TalkBack, low-memory hardware performance and iOS remain unverified.",
+        "All3,352frozen source records and price metadata were compared byte-for-byte; this was not a fresh audit of3,352source webpages. The crafting library remains156items/135recipes with144canonical mappings, not3,352supportedcraftables.",
+        "All6,704rendered-record captures were checked automatically;32representative bound PNGs and the single PDF page were manually inspected. Other scroll positions and every accessibility configuration were not manually inspected.",
+        "Native PDF remains plain-text export: the original source table uses literal pipes and a technical Source transcription unverified line remains. Readability/variant quotes/notes passed; polished tabular layout and source-status copy are existing future presentation work.",
+        "Arbitrary custom campaign requirement retirement is unsupported: a custom proficiency string saved from an imported generation must not disappear without an explicit future compatibility/save-migration policy. Current shipped vocabulary is retained; add a two-generation import/select/retire negative test before supporting that operation.",
+        "Owned customized instances cannot flatten into ordinary canonical transfers; removal/salvage and a general custom recipe composer remain outside this release. Save-budget tests are bounded, not proof of unlimited storage."
+      ]
+    },
+    {
+      "personality": "Rules Lawyer",
+      "verdict": "passed_with_limits",
+      "reports": [
+        {
+          "path": "apps/crafttable/reviews/panel-0.7.0/rules/rules-lawyer.json",
+          "sha256": "b3aaeab22fa198c6463f2f59e6e94699a2b6bb9857fa25daacd7fbfdf585190a"
+        },
+        {
+          "path": "apps/crafttable/reviews/panel-0.7.0/rules/patch-recheck.json",
+          "sha256": "54dae242d7000e4d128d5df97218f1c8436732f3d63a23680b34c35fdfee2a36"
+        }
+      ],
+      "acceptance": {
+        "path": "apps/crafttable/reviews/panel-0.7.0/rules/patch-recheck.json",
+        "sha256": "54dae242d7000e4d128d5df97218f1c8436732f3d63a23680b34c35fdfee2a36",
+        "pointer": "/per_lens_verdicts/Rules Lawyer/verdict",
+        "value": "passed_with_limits"
+      },
+      "features": {
+        "discovery-filters": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "All 135 recipe routes remain available; all 3,352 catalog IDs are covered by the final 311 actual filter compositions. Magic+BG3 returns 1,024 and Magic+Varies returns five. Family index/metadata now agree."
+        },
+        "ingredient-item-cards": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "The identical database retains 149 offline crafting cards and 3,352 frozen source records. All 6,704 wide/compact rendered-record captures passed; 32 separately bound representative PNGs were manually inspected. Canonical and five local gear cards remain distinct."
+        },
+        "workshop-setup": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "Actual Android setup/draft/error-retry controls and all tool/physical-material gates passed. Dirty workshop fields block library actions without discarding typed values; crafting permission does not imply armor training."
+        },
+        "inventory-protection": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "Own isolated controls cover protected/reserved bases and materials across all 25 supported armor profiles. Current native/UI regressions preserve stack-to-instance conservation; immutable reference tables never own player inventory."
+        },
+        "recursive-crafting-rules": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "Own extracted final-engine controls pass all 135 positive and empty-ledger negative routes. Prepared launcher takes 64 hours and recursive chain 104. All 26 native BG3 dialogs preserve recipe-known/out-of-combat/tabletop approval boundaries."
+        },
+        "plans-gathering": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "Saved goals allocate shared stock once; 51 upgrade routes and competing launcher goals conserve their chassis. Final actual Android planning/gathering/shopping controls and both end-to-end crafting journeys passed."
+        },
+        "timed-projects": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "Current engine controls preserve original output/time/source agreements, install armor once at 16 hours and reject repeat completion. Three-batch controls across 51 enchantments yield exactly 153 outputs. Actual interrupted projects and restored backups passed."
+        },
+        "regional-daily-shops": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "All 11 shops retain regional selection and date-keyed inventory. Own Nov28 fixture reconciles 221 offers and 1–3 rotating finds per shop; actual regional/default/filter controls passed without changing the device clock."
+        },
+        "basket-pricing": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "All 156 effective crafting values and 144 canonical mappings reconcile. All 3,352 original price_json blobs remain byte-identical, separately from universal guide quotes. Typed Giant variants have explicit estimates; the unselected parent has no scalar quote."
+        },
+        "history-undo": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "Own completion→undo→completion and durable-receipt/history-compaction controls conserve ownership. Actual UI correction, old journal replay and process-death persistence passed; transfers do not become repeatable rewards."
+        },
+        "save-restore-lifecycle": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "Actual old-public-APK upgrade preserves seven private snapshots byte-for-byte; pending ordinary/armor progress and old receipts remain usable. Own populated published-v2 engine migration also preserves purchases, protection, plans and receipts. Final native updates leave private state untouched."
+        },
+        "exchange-deep-links": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "Final native interoperability covers every 3,352 ID: 144 supported identities transfer both ways, 3,208 unsupported identities reject safely, replay grants nothing and 288 transport receipts survive restart. Two real UI/native-confirmation journeys supplement bulk bridge checks."
+        },
+        "about-sources-credits": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "All 72 virtual documents/credits agree across APKs. Shared-library controls explain trust and compatibility; real SAF import, cancel, peer copy, rollback and recovery passed. Actual native Copy/PDF retains six estimates and notes; existing plain-text export polish limits remain explicit."
+        },
+        "armor-customization": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "All 25 supported profiles preserve one named owned suit, base enchantment, notes and source/rule snapshots. Native coherent Samurai armor-kind/category changes now reject before activation; fresh-engine validity alone no longer permits breaking old owned saves."
+        },
+        "shared-content-library": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "Both final APKs contain identical a3fd26 reference databases. Actual native 54-case admission/update tests pass in EACH app, including typed projections, real-engine authoring, ownership eligibility, leases, rollback and fault handling. SAF and real UI mismatch/sync/rollback/repair preserve private state; before-debit and provider-signature guards pass."
+        }
+      },
+      "limitations": [
+        "One delegated agent applied these fifteen named lenses sequentially; this is not fifteen independent agents. Root/dedicated Builder_Custom operated Android; this reviewer independently inspected their evidence plus own packaged/source/SQL/engine fixtures.",
+        "Physical Galaxy Tab A SM-T290/LineageOS, minimumAPI23 runtime, TalkBack, low-memory hardware performance and iOS remain unverified.",
+        "All3,352frozen source records and price metadata were compared byte-for-byte; this was not a fresh audit of3,352source webpages. The crafting library remains156items/135recipes with144canonical mappings, not3,352supportedcraftables.",
+        "All6,704rendered-record captures were checked automatically;32representative bound PNGs and the single PDF page were manually inspected. Other scroll positions and every accessibility configuration were not manually inspected.",
+        "Native PDF remains plain-text export: the original source table uses literal pipes and a technical Source transcription unverified line remains. Readability/variant quotes/notes passed; polished tabular layout and source-status copy are existing future presentation work.",
+        "Arbitrary custom campaign requirement retirement is unsupported: a custom proficiency string saved from an imported generation must not disappear without an explicit future compatibility/save-migration policy. Current shipped vocabulary is retained; add a two-generation import/select/retire negative test before supporting that operation.",
+        "Owned customized instances cannot flatten into ordinary canonical transfers; removal/salvage and a general custom recipe composer remain outside this release. Save-budget tests are bounded, not proof of unlimited storage."
+      ]
+    }
+  ],
+  "legacy_conversion_required": true,
+  "additional_reviews": [
+    {
+      "personality": "Legacy Converter",
+      "verdict": "passed_with_limits",
+      "reports": [
+        {
+          "path": "apps/crafttable/reviews/panel-0.7.0/rules/legacy-converter.json",
+          "sha256": "3d22b2575bfa1d17dbe8dfba8e3b2937fcbfd9d8e059eb9a8520bcf314c4b812"
+        },
+        {
+          "path": "apps/crafttable/reviews/panel-0.7.0/rules/patch-recheck.json",
+          "sha256": "54dae242d7000e4d128d5df97218f1c8436732f3d63a23680b34c35fdfee2a36"
+        }
+      ],
+      "acceptance": {
+        "path": "apps/crafttable/reviews/panel-0.7.0/rules/patch-recheck.json",
+        "sha256": "54dae242d7000e4d128d5df97218f1c8436732f3d63a23680b34c35fdfee2a36",
+        "pointer": "/per_lens_verdicts/Legacy Converter/verdict",
+        "value": "passed_with_limits"
+      },
+      "features": {
+        "discovery-filters": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "All 135 recipe routes remain available; all 3,352 catalog IDs are covered by the final 311 actual filter compositions. Magic+BG3 returns 1,024 and Magic+Varies returns five. Family index/metadata now agree."
+        },
+        "ingredient-item-cards": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "The identical database retains 149 offline crafting cards and 3,352 frozen source records. All 6,704 wide/compact rendered-record captures passed; 32 separately bound representative PNGs were manually inspected. Canonical and five local gear cards remain distinct."
+        },
+        "workshop-setup": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "Actual Android setup/draft/error-retry controls and all tool/physical-material gates passed. Dirty workshop fields block library actions without discarding typed values; crafting permission does not imply armor training."
+        },
+        "inventory-protection": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "Own isolated controls cover protected/reserved bases and materials across all 25 supported armor profiles. Current native/UI regressions preserve stack-to-instance conservation; immutable reference tables never own player inventory."
+        },
+        "recursive-crafting-rules": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "Own extracted final-engine controls pass all 135 positive and empty-ledger negative routes. Prepared launcher takes 64 hours and recursive chain 104. All 26 native BG3 dialogs preserve recipe-known/out-of-combat/tabletop approval boundaries."
+        },
+        "plans-gathering": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "Saved goals allocate shared stock once; 51 upgrade routes and competing launcher goals conserve their chassis. Final actual Android planning/gathering/shopping controls and both end-to-end crafting journeys passed."
+        },
+        "timed-projects": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "Current engine controls preserve original output/time/source agreements, install armor once at 16 hours and reject repeat completion. Three-batch controls across 51 enchantments yield exactly 153 outputs. Actual interrupted projects and restored backups passed."
+        },
+        "regional-daily-shops": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "All 11 shops retain regional selection and date-keyed inventory. Own Nov28 fixture reconciles 221 offers and 1–3 rotating finds per shop; actual regional/default/filter controls passed without changing the device clock."
+        },
+        "basket-pricing": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "All 156 effective crafting values and 144 canonical mappings reconcile. All 3,352 original price_json blobs remain byte-identical, separately from universal guide quotes. Typed Giant variants have explicit estimates; the unselected parent has no scalar quote."
+        },
+        "history-undo": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "Own completion→undo→completion and durable-receipt/history-compaction controls conserve ownership. Actual UI correction, old journal replay and process-death persistence passed; transfers do not become repeatable rewards."
+        },
+        "save-restore-lifecycle": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "Actual old-public-APK upgrade preserves seven private snapshots byte-for-byte; pending ordinary/armor progress and old receipts remain usable. Own populated published-v2 engine migration also preserves purchases, protection, plans and receipts. Final native updates leave private state untouched."
+        },
+        "exchange-deep-links": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "Final native interoperability covers every 3,352 ID: 144 supported identities transfer both ways, 3,208 unsupported identities reject safely, replay grants nothing and 288 transport receipts survive restart. Two real UI/native-confirmation journeys supplement bulk bridge checks."
+        },
+        "about-sources-credits": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "All 72 virtual documents/credits agree across APKs. Shared-library controls explain trust and compatibility; real SAF import, cancel, peer copy, rollback and recovery passed. Actual native Copy/PDF retains six estimates and notes; existing plain-text export polish limits remain explicit."
+        },
+        "armor-customization": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "All 25 supported profiles preserve one named owned suit, base enchantment, notes and source/rule snapshots. Native coherent Samurai armor-kind/category changes now reject before activation; fresh-engine validity alone no longer permits breaking old owned saves."
+        },
+        "shared-content-library": {
+          "status": "reviewed",
+          "method": "Own packaged/source/SQL/isolated-engine review plus independent inspection of root/Builder-executed current native/UI/DOM evidence; operator and manual scope recorded in limitations.",
+          "reason": "Both final APKs contain identical a3fd26 reference databases. Actual native 54-case admission/update tests pass in EACH app, including typed projections, real-engine authoring, ownership eligibility, leases, rollback and fault handling. SAF and real UI mismatch/sync/rollback/repair preserve private state; before-debit and provider-signature guards pass."
+        }
+      },
+      "limitations": [
+        "One delegated agent applied these fifteen named lenses sequentially; this is not fifteen independent agents. Root/dedicated Builder_Custom operated Android; this reviewer independently inspected their evidence plus own packaged/source/SQL/engine fixtures.",
+        "Physical Galaxy Tab A SM-T290/LineageOS, minimumAPI23 runtime, TalkBack, low-memory hardware performance and iOS remain unverified.",
+        "All3,352frozen source records and price metadata were compared byte-for-byte; this was not a fresh audit of3,352source webpages. The crafting library remains156items/135recipes with144canonical mappings, not3,352supportedcraftables.",
+        "All6,704rendered-record captures were checked automatically;32representative bound PNGs and the single PDF page were manually inspected. Other scroll positions and every accessibility configuration were not manually inspected.",
+        "Native PDF remains plain-text export: the original source table uses literal pipes and a technical Source transcription unverified line remains. Readability/variant quotes/notes passed; polished tabular layout and source-status copy are existing future presentation work.",
+        "Arbitrary custom campaign requirement retirement is unsupported: a custom proficiency string saved from an imported generation must not disappear without an explicit future compatibility/save-migration policy. Current shipped vocabulary is retained; add a two-generation import/select/retire negative test before supporting that operation.",
+        "Owned customized instances cannot flatten into ordinary canonical transfers; removal/salvage and a general custom recipe composer remain outside this release. Save-budget tests are bounded, not proof of unlimited storage."
+      ]
+    }
+  ],
+  "findings": [
+    {
+      "id": "CUSTOM-SDB-001",
+      "status": "verified_fixed",
+      "resolution": [
+        "outputs/shared-db-2026-11-28/native-import-release-cf-results.json owned-armor-kind-change /owned-armor-category-change",
+        "outputs/shared-db-2026-11-28/builder-custom/release-current/generation-results.json"
+      ],
+      "recheck": {
+        "path": "apps/crafttable/reviews/panel-0.7.0/builders/custom/patch-recheck.json",
+        "sha256": "616b9bacc4be29915c3c8f5950b555ed4003711e5c3d9f89567fc28fb6b78ad9"
+      },
+      "initial_finding": {
+        "id": "CUSTOM-SDB-001",
+        "severity": "P2",
+        "status": "verified_fixed",
+        "title": "A coherent library reclassification can strand an existing custom armor instance",
+        "reproduction": [
+          "Own and individualize kahns:samurai-armor; keep personal name/notes.",
+          "Candidate changes equipment_profile.kind armor→gear (or category medium→shield), removes thatIDfromarmor-spikes compatible_item_ids, coherently updates bothvirtualJSONaliases, normalizeddefinitions andchecksum metadata.",
+          "Candidate freshengineandPythonvalidate_databasepass. Itsid/ruleset/unit/catalog mappingcontractunchanged.",
+          "Candidate engine migrate(existing save) throws Unknown or duplicate owned armor instance. Native acceptance currently pending root matrix."
+        ],
+        "expected": "Reject incompatible owned-armor eligibility change before activation; preserve current library and save.",
+        "actual": "Final native import matrix rejects both coherent Samurai kind/category candidates before activation; active pointer and private personal state preserved. Positive generation/reference/terms cases pass current packaged engine.",
+        "positive_control": "Valid name/reference/modification term revision preserves original personal state and existing signed agreement; new project uses updated terms.",
+        "negative_control": "Kind→gear and category→shield both reproduced; candidate itself engine-valid after removing incompatible future-mod target.",
+        "evidence": [
+          "outputs/shared-db-2026-11-28/builder-custom/generation-results.json",
+          "outputs/shared-db-2026-11-28/builder-custom/profile-python-validation.json",
+          "outputs/shared-db-2026-11-28/builder-custom/profile-fixtures.json",
+          "outputs/shared-db-2026-11-28/native-import-final-results.json",
+          "outputs/shared-db-2026-11-28/builder-custom/final-current/generation-results.json",
+          "outputs/shared-db-2026-11-28/native-import-release-cf-results.json",
+          "outputs/shared-db-2026-11-28/builder-custom/release-current/generation-results.json"
+        ],
+        "lesson": "Onboarding compatibility needs derived owned-instance eligibility, beyond stable IDs and units. Review coherent semantic reclassification of an unmapped owned base. Deterministic native rejection must preserve personal state, active pointer and generation.",
+        "fix": "ContentRepository compatibility contract now includes CraftingAuthoringValidator.isArmor for every existing crafting ID; coherent eligibility flips should reject before pointer change."
+      }
+    },
+    {
+      "id": "MM07-ENGINE-CONTRACT",
+      "status": "verified_fixed",
+      "resolution": {
+        "python": "tests/test_shared_content_engine_contract.py; prior targeted4tests plus unchanged packaged engine/crafting content verified on release",
+        "native": [
+          "outputs/shared-db-2026-11-28/native-import-release-cf-results.json",
+          "outputs/shared-db-2026-11-28/native-import-armory-final-results.json"
+        ],
+        "native_cases": [
+          "fractional-process",
+          "empty-recipe-output",
+          "empty-modification-rules"
+        ],
+        "native_result": "Both actual native54/54matrices use exact releaseDB a3fd26ce… and reject all3cases while preserving pointer and personal state. Root executed; this lens verified outcomes."
+      },
+      "recheck": {
+        "path": "apps/crafttable/reviews/panel-0.7.0/builders/minmax/patch-recheck.json",
+        "sha256": "541e935000cd41c10280eb349e6a7847c27bd07082c216107b71d8901cfa3836"
+      },
+      "initial_finding": {
+        "id": "MM07-ENGINE-CONTRACT",
+        "severity": "high for imported-library availability; current baseline playable",
+        "scope": "coherent user-selected shared content updates",
+        "status": "fixed; Python and actual native final-package rejection independently checked",
+        "expected": "Any imported/cached candidate must satisfy current runtime authoring/engine contract before activation, even when every JSON/SQL projection and digest agrees.",
+        "actual_initial": "All3coherent candidates passed validate_database:1.5hourprocess makes planready then craft reject; empty recipeoutputs makes craft reject; empty modificationrules causes engine.create reject and threatens workshop startup. Native source had same parity-only gap.",
+        "steps": [
+          "Copy packagedDB.",
+          "Change selected definition plus normalizedprojection andbothcrafting document aliases.",
+          "Rehash payloads; candidate passes originalPythonvalidator.",
+          "Load same candidatepack with exact packagedengine; observe readybutcannotcraft or initializationreject."
+        ],
+        "reproductions": [
+          "outputs/shared-db-2026-11-28/builder-minmax/fractional-process.db",
+          "outputs/shared-db-2026-11-28/builder-minmax/empty-recipe-output.db",
+          "outputs/shared-db-2026-11-28/builder-minmax/empty-modification-rules.db"
+        ],
+        "fix": "Reuse existing validate_pack during validate_database; native authoring guard separately assigned byroot.",
+        "deterministic_regression": "tests/test_shared_content_engine_contract.py validbaseline+3coherentnegative cases",
+        "fixture_regenerator": "outputs/shared-db-2026-11-28/builder-minmax/generate-native-fixtures.py",
+        "final_evidence": {
+          "python": "tests/test_shared_content_engine_contract.py; prior targeted4tests plus unchanged packaged engine/crafting content verified on release",
+          "native": [
+            "outputs/shared-db-2026-11-28/native-import-release-cf-results.json",
+            "outputs/shared-db-2026-11-28/native-import-armory-final-results.json"
+          ],
+          "native_cases": [
+            "fractional-process",
+            "empty-recipe-output",
+            "empty-modification-rules"
+          ],
+          "native_result": "Both actual native54/54matrices use exact releaseDB a3fd26ce… and reject all3cases while preserving pointer and personal state. Root executed; this lens verified outcomes."
+        }
+      }
+    },
+    {
+      "id": "SHARED-SCREENSHOT-IDENTITY",
+      "status": "verified_fixed",
+      "resolution": "Initial mislabeled native PNG preserved. Both viewport samples were recaptured with800ms compositor settling and before/after expectedID/title/query/busy bindings. Reviewer manually inspected all32freshPNGs, including correctly rendered Dimensional Shackles; Dec5 index/hash reconciliation passes. This fixes QA evidence, not an asserted product bug.",
+      "recheck": {
+        "path": "apps/crafttable/reviews/panel-0.7.0/experience/patch-recheck.json",
+        "sha256": "b415f9ef9f1d8f9c90fcd5fb0761d5e03dbfc89b4a49f06402847e71a85b6809"
+      },
+      "initial_finding": {
+        "id": "SHARED-SCREENSHOT-IDENTITY",
+        "severity": "low",
+        "repro": "Open the wide PNG labeled Dimensional Shackles from the first massive release capture pass.",
+        "expected": "The representative screenshot shows the exact expected item, matching captured JSONL identity/title.",
+        "actual": "The screenshot shows Demon Studded Leather Armor search/card and an empty Inspection placeholder. Other inspected samples Acid and Potion of Healing match. This is a screenshot-evidence mismatch, not a reproduced user-facing product defect.",
+        "lesson": "Validate representative screenshot identity after actual presentation paint; DOM match and two animation frames do not alone prove a native screenshot shows that item. Preserve initial evidence and recapture affected samples without conflating a harness/compositor race with product failure.",
+        "evidence": {
+          "path": "outputs/shared-db-2026-11-28/panel-general/initial-screenshot-identity-mismatch.png",
+          "sha256": "4b89a7cde4b7b880637959d9e73a82df3f311739ddb27a44f65eca2ac403ea77"
+        }
+      }
+    },
+    {
+      "id": "SHARED-NATIVE-VARIANT-PROJECTION",
+      "status": "verified_fixed",
+      "resolution": "Final actual54-case native matrices pass in both apps on a3fd26, including variant value/profile/ruleset/parent, prepared-row coverage and typed price-index rejection with unchanged selector/private state. Own final packaged audit reconciles all6variants and all3,352source/price records. Original finding was source-path analysis; no original Android acceptance is invented.",
+      "recheck": {
+        "path": "apps/crafttable/reviews/panel-0.7.0/rules/patch-recheck.json",
+        "sha256": "54dae242d7000e4d128d5df97218f1c8436732f3d63a23680b34c35fdfee2a36"
+      },
+      "initial_finding": {
+        "id": "SHARED-NATIVE-VARIANT-PROJECTION",
+        "severity": "medium",
+        "repro": "Import outputs/shared-db-2026-11-28/panel-general/native-variant-value-drift.zip: only Hill SQLvalue_cp changes20000→1 while overlay stays20000; DB hash/bytes are recomputed and counts/FKs remain valid. Candidate ContentValidator checks counts but has no variant projection loop.",
+        "expected": "Native importer rejects SQL/virtual-document variant inconsistency before pointer activation, and requires full raw valuation coverage.",
+        "actual": "Source-path gap identified independently; concrete fixture prepared. Actual native admission reproduction is pending root, not claimed executed by this reviewer.",
+        "lesson": "Mirror normalized semantic projection checks at every consuming native admission boundary; Python build validation cannot validate an externally imported ZIP."
+      }
+    },
+    {
+      "id": "SHARED-FAMILY-RARITY-MODE",
+      "status": "verified_fixed",
+      "resolution": "Own final all3,352-row comparison finds zero raw-rarity-to-mode mismatches: Horn of Valhalla, Ioun Stone, Potion of Giant Strength, Potions of Healing and Spell Scroll all classify as varies. Source records and old pricing metadata remain byte-identical. Final311actual filters and native baseline admission pass.",
+      "recheck": {
+        "path": "apps/crafttable/reviews/panel-0.7.0/rules/patch-recheck.json",
+        "sha256": "54dae242d7000e4d128d5df97218f1c8436732f3d63a23680b34c35fdfee2a36"
+      },
+      "initial_finding": {
+        "id": "SHARED-FAMILY-RARITY-MODE",
+        "severity": "low",
+        "repro": "On preserved master591b288b DB3a31, join items.data_json rarity to content_item_values.rarity_mode and select raw rarity=varies. All four rows say single.",
+        "expected": "Semantic family rarity is varies regardless of whether that family has newly authored concrete variant overlays.",
+        "actual": [
+          {
+            "id": "open5e-srd-2024:srd-2024_horn-of-valhalla",
+            "name": "Horn of Valhalla",
+            "raw_rarity": "varies",
+            "rarity_mode": "single"
+          },
+          {
+            "id": "open5e-srd-2024:srd-2024_ioun-stone",
+            "name": "Ioun Stone",
+            "raw_rarity": "varies",
+            "rarity_mode": "single"
+          },
+          {
+            "id": "open5e-srd-2024:srd-2024_potions-of-healing",
+            "name": "Potions of Healing",
+            "raw_rarity": "varies",
+            "rarity_mode": "single"
+          },
+          {
+            "id": "open5e-srd-2024:srd-2024_spell-scroll",
+            "name": "Spell Scroll",
+            "raw_rarity": "varies",
+            "rarity_mode": "single"
+          }
+        ],
+        "lesson": "Cross-scan every raw family label and both browse/index metadata and fullitem metadata; a correct new overlay and a passedVaries filter do not validate the full normalized family contract."
+      }
+    }
+  ],
+  "lessons": {
+    "onboarding": "Separate cultural reskins, legacy adaptations, campaign supply units and source-listed facts; preserve actual component ownership and show full local item cards.",
+    "agents": "All required personality matrices plus Legacy Converter when conversion is required; record engine/source evidence separately from Android interaction.",
+    "regressions": "Inline-card schema/provenance negatives; exact requested gear mechanics; material gates; reusable components; unmapped transfer rejection; actual icon-author credits; compact item-card inspection.",
+    "owned_equipment": "Preserve one owner per armor instance, original magical base identity and personal notes; migrate real v2 history once; snapshot installation terms and source URLs; test safe undo, reservations, lock/duplicate guards and bounded save growth.",
+    "shared_library": "See docs/shared-content/regression-lessons.md: coherent semantic mutations, prepared projection coverage/types, old owned-armor eligibility, typed family prices and visible repair controls."
+  },
+  "limitations": [
+    "Physical SM-T290, API23 runtime, TalkBack and iOS remain unverified. See individual scope/method limits.",
+    "Five new local item designs can be crafted and inspected here but are not mapped for Armory transfer yet. Hook and Rope retain canonical identities.",
+    "Owned/customized equipment instances remain separate from aggregate quantities and cannot be flattened into ordinary Armory transfers. Installation removal/salvage is not implemented.",
+    "Arbitrary custom campaign requirement retirement needs an explicit future save migration; current shipped vocabulary is retained. The full native importer matrix ran separately in each app against its installed production repository. Both-app save migration and representative UI checks are separate evidence."
+  ],
+  "shared_library": {
+    "version": "1.2e5c08851c276dd162dea004",
+    "database_sha256": "a3fd26ced895e9f955cc70663e4ee89d8b4e9509af61dd8bb114cdcc10c13de7",
+    "scope": "Identical reference copies; private saves remain app-owned."
+  }
+}

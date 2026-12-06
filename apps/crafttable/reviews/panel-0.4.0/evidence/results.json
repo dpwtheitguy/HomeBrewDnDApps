@@ -1,0 +1,134 @@
+{
+  "version": "0.4.1",
+  "serial": "emulator-5584",
+  "checks": [
+    "Empty plans explain next step rather than claiming instant alchemy",
+    "Expanded credits URLs wrap within actual320px layout and paragraph bounds",
+    "Every rendered Compare shops button is at least44px high",
+    "All sample action preserves filter and describes source without claiming mode change",
+    "All26 nativeBG3 recipe dialogs disclose known-recipe/out-of-combat/tabletop-approval limits",
+    "Ordinary and+1 shield cards require shield training",
+    "Firearm exception and exact settlement availability policy are visible"
+  ],
+  "credits_bounds": {
+    "layout": 320,
+    "scroll": 320,
+    "inner": 320,
+    "paragraphs": [
+      {
+        "width": 246,
+        "scroll": 246
+      }
+    ]
+  },
+  "compare_shop_heights": [
+    44,
+    44
+  ],
+  "bg3_recipe_checks": [
+    {
+      "id": "recipe:extract-rogues",
+      "ok": true
+    },
+    {
+      "id": "recipe:extract-mugwort",
+      "ok": true
+    },
+    {
+      "id": "recipe:extract-balsam",
+      "ok": true
+    },
+    {
+      "id": "recipe:extract-bullywug",
+      "ok": true
+    },
+    {
+      "id": "recipe:extract-mergrass",
+      "ok": true
+    },
+    {
+      "id": "recipe:brew-healing",
+      "ok": true
+    },
+    {
+      "id": "recipe:brew-greater-healing",
+      "ok": true
+    },
+    {
+      "id": "recipe:brew-antidote",
+      "ok": true
+    },
+    {
+      "id": "recipe:extract-hyena-ear",
+      "ok": true
+    },
+    {
+      "id": "recipe:extract-imp-patagium",
+      "ok": true
+    },
+    {
+      "id": "recipe:extract-acorn-truffle",
+      "ok": true
+    },
+    {
+      "id": "recipe:extract-autumncrocus",
+      "ok": true
+    },
+    {
+      "id": "recipe:extract-daggerroot",
+      "ok": true
+    },
+    {
+      "id": "recipe:extract-putrefied-tumour",
+      "ok": true
+    },
+    {
+      "id": "recipe:extract-bonecap",
+      "ok": true
+    },
+    {
+      "id": "recipe:brew-speed",
+      "ok": true
+    },
+    {
+      "id": "recipe:brew-invisibility",
+      "ok": true
+    },
+    {
+      "id": "recipe:brew-animal-speaking",
+      "ok": true
+    },
+    {
+      "id": "recipe:brew-mind-reading",
+      "ok": true
+    },
+    {
+      "id": "recipe:brew-feather-fall",
+      "ok": true
+    },
+    {
+      "id": "recipe:brew-oil-accuracy",
+      "ok": true
+    },
+    {
+      "id": "recipe:brew-oil-bane",
+      "ok": true
+    },
+    {
+      "id": "recipe:brew-basic-poison",
+      "ok": true
+    },
+    {
+      "id": "recipe:brew-simple-toxin",
+      "ok": true
+    },
+    {
+      "id": "recipe:extract-yellow-musk-creeper",
+      "ok": true
+    },
+    {
+      "id": "recipe:brew-superior-healing",
+      "ok": true
+    }
+  ]
+}

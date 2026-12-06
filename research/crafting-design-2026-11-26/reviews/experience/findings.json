@@ -1,0 +1,51 @@
+[
+  {
+    "id": "RESEARCH-UX-01",
+    "severity": "P2",
+    "classification": "observed research-artifact readability defect",
+    "affected": [
+      "excalibur-fireball-club-example.json",
+      "research-summary.json",
+      "scripts/crafting_blueprint_prototype.py generated prose"
+    ],
+    "repro": "Read activation, charge, spell, raw-material-policy and limit strings in the generated example/summary.",
+    "expected": "Player-facing source summaries and cost notes use normal spaces and readable units.",
+    "actual": "Examples include exact5CP, based on2024Wand, normal1-action, Regain1d6+1expendedcharges atdawn, and not1000approvedrecipes. These are materially harder to scan than the corresponding structured numeric fields.",
+    "recommendation": "Normalize authored prose in the generator, regenerate outputs and use an ordinary-language worked-example sheet. Preserve identifiers and source URLs unchanged.",
+    "onboarding_check": "Read the generated text itself, not only the Python source or the JSON field names.",
+    "reviewer_instruction": "Inspect actual output artifact readability separately from numeric correctness.",
+    "regression": "Add representative output assertions for normal spacing in charge, money, spell-level and limitation summaries."
+  },
+  {
+    "id": "RESEARCH-UX-02",
+    "severity": "P2",
+    "classification": "observed ambiguous completion metric",
+    "affected": [
+      "research-summary.json:structural_routes_passed",
+      "magic-item-corpus-1000.json:construction_route"
+    ],
+    "repro": "Compare structural_routes_passed=1000 with every path containing blocking_review_required=true and playable_recipes_approved=false.",
+    "expected": "The headline makes clear that1000 source/planning cases exist, while none have completed gameplay recipe approval.",
+    "actual": "Limits and explicit0approvedrecipes are honest, but the word passed on1000 structural routes is easy to mistake for the user’s requested buildability proof when skimmed.",
+    "recommendation": "Rename to acyclic_planning_paths or add explicit blocking_review_cases=1000. Lead every report with distinct counts for source discovery, complete blueprint, priced plan, simulated build and approved playable recipe.",
+    "onboarding_check": "A noncyclic graph must not become a user-facing Ready or Buildable badge while a blocking review node remains.",
+    "reviewer_instruction": "Read the headline counts without the footnotes and check whether they could imply1000finishedconversions.",
+    "regression": "Assert the1000case summary states zero approved playable recipes and includes its unresolved-review count."
+  },
+  {
+    "id": "RESEARCH-UX-03",
+    "severity": "P2",
+    "classification": "observed prerequisite-summary ambiguity",
+    "affected": [
+      "excalibur-fireball-club-example.json:tools",
+      "power_packages.requires_prepared_spells_each_crafting_day"
+    ],
+    "repro": "Use only the top-level tools list as the novice’s preparation checklist.",
+    "expected": "Separate skill proficiency, tool proficiency/access, daily prepared spells, materials, DM approval and source review.",
+    "actual": "Arcana appears inside tools; prepared Fireball is nested in a power package. A user must assemble the prerequisites manually from several locations.",
+    "recommendation": "Add a top-level requirements summary with skills, tools, spells/day and approval entries; retain the power-package details and reveal missing prerequisites before a quote can be accepted.",
+    "onboarding_check": "Derive the shopping/skills checklist from the entire construction route, not only its physical base.",
+    "reviewer_instruction": "Have a novice identify everything required without relying on knowledge of magic-item crafting.",
+    "regression": "The example summary must identify Arcana as a skill and Fireball preparation on each enchantment workday."
+  }
+]

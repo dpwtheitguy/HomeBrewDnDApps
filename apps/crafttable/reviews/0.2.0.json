@@ -1,0 +1,127 @@
+{
+  "release": "Kahn’s Crafttable0.2.0",
+  "companion": "Arms and Equipment0.4.381",
+  "date": "2026-11-18",
+  "recipe_content_version": "2026-11-18.2",
+  "features": [
+    "Saved ordered crafting plans, protected ingredients, explicit substitutions and combined gathering",
+    "Merchant comparison and persistent atomic purchase baskets",
+    "Expanded reviewed60-recipe library with search andfilters",
+    "65 mapped offline itemcards, canonical iteminspection and explicit companion ownership exchange",
+    "Compact transaction history and guarded latest safe correction"
+  ],
+  "reviewers": {
+    "Player": {
+      "rounds": 2,
+      "evidence": "Code and isolated Node; repeated 35/120 dagger projects and settings draft VM. Original history-size and stale-purse blockers closed.",
+      "verdict": "accepted within stated role/evidence scope; no unresolved blocking finding"
+    },
+    "DM": {
+      "rounds": 1,
+      "evidence": "Reviewed60recipes, ninecontent/28engine regressions, source/tool/material and process checks; no blocking gameplay finding.",
+      "verdict": "accepted within stated role/evidence scope; no unresolved blocking finding"
+    },
+    "Rules Lawyer": {
+      "rounds": 1,
+      "evidence": "Independently checked all50mundane costs/time against cached officialtable and relevant toolroutes; bounded directcard examples, not publisher-page transcription ofall65cards.",
+      "verdict": "accepted within stated role/evidence scope; no unresolved blocking finding"
+    },
+    "Database Admin": {
+      "rounds": 2,
+      "evidence": "Source/APK agreement; original39/120healing-project endurance and untouched removed-recipe migration retested; both findings closed.",
+      "verdict": "accepted within stated role/evidence scope; no unresolved blocking finding"
+    },
+    "Visual Presentation": {
+      "rounds": 2,
+      "evidence": "Inspected landscape and compact rendered screenshots including belowfold plancontrols,gathering,basketquotes,offers,longPlatecard,receiptcontrols and localhistorydates.",
+      "verdict": "accepted within stated role/evidence scope; no unresolved blocking finding"
+    },
+    "Exploit Hunter": {
+      "rounds": 1,
+      "evidence": "Ten isolated attack/control cases and code review covering quantities, date rollback, reserved stock and receipt replay; native interruption separately covered by Android UAT.",
+      "verdict": "accepted within stated role/evidence scope; no unresolved blocking finding"
+    },
+    "Distracted Player": {
+      "rounds": 2,
+      "evidence": "Code/VM failed-save, restore and draft retention; warm-link code recheck, with native warm links covered by root Android test; findings closed.",
+      "verdict": "accepted within stated role/evidence scope; no unresolved blocking finding"
+    },
+    "Apprentice Crafter": {
+      "rounds": 2,
+      "evidence": "Task-path code and screenshot review; basket-preservation and date-label findings rechecked against corrected code and Android evidence.",
+      "verdict": "accepted within stated role/evidence scope; no unresolved blocking finding"
+    },
+    "Quartermaster": {
+      "rounds": 1,
+      "evidence": "28engine regressions and additional competing-plan conservation reproduction; quote/checkout and corrections verified in role scope.",
+      "verdict": "accepted within stated role/evidence scope; no unresolved blocking finding"
+    },
+    "Campaign Tinkerer": {
+      "rounds": 1,
+      "evidence": "28engine regressions plus original output retained through changed/removed recipe, unchanged proficiency, campaign price/policy separation.",
+      "verdict": "accepted within stated role/evidence scope; no unresolved blocking finding"
+    },
+    "Kahn’s Suite Architect": {
+      "rounds": 2,
+      "evidence": "Code/schema/module review plus targeted verification that architecture contract closes SA01–05 documentation recommendations; future merge fixtures explicitly deferred.",
+      "verdict": "accepted within stated role/evidence scope; no unresolved blocking finding"
+    }
+  },
+  "blocking_findings_open": 0,
+  "fixed_findings": [
+    "Quadratic full-project history snapshots exceeded native storage budget; compacted older events without dropping receipts or history.",
+    "Pristine stale setup drafts could restore spent gold; rebase untouched fields and confirm real edit conflicts.",
+    "Historical proficiency disappeared when last requiring recipe was removed; stable capability dictionary retains existing proficiency.",
+    "Failed native save/restore discarded setup drafts; clear only after successful persistence.",
+    "Warm recipe links ignored new target; native onNewIntent routes cold/warm correctly.",
+    "Empty/unavailable gathering autofill erased an existing basket; preserve empty results and confirm replacement.",
+    "UTC date labels looked inconsistent; use device-local time.",
+    "Visual evidence expanded to below-fold and compact controls, wallet spacing and stale inspection toast addressed."
+  ],
+  "validation": {
+    "engine_regressions": 28,
+    "content_regressions": 9,
+    "android_acceptance_groups": 14,
+    "android_checks": [
+      "60 recipes, offline item cards, tool filtering and recursive ingredient discovery render on Android.",
+      "Failed native save retains setup draft across navigation and a later retry saves it.",
+      "Saved goals allocate owned ingredients once, preserve workshop drafts and show a combined shortage list.",
+      "Basket-from-list checkout debits the quoted merchant total atomically and clears planned shortages.",
+      "Empty gathering list preserves an existing basket; tool-only setup save cannot restore spent gold.",
+      "Plans craft through actual controls and the latest safe correction restores resources once.",
+      "Finished-item inspection includes complete mapped potion mechanics beyond its short summary.",
+      "Real Android restore confirmation and cancellation both work.",
+      "Bidirectional item exchange conserves quantities and duplicate receipt retry grants nothing extra.",
+      "Full-item handoff opens the exact stable-ID item in Arms and Equipment.",
+      "Warm recipe links open two distinct targets in the existing app instance.",
+      "Plans, receipts, purse, inventory and history survive APK update and process restart.",
+      "Workbench, plans, shops, history and setup fit the compact tablet viewport without horizontal overflow.",
+      "Native inbox recovers after process death between inventory commit and acknowledgement, without a duplicate award."
+    ],
+    "packaged_source_agreement": true,
+    "device": "Dedicated headless API29 emulator-5584; no physical tablet used for acceptance"
+  },
+  "artifacts": {
+    "kahns-crafttable-latest-debug.apk": {
+      "sha256": "412918abcfe8643a93599822ee3b205e9a4a45fcebe69867490c89fc537c6459",
+      "bytes": 3033760
+    },
+    "crafttable-companion-arms-and-equipment-debug.apk": {
+      "sha256": "0a9e056c13b16aa676642f7d6875f528ca3642a150105194d74b4a56209c4583",
+      "bytes": 9800778
+    }
+  },
+  "architecture_contract": "docs/architecture/kahns-suite-integration.md",
+  "limits": [
+    "Personality findings are scoped evidence-based acceptance, not a guarantee of no bugs.",
+    "Direct card inclusion and representative rules tests do not imply independent publisher-page reconciliation of all65cards.",
+    "Local transfers prevent accidental replay; they do not establish authenticated multiplayer ownership.",
+    "Endurance workloads demonstrate improvement below the2M native budget, not unlimited save storage."
+  ],
+  "nonblocking_followups": [
+    "Trim insignificant trailing weight zeros and singular/plural UI wording.",
+    "Cache/version the remaining MagicItems and BG3 reference pages in the recipe-specific source ledger.",
+    "Retain source URLs, adaptation notes and original requirements in future project snapshots.",
+    "Implement owner scopes, capabilityIDs, explicit bag export format and shared public protocol schema before suite consolidation, as documented."
+  ]
+}

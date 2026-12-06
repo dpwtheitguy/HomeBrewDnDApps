@@ -1,0 +1,421 @@
+{
+  "source_id": "mark-of-amber-reference",
+  "source_name": "Mark of Amber",
+  "entity_id": "publication:mark-of-amber",
+  "setting_id": "mystara",
+  "ruleset": "adnd-2e",
+  "source_url": "https://www.scribd.com/document/1076837638/Mystara-Mark-of-Amber",
+  "retrieved_at": "2026-11-10",
+  "coverage": "Selected original-book OCR evidence from the publicly readable part of Château Sylaire, through the opening of area 89. Original room headings and excerpt positions identify evidence. Later rooms, character inventories, handouts, and audio are outside this pass.",
+  "records": [
+    {
+      "name": "Shuttered Continual-Light Crystal Globe",
+      "source_type": "wondrous-item",
+      "url": "https://www.scribd.com/document/1076837638/Mystara-Mark-of-Amber",
+      "evidence_kind": "original-book-ocr",
+      "reported_book_codes": [
+        "TSR-2513"
+      ],
+      "locator": {
+        "section": "Light Globes and Air Tables",
+        "wing": "Second Floor, West Wing (Family Quarters)",
+        "indexed_line": 144,
+        "indexed_end_line": 145
+      },
+      "source_note": "A crystal sphere providing continual light in a brass casing with a hinged lid. The text values each globe at 200 gp.",
+      "source_stated_value": {
+        "amount": 200,
+        "currency": "gp"
+      },
+      "regional_entity_id": "region:glantri",
+      "regional_role": "found-in",
+      "regional_status": "publication-location",
+      "source_distribution": "Rooms and hallways of the second-floor west wing, mounted on walls or suspended from ceilings.",
+      "original_book_verified": true,
+      "armory_disposition": "2024-campaign-conversion",
+      "verification_scope": "Identity and the listed facts checked in the original adventure room text. Locator is the printed room heading."
+    },
+    {
+      "name": "Air Table",
+      "source_type": "furnishing",
+      "url": "https://www.scribd.com/document/1076837638/Mystara-Mark-of-Amber",
+      "evidence_kind": "original-book-ocr",
+      "reported_book_codes": [
+        "TSR-2513"
+      ],
+      "locator": {
+        "section": "Light Globes and Air Tables",
+        "wing": "Second Floor, West Wing (Family Quarters)",
+        "indexed_line": 145,
+        "indexed_end_line": 146
+      },
+      "source_note": "Low furniture with two covered globes for heating or cooling a room. Both stop working when both lids are open. The original value is 500 gp; red heats, blue cools, and opening both disables the effect.",
+      "source_stated_value": {
+        "amount": 500,
+        "currency": "gp"
+      },
+      "regional_entity_id": "region:glantri",
+      "regional_role": "found-in",
+      "regional_status": "publication-location",
+      "source_distribution": "One in each room of the second-floor west wing.",
+      "original_book_verified": true,
+      "armory_disposition": "2024-campaign-conversion",
+      "verification_scope": "Identity and the listed facts checked in the original adventure room text. Locator is the printed room heading."
+    },
+    {
+      "name": "Étienne's Floating Disk",
+      "source_type": "wondrous-item",
+      "url": "https://www.scribd.com/document/1076837638/Mystara-Mark-of-Amber",
+      "evidence_kind": "original-book-ocr",
+      "reported_book_codes": [
+        "TSR-2513"
+      ],
+      "locator": {
+        "section": "The Prince's Gallery",
+        "anchor": "Secret floor hatch and shaft to dungeon room 134",
+        "indexed_line": 133,
+        "indexed_end_line": 134
+      },
+      "source_note": "A permanent magical disk operates in the shaft to dungeon room 134. The description also identifies a second disk at the bottom of the same shaft. The original capacity is 3,600 pounds and stamping three times returns the upper disk.",
+      "regional_entity_id": "region:glantri",
+      "regional_role": "found-in",
+      "regional_status": "publication-location",
+      "source_installations": [
+        {
+          "placement": "Upper end of shaft",
+          "quantity": 1
+        },
+        {
+          "placement": "Bottom of shaft",
+          "quantity": 1
+        }
+      ],
+      "original_book_verified": true,
+      "armory_disposition": "2024-campaign-conversion",
+      "verification_scope": "Identity and the listed facts checked in the original adventure room text. Locator is the printed room heading."
+    },
+    {
+      "name": "Signed Gaston d’Ambreville Painting",
+      "source_type": "treasure",
+      "url": "https://www.scribd.com/document/1076837638/Mystara-Mark-of-Amber",
+      "evidence_kind": "original-book-ocr",
+      "reported_book_codes": [
+        "TSR-2513"
+      ],
+      "locator": {
+        "section": "45: Gaston's Room",
+        "indexed_line": 158
+      },
+      "source_note": "The source values a completed, signed painting and triples the price if Gaston dies during the adventure.",
+      "source_stated_value": {
+        "amount": 100,
+        "currency": "gp",
+        "scope": "approximate per painting",
+        "conditional_multiplier": {
+          "condition": "Gaston dies during the adventure",
+          "multiplier": 3
+        }
+      },
+      "source_evidence_scope": "Valuation example only. No signed painting is placed in room 45 by this passage.",
+      "original_book_verified": true,
+      "armory_disposition": "2024-campaign-conversion",
+      "verification_scope": "Identity and the listed facts checked in the original adventure room text. Locator is the printed room heading."
+    },
+    {
+      "name": "Jean-Louis’s Match-Worn Boxing Gloves",
+      "source_type": "gear",
+      "url": "https://www.scribd.com/document/1076837638/Mystara-Mark-of-Amber",
+      "evidence_kind": "original-book-ocr",
+      "reported_book_codes": [
+        "TSR-2513"
+      ],
+      "locator": {
+        "section": "52: Jean-Louis and Tariana's Room",
+        "indexed_line": 171
+      },
+      "source_note": "Gloves from notable matches, displayed as mementos.",
+      "regional_entity_id": "region:glantri",
+      "regional_role": "found-in",
+      "regional_status": "publication-location",
+      "original_book_verified": true,
+      "armory_disposition": "2024-campaign-conversion",
+      "verification_scope": "Identity and the listed facts checked in the original adventure room text. Locator is the printed room heading."
+    },
+    {
+      "name": "Camille’s Prophesying Cards",
+      "source_type": "wondrous-item",
+      "url": "https://www.scribd.com/document/1076837638/Mystara-Mark-of-Amber",
+      "evidence_kind": "original-book-ocr",
+      "reported_book_codes": [
+        "TSR-2513"
+      ],
+      "locator": {
+        "section": "53: Camille's Room",
+        "indexed_line": 173
+      },
+      "source_note": "A deck kept beside a crystal ball. The passage does not specify card effects.",
+      "regional_entity_id": "region:glantri",
+      "regional_role": "found-in",
+      "regional_status": "publication-location",
+      "original_book_verified": true,
+      "armory_disposition": "2024-campaign-conversion",
+      "verification_scope": "Identity and the listed facts checked in the original adventure room text. Locator is the printed room heading."
+    },
+    {
+      "name": "Faux Silver-Haired Werewolf Rug",
+      "source_type": "furnishing",
+      "url": "https://www.scribd.com/document/1076837638/Mystara-Mark-of-Amber",
+      "evidence_kind": "original-book-ocr",
+      "reported_book_codes": [
+        "TSR-2513"
+      ],
+      "locator": {
+        "section": "58: Genevieve de Sephora's Room",
+        "indexed_line": 180
+      },
+      "source_note": "A large wolf hide altered to resemble a werewolf and used as a throw rug.",
+      "regional_entity_id": "region:glantri",
+      "regional_role": "found-in",
+      "regional_status": "publication-location",
+      "original_book_verified": true,
+      "armory_disposition": "2024-campaign-conversion",
+      "verification_scope": "Identity and the listed facts checked in the original adventure room text. Locator is the printed room heading."
+    },
+    {
+      "name": "Boar-Spear",
+      "source_type": "weapon",
+      "url": "https://www.scribd.com/document/1076837638/Mystara-Mark-of-Amber",
+      "evidence_kind": "original-book-ocr",
+      "reported_book_codes": [
+        "TSR-2513"
+      ],
+      "locator": {
+        "section": "52: Jean-Louis and Tariana's Room",
+        "indexed_line": 171
+      },
+      "source_note": "Nonmagical weapon displayed with Jean-Louis’s trophies. The source does not provide its combat statistics.",
+      "regional_entity_id": "region:glantri",
+      "regional_role": "found-in",
+      "regional_status": "publication-location",
+      "original_book_verified": true,
+      "armory_disposition": "2024-counterpart",
+      "verification_scope": "Identity and the listed facts checked in the original adventure room text. Locator is the printed room heading."
+    },
+    {
+      "name": "Dancing Clerical Vestments",
+      "source_type": "wondrous-item",
+      "url": "https://www.scribd.com/document/1076837638/Mystara-Mark-of-Amber",
+      "evidence_kind": "original-book-ocr",
+      "reported_book_codes": [
+        "TSR-2513"
+      ],
+      "locator": {
+        "section": "24: Vestry",
+        "indexed_line": 114,
+        "indexed_end_line": 116
+      },
+      "source_note": "Animated empty vestments repeat a family ritual. Camille created the first set. Ordinary garments also hang in the room.",
+      "regional_entity_id": "region:glantri",
+      "regional_role": "found-in",
+      "regional_status": "publication-location",
+      "original_book_verified": true,
+      "armory_disposition": "2024-campaign-conversion",
+      "verification_scope": "Identity and the listed facts checked in the original adventure room text. Locator is the printed room heading."
+    },
+    {
+      "name": "Grand Salon Magen Full Plate",
+      "source_type": "armor",
+      "url": "https://www.scribd.com/document/1076837638/Mystara-Mark-of-Amber",
+      "evidence_kind": "original-book-ocr",
+      "reported_book_codes": [
+        "TSR-2513"
+      ],
+      "locator": {
+        "section": "5: Grand Salon",
+        "indexed_line": 71
+      },
+      "source_note": "Four magically created guards wear full plate and carry shields. The text gives no enchantment on the armor.",
+      "original_book_verified": true,
+      "armory_disposition": "2024-counterpart",
+      "verification_scope": "Identity and the listed facts checked in the original adventure room text. Locator is the printed room heading."
+    },
+    {
+      "name": "Grand Salon Magen Halberd",
+      "source_type": "weapon",
+      "url": "https://www.scribd.com/document/1076837638/Mystara-Mark-of-Amber",
+      "evidence_kind": "original-book-ocr",
+      "reported_book_codes": [
+        "TSR-2513"
+      ],
+      "locator": {
+        "section": "5: Grand Salon",
+        "indexed_line": 71
+      },
+      "source_note": "The magen guard uses a standard halberd.",
+      "original_book_verified": true,
+      "armory_disposition": "link-existing"
+    },
+    {
+      "name": "Grand Salon Magen Shield",
+      "source_type": "shield",
+      "url": "https://www.scribd.com/document/1076837638/Mystara-Mark-of-Amber",
+      "evidence_kind": "original-book-ocr",
+      "reported_book_codes": [
+        "TSR-2513"
+      ],
+      "locator": {
+        "section": "5: Grand Salon",
+        "indexed_line": 71
+      },
+      "source_note": "The four guards use shields with full plate.",
+      "original_book_verified": true,
+      "armory_disposition": "link-existing"
+    },
+    {
+      "name": "Bolt-Hole 7 Chain Mail",
+      "source_type": "armor",
+      "url": "https://www.scribd.com/document/1076837638/Mystara-Mark-of-Amber",
+      "evidence_kind": "original-book-ocr",
+      "reported_book_codes": [
+        "TSR-2513"
+      ],
+      "locator": {
+        "section": "25: Bolt-Hole 7",
+        "indexed_line": 117
+      },
+      "source_note": "A standard suit is stored here.",
+      "original_book_verified": true,
+      "armory_disposition": "link-existing"
+    },
+    {
+      "name": "Bolt-Hole 7 Leather Armor",
+      "source_type": "armor",
+      "url": "https://www.scribd.com/document/1076837638/Mystara-Mark-of-Amber",
+      "evidence_kind": "original-book-ocr",
+      "reported_book_codes": [
+        "TSR-2513"
+      ],
+      "locator": {
+        "section": "25: Bolt-Hole 7",
+        "indexed_line": 117
+      },
+      "source_note": "Two standard suits are stored here.",
+      "original_book_verified": true,
+      "armory_disposition": "link-existing"
+    },
+    {
+      "name": "Bolt-Hole 7 Warhammer",
+      "source_type": "weapon",
+      "url": "https://www.scribd.com/document/1076837638/Mystara-Mark-of-Amber",
+      "evidence_kind": "original-book-ocr",
+      "reported_book_codes": [
+        "TSR-2513"
+      ],
+      "locator": {
+        "section": "25: Bolt-Hole 7",
+        "indexed_line": 117
+      },
+      "source_note": "The cache includes two ordinary warhammers.",
+      "original_book_verified": true,
+      "armory_disposition": "link-existing"
+    },
+    {
+      "name": "Bolt-Hole 7 Bastard Sword",
+      "source_type": "weapon",
+      "url": "https://www.scribd.com/document/1076837638/Mystara-Mark-of-Amber",
+      "evidence_kind": "original-book-ocr",
+      "reported_book_codes": [
+        "TSR-2513"
+      ],
+      "locator": {
+        "section": "25: Bolt-Hole 7",
+        "indexed_line": 117
+      },
+      "source_note": "A bastard sword is stored with the warhammers. Use a matching 2024 versatile martial sword when linking.",
+      "original_book_verified": true,
+      "armory_disposition": "link-existing"
+    },
+    {
+      "name": "Guardroom Longswords",
+      "source_type": "weapon",
+      "url": "https://www.scribd.com/document/1076837638/Mystara-Mark-of-Amber",
+      "evidence_kind": "original-book-ocr",
+      "reported_book_codes": [
+        "TSR-2513"
+      ],
+      "locator": {
+        "section": "38: Guardroom",
+        "indexed_line": 140
+      },
+      "source_note": "Ten standard longswords are racked in the guardroom.",
+      "original_book_verified": true,
+      "armory_disposition": "link-existing"
+    },
+    {
+      "name": "Guardroom Halberds",
+      "source_type": "weapon",
+      "url": "https://www.scribd.com/document/1076837638/Mystara-Mark-of-Amber",
+      "evidence_kind": "original-book-ocr",
+      "reported_book_codes": [
+        "TSR-2513"
+      ],
+      "locator": {
+        "section": "38: Guardroom",
+        "indexed_line": 140
+      },
+      "source_note": "Six standard halberds are racked in the guardroom.",
+      "original_book_verified": true,
+      "armory_disposition": "link-existing"
+    },
+    {
+      "name": "Guardroom Chain Mail",
+      "source_type": "armor",
+      "url": "https://www.scribd.com/document/1076837638/Mystara-Mark-of-Amber",
+      "evidence_kind": "original-book-ocr",
+      "reported_book_codes": [
+        "TSR-2513"
+      ],
+      "locator": {
+        "section": "38: Guardroom",
+        "indexed_line": 140
+      },
+      "source_note": "Four suits of standard chain mail are stored here.",
+      "original_book_verified": true,
+      "armory_disposition": "link-existing"
+    },
+    {
+      "name": "Jean-Louis’s Trophy Trident",
+      "source_type": "weapon",
+      "url": "https://www.scribd.com/document/1076837638/Mystara-Mark-of-Amber",
+      "evidence_kind": "original-book-ocr",
+      "reported_book_codes": [
+        "TSR-2513"
+      ],
+      "locator": {
+        "section": "52: Jean-Louis and Tariana’s Room",
+        "indexed_line": 171
+      },
+      "source_note": "A mundane trident is displayed among the sporting trophies.",
+      "original_book_verified": true,
+      "armory_disposition": "link-existing"
+    },
+    {
+      "name": "Jean-Louis’s Trophy Net",
+      "source_type": "gear",
+      "url": "https://www.scribd.com/document/1076837638/Mystara-Mark-of-Amber",
+      "evidence_kind": "original-book-ocr",
+      "reported_book_codes": [
+        "TSR-2513"
+      ],
+      "locator": {
+        "section": "52: Jean-Louis and Tariana’s Room",
+        "indexed_line": 171
+      },
+      "source_note": "A mundane net is displayed among the trophies. Use the 2024 adventuring gear chassis for a future appearance link.",
+      "original_book_verified": true,
+      "armory_disposition": "link-existing"
+    }
+  ],
+  "bibliography_url": "https://www.pandius.com/prod_tl.html",
+  "publisher_preview_url": "https://d1vzi28wh99zvq.cloudfront.net/pdf_previews/17342-sample.pdf"
+}

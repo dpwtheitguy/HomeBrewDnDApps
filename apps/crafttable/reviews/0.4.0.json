@@ -1,0 +1,32 @@
+{
+  "version": "0.4.0",
+  "serial": "emulator-5584",
+  "checks": [
+    "128 recipes rendered",
+    "longsword search and shortages",
+    "real start confirmation",
+    "chassis and materials consumed",
+    "no early award at 79 hours",
+    "one item at 80 hours",
+    "offline +1 attack and damage rules",
+    "plate AC19",
+    "shield +3 AC",
+    "no page overflow"
+  ],
+  "items": 149,
+  "recipes": 128,
+  "enhancement_routes": 51,
+  "new_enhancement_routes": 50,
+  "offline_cards": 142,
+  "automated_checks": {
+    "existing_engine": 31,
+    "content": 9,
+    "bg3_expansion": 11,
+    "merchants": 9,
+    "plus_one_content": 4,
+    "plus_one_engine_routes": 51
+  },
+  "scope": "All 38 standard SRD weapons, 12 armor suits, and shield. Ammunition and wands require separate recipes; arbitrary objects do not acquire invented +1 powers.",
+  "source_url": "https://www.dndbeyond.com/sources/dnd/br-2024/magic-items",
+  "compatibility": "Append-only recipes and IDs. Existing projects retain agreed terms; both companion applications must be upgraded for new transfer mappings."
+}

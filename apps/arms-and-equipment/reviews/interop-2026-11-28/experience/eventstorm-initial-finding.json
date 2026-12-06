@@ -1,0 +1,10 @@
+{
+  "id": "UX-EVENTSTORM-002",
+  "severity": "P1",
+  "build": "Armory companion0.4.389/code395 initial patch",
+  "finding": "Root native144-item transfer burst durably queued all144 receipts, but each workshop-transfer event immediately rebuilt the entire growing inbox and bag. The WebView then failed20second CDP completion/reattach waits.",
+  "evidence": "Root initial native matrix logs and initial-native-inbox.xml preserve persisted144receipt proof; see root artifact paths.",
+  "method": "Root Android operation reported to this reviewer plus direct source-path inspection. No claim of independent reproduction yet.",
+  "status": "confirmed_initial_patch",
+  "proposed_fix": "Debounce burst event refreshes while retaining native receipt persistence; render latest complete inbox after burst settles and preserve selected-item handoff."
+}

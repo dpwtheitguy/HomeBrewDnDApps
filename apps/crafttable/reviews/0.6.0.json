@@ -1,0 +1,48 @@
+{
+  "version": "0.6.0",
+  "version_code": 9,
+  "companion": "0.4.387/code393",
+  "content_version": "2026-11-19.4",
+  "save_schema_version": 3,
+  "feature": "Owned armor instances and Armor Spikes installations",
+  "scope": {
+    "items": 156,
+    "recipes": 135,
+    "shops": 11,
+    "modifications": 1,
+    "compatible_armor_profiles": 25
+  },
+  "acceptance": {
+    "core_personalities": 14,
+    "supplemental_personalities": [
+      "Legacy Converter"
+    ],
+    "feature_families": 14,
+    "core_dispositions": 196,
+    "verdict": "passed within documented scope",
+    "manifest": "apps/crafttable/reviews/panel-0.6.0/summary.json"
+  },
+  "validation": {
+    "new_equipment_engine_tests": 11,
+    "existing_engine_tests": 31,
+    "modification_content_tests": 5,
+    "existing_content_tests": 43,
+    "inline_card_tests": 7,
+    "release_gate_tests": 8,
+    "plus_one_routes": 51,
+    "special_gear_routes": 7,
+    "android_customization_groups": 8,
+    "android_general_feature_groups": 13,
+    "android_additional_guards": 4
+  },
+  "limits": [
+    "Physical SM-T290, API23 runtime, TalkBack and iOS remain unverified. See individual scope/method limits.",
+    "Five new local item designs can be crafted and inspected here but are not mapped for Armory transfer yet. Hook and Rope retain canonical identities.",
+    "Owned/customized equipment instances remain separate from aggregate quantities and cannot be flattened into ordinary Armory transfers. Installation removal/salvage is not implemented."
+  ],
+  "artifacts": {
+    "builds/kahns-crafttable-latest-debug.apk": "b6b82ba6be74acd66fcda24267404ab98caf7e1e0a8315e3b89e9cdcf7e93a8b",
+    "builds/crafttable-companion-arms-and-equipment-debug.apk": "5ebdf3866e3c22850cf1faf48798239641337c0e1ec19683ad67430b2b20c908"
+  },
+  "deployment": "Built and reviewed on disposable Android emulator5584. Connected physical SM-T290 was not modified."
+}

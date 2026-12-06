@@ -1,0 +1,59 @@
+{
+  "personality": "DBA Developer",
+  "scope": "Shared native content repository, immutable copies, both app adapters and transfer compatibility. This reviewer implemented these files; independent DBA/schema/panel review and root Android execution provide separate acceptance.",
+  "status": "passed_with_limits",
+  "sources": {
+    "shared/content/native/ContentController.java": "b05916daf158991ad187dfe25ee014dd288c1ab43e62e3c0e294d4d1246a6799",
+    "shared/content/native/ContentPackProvider.java": "bce9d38943aef9edf32e4a106361ce0ed7c2412bab0bc80c6e4c8bc6d3670787",
+    "shared/content/native/ContentPointer.java": "66ff6cb44c54f7d503ee0c62b886c49d3f82c1260bc2423212ae85436c6ef963",
+    "shared/content/native/ContentRepository.java": "7c40f013d818fed095572c184203eda45e48cf00d567e7cb50e0af589539b343",
+    "shared/content/native/ContentValidator.java": "d9b539135076f0f5ae6e5cca6a1344ce51f98dd0c0aef2893647bc7763035722",
+    "shared/content/native/CraftingAuthoringValidator.java": "140acb2f5e614c0dddf3062d306ec7e42779b2e44766ec114439193066b70d50",
+    "shared/crafting/native/ExchangeStore.java": "ed62fa37a9fa22bd7b59fef0423816b8a1ee27ba120cb0d594737ab5cfbfca82",
+    "apps/arms-and-equipment/src/MainActivity.java": "93210a08e998610d5eb0c537a64864a1dd2a19f8016975c2d305d503e8948efb",
+    "apps/crafttable/src/MainActivity.java": "7b5a7ca1ec01449447a9d5357cc0808198a0cbaa1d935a3250e117bd330e868a"
+  },
+  "implemented": [
+    "Same DB-backed canonical JSON/SVG/text endpoints in both apps; static shell remains available during content repair.",
+    "Content-addressed copies, SHA/size/schema/engine/SQL integrity/FK checks and all document hashes/index before activation.",
+    "Runtime document/normalized item, mapping, unit, effective price, recipe, component, tool requirement, merchant/taxonomy and family-variant projection checks.",
+    "Strict typed price indices and complete3352-ID prepared projection coverage; no silent INNERJOIN omissions.",
+    "AtomicFile selector and immutable snapshots under noBackupFilesDir; unchanged player preference namespaces.",
+    "Read leases prevent closing a search generation during content activation; bounded cache preserves active/previous/leased snapshots.",
+    "Signature-checked ContentProvider, explicit SAF local imports/companion copy/bundled repair/compatible rollback.",
+    "Current exact content handshake before new transfer debit; durable journals preserve receiptidentity across metadata enrichment and additive content corrections.",
+    "Historical no-hash/old-hash pending/outbox recovery; same immutable payload retries keep original pending bytes; altered payload conflicts.",
+    "Process/lifecycle-safe update notification reload; explicit custom content survives APK upgrades, while bundled content follows compatible bundled upgrades."
+  ],
+  "compile": {
+    "command": "javac --release8 -cp Android35.jar shared/content/native/*.java shared/crafting/native/ExchangeStore.java both app src/*.java",
+    "result": "pass",
+    "method": "Actual local JDK17 compile; not a substitute for Android runtime execution."
+  },
+  "lessons": [
+    "Hashes prove integrity, not downloaded publisher identity; explicit trusted-file selection and same-signature provider checks are distinct.",
+    "A DB and its JSON runtime views must agree semantically, not only have recomputed hashes.",
+    "Keep old receipt identity/payload stable when adding a new transport content hash.",
+    "SQLite Cursor coercions and INNERJOIN omission can mask invalid typed/projection data; assert types and exact ID sets.",
+    "Immutable app content and player saves have separate backup, update and ownership lifecycles."
+  ],
+  "limitations": [
+    "No own emulator access or physical-tablet operation. Root runs actual APK installs, content updates, fault fixtures and full regressions.",
+    "Updates/rollback conservatively reject existing ID/ruleset/unit removal; no destructive user-save migration is attempted.",
+    "Only the active and compatible previous content snapshots are retained, apart from in-flight read leases.",
+    "Downloaded local packs are user-authorized content; there is no remote network updater or claimed cryptographic publisher signature."
+  ],
+  "additional_coherent_update_guards": {
+    "native_authoring": "New CraftingAuthoringValidator checks current authoring and engine shape/types, prerequisites, nonempty outputs/rules/processes and acyclic dependencies before activation.",
+    "owned_armor": "Existing content_crafting_items compatibility snapshot now retains derived isArmor eligibility using exact engine rules. Local armor cannot become gear/shield and invalidate existing owned equipment, even if the new modification list is internally coherent.",
+    "precision": "Integer validator rejects fractional/floating and string values for declared integer fields; work hours remain true integers.",
+    "method": "Actual Android35 javac/Java8 compilation passed after all changes; root runs concrete coherent mutation fixtures and player-save migration.",
+    "family_rarity_projection": "Prepared item_cards rarity must be Varies / rarity_key varies whenever canonical rarity_mode is varies; otherwise fields must equal source rarity and its normalized key. Raw source records remain unchanged.",
+    "source_varies_rarity": "Preserve source rarity String.trim equalsIgnoreCase varies for non-overlay families; do not infer one rarity or new quote policy. Latest Ioun/Healing/Giant prepared indices verified as Varies/varies."
+  },
+  "final_source_evidence": "apps/arms-and-equipment/reviews/shared-db-2026-11-28/developer/final-source-review.json",
+  "final_acceptance_report": {
+    "path": "apps/arms-and-equipment/reviews/shared-db-2026-11-28/developer/final-recheck.json",
+    "sha256": "a7659e3b367d22730205296ebdc55884810c9cdf172ff33d95a11c333362ba8e"
+  }
+}

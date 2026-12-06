@@ -22,7 +22,9 @@ const itemDetails = Promise.all([
     loadSupplement("core-magic-weapon-families.json"),
     loadSupplement("diablo-2-base-armor-facts.json"),
     loadSupplement("diablo-2-unique-armor-facts.json"),
-    loadSupplement("srd-2024-source-blocks.json")
+    loadSupplement("srd-2024-source-blocks.json"),
+    loadSupplement("crafting-recipes.json"),
+    loadSupplement("item-clarifications.json")
 ]);
 const equipmentRulesUrl = "https://www.dndbeyond.com/sources/dnd/br-2024/equipment";
 const magicItemRulesUrl = "https://www.dndbeyond.com/sources/dnd/br-2024/magic-items";
@@ -755,6 +757,9 @@ function addItemDetails(panel, item, supplements, returnFocus) {
     const [bg3, curated, spells, weapons, references, legacyGames, diabloWeapons, bg3Availability, enhancements,
         diabloUniques, publishedFacts, publishedArmor, bg3Armor, coreArmor, magicFamilies, diabloArmor,
         diabloUniqueArmor, sourceBlocks] = supplements;
+    const crafting = supplements[18];
+    addSharedItemClarifications(panel, item, supplements[19]);
+    if (crafting) addSharedCraftingDetails(panel, item, crafting);
     const sourceBlock = sourceBlocks && sourceBlocks.records[item.id];
     if (sourceBlock) {
         const details = itemDetailsSection(panel, sourceBlock.label, [], "", true);
@@ -796,7 +801,8 @@ function addItemDetails(panel, item, supplements, returnFocus) {
     entries.forEach((entry, index) => {
         const label = entry.status === "original-draft" ? entry.label + " · DM review" : entry.label;
         const playableDraft = entry.status === "original-draft" &&
-            (["Damage", "Range", "Activation"].every(field => entry.fields[field]) ||
+            (entry.profile_kind === "custom-2024-draft" ||
+                ["Damage", "Range", "Activation"].every(field => entry.fields[field]) ||
                 (entry.fields.Training && (entry.fields["Armor class"] || entry.fields["Armor class bonus"])) ||
                 (item.type === "spellcasting-focus" && entry.fields.Activation && entry.fields["Special powers"]) ||
                 (entry.profile_kind === "adapted-protective-garment" && entry.fields["Use as armor"] && entry.fields["Special powers"]));
@@ -832,4 +838,70 @@ function addItemDetails(panel, item, supplements, returnFocus) {
     addSrdEquipmentUse(panel, item, returnFocus);
     if (item.source_id !== "open5e-srd-2024") addRecordedEncounters(panel, item);
     return Boolean(entries.length || bg3Record || panel.children.length);
+}
+
+function addSharedCraftingDetails(panel, item, pack) {
+    const linked = new Set(pack.items.filter(ingredient => ingredient.catalog_item_id === item.id).map(ingredient => ingredient.id));
+    if (!linked.size) return;
+    pack.recipes.forEach(recipe => {
+        const makes = recipe.outputs.some(output => linked.has(output.item_id));
+        const ingredient = recipe.inputs.some(input => linked.has(input.item_id) || (input.tag && pack.items.some(row => linked.has(row.id) && row.ruleset === recipe.ruleset && row.tags.includes(input.tag))));
+        if (!makes && !ingredient) return;
+        const process = pack.processes.find(row => row.id === recipe.process_id);
+        const name = id => pack.items.find(row => row.id === id).name;
+        const fields = [
+            ["Ingredients", recipe.inputs.map(input => input.quantity + " × " + (input.item_id ? name(input.item_id) : "any " + input.tag)).join(" · ") || "Suitable physical materials; rounded gp cost zero"],
+            ["Produces", recipe.outputs.map(output => output.quantity + " × " + name(output.item_id)).join(" · ")],
+            ["Tools and proficiency", recipe.requirements.join(" · ") || "BG3 alchemy interface"],
+            ["Time", process.duration_hours ? process.duration_hours + " work hours" : "Instant BG3 alchemy"],
+            ["Process", process.steps.map(step => step.order + ". " + step.text).join("\n")]
+        ];
+        if (recipe.ruleset === "bg3") fields.push(["Recipe scope", "BG3 alchemy assumes you know the recipe and craft outside combat. This is the video-game process; using it in tabletop D&D requires your DM’s approval."]);
+        if (recipe.physical_materials_required || !recipe.inputs.length) fields.push(["Physical materials", "Before starting in Crafttable, confirm you have suitable physical materials for every batch, with DM approval. Listed gp supplies do not replace this confirmation."]);
+        if (recipe.changes) fields.push(["Recipe notes", recipe.changes]);
+        itemDetailsSection(panel, (makes ? "Craft this item · " : "Used in · ") + recipe.name + " · " + (recipe.ruleset === "bg3" ? "BG3" : "D&D 2024"), fields, recipe.source_url, false);
+    });
+}
+
+
+// Both apps consume the same authored, source-backed clarification records.
+// The packaged original source record and its provenance remain unchanged.
+function sharedItemClarification(item, overlay) {
+    const row = overlay && overlay.schema_version === 1 && overlay.records && overlay.records[item.id];
+    return row && row.ruleset === item.ruleset ? row : null;
+}
+
+function applySharedItemDescription(panel, item, overlay, original) {
+    const row = sharedItemClarification(item, overlay);
+    if (!row || !row.description) return original;
+    const text = feetText(row.description.text);
+    const paragraphs = Array.from(panel.children).filter(node => node.classList.contains("detail-description"));
+    if (paragraphs.length) {
+        paragraphs[0].textContent = text;
+        paragraphs.slice(1).forEach(node => node.remove());
+        paragraphs[0].dataset.sourceBackedSummary = item.id;
+        const reference = element("p", "", "meta");
+        reference.dataset.summaryClarification = item.id;
+        row.description.source_urls.forEach((url, index) => {
+            if (index) reference.appendChild(element("span", " · "));
+            reference.appendChild(sourceLink(url, "Summary source " + (index + 1)));
+        });
+        if (!panel.querySelector("[data-summary-clarification]")) paragraphs[0].insertAdjacentElement("afterend", reference);
+    }
+    return text; // Copy/share/PDF closures use the same corrected summary.
+}
+
+function addSharedItemClarifications(panel, item, overlay) {
+    const row = sharedItemClarification(item, overlay);
+    if (!row) return;
+    (row.notes || []).forEach(note => {
+        // Idempotent rendering prevents a resumed/deep-linked card duplicating panels.
+        const key = item.id + ":" + note.title;
+        if (Array.from(panel.querySelectorAll("[data-shared-clarification]")).some(node => node.dataset.sharedClarification === key)) return;
+        const text = feetText(note.text);
+        if (panel.textContent.indexOf(text) !== -1) return;
+        const details = itemDetailsSection(panel, "Source-backed clarification · " + note.title,
+            [["Effect", text]], note.source_url, true);
+        details.dataset.sharedClarification = key;
+    });
 }

@@ -1,0 +1,181 @@
+{
+  "personality": "Builder_minmax",
+  "verdict": "passed for all15 reviewed feature families on final source-Varies metadata package; no open findings",
+  "features": {
+    "discovery-filters": {
+      "status": "reviewed",
+      "reason": "All3rulesetviews retained810recipe-route executions; library view never converts an ingredient edition.",
+      "method": "Exact APK engine and virtual JSON extracted from verifiedsharedDB; isolated SQL/Python/Node fixtures; native source inspection and official rules comparison. No device interaction."
+    },
+    "ingredient-item-cards": {
+      "status": "reviewed",
+      "reason": "Virtual item card/document checks;3352price-index rows and72document hashes coherent; old combat text unchanged.",
+      "method": "Exact APK engine and virtual JSON extracted from verifiedsharedDB; isolated SQL/Python/Node fixtures; native source inspection and official rules comparison. No device interaction."
+    },
+    "workshop-setup": {
+      "status": "reviewed",
+      "reason": "Strict DM approval, tools and training distinctions retained; whole-item attunement remains source card responsibility, not inferred by pricing.",
+      "method": "Exact APK engine and virtual JSON extracted from verifiedsharedDB; isolated SQL/Python/Node fixtures; native source inspection and official rules comparison. No device interaction."
+    },
+    "inventory-protection": {
+      "status": "reviewed",
+      "reason": "37novel probes retain protected/reserved materials and identified suit ownership; no quantity discounts from library storage migration.",
+      "method": "Exact APK engine and virtual JSON extracted from verifiedsharedDB; isolated SQL/Python/Node fixtures; native source inspection and official rules comparison. No device interaction."
+    },
+    "recursive-crafting-rules": {
+      "status": "reviewed",
+      "reason": "135routes at1/3batches in3modes; discovered coherent imported content may violate runtime authoring contract; Python fix verified.",
+      "method": "Exact APK engine and virtual JSON extracted from verifiedsharedDB; isolated SQL/Python/Node fixtures; native source inspection and official rules comparison. No device interaction."
+    },
+    "plans-gathering": {
+      "status": "reviewed",
+      "reason": "Competing750smith material reservations and release tested; changing view does not release plan materials.",
+      "method": "Exact APK engine and virtual JSON extracted from verifiedsharedDB; isolated SQL/Python/Node fixtures; native source inspection and official rules comparison. No device interaction."
+    },
+    "timed-projects": {
+      "status": "reviewed",
+      "reason": "All109timed recipe agreements retain old version,time,outputs after simulated live recipe repricing/doubling/output/prerequisitechange.",
+      "method": "Exact APK engine and virtual JSON extracted from verifiedsharedDB; isolated SQL/Python/Node fixtures; native source inspection and official rules comparison. No device interaction."
+    },
+    "regional-daily-shops": {
+      "status": "reviewed",
+      "reason": "All11shop deterministic stock limits; all156\u00d711guide prices ignore oldPersuasion metadata.",
+      "method": "Exact APK engine and virtual JSON extracted from verifiedsharedDB; isolated SQL/Python/Node fixtures; native source inspection and official rules comparison. No device interaction."
+    },
+    "basket-pricing": {
+      "status": "reviewed",
+      "reason": "All3352canonical buy/base price indices equal effective universal value;144mapped item units/prices agree; variantfamily keepsNULLquote.",
+      "method": "Exact APK engine and virtual JSON extracted from verifiedsharedDB; isolated SQL/Python/Node fixtures; native source inspection and official rules comparison. No device interaction."
+    },
+    "history-undo": {
+      "status": "reviewed",
+      "reason": "Mixed armor partialwork/undo/recompletion; all144transfers debit exact2 and are not undoable; no receipt replay credits.",
+      "method": "Exact APK engine and virtual JSON extracted from verifiedsharedDB; isolated SQL/Python/Node fixtures; native source inspection and official rules comparison. No device interaction."
+    },
+    "save-restore-lifecycle": {
+      "status": "reviewed",
+      "reason": "All25armor/currentrecipe states migrate JSONexactly;109projects and25modagreements survive simulated live definitionupdate.",
+      "method": "Exact APK engine and virtual JSON extracted from verifiedsharedDB; isolated SQL/Python/Node fixtures; native source inspection and official rules comparison. No device interaction."
+    },
+    "exchange-deep-links": {
+      "status": "reviewed",
+      "reason": "All144mappings pureengine send/receive/replay/crossrules controls; native source before-debit peercheck and durablehistoricalreceipt handling inspected. No device execution.",
+      "method": "Exact APK engine and virtual JSON extracted from verifiedsharedDB; isolated SQL/Python/Node fixtures; native source inspection and official rules comparison. No device interaction."
+    },
+    "about-sources-credits": {
+      "status": "reviewed",
+      "reason": "SharedLibrary explicittrustedimport andchecksumauthorwarning inspected; official2024GiantStrengthrarities/profiles andconsumableguide basis compared.",
+      "method": "Exact APK engine and virtual JSON extracted from verifiedsharedDB; isolated SQL/Python/Node fixtures; native source inspection and official rules comparison. No device interaction."
+    },
+    "armor-customization": {
+      "status": "reviewed",
+      "reason": "All25profiles install and preserve enchantedarmor identity;25upgradeddefinition agreements retain original25gp/16h/rules; unchanged28family combattext revalidated byteequality.",
+      "method": "Exact APK engine and virtual JSON extracted from verifiedsharedDB; isolated SQL/Python/Node fixtures; native source inspection and official rules comparison. No device interaction."
+    },
+    "shared-content-library": {
+      "status": "reviewed",
+      "reason": "Final shared ZIP is byte-identical in both APKs. All72document hashes,3352priceindices,144unitmappings,6typedvariants and source-Varies4labels pass. Quotes, recipes and variant mechanics unchanged. Both actual native matrices54/54 reject all3cited candidates safely.",
+      "method": "Exact APK engine and virtual JSON extracted from verifiedsharedDB; isolated SQL/Python/Node fixtures; native source inspection and official rules comparison. No device interaction."
+    }
+  },
+  "findings": [
+    {
+      "id": "MM07-ENGINE-CONTRACT",
+      "severity": "high for imported-library availability; current baseline playable",
+      "scope": "coherent user-selected shared content updates",
+      "status": "fixed; Python and actual native final-package rejection independently checked",
+      "expected": "Any imported/cached candidate must satisfy current runtime authoring/engine contract before activation, even when every JSON/SQL projection and digest agrees.",
+      "actual_initial": "All3coherent candidates passed validate_database:1.5hourprocess makes planready then craft reject; empty recipeoutputs makes craft reject; empty modificationrules causes engine.create reject and threatens workshop startup. Native source had same parity-only gap.",
+      "steps": [
+        "Copy packagedDB.",
+        "Change selected definition plus normalizedprojection andbothcrafting document aliases.",
+        "Rehash payloads; candidate passes originalPythonvalidator.",
+        "Load same candidatepack with exact packagedengine; observe readybutcannotcraft or initializationreject."
+      ],
+      "reproductions": [
+        "outputs/shared-db-2026-11-28/builder-minmax/fractional-process.db",
+        "outputs/shared-db-2026-11-28/builder-minmax/empty-recipe-output.db",
+        "outputs/shared-db-2026-11-28/builder-minmax/empty-modification-rules.db"
+      ],
+      "fix": "Reuse existing validate_pack during validate_database; native authoring guard separately assigned byroot.",
+      "deterministic_regression": "tests/test_shared_content_engine_contract.py validbaseline+3coherentnegative cases",
+      "fixture_regenerator": "outputs/shared-db-2026-11-28/builder-minmax/generate-native-fixtures.py",
+      "final_evidence": {
+        "python": "tests/test_shared_content_engine_contract.py; prior targeted4tests plus unchanged packaged engine/crafting content verified on release",
+        "native": [
+          "outputs/shared-db-2026-11-28/native-import-release-cf-results.json",
+          "outputs/shared-db-2026-11-28/native-import-armory-final-results.json"
+        ],
+        "native_cases": [
+          "fractional-process",
+          "empty-recipe-output",
+          "empty-modification-rules"
+        ],
+        "native_result": "Both actual native54/54matrices use exact releaseDB a3fd26ce\u2026 and reject all3cases while preserving pointer and personal state. Root executed; this lens verified outcomes."
+      }
+    }
+  ],
+  "limitations": [
+    "No physical tablet or emulator interaction; root owns upgrade/nativeimport evidence. No user state touched.",
+    "Final Crafttable0.7.0code11/Armory0.5.0code396 independently extracted and retested. Native execution performed by root; this lens verified results against exact finalDBhash.",
+    "Liveupgraderounds are pureengine simulated additive definitionchanges; they do not claim nativeinstalleraccepted those hypotheticalpacks.",
+    "Combat constraints remain writtenhomebrew/source rules; app does not execute characterattacks,attunement or potion effect stacking.",
+    "Research prototype is separate from shipped crafting and no composable power balance proof is claimed."
+  ],
+  "apk_sha256": "25fcd0354a45319ff62dc75ce455feb2af80df2bed581909f030a2fa0749f0e7",
+  "content_sha256": "a3fd26ced895e9f955cc70663e4ee89d8b4e9509af61dd8bb114cdcc10c13de7",
+  "companion_apk_sha256": "4449cedfee47adfdb452a92a30a692db17d32944c456b9b11862b53cb156d89e",
+  "rounds": {
+    "1": "Lawful strongbuild baseline37novelprobes including810recipeexecutions+25armorprofiles. All3352priceindices/144unitmappings checked.",
+    "2": "GiantStrength6choices+familyNULLquotes,144receipt replay/crossrules,3coherentinvalid import candidates reveal authoringgate gap.",
+    "3": "109project and25modificationagreements preserve original terms through simulated rulechange;all144receipt restore states unchanged."
+  },
+  "lessons": {
+    "onboarding": "Projection agreement does not prove authoring/runtime validity. Apply complete authoring validator to cached and importedDBs as well as freshsourcebuild. Preserve sourceJSON and effective guide overlays separately.",
+    "agents": "Challenge coherent multi-projection invalid data, not only a single alteredfield; compare nativegate with exact engine behavior before claiming candidates safe. Keep legal source consumable/value exceptions separate from engine schema.",
+    "regressions": "Baselinepositive plus fractionalprocess/emptyoutputs/emptyrules coherent negative cases. Regenerate nativefixture ZIPs from finalmaster after builderfingerprint changes; record source and exact runtime outcomes."
+  },
+  "sources": [
+    {
+      "url": "https://www.dndbeyond.com/sources/dnd/br-2024/magic-items-a-z#PotionofGiantStrength",
+      "accessed": "2026-11-28",
+      "claim": "Sixchoices,correctscores/rarities,onehour,noeffectthreshold verified."
+    },
+    {
+      "url": "https://www.dndbeyond.com/sources/dnd/br-2024/magic-items#MagicItemRarity",
+      "accessed": "2026-11-28",
+      "claim": "Consumable guide valuation and separate scroll exception; values do not grant sourceattunement or craftability."
+    }
+  ],
+  "initial_artifacts": {
+    "apk_sha256": "6ab3fad967802fe2ffc3fe70960cfb6689141d0fb244f609a30fa0db88aec4c5",
+    "content_sha256": "000af351b9c9e3e9980b8e95aae5d3cd4b8b7378a134401e80d4a97c7f26f742",
+    "companion_apk_sha256": "27ac969ab2b064fce0276fd85f02a78f0bd101de276c8e99edc7013355597351"
+  },
+  "final_evidence": [
+    "outputs/shared-db-2026-11-28/builder-minmax/release/novel-results.json",
+    "outputs/shared-db-2026-11-28/builder-minmax/release/upgrade-results.json",
+    "outputs/shared-db-2026-11-28/builder-minmax/release/shared-db-results.json",
+    "outputs/shared-db-2026-11-28/builder-minmax/release/rarity-label-check.json"
+  ],
+  "accepted_artifact_history": [
+    {
+      "apk_sha256": "a6f4ae72bbc5510f792e082b929937eb00d20709f4b6c7ba60fdb7b388274c9f",
+      "companion_apk_sha256": "8202c6b462baebdd266cb5e7f1cb38b4875d945c382bbf46c56320b22395a1d4",
+      "content_sha256": "3a31ffc70da56fbc0697300b68748839740862927d5046ff4685361881532864"
+    }
+  ],
+  "shared_content_zip_sha256": "9088570394280fb90d34012ee9a4f881d0b839f81c9b55c6a5739bf0c7f3dc3c",
+  "release_recheck": {
+    "exact_engine_and_crafting_json_unchanged": true,
+    "quote_and_recipe_and_variant_mechanics_unchanged": true,
+    "source_varies_labels": [
+      "Horn of Valhalla",
+      "Ioun Stone",
+      "Potions of Healing",
+      "Spell Scroll"
+    ],
+    "targeted_probes": "37engine groups+7SQLgroups+4upgradegroups repeated on release assets",
+    "method": "No emulator access. Root native execution evidence independently inspected; new APK/DB/ZIP hashes independently computed."
+  }
+}

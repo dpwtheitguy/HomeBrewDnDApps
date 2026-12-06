@@ -142,6 +142,44 @@ Compare display titles with the official heading, even when the body wording mat
 
 Compare the item's displayed type with its actual use and its category/filter results. Ammunition of Undead Slaying is ammunition with a fixed Undead target. The family’s random table belongs in source evidence. Compare an Anchor Feather Token against Bird. Only Bird should show a Roc link, and the main rules should describe only the chosen token. On a family record such as Horn of Valhalla, check the family rarity and every published material rarity independently. Verify positive and negative filters and keep the original source text and stable IDs available.
 
+### Legacy conversion review
+
+Use `.codex/agents/armory-legacy-converter.toml` for a legacy batch that lacks applicable 5.x item rules or needs older 5e rules updated. Pin the original item and its edition rules separately, attribute fan variants, and link the modern chassis or comparable item. Record each authored rule and the reason for it. Review action economy, eligibility, progression and price, and test a qualifying case and an exclusion for each trigger. Preserve instance data such as charges remaining separately from the general item profile. Keep drafts labeled for DM review until approved and tested in the actual card.
+
+#### Cultural supplies
+
+Include ordinary goods with a documented regional specialty, trade role, customary use, or distinctive local craft. Vendors, hospitality rituals, export lists, and dress customs often supply these records. A named local specialty such as Ylari qahwa qualifies. Standard field gear in a packing list can use its existing catalog entry.
+
+Record the origin or culture, source page, practical use, and sale unit. When the source gives a price or unit, preserve it separately from the 2024 estimate. Use comparable food, clothing, or materials for appraisal and explain trade, workmanship, or prestige premiums. A social custom can guide roleplay without an automatic bonus or condition.
+
+#### Legacy pricing
+
+Require separate base cost, base buy, and base sell with a cited modern comparable, appraisal arithmetic, and a named merchant policy. Check chassis cost, consumable adjustments, finite charges, and decorative premiums when applicable. Preserve historical prices and availability separately. A placeholder or unjustified price fails the review even when the mechanics pass. Compare all three reviewed values with the packaged data and Android display during onboarding.
+
+Use these GAZ1 cases when adding pricing regressions. The draft benchmarks are 4,002 gp for Bargle’s Dagger (Rare plus a 2 gp dagger), 2,000 gp for Halia’s 18-charge Wand of Cold (half the renewable Rare benchmark for the six-use copy), and 2,000 gp for Bargle’s protection scroll (Rare, single use). Reject the prior 2 gp mundane price and the 25 gp and 50 gp category estimates. Once approved, assert the appraisal and policy-derived buy and sell values against the actual packaged records.
+
 ### Visual presentation
 
 Screen visible card text for literal escape sequences, raw markup, unintended gaps, and broken wrapping. On Deck of Illusions, check that the table and its footnote retain the asterisk and render without a stray backslash. Confirm source evidence still preserves its original bytes. On compact and wide layouts, inspect one long table and one ordinary card for clipping, overflow, readable labels, and spacing. For reports and charts, verify readable units, legends, labels and values at the intended size.
+
+### Legacy review regressions from GAZ1
+
+| Failure observed | Onboarding check |
+|---|---|
+| The quick summary and drill-down left Bargle’s moving ward open to different readings | Walk through the spell cast before activation, a new effect after the reader moves, and an effect already applied. Ask the Player to explain the summary before reading the DM ruling. Carry the qualifying spell level and timing into the visible rules. |
+| Halia’s wand was appraised like a rechargeable item | Record remaining charges, charges per activation, uses left, and recharge as distinct facts. Compare usable activations against the modern pricing comparator. Use the six-use copy as a partial-charge example. |
+| Legacy source facts lost the cone width, one-charge cost, or ward’s original scope | Preserve the original source values in their own source panel. Cite the printed page and PDF page when they differ. Mark each changed value in the conversion notes. |
+| A newly packaged batch could render with required schema fields missing | Run the schema validator on the actual ZIP. Check conversion payload, drill-down, counterpart ID, appraisal, and installation pricing policy with the release audit. |
+| A plausible existing rule was carried over from the wrong edition | Compare the 2024 dependency directly. GAZ1 checks include Telekinesis object size, Wizard spellbook access and spell eligibility, and the different Ballista and Mangonel action sequences. |
+
+Build a source ledger before copying rules. Give each source candidate a disposition and page or map locator. Record the target stable ID for merged references. Compare the ledger’s playable IDs with the packaged release. Reserve distinct cards for rules changes and meaningful setting variants.
+
+Use `python3 scripts/validate_catalog_schema.py --archive RELEASE.zip --source-id SOURCE_ID` with the research dependencies installed. Then run `scripts/check_all_records.py` on the paired ZIP and APK, with `--batch-inventory` for the imported stable IDs and `--serial` for each test layout. For cards with a normalized `mechanics.tabletop_profile`, the capture checks the opened panel, every packaged rule row, the modern rules link and all three displayed prices. Compare high-risk rules against the source manually before accepting the result.
+
+### GAZ2 lessons for legacy source batches
+
+- Verify edition, printed page and PDF page against the publication. The Ylaruam scan filename says “2E,” while its original rules are BECMI. Use OCR for discovery and check the scan before promoting the record.
+- Map explicitly described equivalents to a verified 2024 counterpart. Kouglar and Yataghan keep their regional names and ordinary Dagger and Scimitar rules. Descriptive size or curvature confers a mechanic only when the source supports one. Dendan Oil is a drinkable potion analogue, so keep its consumption, 24-hour duration, and per-dose value despite the word “oil.”
+- Preserve branch and ownership distinctions in the candidate ledger. The Ionian master gem has a power the other gems lack. The alternate Yellow Kohl is a separate rules profile. Barimoor’s spellcaster-controlled dagger has powers and limits tied to its owner. Keep unresolved variants queued until reviewed.
+- Layer new source packs onto the verified archive and compare existing stable IDs, payloads and prices. The Gazetteer packager enforces explicit publication dispositions, a real 2024 counterpart with matching rarity, and open audit status while any records remain queued.
+- Record original costs with their unit and purpose. A legacy crafting bill, a price range for polished goods, an individual dose, and a modern merchant quote carry different meanings. Set each applicable value at its own scope.

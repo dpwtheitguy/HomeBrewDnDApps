@@ -1,0 +1,108 @@
+{
+  "release": "Crafttable0.5.0/code8; companion0.4.386/code392",
+  "content_version": "2026-11-19.3",
+  "artifacts": {
+    "outputs/kahns-crafttable-debug.apk": {
+      "sha256": "334a8f2b06d76807b9263707888507974617c47b5b630ee7c328afcc68e6ec91",
+      "content_sha256": "6eed5af853adec3a6541d87685bb6ae48b22adcac7bdc9a55761189622f83a4f",
+      "matches_source": true,
+      "rope_unit_disclosure_matches_item_and_card": true
+    },
+    "outputs/arms-and-equipment-guide-debug.apk": {
+      "sha256": "9c7100285dab2bf82d76bd26b8a91ec4d3503bbc5f43a7500ca39facacafab50",
+      "content_sha256": "6eed5af853adec3a6541d87685bb6ae48b22adcac7bdc9a55761189622f83a4f",
+      "matches_source": true
+    }
+  },
+  "method": "Actual rebuilt APK extraction, shared-content/UI/engine correspondence, packaged Rope card provenance and isolated packaged-engine controls. No Android interaction.",
+  "checks": {
+    "all_135_recipes_allowed_and_unready_negative_controls": {
+      "status": "passed",
+      "evidence": "135 recipes: exact inputs, output quantity, negative rejection preserves original fixture."
+    },
+    "all_51_upgrades_cannot_double_claim_or_consume_reserved_chassis": {
+      "status": "passed",
+      "evidence": "51 exact output identities and owned chassis consumed after saved-plan allocation."
+    },
+    "universal_prices_checkout_conservation_and_stock_rollback": {
+      "status": "passed",
+      "evidence": "217 current-date offers reconciled, exhausted and reversed without partial change."
+    },
+    "date_stock_stable_across_intervening_dates": {
+      "status": "passed",
+      "evidence": "All eleven shops use stateless local-date fixtures; rollback does not clear date-keyed purchases."
+    },
+    "malformed_save_types_and_unknown_ids_rejected": {
+      "status": "passed",
+      "evidence": "9 rejected malformed fixture types/IDs."
+    },
+    "active_project_terms_survive_changed_recipe_requirements_duration_and_output": {
+      "status": "passed",
+      "evidence": "The old 80-hour one-longsword agreement survives a version2 nine-output one-hour content fixture."
+    },
+    "transfer_roundtrip_all144_mapped_identities_and_duplicates": {
+      "status": "passed",
+      "evidence": "144 mappings preserve one owner per quantity and reject duplicate receipt/wrong ruleset."
+    },
+    "physical_material_flag_nonempty_recipe_contract": {
+      "status": "passed",
+      "evidence": {
+        "declared": true,
+        "actualGate": true,
+        "readyWithoutConfirmation": false,
+        "expectedReady": false
+      }
+    },
+    "new_local_items_reject_transfer_before_any_debit": {
+      "status": "passed",
+      "evidence": "5 local definitions rejected without changing any ledger"
+    },
+    "new_kit_direct_and_recursive_paths_conserve_owned_components": {
+      "status": "passed",
+      "evidence": {
+        "direct_hours": 64,
+        "recursive_hours": 104,
+        "operations": 4,
+        "protected_material_rejected": true
+      }
+    },
+    "saved_kit_and_cultural_outputs_survive_recipe_removal": {
+      "status": "passed",
+      "evidence": "5 new output agreements survive recipe removal"
+    },
+    "two_saved_kit_goals_cannot_reserve_one_crossbow_twice": {
+      "status": "passed",
+      "evidence": "One owned crossbow reserved once; later goal rejected unchanged"
+    }
+  },
+  "targeted_patch": "Rope50ft is now explicitly a campaign supply-unit convention; published price/weight retained. No quantity/time/mechanics change. New unit_note validator/builder/schema inspected.",
+  "per_lens_verdicts": {
+    "Database Admin": {
+      "verdict": "passed_with_limits",
+      "reason": "Original full13-feature report remains applicable. Targeted rebuilt-APK supply-unit correction and all135recipe/control probes passed."
+    },
+    "Exploit Hunter": {
+      "verdict": "passed_with_limits",
+      "reason": "Original full13-feature report remains applicable. Targeted rebuilt-APK supply-unit correction and all135recipe/control probes passed."
+    },
+    "Quartermaster": {
+      "verdict": "passed_with_limits",
+      "reason": "Original full13-feature report remains applicable. Targeted rebuilt-APK supply-unit correction and all135recipe/control probes passed."
+    },
+    "Campaign Tinkerer": {
+      "verdict": "passed_with_limits",
+      "reason": "Original full13-feature report remains applicable. Targeted rebuilt-APK supply-unit correction and all135recipe/control probes passed."
+    },
+    "Kahn’s Suite Architect": {
+      "verdict": "passed_with_limits",
+      "reason": "Original full13-feature report remains applicable. Targeted rebuilt-APK supply-unit correction and all135recipe/control probes passed."
+    }
+  },
+  "findings": [],
+  "limitations": [
+    "Original per-lens source/runtime limits still apply.",
+    "No live Android or physical-device test by this reviewer.",
+    "Five local item definitions remain deliberately unmapped to Armory; canonical Rope transfer keeps one coil under this pack’s disclosed campaign convention."
+  ],
+  "additional_patch_recheck": "Final About & Credits author-name correction: Carl Olsen is present in the actual packaged UI; data and engine are unchanged. All source/UI correspondence and isolated controls reran clean."
+}

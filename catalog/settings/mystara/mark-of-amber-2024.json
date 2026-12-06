@@ -1,0 +1,393 @@
+{
+  "source": "https://www.scribd.com/document/1076837638/Mystara-Mark-of-Amber",
+  "records": {
+    "mark-of-amber-reference:f7d8284681ccd82f": {
+      "name": "Boar-Spear",
+      "summary": "Glantrian hunting spear. Deals 1d6 piercing one-handed or 1d8 two-handed. Throw it 20/60 ft. Sap applies if you’ve unlocked the spear’s mastery.",
+      "legacy": "Nonmagical weapon displayed with Jean-Louis’s trophies. The source does not provide its combat statistics.",
+      "rules_source": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+      "changes": "The 2e book identifies a mundane hunting weapon without combat numbers. The card adopts the full 2024 Spear profile.",
+      "value_gp": "1",
+      "price_basis": "2024 Spear price. The adventure gives no separate price for this instance.",
+      "rarity": null,
+      "requires_attunement": false,
+      "culture_ids": [
+        "glantrian"
+      ],
+      "fields": {
+        "Damage": "1d6 piercing one-handed or 1d8 piercing two-handed in melee, plus Strength modifier. Thrown damage is 1d6 piercing plus Strength modifier.",
+        "Attack roll": "d20 + Strength modifier, plus Proficiency Bonus if proficient with the spear.",
+        "Range": "5 ft. melee reach. Thrown 20/60 ft. with Disadvantage beyond 20 ft.",
+        "Activation": "Use one weapon attack. You can draw it as part of a thrown attack.",
+        "Training": "Simple melee weapon.",
+        "Properties": "Thrown (20/60 ft.), Versatile (1d8).",
+        "Weapon Mastery": "Sap. With mastery unlocked, a hit gives the creature Disadvantage on its next attack roll before the start of your next turn.",
+        "Weight": "3 lb.",
+        "Crafting": "2024 spear benchmark: 1 workday, 5 sp of materials, and proficiency with Woodcarver’s Tools.",
+        "Acquisition": "A boar-spear appears among Jean-Louis’s sporting trophies at Château Sylaire.",
+        "Creative use": "Use the one-handed grip to hunt with a shield, or take both hands when you can leave the shield behind."
+      },
+      "section": "52: Jean-Louis and Tariana's Room",
+      "source_page": "https://www.scribd.com/document/1076837638/Mystara-Mark-of-Amber",
+      "counterpart": "open5e-srd-2024:srd-2024_spear",
+      "base_item_id": "open5e-srd-2024:srd-2024_spear",
+      "icon": "spear",
+      "mechanics": {
+        "weapon": {
+          "damage_dice": "1d6",
+          "damage_type": "piercing",
+          "distance_unit": null,
+          "document": "srd-2024",
+          "is_improvised": false,
+          "is_simple": true,
+          "long_range": 60,
+          "name": "Spear",
+          "range": 20
+        },
+        "properties": [
+          {
+            "assignment": {
+              "detail": null,
+              "document": "srd-2024",
+              "property": "srd-2024_sap-mastery",
+              "weapon": "srd-2024_spear"
+            },
+            "property": {
+              "desc": "If you hit a creature with this weapon, that creature has Disadvantage on its next attack roll before the start of your next turn.",
+              "document": "srd-2024",
+              "name": "Sap",
+              "type": "Mastery"
+            }
+          },
+          {
+            "assignment": {
+              "detail": "Range 20/60",
+              "document": "srd-2024",
+              "property": "srd-2024_thrown-wp",
+              "weapon": "srd-2024_spear"
+            },
+            "property": {
+              "desc": "If a weapon has the Thrown property, you can throw the weapon to make a ranged attack, and you can draw that weapon as part of the attack. If the weapon is a Melee weapon, use the same ability modifier for the attack and damage rolls that you use for a melee attack with that weapon.",
+              "document": "srd-2024",
+              "name": "Thrown",
+              "type": null
+            }
+          },
+          {
+            "assignment": {
+              "detail": "1d8",
+              "document": "srd-2024",
+              "property": "srd-2024_versatile-wp",
+              "weapon": "srd-2024_spear"
+            },
+            "property": {
+              "desc": "A Versatile weapon can be used with one or two hands. A damage value in parentheses appears with the property. The weapon deals that damage when used with two hands to make a melee attack.",
+              "document": "srd-2024",
+              "name": "Versatile",
+              "type": null
+            }
+          }
+        ],
+        "source_fields": {
+          "weight": 3,
+          "category": "weapon"
+        }
+      }
+    },
+    "mark-of-amber-reference:deee81b69f0fc6da": {
+      "name": "Grand Salon Magen Full Plate",
+      "summary": "Glantrian guard plate. AC 18, heavy armor training, Strength 15 for normal Speed, and Disadvantage on Stealth.",
+      "legacy": "Four magically created guards wear full plate and carry shields. The text gives no enchantment on the armor.",
+      "rules_source": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+      "changes": "Use the 2024 Plate Armor profile for the original full plate. The 2e encounter AC includes the separate shield.",
+      "value_gp": "1500",
+      "price_basis": "2024 Plate Armor price. The encounter does not list a premium or a sale price.",
+      "rarity": null,
+      "requires_attunement": false,
+      "culture_ids": [
+        "glantrian"
+      ],
+      "fields": {
+        "Armor class": "18. Dexterity does not modify this AC.",
+        "Training": "Heavy armor. Strength below 15 reduces Speed by 10 ft.",
+        "Stealth": "Wearing the armor imposes Disadvantage on Dexterity (Stealth) checks.",
+        "Activation": "Wear it for protection. Donning takes 10 minutes and doffing takes 5 minutes.",
+        "Weight": "65 lb. The guard’s shield is separate.",
+        "Crafting": "2024 plate benchmark: 150 workdays, 750 gp of materials, and proficiency with Smith’s Tools.",
+        "Acquisition": "The four full suits in the Grand Salon are occupied by magen guards posing as displays.",
+        "Creative use": "Use an empty suit on a stand as part of a mundane decoy guard. A real magen is a separate creature."
+      },
+      "section": "5: Grand Salon",
+      "source_page": "https://www.scribd.com/document/1076837638/Mystara-Mark-of-Amber",
+      "counterpart": "open5e-srd-2024:srd-2024_plate-armor",
+      "base_item_id": "open5e-srd-2024:srd-2024_plate-armor",
+      "icon": "heavy-armor",
+      "mechanics": {
+        "armor": {
+          "ac_add_dexmod": false,
+          "ac_base": 18,
+          "ac_cap_dexmod": null,
+          "document": "srd-2024",
+          "grants_stealth_disadvantage": true,
+          "name": "Plate Armor",
+          "strength_score_required": 15
+        },
+        "source_fields": {
+          "weight": 65,
+          "category": "armor"
+        }
+      }
+    },
+    "mark-of-amber-reference:baf120fac95c01f2": {
+      "name": "Shuttered Continual-Light Crystal Globe",
+      "summary": "Permanent crystal light with a brass shutter. Open it for bright light or close the shutter to conceal the glow.",
+      "legacy": "A crystal sphere providing continual light in a brass casing with a hinged lid. The text values each globe at 200 gp.",
+      "rules_source": "https://www.dndbeyond.com/sources/dnd/br-2024/spell-descriptions#ContinualFlame",
+      "changes": "Preserve the physical shutter and continuous light. Use 2024 Continual Flame distances for an open globe.",
+      "value_gp": "200",
+      "price_basis": "200 gp per globe in the original room text.",
+      "rarity": "common",
+      "requires_attunement": false,
+      "culture_ids": [
+        "glantrian"
+      ],
+      "fields": {
+        "Activation": "Slide the shutter as an object interaction. Closing it blocks the light while the enchantment continues.",
+        "Light": "Fully open, Bright Light 20 ft. and Dim Light another 20 ft. A partially closed shutter limits the light in covered directions as the DM adjudicates.",
+        "Duration": "Until dispelled. Requires no fuel or Concentration.",
+        "Attunement": "None.",
+        "Crafting": "The 2024 conversion uses Continual Flame on the crystal. Budget at least 50 gp in ruby dust plus the crystal globe and its fitted brass case.",
+        "Acquisition": "Château Sylaire uses these adjustable fixtures in the family quarters and on the stairs.",
+        "Creative use": "Crack the shutter slightly while checking a lock so the full glow stays covered."
+      },
+      "section": "Light Globes and Air Tables",
+      "source_page": "https://www.scribd.com/document/1076837638/Mystara-Mark-of-Amber",
+      "icon": "lantern",
+      "price_method": "source-metadata",
+      "base_value_status": "source-reported-verified"
+    },
+    "mark-of-amber-reference:eec8ebf41facafa8": {
+      "name": "Air Table",
+      "summary": "Glantrian magical furniture. Open the red lid to warm a room or the blue lid to cool it. Opening both stops the effect.",
+      "legacy": "Low furniture with two covered globes for heating or cooling a room. Both stop working when both lids are open. The original value is 500 gp; red heats, blue cools, and opening both disables the effect.",
+      "rules_source": "https://www.dndbeyond.com/sources/dnd/br-2024/magic-items",
+      "changes": "The two-lid behavior and room heating or cooling are original. The 20-foot room and 10-minute adjustment are campaign limits.",
+      "value_gp": "500",
+      "price_basis": "500 gp per table in the original room text.",
+      "rarity": "uncommon",
+      "requires_attunement": false,
+      "culture_ids": [
+        "glantrian"
+      ],
+      "fields": {
+        "Activation": "Slide a lid as an object interaction. The two lids must be used separately.",
+        "Area and onset": "One enclosed room up to a 20-foot cube. It reaches a comfortable temperature after 10 minutes. These limits are the 2024 adaptation.",
+        "Duration": "Continues while exactly one lid is open. With both open or both shut, the table is inactive.",
+        "Limits": "The table changes comfort. It grants no damage Resistance and does not extinguish fire or counter magical weather.",
+        "Attunement": "None.",
+        "Crafting": "DM-approved commission. The 2024 uncommon benchmark is 10 workdays, 200 gp in magical materials, plus the furniture and fittings. Requires Arcana and the appropriate artisan’s tools.",
+        "Acquisition": "The family wing uses these tables as part of its furnishings.",
+        "Creative use": "Warm a cold reception room before guests arrive, or cool a room set aside for a summer meeting."
+      },
+      "section": "Light Globes and Air Tables",
+      "source_page": "https://www.scribd.com/document/1076837638/Mystara-Mark-of-Amber",
+      "type": "wondrous-item",
+      "price_method": "source-metadata",
+      "base_value_status": "source-reported-verified"
+    },
+    "mark-of-amber-reference:07ed1a3bb4b8efd2": {
+      "name": "Étienne's Floating Disk",
+      "summary": "A permanent château lift that carries up to 3,600 lb. in its own shaft. It returns to the top when unloaded or stamped three times.",
+      "legacy": "A permanent magical disk operates in the shaft to dungeon room 134. The description also identifies a second disk at the bottom of the same shaft. The original capacity is 3,600 pounds and stamping three times returns the upper disk.",
+      "rules_source": "https://www.dndbeyond.com/sources/dnd/br-2024/magic-items",
+      "changes": "Retain the source capacity, paired platforms, and trigger. Travel speed, work time and replication cost are campaign estimates.",
+      "value_gp": "1000",
+      "price_basis": "Campaign budget for a paired magical lift in a prepared shaft. The adventure gives no purchase price.",
+      "rarity": "rare",
+      "requires_attunement": false,
+      "culture_ids": [
+        "glantrian"
+      ],
+      "fields": {
+        "Activation": "Step aboard to descend. Unload the disk or stamp on it three times to call the ascent.",
+        "Capacity and area": "3,600 lb. Travel is vertical and confined to the original shaft. The publisher gives no separate travel speed. Use 30 ft. per round if initiative matters, a campaign estimate.",
+        "Installation": "The upper disk settles over a second disk at the bottom. The upper disk moves aside vertically when the lower disk returns.",
+        "Duration": "Permanent installation. No attunement.",
+        "Construction": "1,000 gp and 20 workdays for a DM-approved installation in a suitable existing shaft. Budget covers the paired platforms and anchoring enchantment. Excavation and site work cost extra.",
+        "Acquisition": "The original pair is installed between the Prince’s Gallery and dungeon area 134.",
+        "Creative use": "Plan a freight route through an existing tower shaft, or use the two platforms to stage separate loads."
+      },
+      "section": "The Prince's Gallery",
+      "source_page": "https://www.scribd.com/document/1076837638/Mystara-Mark-of-Amber",
+      "type": "construction-component",
+      "record_kind": "construction-component",
+      "price_scope": "One installed lift, excluding the shaft",
+      "structure": {
+        "schema_version": 1,
+        "kind": "shaft-lift",
+        "scale": "castle",
+        "footprint": {
+          "width_ft": 10,
+          "length_ft": 10,
+          "height_ft": 0
+        },
+        "construction": {
+          "cost_gp": "1000",
+          "workers": 2,
+          "days": 20,
+          "materials_summary": "Two linked platforms and an anchoring enchantment.",
+          "cost_includes": [
+            "Paired platforms",
+            "Anchoring enchantment"
+          ],
+          "cost_excludes": [
+            "Shaft excavation",
+            "Doors"
+          ],
+          "estimate_status": "project-house-rule-not-RAW"
+        },
+        "capacity": {
+          "load_lb": 3600
+        },
+        "maintenance": {},
+        "defenses": {},
+        "placement": {
+          "requirements": [
+            "Existing 10-foot-clear vertical shaft"
+          ],
+          "note": "The proposed shaft clearance is a campaign estimate."
+        },
+        "automation_status": "data-only-not-a-building-simulator"
+      }
+    },
+    "mark-of-amber-reference:e9d7455d324a14ee": {
+      "name": "Dancing Clerical Vestments",
+      "summary": "Empty enchanted robes repeat an old d’Ambreville ritual dance. The robes ignore creatures and come apart if destroyed.",
+      "legacy": "Animated empty vestments repeat a family ritual. Camille created the first set. Ordinary garments also hang in the room.",
+      "rules_source": "https://www.dndbeyond.com/sources/dnd/br-2024/magic-items",
+      "changes": "Preserve the dance and object defenses. The clearance, relocated use, and crafting rules are campaign adaptations.",
+      "value_gp": "100",
+      "price_basis": "Common magic benchmark with the ceremony outfit included. No price is given in the room.",
+      "rarity": "common",
+      "requires_attunement": false,
+      "culture_ids": [
+        "glantrian"
+      ],
+      "fields": {
+        "Activation": "The original sets perform continuously in the vestry. A relocated set resumes the dance when laid out in a clear area, with DM approval for this adaptation.",
+        "Area": "One set occupies roughly a 5-foot space as it dances. Allow room around a pair for the circular performance.",
+        "Behavior": "The robes repeat the dance and ignore creatures. They cannot attack, speak, scout, carry items, or take commands.",
+        "Durability": "Each set has AC 10 and 4 HP. A destroyed set collapses into cloth.",
+        "Duration": "Continuous while intact. No attunement.",
+        "Crafting": "Campaign reproduction: 5 workdays, 50 gp in magical materials plus the robes, Arcana and Weaver’s Tools proficiency, and instruction in the ritual.",
+        "Acquisition": "The original sets are in the vestry. Camille created the first set.",
+        "Creative use": "Set out a ceremonial pair before a feast to reenact the family ritual for visitors."
+      },
+      "section": "24: Vestry",
+      "source_page": "https://www.scribd.com/document/1076837638/Mystara-Mark-of-Amber",
+      "type": "wondrous-item",
+      "icon": "clothing"
+    },
+    "mark-of-amber-reference:d904f2f9d9121337": {
+      "name": "Signed Gaston d’Ambreville Painting",
+      "summary": "A signed painting by a Glantrian noble and artist. Published value 100 gp, or 300 gp if Gaston dies during the adventure.",
+      "legacy": "The source values a completed, signed painting and triples the price if Gaston dies during the adventure.",
+      "rules_source": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+      "changes": "Use standard treasure and bargaining rules with the two published value states.",
+      "value_gp": "100",
+      "price_basis": "The adventure lists 100 gp for a completed signed painting before any story premium.",
+      "rarity": null,
+      "requires_attunement": false,
+      "culture_ids": [
+        "glantrian"
+      ],
+      "fields": {
+        "Use": "Trade or display this art object. A signature and provenance help substantiate the appraisal.",
+        "Valuation": "100 gp per completed signed painting. Apply the adventure’s 300 gp value only when the relevant story event occurs.",
+        "Acquisition": "Gaston’s quarters contain unfinished work. A completed signed work is the valued example, with separate pricing.",
+        "Creative use": "Give a signed painting as a diplomatic gift, or agree to display it in exchange for patronage."
+      },
+      "section": "45: Gaston's Room",
+      "source_page": "https://www.scribd.com/document/1076837638/Mystara-Mark-of-Amber",
+      "type": "art-object",
+      "icon": "gear",
+      "price_method": "source-metadata",
+      "base_value_status": "source-reported-verified"
+    },
+    "mark-of-amber-reference:845ee8227fe7d215": {
+      "name": "Camille’s Prophesying Cards",
+      "summary": "Glantrian divination deck. Its 5.5e adaptation uses it as the marked-card component for Augury.",
+      "legacy": "A deck kept beside a crystal ball. The passage does not specify card effects.",
+      "rules_source": "https://www.dndbeyond.com/spells/2618882-augury",
+      "changes": "The book identifies a prophesying deck without giving its rules. Treat it as a mundane, specialist Augury component in the 2024 adaptation.",
+      "value_gp": "25",
+      "price_basis": "25 gp minimum for the marked component in the 2024 spell. No legacy price is stated.",
+      "rarity": null,
+      "requires_attunement": false,
+      "culture_ids": [
+        "glantrian"
+      ],
+      "fields": {
+        "Use": "Use the marked deck as the reusable 25 gp material component when you cast Augury normally.",
+        "Activation": "Cast Augury using your own spellcasting. Standard cast 1 minute. Ritual adds 10 minutes if you can cast it as a Ritual.",
+        "Effect": "The DM gives an omen about a course of action planned for the next 30 minutes. Use the normal spell rules for repeated castings.",
+        "Attunement": "None. The deck does not cast a spell by itself.",
+        "Crafting": "Campaign benchmark: 3 workdays, 12 gp 5 sp in materials, and proficiency with Calligrapher’s Supplies.",
+        "Acquisition": "Camille keeps the deck near a crystal ball in her suite.",
+        "Creative use": "Draw an omen before choosing between two routes out of the château."
+      },
+      "section": "53: Camille's Room",
+      "source_page": "https://www.scribd.com/document/1076837638/Mystara-Mark-of-Amber",
+      "type": "adventuring-gear",
+      "icon": "tools"
+    },
+    "mark-of-amber-reference:6194176a3bc18436": {
+      "name": "Jean-Louis’s Match-Worn Boxing Gloves",
+      "summary": "A Glantrian sporting collectible worn by Jean-Louis in celebrated matches. Use as ordinary sparring gloves.",
+      "legacy": "Gloves from notable matches, displayed as mementos.",
+      "rules_source": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+      "changes": "Retain the sporting provenance. The appraisal is an estimate for an authenticated pair.",
+      "value_gp": "25",
+      "price_basis": "25 gp collectible appraisal for a pair with provenance. No source price is given.",
+      "rarity": null,
+      "requires_attunement": false,
+      "culture_ids": [
+        "glantrian"
+      ],
+      "fields": {
+        "Use": "Wear them during practice or display the pair as sporting memorabilia.",
+        "Combat": "Uses normal Unarmed Strike rules, with no alternate weapon damage, bonuses, or mastery.",
+        "Acquisition": "The gloves are displayed among Jean-Louis’s mementos at Château Sylaire.",
+        "Creative use": "Bring them to a boxing exhibition as a conversation piece or a prize for a charity match."
+      },
+      "section": "52: Jean-Louis and Tariana's Room",
+      "source_page": "https://www.scribd.com/document/1076837638/Mystara-Mark-of-Amber",
+      "type": "adventuring-gear",
+      "icon": "gloves",
+      "price_scope": "One pair"
+    },
+    "mark-of-amber-reference:b3dd5d2efad5254d": {
+      "name": "Faux Silver-Haired Werewolf Rug",
+      "summary": "A crafted wolf-hide rug made to resemble a silver-haired werewolf. An unusual Glantrian collectible.",
+      "legacy": "A large wolf hide altered to resemble a werewolf and used as a throw rug.",
+      "rules_source": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+      "changes": "Retain the source description of an ordinary wolf hide altered by a skilled artisan.",
+      "value_gp": "40",
+      "price_basis": "40 gp estimated for a large decorated hide with a bespoke form. The source gives no price.",
+      "rarity": null,
+      "requires_attunement": false,
+      "culture_ids": [
+        "glantrian"
+      ],
+      "fields": {
+        "Use": "Display the rug as a trophy or cover a bench or floor. The effect is conventional craftsmanship.",
+        "Acquisition": "Geneviève de Sephora displays the rug in her château suite.",
+        "Creative use": "Use the fake trophy as a conversation starter with hunters, or stage it with other props for a performance."
+      },
+      "section": "58: Genevieve de Sephora's Room",
+      "source_page": "https://www.scribd.com/document/1076837638/Mystara-Mark-of-Amber",
+      "type": "adventuring-gear",
+      "icon": "gear"
+    }
+  }
+}

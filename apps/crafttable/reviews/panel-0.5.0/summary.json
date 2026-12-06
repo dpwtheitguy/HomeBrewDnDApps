@@ -1,0 +1,1456 @@
+{
+  "schema_version": 1,
+  "version": "0.5.0",
+  "content_version": "2026-11-19.3",
+  "verdict": "approved",
+  "execution": "Three review agents applied fourteen separate named lenses; the rules agent also applied the supplemental Legacy Converter lens. Original-build observations and final packaged rechecks remain separate.",
+  "scope": {
+    "items": 156,
+    "recipes": 135,
+    "processes": 135,
+    "shops": 11
+  },
+  "artifacts": [
+    {
+      "path": "outputs/kahns-crafttable-debug.apk",
+      "sha256": "334a8f2b06d76807b9263707888507974617c47b5b630ee7c328afcc68e6ec91"
+    },
+    {
+      "path": "outputs/arms-and-equipment-guide-debug.apk",
+      "sha256": "9c7100285dab2bf82d76bd26b8a91ec4d3503bbc5f43a7500ca39facacafab50"
+    },
+    {
+      "path": "catalog/crafting/crafting.json",
+      "sha256": "6eed5af853adec3a6541d87685bb6ae48b22adcac7bdc9a55761189622f83a4f"
+    }
+  ],
+  "reviews": [
+    {
+      "personality": "BG3 Tabletop Enthusiast",
+      "verdict": "passed_with_limits",
+      "reports": [
+        {
+          "path": "apps/crafttable/reviews/panel-0.5.0/rules/bg3-tabletop-enthusiast.json",
+          "sha256": "29a30b518c84ae24cd0395b5b6099800a275ea2bf77d651690b120884e3d4937"
+        },
+        {
+          "path": "apps/crafttable/reviews/panel-0.5.0/rules/patch-recheck.json",
+          "sha256": "aa745a48b1f9e5d582ad98f96ba3931cf880ae31286a334f9f82320c6f45e9d2"
+        }
+      ],
+      "acceptance": {
+        "path": "apps/crafttable/reviews/panel-0.5.0/rules/patch-recheck.json",
+        "sha256": "aa745a48b1f9e5d582ad98f96ba3931cf880ae31286a334f9f82320c6f45e9d2",
+        "pointer": "/per_lens_verdicts/BG3 Tabletop Enthusiast/verdict",
+        "value": "passed_with_limits"
+      },
+      "features": {
+        "discovery-filters": {
+          "status": "reviewed",
+          "reason": "Read renderRecipes/ingredientNames/matchesRules and item names; all7new recipes are indexed by native tabletop ruleset and Special Gear category. Five requested ordinary names are distinct local identities. Lens: Satisfying linked crafting loop with no BG3magicKatana or instantcrafting leaking into tabletop additions.",
+          "method": "code inspection and packaged data"
+        },
+        "ingredient-item-cards": {
+          "status": "reviewed",
+          "reason": "Inspected all5new local cards and2canonicalcomponentcards. Katana retainsLongsword stats and mastery qualifier; lamellar retainsScaleMail training/Dexcap/don/doff. Rope length source attribution needs correction. Lens: Satisfying linked crafting loop with no BG3magicKatana or instantcrafting leaking into tabletop additions.",
+          "method": "actual packaged cards and primary-source comparison"
+        },
+        "workshop-setup": {
+          "status": "reviewed",
+          "reason": "All7newdirect recipes reject without tool proficiency; three material-gated recipes reject without confirmation. DM-assigned leather/tinker routes are disclosed, not silently published. Lens: Satisfying linked crafting loop with no BG3magicKatana or instantcrafting leaking into tabletop additions.",
+          "method": "isolated packaged-engine controls and source inspection"
+        },
+        "inventory-protection": {
+          "status": "reviewed",
+          "reason": "Protected ordinarycrossbow cannot supply launcher recipe. Local designs do not borrow BG3Katana/MolEyepatch IDs. Recipe starts and failed transfers preserve original input fixture. Lens: Satisfying linked crafting loop with no BG3magicKatana or instantcrafting leaking into tabletop additions.",
+          "method": "isolated packaged-engine controls"
+        },
+        "recursive-crafting-rules": {
+          "status": "reviewed",
+          "reason": "All135recipes completed from installed dependencyclosure; all135empty starts rejected unchanged. Launcher consumes ordinarycrossbow/hook/rope+10gptinker and its custom component cost is explicitly exempt from the publishedhalfprice claim. Lens: Satisfying linked crafting loop with no BG3magicKatana or instantcrafting leaking into tabletop additions.",
+          "method": "isolated packaged-engine controls and source rules comparison"
+        },
+        "plans-gathering": {
+          "status": "reviewed",
+          "reason": "Read planAll, reservations and gathering lists; new concreteingredient IDs share established consumption accounting. All7newtwo-batch outputs awardexactly2; launcherintermediates have installedrecipes rather than unexplained missingdefinitions. Lens: Satisfying linked crafting loop with no BG3magicKatana or instantcrafting leaking into tabletop additions.",
+          "method": "code inspection and isolated packaged-engine controls"
+        },
+        "timed-projects": {
+          "status": "reviewed",
+          "reason": "All7newdirect work times matchstoredprocesses; all7two-batch projects finishonce and rejectanotheraward. Source solo8hworkday framework is applied; zero monetary inputs do not imply instantcraft. Lens: Satisfying linked crafting loop with no BG3magicKatana or instantcrafting leaking into tabletop additions.",
+          "method": "isolated packaged-engine controls"
+        },
+        "regional-daily-shops": {
+          "status": "reviewed",
+          "reason": "All5newlocaldesigns appear in originalcampaignWayfarerworkshop stock; itsregion/provenance are defined. Read date-seededstock and locationANDfilter; authoredshopavailability is not a publishedcanon merchant claim. Lens: Satisfying linked crafting loop with no BG3magicKatana or instantcrafting leaking into tabletop additions.",
+          "method": "isolated stock controls and code inspection"
+        },
+        "basket-pricing": {
+          "status": "reviewed",
+          "reason": "Every newlocaldesign quotes its exactguideprice at newshop even withpersuasion30. Samurai/katana inherit50/15gp basevalues; boomerang/eyepatch/launcher prices are explicitlycampaign estimates. Read basketatomiccheckout and sourcevalueprecedence. Lens: Satisfying linked crafting loop with no BG3magicKatana or instantcrafting leaking into tabletop additions.",
+          "method": "isolated price controls and code inspection"
+        },
+        "history-undo": {
+          "status": "reviewed",
+          "reason": "Read finish/craft/work/canUndo and originalworkflowregressions. Newstarts use established ledgertransactions; components are consumed once and timedawards are pinned. Thislens didnotinjectnativehistory interruptions. Lens: Satisfying linked crafting loop with no BG3magicKatana or instantcrafting leaking into tabletop additions.",
+          "method": "code inspection with isolated immutable-state controls"
+        },
+        "save-restore-lifecycle": {
+          "status": "reviewed",
+          "reason": "All135finishedfixtures validate after JSONroundtrip. NewlocalIDs are part of installedpack; savevalidation stillrequiresknownIDs. Read migration/projectSnapshot and native compare-and-save, not a device lifecycle claim. Lens: Satisfying linked crafting loop with no BG3magicKatana or instantcrafting leaking into tabletop additions.",
+          "method": "isolated serialization and code inspection"
+        },
+        "exchange-deep-links": {
+          "status": "reviewed",
+          "reason": "All5localdesigns explicitly lackArmorycatalogmapping; transfers reject before inventorydebit and localcard explainsunavailability. Canonicalhook/rope retainordinarySRDIDs. Read inspect/backnavigation and transfergate; no unsupported mapping is invented. Lens: Satisfying linked crafting loop with no BG3magicKatana or instantcrafting leaking into tabletop additions.",
+          "method": "isolated negative transfers plus source inspection"
+        },
+        "about-sources-credits": {
+          "status": "reviewed",
+          "reason": "Read sharedcredits/source links and newlocalProvenance sections. Publishedbase names, authoredmechanics andestimatedprices are explicit. New source-material copy is paraphrase; no newartassets are added. Ropeunit provenance needs correction. Lens: Satisfying linked crafting loop with no BG3magicKatana or instantcrafting leaking into tabletop additions.",
+          "method": "packaged data and code inspection"
+        }
+      },
+      "limitations": [
+        "No Android interaction by this reviewer; device/native lifecycle/visual evidence belongs to other panel members.",
+        "All135recipes executed mechanically; freshprimary-source comparison focused on7newrecipes/5newlocalcards, while128historicalrecords were checked append-only and retainprior source review.",
+        "Arbitrary gameplayuse is descriptive rules text rather than an automatedcombat simulator."
+      ]
+    },
+    {
+      "personality": "DM",
+      "verdict": "passed_with_limits",
+      "reports": [
+        {
+          "path": "apps/crafttable/reviews/panel-0.5.0/rules/dm.json",
+          "sha256": "75b4ba21a0739bb71cf2435a4bec50287400a381aabe0a73fba5c46e80e38934"
+        },
+        {
+          "path": "apps/crafttable/reviews/panel-0.5.0/rules/patch-recheck.json",
+          "sha256": "aa745a48b1f9e5d582ad98f96ba3931cf880ae31286a334f9f82320c6f45e9d2"
+        }
+      ],
+      "acceptance": {
+        "path": "apps/crafttable/reviews/panel-0.5.0/rules/patch-recheck.json",
+        "sha256": "aa745a48b1f9e5d582ad98f96ba3931cf880ae31286a334f9f82320c6f45e9d2",
+        "pointer": "/per_lens_verdicts/DM/verdict",
+        "value": "passed_with_limits"
+      },
+      "features": {
+        "discovery-filters": {
+          "status": "reviewed",
+          "reason": "Read renderRecipes/ingredientNames/matchesRules and item names; all7new recipes are indexed by native tabletop ruleset and Special Gear category. Five requested ordinary names are distinct local identities. Lens: Adjudication: source,availability,actions,loadlimits,costs and failure outcomes must be explicit.",
+          "method": "code inspection and packaged data"
+        },
+        "ingredient-item-cards": {
+          "status": "reviewed",
+          "reason": "Inspected all5new local cards and2canonicalcomponentcards. Katana retainsLongsword stats and mastery qualifier; lamellar retainsScaleMail training/Dexcap/don/doff. Rope length source attribution needs correction. Lens: Adjudication: source,availability,actions,loadlimits,costs and failure outcomes must be explicit.",
+          "method": "actual packaged cards and primary-source comparison"
+        },
+        "workshop-setup": {
+          "status": "reviewed",
+          "reason": "All7newdirect recipes reject without tool proficiency; three material-gated recipes reject without confirmation. DM-assigned leather/tinker routes are disclosed, not silently published. Lens: Adjudication: source,availability,actions,loadlimits,costs and failure outcomes must be explicit.",
+          "method": "isolated packaged-engine controls and source inspection"
+        },
+        "inventory-protection": {
+          "status": "reviewed",
+          "reason": "Protected ordinarycrossbow cannot supply launcher recipe. Local designs do not borrow BG3Katana/MolEyepatch IDs. Recipe starts and failed transfers preserve original input fixture. Lens: Adjudication: source,availability,actions,loadlimits,costs and failure outcomes must be explicit.",
+          "method": "isolated packaged-engine controls"
+        },
+        "recursive-crafting-rules": {
+          "status": "reviewed",
+          "reason": "All135recipes completed from installed dependencyclosure; all135empty starts rejected unchanged. Launcher consumes ordinarycrossbow/hook/rope+10gptinker and its custom component cost is explicitly exempt from the publishedhalfprice claim. Lens: Adjudication: source,availability,actions,loadlimits,costs and failure outcomes must be explicit.",
+          "method": "isolated packaged-engine controls and source rules comparison"
+        },
+        "plans-gathering": {
+          "status": "reviewed",
+          "reason": "Read planAll, reservations and gathering lists; new concreteingredient IDs share established consumption accounting. All7newtwo-batch outputs awardexactly2; launcherintermediates have installedrecipes rather than unexplained missingdefinitions. Lens: Adjudication: source,availability,actions,loadlimits,costs and failure outcomes must be explicit.",
+          "method": "code inspection and isolated packaged-engine controls"
+        },
+        "timed-projects": {
+          "status": "reviewed",
+          "reason": "All7newdirect work times matchstoredprocesses; all7two-batch projects finishonce and rejectanotheraward. Source solo8hworkday framework is applied; zero monetary inputs do not imply instantcraft. Lens: Adjudication: source,availability,actions,loadlimits,costs and failure outcomes must be explicit.",
+          "method": "isolated packaged-engine controls"
+        },
+        "regional-daily-shops": {
+          "status": "reviewed",
+          "reason": "All5newlocaldesigns appear in originalcampaignWayfarerworkshop stock; itsregion/provenance are defined. Read date-seededstock and locationANDfilter; authoredshopavailability is not a publishedcanon merchant claim. Lens: Adjudication: source,availability,actions,loadlimits,costs and failure outcomes must be explicit.",
+          "method": "isolated stock controls and code inspection"
+        },
+        "basket-pricing": {
+          "status": "reviewed",
+          "reason": "Every newlocaldesign quotes its exactguideprice at newshop even withpersuasion30. Samurai/katana inherit50/15gp basevalues; boomerang/eyepatch/launcher prices are explicitlycampaign estimates. Read basketatomiccheckout and sourcevalueprecedence. Lens: Adjudication: source,availability,actions,loadlimits,costs and failure outcomes must be explicit.",
+          "method": "isolated price controls and code inspection"
+        },
+        "history-undo": {
+          "status": "reviewed",
+          "reason": "Read finish/craft/work/canUndo and originalworkflowregressions. Newstarts use established ledgertransactions; components are consumed once and timedawards are pinned. Thislens didnotinjectnativehistory interruptions. Lens: Adjudication: source,availability,actions,loadlimits,costs and failure outcomes must be explicit.",
+          "method": "code inspection with isolated immutable-state controls"
+        },
+        "save-restore-lifecycle": {
+          "status": "reviewed",
+          "reason": "All135finishedfixtures validate after JSONroundtrip. NewlocalIDs are part of installedpack; savevalidation stillrequiresknownIDs. Read migration/projectSnapshot and native compare-and-save, not a device lifecycle claim. Lens: Adjudication: source,availability,actions,loadlimits,costs and failure outcomes must be explicit.",
+          "method": "isolated serialization and code inspection"
+        },
+        "exchange-deep-links": {
+          "status": "reviewed",
+          "reason": "All5localdesigns explicitly lackArmorycatalogmapping; transfers reject before inventorydebit and localcard explainsunavailability. Canonicalhook/rope retainordinarySRDIDs. Read inspect/backnavigation and transfergate; no unsupported mapping is invented. Lens: Adjudication: source,availability,actions,loadlimits,costs and failure outcomes must be explicit.",
+          "method": "isolated negative transfers plus source inspection"
+        },
+        "about-sources-credits": {
+          "status": "reviewed",
+          "reason": "Read sharedcredits/source links and newlocalProvenance sections. Publishedbase names, authoredmechanics andestimatedprices are explicit. New source-material copy is paraphrase; no newartassets are added. Ropeunit provenance needs correction. Lens: Adjudication: source,availability,actions,loadlimits,costs and failure outcomes must be explicit.",
+          "method": "packaged data and code inspection"
+        }
+      },
+      "limitations": [
+        "No Android interaction by this reviewer; device/native lifecycle/visual evidence belongs to other panel members.",
+        "All135recipes executed mechanically; freshprimary-source comparison focused on7newrecipes/5newlocalcards, while128historicalrecords were checked append-only and retainprior source review.",
+        "Arbitrary gameplayuse is descriptive rules text rather than an automatedcombat simulator."
+      ]
+    },
+    {
+      "personality": "D&D 2024 Purist",
+      "verdict": "passed_with_limits",
+      "reports": [
+        {
+          "path": "apps/crafttable/reviews/panel-0.5.0/rules/dnd2024-purist.json",
+          "sha256": "af2ca6b587ca9b7e80e8fc96fcb5a49a0bfd68c1cd905b952e3419f254f60e24"
+        },
+        {
+          "path": "apps/crafttable/reviews/panel-0.5.0/rules/patch-recheck.json",
+          "sha256": "aa745a48b1f9e5d582ad98f96ba3931cf880ae31286a334f9f82320c6f45e9d2"
+        }
+      ],
+      "acceptance": {
+        "path": "apps/crafttable/reviews/panel-0.5.0/rules/patch-recheck.json",
+        "sha256": "aa745a48b1f9e5d582ad98f96ba3931cf880ae31286a334f9f82320c6f45e9d2",
+        "pointer": "/per_lens_verdicts/D&D 2024 Purist/verdict",
+        "value": "passed_with_limits"
+      },
+      "features": {
+        "discovery-filters": {
+          "status": "reviewed",
+          "reason": "Read renderRecipes/ingredientNames/matchesRules and item names; all7new recipes are indexed by native tabletop ruleset and Special Gear category. Five requested ordinary names are distinct local identities. Lens: Modern tabletop framework and exact base inheritance; homebrew mechanics must be labeled and approved.",
+          "method": "code inspection and packaged data"
+        },
+        "ingredient-item-cards": {
+          "status": "reviewed",
+          "reason": "Inspected all5new local cards and2canonicalcomponentcards. Katana retainsLongsword stats and mastery qualifier; lamellar retainsScaleMail training/Dexcap/don/doff. Rope length source attribution needs correction. Lens: Modern tabletop framework and exact base inheritance; homebrew mechanics must be labeled and approved.",
+          "method": "actual packaged cards and primary-source comparison"
+        },
+        "workshop-setup": {
+          "status": "reviewed",
+          "reason": "All7newdirect recipes reject without tool proficiency; three material-gated recipes reject without confirmation. DM-assigned leather/tinker routes are disclosed, not silently published. Lens: Modern tabletop framework and exact base inheritance; homebrew mechanics must be labeled and approved.",
+          "method": "isolated packaged-engine controls and source inspection"
+        },
+        "inventory-protection": {
+          "status": "reviewed",
+          "reason": "Protected ordinarycrossbow cannot supply launcher recipe. Local designs do not borrow BG3Katana/MolEyepatch IDs. Recipe starts and failed transfers preserve original input fixture. Lens: Modern tabletop framework and exact base inheritance; homebrew mechanics must be labeled and approved.",
+          "method": "isolated packaged-engine controls"
+        },
+        "recursive-crafting-rules": {
+          "status": "reviewed",
+          "reason": "All135recipes completed from installed dependencyclosure; all135empty starts rejected unchanged. Launcher consumes ordinarycrossbow/hook/rope+10gptinker and its custom component cost is explicitly exempt from the publishedhalfprice claim. Lens: Modern tabletop framework and exact base inheritance; homebrew mechanics must be labeled and approved.",
+          "method": "isolated packaged-engine controls and source rules comparison"
+        },
+        "plans-gathering": {
+          "status": "reviewed",
+          "reason": "Read planAll, reservations and gathering lists; new concreteingredient IDs share established consumption accounting. All7newtwo-batch outputs awardexactly2; launcherintermediates have installedrecipes rather than unexplained missingdefinitions. Lens: Modern tabletop framework and exact base inheritance; homebrew mechanics must be labeled and approved.",
+          "method": "code inspection and isolated packaged-engine controls"
+        },
+        "timed-projects": {
+          "status": "reviewed",
+          "reason": "All7newdirect work times matchstoredprocesses; all7two-batch projects finishonce and rejectanotheraward. Source solo8hworkday framework is applied; zero monetary inputs do not imply instantcraft. Lens: Modern tabletop framework and exact base inheritance; homebrew mechanics must be labeled and approved.",
+          "method": "isolated packaged-engine controls"
+        },
+        "regional-daily-shops": {
+          "status": "reviewed",
+          "reason": "All5newlocaldesigns appear in originalcampaignWayfarerworkshop stock; itsregion/provenance are defined. Read date-seededstock and locationANDfilter; authoredshopavailability is not a publishedcanon merchant claim. Lens: Modern tabletop framework and exact base inheritance; homebrew mechanics must be labeled and approved.",
+          "method": "isolated stock controls and code inspection"
+        },
+        "basket-pricing": {
+          "status": "reviewed",
+          "reason": "Every newlocaldesign quotes its exactguideprice at newshop even withpersuasion30. Samurai/katana inherit50/15gp basevalues; boomerang/eyepatch/launcher prices are explicitlycampaign estimates. Read basketatomiccheckout and sourcevalueprecedence. Lens: Modern tabletop framework and exact base inheritance; homebrew mechanics must be labeled and approved.",
+          "method": "isolated price controls and code inspection"
+        },
+        "history-undo": {
+          "status": "reviewed",
+          "reason": "Read finish/craft/work/canUndo and originalworkflowregressions. Newstarts use established ledgertransactions; components are consumed once and timedawards are pinned. Thislens didnotinjectnativehistory interruptions. Lens: Modern tabletop framework and exact base inheritance; homebrew mechanics must be labeled and approved.",
+          "method": "code inspection with isolated immutable-state controls"
+        },
+        "save-restore-lifecycle": {
+          "status": "reviewed",
+          "reason": "All135finishedfixtures validate after JSONroundtrip. NewlocalIDs are part of installedpack; savevalidation stillrequiresknownIDs. Read migration/projectSnapshot and native compare-and-save, not a device lifecycle claim. Lens: Modern tabletop framework and exact base inheritance; homebrew mechanics must be labeled and approved.",
+          "method": "isolated serialization and code inspection"
+        },
+        "exchange-deep-links": {
+          "status": "reviewed",
+          "reason": "All5localdesigns explicitly lackArmorycatalogmapping; transfers reject before inventorydebit and localcard explainsunavailability. Canonicalhook/rope retainordinarySRDIDs. Read inspect/backnavigation and transfergate; no unsupported mapping is invented. Lens: Modern tabletop framework and exact base inheritance; homebrew mechanics must be labeled and approved.",
+          "method": "isolated negative transfers plus source inspection"
+        },
+        "about-sources-credits": {
+          "status": "reviewed",
+          "reason": "Read sharedcredits/source links and newlocalProvenance sections. Publishedbase names, authoredmechanics andestimatedprices are explicit. New source-material copy is paraphrase; no newartassets are added. Ropeunit provenance needs correction. Lens: Modern tabletop framework and exact base inheritance; homebrew mechanics must be labeled and approved.",
+          "method": "packaged data and code inspection"
+        }
+      },
+      "limitations": [
+        "No Android interaction by this reviewer; device/native lifecycle/visual evidence belongs to other panel members.",
+        "All135recipes executed mechanically; freshprimary-source comparison focused on7newrecipes/5newlocalcards, while128historicalrecords were checked append-only and retainprior source review.",
+        "Arbitrary gameplayuse is descriptive rules text rather than an automatedcombat simulator."
+      ]
+    },
+    {
+      "personality": "Player",
+      "verdict": "passed_with_limits",
+      "reports": [
+        {
+          "path": "apps/crafttable/reviews/panel-0.5.0/rules/player.json",
+          "sha256": "4a6957ede546a21360c05a7f479bc481ade4940f46b50ba7a16197de258447dc"
+        },
+        {
+          "path": "apps/crafttable/reviews/panel-0.5.0/rules/patch-recheck.json",
+          "sha256": "aa745a48b1f9e5d582ad98f96ba3931cf880ae31286a334f9f82320c6f45e9d2"
+        }
+      ],
+      "acceptance": {
+        "path": "apps/crafttable/reviews/panel-0.5.0/rules/patch-recheck.json",
+        "sha256": "aa745a48b1f9e5d582ad98f96ba3931cf880ae31286a334f9f82320c6f45e9d2",
+        "pointer": "/per_lens_verdicts/Player/verdict",
+        "value": "passed_with_limits"
+      },
+      "features": {
+        "discovery-filters": {
+          "status": "reviewed",
+          "reason": "Read renderRecipes/ingredientNames/matchesRules and item names; all7new recipes are indexed by native tabletop ruleset and Special Gear category. Five requested ordinary names are distinct local identities. Lens: Practical user: can I gather parts, start, finish and use each item without imaginary powers?",
+          "method": "code inspection and packaged data"
+        },
+        "ingredient-item-cards": {
+          "status": "reviewed",
+          "reason": "Inspected all5new local cards and2canonicalcomponentcards. Katana retainsLongsword stats and mastery qualifier; lamellar retainsScaleMail training/Dexcap/don/doff. Rope length source attribution needs correction. Lens: Practical user: can I gather parts, start, finish and use each item without imaginary powers?",
+          "method": "actual packaged cards and primary-source comparison"
+        },
+        "workshop-setup": {
+          "status": "reviewed",
+          "reason": "All7newdirect recipes reject without tool proficiency; three material-gated recipes reject without confirmation. DM-assigned leather/tinker routes are disclosed, not silently published. Lens: Practical user: can I gather parts, start, finish and use each item without imaginary powers?",
+          "method": "isolated packaged-engine controls and source inspection"
+        },
+        "inventory-protection": {
+          "status": "reviewed",
+          "reason": "Protected ordinarycrossbow cannot supply launcher recipe. Local designs do not borrow BG3Katana/MolEyepatch IDs. Recipe starts and failed transfers preserve original input fixture. Lens: Practical user: can I gather parts, start, finish and use each item without imaginary powers?",
+          "method": "isolated packaged-engine controls"
+        },
+        "recursive-crafting-rules": {
+          "status": "reviewed",
+          "reason": "All135recipes completed from installed dependencyclosure; all135empty starts rejected unchanged. Launcher consumes ordinarycrossbow/hook/rope+10gptinker and its custom component cost is explicitly exempt from the publishedhalfprice claim. Lens: Practical user: can I gather parts, start, finish and use each item without imaginary powers?",
+          "method": "isolated packaged-engine controls and source rules comparison"
+        },
+        "plans-gathering": {
+          "status": "reviewed",
+          "reason": "Read planAll, reservations and gathering lists; new concreteingredient IDs share established consumption accounting. All7newtwo-batch outputs awardexactly2; launcherintermediates have installedrecipes rather than unexplained missingdefinitions. Lens: Practical user: can I gather parts, start, finish and use each item without imaginary powers?",
+          "method": "code inspection and isolated packaged-engine controls"
+        },
+        "timed-projects": {
+          "status": "reviewed",
+          "reason": "All7newdirect work times matchstoredprocesses; all7two-batch projects finishonce and rejectanotheraward. Source solo8hworkday framework is applied; zero monetary inputs do not imply instantcraft. Lens: Practical user: can I gather parts, start, finish and use each item without imaginary powers?",
+          "method": "isolated packaged-engine controls"
+        },
+        "regional-daily-shops": {
+          "status": "reviewed",
+          "reason": "All5newlocaldesigns appear in originalcampaignWayfarerworkshop stock; itsregion/provenance are defined. Read date-seededstock and locationANDfilter; authoredshopavailability is not a publishedcanon merchant claim. Lens: Practical user: can I gather parts, start, finish and use each item without imaginary powers?",
+          "method": "isolated stock controls and code inspection"
+        },
+        "basket-pricing": {
+          "status": "reviewed",
+          "reason": "Every newlocaldesign quotes its exactguideprice at newshop even withpersuasion30. Samurai/katana inherit50/15gp basevalues; boomerang/eyepatch/launcher prices are explicitlycampaign estimates. Read basketatomiccheckout and sourcevalueprecedence. Lens: Practical user: can I gather parts, start, finish and use each item without imaginary powers?",
+          "method": "isolated price controls and code inspection"
+        },
+        "history-undo": {
+          "status": "reviewed",
+          "reason": "Read finish/craft/work/canUndo and originalworkflowregressions. Newstarts use established ledgertransactions; components are consumed once and timedawards are pinned. Thislens didnotinjectnativehistory interruptions. Lens: Practical user: can I gather parts, start, finish and use each item without imaginary powers?",
+          "method": "code inspection with isolated immutable-state controls"
+        },
+        "save-restore-lifecycle": {
+          "status": "reviewed",
+          "reason": "All135finishedfixtures validate after JSONroundtrip. NewlocalIDs are part of installedpack; savevalidation stillrequiresknownIDs. Read migration/projectSnapshot and native compare-and-save, not a device lifecycle claim. Lens: Practical user: can I gather parts, start, finish and use each item without imaginary powers?",
+          "method": "isolated serialization and code inspection"
+        },
+        "exchange-deep-links": {
+          "status": "reviewed",
+          "reason": "All5localdesigns explicitly lackArmorycatalogmapping; transfers reject before inventorydebit and localcard explainsunavailability. Canonicalhook/rope retainordinarySRDIDs. Read inspect/backnavigation and transfergate; no unsupported mapping is invented. Lens: Practical user: can I gather parts, start, finish and use each item without imaginary powers?",
+          "method": "isolated negative transfers plus source inspection"
+        },
+        "about-sources-credits": {
+          "status": "reviewed",
+          "reason": "Read sharedcredits/source links and newlocalProvenance sections. Publishedbase names, authoredmechanics andestimatedprices are explicit. New source-material copy is paraphrase; no newartassets are added. Ropeunit provenance needs correction. Lens: Practical user: can I gather parts, start, finish and use each item without imaginary powers?",
+          "method": "packaged data and code inspection"
+        }
+      },
+      "limitations": [
+        "No Android interaction by this reviewer; device/native lifecycle/visual evidence belongs to other panel members.",
+        "All135recipes executed mechanically; freshprimary-source comparison focused on7newrecipes/5newlocalcards, while128historicalrecords were checked append-only and retainprior source review.",
+        "Arbitrary gameplayuse is descriptive rules text rather than an automatedcombat simulator."
+      ]
+    },
+    {
+      "personality": "Rules Lawyer",
+      "verdict": "passed_with_limits",
+      "reports": [
+        {
+          "path": "apps/crafttable/reviews/panel-0.5.0/rules/rules-lawyer.json",
+          "sha256": "101002704d8bfa51a0142e98630697da675beb8706900ef2e29c382769f2c9f9"
+        },
+        {
+          "path": "apps/crafttable/reviews/panel-0.5.0/rules/patch-recheck.json",
+          "sha256": "aa745a48b1f9e5d582ad98f96ba3931cf880ae31286a334f9f82320c6f45e9d2"
+        }
+      ],
+      "acceptance": {
+        "path": "apps/crafttable/reviews/panel-0.5.0/rules/patch-recheck.json",
+        "sha256": "aa745a48b1f9e5d582ad98f96ba3931cf880ae31286a334f9f82320c6f45e9d2",
+        "pointer": "/per_lens_verdicts/Rules Lawyer/verdict",
+        "value": "passed_with_limits"
+      },
+      "features": {
+        "discovery-filters": {
+          "status": "reviewed",
+          "reason": "Read renderRecipes/ingredientNames/matchesRules and item names; all7new recipes are indexed by native tabletop ruleset and Special Gear category. Five requested ordinary names are distinct local identities. Lens: Source precision: distinguish source-exact fields from cosmetic reskins and authored extensions.",
+          "method": "code inspection and packaged data"
+        },
+        "ingredient-item-cards": {
+          "status": "reviewed",
+          "reason": "Inspected all5new local cards and2canonicalcomponentcards. Katana retainsLongsword stats and mastery qualifier; lamellar retainsScaleMail training/Dexcap/don/doff. Rope length source attribution needs correction. Lens: Source precision: distinguish source-exact fields from cosmetic reskins and authored extensions.",
+          "method": "actual packaged cards and primary-source comparison"
+        },
+        "workshop-setup": {
+          "status": "reviewed",
+          "reason": "All7newdirect recipes reject without tool proficiency; three material-gated recipes reject without confirmation. DM-assigned leather/tinker routes are disclosed, not silently published. Lens: Source precision: distinguish source-exact fields from cosmetic reskins and authored extensions.",
+          "method": "isolated packaged-engine controls and source inspection"
+        },
+        "inventory-protection": {
+          "status": "reviewed",
+          "reason": "Protected ordinarycrossbow cannot supply launcher recipe. Local designs do not borrow BG3Katana/MolEyepatch IDs. Recipe starts and failed transfers preserve original input fixture. Lens: Source precision: distinguish source-exact fields from cosmetic reskins and authored extensions.",
+          "method": "isolated packaged-engine controls"
+        },
+        "recursive-crafting-rules": {
+          "status": "reviewed",
+          "reason": "All135recipes completed from installed dependencyclosure; all135empty starts rejected unchanged. Launcher consumes ordinarycrossbow/hook/rope+10gptinker and its custom component cost is explicitly exempt from the publishedhalfprice claim. Lens: Source precision: distinguish source-exact fields from cosmetic reskins and authored extensions.",
+          "method": "isolated packaged-engine controls and source rules comparison"
+        },
+        "plans-gathering": {
+          "status": "reviewed",
+          "reason": "Read planAll, reservations and gathering lists; new concreteingredient IDs share established consumption accounting. All7newtwo-batch outputs awardexactly2; launcherintermediates have installedrecipes rather than unexplained missingdefinitions. Lens: Source precision: distinguish source-exact fields from cosmetic reskins and authored extensions.",
+          "method": "code inspection and isolated packaged-engine controls"
+        },
+        "timed-projects": {
+          "status": "reviewed",
+          "reason": "All7newdirect work times matchstoredprocesses; all7two-batch projects finishonce and rejectanotheraward. Source solo8hworkday framework is applied; zero monetary inputs do not imply instantcraft. Lens: Source precision: distinguish source-exact fields from cosmetic reskins and authored extensions.",
+          "method": "isolated packaged-engine controls"
+        },
+        "regional-daily-shops": {
+          "status": "reviewed",
+          "reason": "All5newlocaldesigns appear in originalcampaignWayfarerworkshop stock; itsregion/provenance are defined. Read date-seededstock and locationANDfilter; authoredshopavailability is not a publishedcanon merchant claim. Lens: Source precision: distinguish source-exact fields from cosmetic reskins and authored extensions.",
+          "method": "isolated stock controls and code inspection"
+        },
+        "basket-pricing": {
+          "status": "reviewed",
+          "reason": "Every newlocaldesign quotes its exactguideprice at newshop even withpersuasion30. Samurai/katana inherit50/15gp basevalues; boomerang/eyepatch/launcher prices are explicitlycampaign estimates. Read basketatomiccheckout and sourcevalueprecedence. Lens: Source precision: distinguish source-exact fields from cosmetic reskins and authored extensions.",
+          "method": "isolated price controls and code inspection"
+        },
+        "history-undo": {
+          "status": "reviewed",
+          "reason": "Read finish/craft/work/canUndo and originalworkflowregressions. Newstarts use established ledgertransactions; components are consumed once and timedawards are pinned. Thislens didnotinjectnativehistory interruptions. Lens: Source precision: distinguish source-exact fields from cosmetic reskins and authored extensions.",
+          "method": "code inspection with isolated immutable-state controls"
+        },
+        "save-restore-lifecycle": {
+          "status": "reviewed",
+          "reason": "All135finishedfixtures validate after JSONroundtrip. NewlocalIDs are part of installedpack; savevalidation stillrequiresknownIDs. Read migration/projectSnapshot and native compare-and-save, not a device lifecycle claim. Lens: Source precision: distinguish source-exact fields from cosmetic reskins and authored extensions.",
+          "method": "isolated serialization and code inspection"
+        },
+        "exchange-deep-links": {
+          "status": "reviewed",
+          "reason": "All5localdesigns explicitly lackArmorycatalogmapping; transfers reject before inventorydebit and localcard explainsunavailability. Canonicalhook/rope retainordinarySRDIDs. Read inspect/backnavigation and transfergate; no unsupported mapping is invented. Lens: Source precision: distinguish source-exact fields from cosmetic reskins and authored extensions.",
+          "method": "isolated negative transfers plus source inspection"
+        },
+        "about-sources-credits": {
+          "status": "reviewed",
+          "reason": "Read sharedcredits/source links and newlocalProvenance sections. Publishedbase names, authoredmechanics andestimatedprices are explicit. New source-material copy is paraphrase; no newartassets are added. Ropeunit provenance needs correction. Lens: Source precision: distinguish source-exact fields from cosmetic reskins and authored extensions.",
+          "method": "packaged data and code inspection"
+        }
+      },
+      "limitations": [
+        "No Android interaction by this reviewer; device/native lifecycle/visual evidence belongs to other panel members.",
+        "All135recipes executed mechanically; freshprimary-source comparison focused on7newrecipes/5newlocalcards, while128historicalrecords were checked append-only and retainprior source review.",
+        "Arbitrary gameplayuse is descriptive rules text rather than an automatedcombat simulator."
+      ]
+    },
+    {
+      "personality": "Campaign Tinkerer",
+      "verdict": "passed_with_limits",
+      "reports": [
+        {
+          "path": "apps/crafttable/reviews/panel-0.5.0/integrity/campaign-tinkerer.json",
+          "sha256": "38e5fae9a2c1ff0216a82f1fb38703820939d021d0b7992cc37ed070a09e4b0b"
+        },
+        {
+          "path": "apps/crafttable/reviews/panel-0.5.0/integrity/patch-recheck.json",
+          "sha256": "7be7b913f5378bd88c130cac60faa2e87d5eac4be954f681e88989ef1661590c"
+        }
+      ],
+      "acceptance": {
+        "path": "apps/crafttable/reviews/panel-0.5.0/integrity/patch-recheck.json",
+        "sha256": "7be7b913f5378bd88c130cac60faa2e87d5eac4be954f681e88989ef1661590c",
+        "pointer": "/per_lens_verdicts/Campaign Tinkerer/verdict",
+        "value": "passed_with_limits"
+      },
+      "features": {
+        "discovery-filters": {
+          "status": "reviewed",
+          "method": "code-inspection + isolated planner controls",
+          "reason": "Read rules-view predicates, recursive ingredient search, category/tool/time and Ready filtering. All135 recipe plans use same source-retaining engine paths. New names/summaries are searchable; no device interaction by this reviewer."
+        },
+        "ingredient-item-cards": {
+          "status": "reviewed",
+          "method": "packaged asset and schema inspection",
+          "reason": "All149 generated cards present, five local keys distinct from canonical IDs, structured provenance/base refs/source URLs valid. Inline definitions render via catalog_item_id || item.id; canonical144 mappings remain unchanged except two new supported components. Seven inline validation tests passed including JSON Schema."
+        },
+        "workshop-setup": {
+          "status": "reviewed",
+          "method": "source inspection + isolated engine negatives",
+          "reason": "Read native expected-revision CAS/save and setup draft/conflict handling. New recipes use existing tool vocabulary; missing tools and missing physical confirmation reject starts without state changes. Actual input and native saves belong to Android reviewers."
+        },
+        "inventory-protection": {
+          "status": "reviewed",
+          "method": "isolated packaged-engine execution",
+          "reason": "Protected woodworking materials block recursive launcher construction; invalid quantities/maps reject without mutation. Local outputs retain own inventory identities; partial use is exactly accounted."
+        },
+        "recursive-crafting-rules": {
+          "status": "reviewed",
+          "method": "isolated packaged-engine execution + data-ledger comparison",
+          "reason": "All135 recipes completed with exact allowed inputs; every empty state rejected unchanged. Launcher direct chain64hours, raw closure104hours/four operations. Five new designs plus two component recipes checked; source fidelity adjudication belongs to rules reviewers."
+        },
+        "plans-gathering": {
+          "status": "reviewed",
+          "method": "isolated packaged-engine execution + source inspection",
+          "reason": "Two launcher goals sharing one crossbow reserve it once. First can start, second rejects unchanged. All51 existing enchantment saved-plan workflows pass. UI gathering/basket paths inspected read-only."
+        },
+        "timed-projects": {
+          "status": "reviewed",
+          "method": "isolated packaged-engine execution",
+          "reason": "Launcher has no output at63hours, gives exactly one at64 and rejects repeated completion. Five new output agreements migrate/complete after recipe removal. Existing changed-output/duration fixture retains its original80hour one-item promise."
+        },
+        "regional-daily-shops": {
+          "status": "reviewed",
+          "method": "isolated dated stock fixtures + directory validation",
+          "reason": "All11 shops have stable stock on repeated date fixtures. New Wayfarer’s Workshop has shared identity, original-campaign provenance and consistent region/town. New special-gear offerings are actual stable shop stock, not guaranteed official-world availability."
+        },
+        "basket-pricing": {
+          "status": "reviewed",
+          "method": "isolated packaged-engine transactions",
+          "reason": "All217 offers for2026-11-19 purchased to stock limit; quote equals debit and standard per-item price, exhausted offer rejects unchanged, undo returns purse/inventory/stock. All merchants ignore legacy markup/Persuasion as intended."
+        },
+        "history-undo": {
+          "status": "reviewed",
+          "method": "isolated packaged-engine transactions + existing regressions",
+          "reason": "Purchase reversal conserves stock and purse; dependent events/transfers prevent inappropriate reversal. Full31 engine suite includes long-session compaction and duplicate-protected transfer receipts."
+        },
+        "save-restore-lifecycle": {
+          "status": "reviewed",
+          "method": "isolated JSON roundtrip/mutation + native source inspection",
+          "reason": "Malformed maps/types and unknown IDs reject. Old149-record baseline preserved byte-for-byte in newpack; new timed output snapshots survive JSON save and recipe removal. No OS lifecycle injection or user save changes performed here."
+        },
+        "exchange-deep-links": {
+          "status": "reviewed",
+          "method": "isolated engine + DEX/JavaScript inspection",
+          "reason": "All144 mapped identities roundtrip with duplicate and wrong-ruleset rejections. All5 local definitions reject outgoing and forged incoming transfers before ledger change. ActualDEX of BOTH APKs enforces companion392/CF8; JavaDEX and packagedJS guidance says0.5.0. Intent/deep-link code inspected; Android live dispatch belongs to separate reviewer."
+        },
+        "about-sources-credits": {
+          "status": "reviewed",
+          "method": "packaged UI/card/source inspection",
+          "reason": "Inline cards disclose reskin/homebrew basis, approved base identity, estimated standard value and unsupported Armory transfer. Central source/attribution credits retained; no new art family created. Actual compact rendering belongs to visual/platform reviewers."
+        }
+      },
+      "limitations": [
+        "No live Android/emulator/physical-device operation. Code inspection is distinguished from isolated engine and actual packaged assets.",
+        "This review does not adjudicate every gameplay interpretation; source/legacy balance belongs to the rules and conversion reviewers.",
+        "Five newly defined ordinary/cultural items deliberately cannot transfer to Armory until a canonical catalog integration is made. Their cards state this; supportedHook/Rope transfer mappings are present.",
+        "Manual inventory bookkeeping and editable exported backups are not treated as a secure multiplayer authority."
+      ]
+    },
+    {
+      "personality": "Database Admin",
+      "verdict": "passed_with_limits",
+      "reports": [
+        {
+          "path": "apps/crafttable/reviews/panel-0.5.0/integrity/database-admin.json",
+          "sha256": "4c42986eada2688e8820c4f77690d167a359c4f39e85beffe4e8c90da99afa53"
+        },
+        {
+          "path": "apps/crafttable/reviews/panel-0.5.0/integrity/patch-recheck.json",
+          "sha256": "7be7b913f5378bd88c130cac60faa2e87d5eac4be954f681e88989ef1661590c"
+        }
+      ],
+      "acceptance": {
+        "path": "apps/crafttable/reviews/panel-0.5.0/integrity/patch-recheck.json",
+        "sha256": "7be7b913f5378bd88c130cac60faa2e87d5eac4be954f681e88989ef1661590c",
+        "pointer": "/per_lens_verdicts/Database Admin/verdict",
+        "value": "passed_with_limits"
+      },
+      "features": {
+        "discovery-filters": {
+          "status": "reviewed",
+          "method": "code-inspection + isolated planner controls",
+          "reason": "Read rules-view predicates, recursive ingredient search, category/tool/time and Ready filtering. All135 recipe plans use same source-retaining engine paths. New names/summaries are searchable; no device interaction by this reviewer."
+        },
+        "ingredient-item-cards": {
+          "status": "reviewed",
+          "method": "packaged asset and schema inspection",
+          "reason": "All149 generated cards present, five local keys distinct from canonical IDs, structured provenance/base refs/source URLs valid. Inline definitions render via catalog_item_id || item.id; canonical144 mappings remain unchanged except two new supported components. Seven inline validation tests passed including JSON Schema."
+        },
+        "workshop-setup": {
+          "status": "reviewed",
+          "method": "source inspection + isolated engine negatives",
+          "reason": "Read native expected-revision CAS/save and setup draft/conflict handling. New recipes use existing tool vocabulary; missing tools and missing physical confirmation reject starts without state changes. Actual input and native saves belong to Android reviewers."
+        },
+        "inventory-protection": {
+          "status": "reviewed",
+          "method": "isolated packaged-engine execution",
+          "reason": "Protected woodworking materials block recursive launcher construction; invalid quantities/maps reject without mutation. Local outputs retain own inventory identities; partial use is exactly accounted."
+        },
+        "recursive-crafting-rules": {
+          "status": "reviewed",
+          "method": "isolated packaged-engine execution + data-ledger comparison",
+          "reason": "All135 recipes completed with exact allowed inputs; every empty state rejected unchanged. Launcher direct chain64hours, raw closure104hours/four operations. Five new designs plus two component recipes checked; source fidelity adjudication belongs to rules reviewers."
+        },
+        "plans-gathering": {
+          "status": "reviewed",
+          "method": "isolated packaged-engine execution + source inspection",
+          "reason": "Two launcher goals sharing one crossbow reserve it once. First can start, second rejects unchanged. All51 existing enchantment saved-plan workflows pass. UI gathering/basket paths inspected read-only."
+        },
+        "timed-projects": {
+          "status": "reviewed",
+          "method": "isolated packaged-engine execution",
+          "reason": "Launcher has no output at63hours, gives exactly one at64 and rejects repeated completion. Five new output agreements migrate/complete after recipe removal. Existing changed-output/duration fixture retains its original80hour one-item promise."
+        },
+        "regional-daily-shops": {
+          "status": "reviewed",
+          "method": "isolated dated stock fixtures + directory validation",
+          "reason": "All11 shops have stable stock on repeated date fixtures. New Wayfarer’s Workshop has shared identity, original-campaign provenance and consistent region/town. New special-gear offerings are actual stable shop stock, not guaranteed official-world availability."
+        },
+        "basket-pricing": {
+          "status": "reviewed",
+          "method": "isolated packaged-engine transactions",
+          "reason": "All217 offers for2026-11-19 purchased to stock limit; quote equals debit and standard per-item price, exhausted offer rejects unchanged, undo returns purse/inventory/stock. All merchants ignore legacy markup/Persuasion as intended."
+        },
+        "history-undo": {
+          "status": "reviewed",
+          "method": "isolated packaged-engine transactions + existing regressions",
+          "reason": "Purchase reversal conserves stock and purse; dependent events/transfers prevent inappropriate reversal. Full31 engine suite includes long-session compaction and duplicate-protected transfer receipts."
+        },
+        "save-restore-lifecycle": {
+          "status": "reviewed",
+          "method": "isolated JSON roundtrip/mutation + native source inspection",
+          "reason": "Malformed maps/types and unknown IDs reject. Old149-record baseline preserved byte-for-byte in newpack; new timed output snapshots survive JSON save and recipe removal. No OS lifecycle injection or user save changes performed here."
+        },
+        "exchange-deep-links": {
+          "status": "reviewed",
+          "method": "isolated engine + DEX/JavaScript inspection",
+          "reason": "All144 mapped identities roundtrip with duplicate and wrong-ruleset rejections. All5 local definitions reject outgoing and forged incoming transfers before ledger change. ActualDEX of BOTH APKs enforces companion392/CF8; JavaDEX and packagedJS guidance says0.5.0. Intent/deep-link code inspected; Android live dispatch belongs to separate reviewer."
+        },
+        "about-sources-credits": {
+          "status": "reviewed",
+          "method": "packaged UI/card/source inspection",
+          "reason": "Inline cards disclose reskin/homebrew basis, approved base identity, estimated standard value and unsupported Armory transfer. Central source/attribution credits retained; no new art family created. Actual compact rendering belongs to visual/platform reviewers."
+        }
+      },
+      "limitations": [
+        "No live Android/emulator/physical-device operation. Code inspection is distinguished from isolated engine and actual packaged assets.",
+        "This review does not adjudicate every gameplay interpretation; source/legacy balance belongs to the rules and conversion reviewers.",
+        "Five newly defined ordinary/cultural items deliberately cannot transfer to Armory until a canonical catalog integration is made. Their cards state this; supportedHook/Rope transfer mappings are present.",
+        "Manual inventory bookkeeping and editable exported backups are not treated as a secure multiplayer authority."
+      ]
+    },
+    {
+      "personality": "Exploit Hunter",
+      "verdict": "passed_with_limits",
+      "reports": [
+        {
+          "path": "apps/crafttable/reviews/panel-0.5.0/integrity/exploit-hunter.json",
+          "sha256": "c8ed37ad4bb657e059c5f8b36409c77cdc0fb6188ed80dee2792935668123f9a"
+        },
+        {
+          "path": "apps/crafttable/reviews/panel-0.5.0/integrity/patch-recheck.json",
+          "sha256": "7be7b913f5378bd88c130cac60faa2e87d5eac4be954f681e88989ef1661590c"
+        }
+      ],
+      "acceptance": {
+        "path": "apps/crafttable/reviews/panel-0.5.0/integrity/patch-recheck.json",
+        "sha256": "7be7b913f5378bd88c130cac60faa2e87d5eac4be954f681e88989ef1661590c",
+        "pointer": "/per_lens_verdicts/Exploit Hunter/verdict",
+        "value": "passed_with_limits"
+      },
+      "features": {
+        "discovery-filters": {
+          "status": "reviewed",
+          "method": "code-inspection + isolated planner controls",
+          "reason": "Read rules-view predicates, recursive ingredient search, category/tool/time and Ready filtering. All135 recipe plans use same source-retaining engine paths. New names/summaries are searchable; no device interaction by this reviewer."
+        },
+        "ingredient-item-cards": {
+          "status": "reviewed",
+          "method": "packaged asset and schema inspection",
+          "reason": "All149 generated cards present, five local keys distinct from canonical IDs, structured provenance/base refs/source URLs valid. Inline definitions render via catalog_item_id || item.id; canonical144 mappings remain unchanged except two new supported components. Seven inline validation tests passed including JSON Schema."
+        },
+        "workshop-setup": {
+          "status": "reviewed",
+          "method": "source inspection + isolated engine negatives",
+          "reason": "Read native expected-revision CAS/save and setup draft/conflict handling. New recipes use existing tool vocabulary; missing tools and missing physical confirmation reject starts without state changes. Actual input and native saves belong to Android reviewers."
+        },
+        "inventory-protection": {
+          "status": "reviewed",
+          "method": "isolated packaged-engine execution",
+          "reason": "Protected woodworking materials block recursive launcher construction; invalid quantities/maps reject without mutation. Local outputs retain own inventory identities; partial use is exactly accounted."
+        },
+        "recursive-crafting-rules": {
+          "status": "reviewed",
+          "method": "isolated packaged-engine execution + data-ledger comparison",
+          "reason": "All135 recipes completed with exact allowed inputs; every empty state rejected unchanged. Launcher direct chain64hours, raw closure104hours/four operations. Five new designs plus two component recipes checked; source fidelity adjudication belongs to rules reviewers."
+        },
+        "plans-gathering": {
+          "status": "reviewed",
+          "method": "isolated packaged-engine execution + source inspection",
+          "reason": "Two launcher goals sharing one crossbow reserve it once. First can start, second rejects unchanged. All51 existing enchantment saved-plan workflows pass. UI gathering/basket paths inspected read-only."
+        },
+        "timed-projects": {
+          "status": "reviewed",
+          "method": "isolated packaged-engine execution",
+          "reason": "Launcher has no output at63hours, gives exactly one at64 and rejects repeated completion. Five new output agreements migrate/complete after recipe removal. Existing changed-output/duration fixture retains its original80hour one-item promise."
+        },
+        "regional-daily-shops": {
+          "status": "reviewed",
+          "method": "isolated dated stock fixtures + directory validation",
+          "reason": "All11 shops have stable stock on repeated date fixtures. New Wayfarer’s Workshop has shared identity, original-campaign provenance and consistent region/town. New special-gear offerings are actual stable shop stock, not guaranteed official-world availability."
+        },
+        "basket-pricing": {
+          "status": "reviewed",
+          "method": "isolated packaged-engine transactions",
+          "reason": "All217 offers for2026-11-19 purchased to stock limit; quote equals debit and standard per-item price, exhausted offer rejects unchanged, undo returns purse/inventory/stock. All merchants ignore legacy markup/Persuasion as intended."
+        },
+        "history-undo": {
+          "status": "reviewed",
+          "method": "isolated packaged-engine transactions + existing regressions",
+          "reason": "Purchase reversal conserves stock and purse; dependent events/transfers prevent inappropriate reversal. Full31 engine suite includes long-session compaction and duplicate-protected transfer receipts."
+        },
+        "save-restore-lifecycle": {
+          "status": "reviewed",
+          "method": "isolated JSON roundtrip/mutation + native source inspection",
+          "reason": "Malformed maps/types and unknown IDs reject. Old149-record baseline preserved byte-for-byte in newpack; new timed output snapshots survive JSON save and recipe removal. No OS lifecycle injection or user save changes performed here."
+        },
+        "exchange-deep-links": {
+          "status": "reviewed",
+          "method": "isolated engine + DEX/JavaScript inspection",
+          "reason": "All144 mapped identities roundtrip with duplicate and wrong-ruleset rejections. All5 local definitions reject outgoing and forged incoming transfers before ledger change. ActualDEX of BOTH APKs enforces companion392/CF8; JavaDEX and packagedJS guidance says0.5.0. Intent/deep-link code inspected; Android live dispatch belongs to separate reviewer."
+        },
+        "about-sources-credits": {
+          "status": "reviewed",
+          "method": "packaged UI/card/source inspection",
+          "reason": "Inline cards disclose reskin/homebrew basis, approved base identity, estimated standard value and unsupported Armory transfer. Central source/attribution credits retained; no new art family created. Actual compact rendering belongs to visual/platform reviewers."
+        }
+      },
+      "limitations": [
+        "No live Android/emulator/physical-device operation. Code inspection is distinguished from isolated engine and actual packaged assets.",
+        "This review does not adjudicate every gameplay interpretation; source/legacy balance belongs to the rules and conversion reviewers.",
+        "Five newly defined ordinary/cultural items deliberately cannot transfer to Armory until a canonical catalog integration is made. Their cards state this; supportedHook/Rope transfer mappings are present.",
+        "Manual inventory bookkeeping and editable exported backups are not treated as a secure multiplayer authority."
+      ]
+    },
+    {
+      "personality": "Quartermaster",
+      "verdict": "passed_with_limits",
+      "reports": [
+        {
+          "path": "apps/crafttable/reviews/panel-0.5.0/integrity/quartermaster.json",
+          "sha256": "536bd1f8996186b61f7eb5b26242fe172f01d2918daf83b4e0b8b9d80775d997"
+        },
+        {
+          "path": "apps/crafttable/reviews/panel-0.5.0/integrity/patch-recheck.json",
+          "sha256": "7be7b913f5378bd88c130cac60faa2e87d5eac4be954f681e88989ef1661590c"
+        }
+      ],
+      "acceptance": {
+        "path": "apps/crafttable/reviews/panel-0.5.0/integrity/patch-recheck.json",
+        "sha256": "7be7b913f5378bd88c130cac60faa2e87d5eac4be954f681e88989ef1661590c",
+        "pointer": "/per_lens_verdicts/Quartermaster/verdict",
+        "value": "passed_with_limits"
+      },
+      "features": {
+        "discovery-filters": {
+          "status": "reviewed",
+          "method": "code-inspection + isolated planner controls",
+          "reason": "Read rules-view predicates, recursive ingredient search, category/tool/time and Ready filtering. All135 recipe plans use same source-retaining engine paths. New names/summaries are searchable; no device interaction by this reviewer."
+        },
+        "ingredient-item-cards": {
+          "status": "reviewed",
+          "method": "packaged asset and schema inspection",
+          "reason": "All149 generated cards present, five local keys distinct from canonical IDs, structured provenance/base refs/source URLs valid. Inline definitions render via catalog_item_id || item.id; canonical144 mappings remain unchanged except two new supported components. Seven inline validation tests passed including JSON Schema."
+        },
+        "workshop-setup": {
+          "status": "reviewed",
+          "method": "source inspection + isolated engine negatives",
+          "reason": "Read native expected-revision CAS/save and setup draft/conflict handling. New recipes use existing tool vocabulary; missing tools and missing physical confirmation reject starts without state changes. Actual input and native saves belong to Android reviewers."
+        },
+        "inventory-protection": {
+          "status": "reviewed",
+          "method": "isolated packaged-engine execution",
+          "reason": "Protected woodworking materials block recursive launcher construction; invalid quantities/maps reject without mutation. Local outputs retain own inventory identities; partial use is exactly accounted."
+        },
+        "recursive-crafting-rules": {
+          "status": "reviewed",
+          "method": "isolated packaged-engine execution + data-ledger comparison",
+          "reason": "All135 recipes completed with exact allowed inputs; every empty state rejected unchanged. Launcher direct chain64hours, raw closure104hours/four operations. Five new designs plus two component recipes checked; source fidelity adjudication belongs to rules reviewers."
+        },
+        "plans-gathering": {
+          "status": "reviewed",
+          "method": "isolated packaged-engine execution + source inspection",
+          "reason": "Two launcher goals sharing one crossbow reserve it once. First can start, second rejects unchanged. All51 existing enchantment saved-plan workflows pass. UI gathering/basket paths inspected read-only."
+        },
+        "timed-projects": {
+          "status": "reviewed",
+          "method": "isolated packaged-engine execution",
+          "reason": "Launcher has no output at63hours, gives exactly one at64 and rejects repeated completion. Five new output agreements migrate/complete after recipe removal. Existing changed-output/duration fixture retains its original80hour one-item promise."
+        },
+        "regional-daily-shops": {
+          "status": "reviewed",
+          "method": "isolated dated stock fixtures + directory validation",
+          "reason": "All11 shops have stable stock on repeated date fixtures. New Wayfarer’s Workshop has shared identity, original-campaign provenance and consistent region/town. New special-gear offerings are actual stable shop stock, not guaranteed official-world availability."
+        },
+        "basket-pricing": {
+          "status": "reviewed",
+          "method": "isolated packaged-engine transactions",
+          "reason": "All217 offers for2026-11-19 purchased to stock limit; quote equals debit and standard per-item price, exhausted offer rejects unchanged, undo returns purse/inventory/stock. All merchants ignore legacy markup/Persuasion as intended."
+        },
+        "history-undo": {
+          "status": "reviewed",
+          "method": "isolated packaged-engine transactions + existing regressions",
+          "reason": "Purchase reversal conserves stock and purse; dependent events/transfers prevent inappropriate reversal. Full31 engine suite includes long-session compaction and duplicate-protected transfer receipts."
+        },
+        "save-restore-lifecycle": {
+          "status": "reviewed",
+          "method": "isolated JSON roundtrip/mutation + native source inspection",
+          "reason": "Malformed maps/types and unknown IDs reject. Old149-record baseline preserved byte-for-byte in newpack; new timed output snapshots survive JSON save and recipe removal. No OS lifecycle injection or user save changes performed here."
+        },
+        "exchange-deep-links": {
+          "status": "reviewed",
+          "method": "isolated engine + DEX/JavaScript inspection",
+          "reason": "All144 mapped identities roundtrip with duplicate and wrong-ruleset rejections. All5 local definitions reject outgoing and forged incoming transfers before ledger change. ActualDEX of BOTH APKs enforces companion392/CF8; JavaDEX and packagedJS guidance says0.5.0. Intent/deep-link code inspected; Android live dispatch belongs to separate reviewer."
+        },
+        "about-sources-credits": {
+          "status": "reviewed",
+          "method": "packaged UI/card/source inspection",
+          "reason": "Inline cards disclose reskin/homebrew basis, approved base identity, estimated standard value and unsupported Armory transfer. Central source/attribution credits retained; no new art family created. Actual compact rendering belongs to visual/platform reviewers."
+        }
+      },
+      "limitations": [
+        "No live Android/emulator/physical-device operation. Code inspection is distinguished from isolated engine and actual packaged assets.",
+        "This review does not adjudicate every gameplay interpretation; source/legacy balance belongs to the rules and conversion reviewers.",
+        "Five newly defined ordinary/cultural items deliberately cannot transfer to Armory until a canonical catalog integration is made. Their cards state this; supportedHook/Rope transfer mappings are present.",
+        "Manual inventory bookkeeping and editable exported backups are not treated as a secure multiplayer authority."
+      ]
+    },
+    {
+      "personality": "Kahn’s Suite Architect",
+      "verdict": "passed_with_limits",
+      "reports": [
+        {
+          "path": "apps/crafttable/reviews/panel-0.5.0/integrity/suite-architect.json",
+          "sha256": "f3eb2bf1bd29018c16a02552a28387fd5807d359fd9485944ab2056ee21d766f"
+        },
+        {
+          "path": "apps/crafttable/reviews/panel-0.5.0/integrity/patch-recheck.json",
+          "sha256": "7be7b913f5378bd88c130cac60faa2e87d5eac4be954f681e88989ef1661590c"
+        }
+      ],
+      "acceptance": {
+        "path": "apps/crafttable/reviews/panel-0.5.0/integrity/patch-recheck.json",
+        "sha256": "7be7b913f5378bd88c130cac60faa2e87d5eac4be954f681e88989ef1661590c",
+        "pointer": "/per_lens_verdicts/Kahn’s Suite Architect/verdict",
+        "value": "passed_with_limits"
+      },
+      "features": {
+        "discovery-filters": {
+          "status": "reviewed",
+          "method": "code-inspection + isolated planner controls",
+          "reason": "Read rules-view predicates, recursive ingredient search, category/tool/time and Ready filtering. All135 recipe plans use same source-retaining engine paths. New names/summaries are searchable; no device interaction by this reviewer."
+        },
+        "ingredient-item-cards": {
+          "status": "reviewed",
+          "method": "packaged asset and schema inspection",
+          "reason": "All149 generated cards present, five local keys distinct from canonical IDs, structured provenance/base refs/source URLs valid. Inline definitions render via catalog_item_id || item.id; canonical144 mappings remain unchanged except two new supported components. Seven inline validation tests passed including JSON Schema."
+        },
+        "workshop-setup": {
+          "status": "reviewed",
+          "method": "source inspection + isolated engine negatives",
+          "reason": "Read native expected-revision CAS/save and setup draft/conflict handling. New recipes use existing tool vocabulary; missing tools and missing physical confirmation reject starts without state changes. Actual input and native saves belong to Android reviewers."
+        },
+        "inventory-protection": {
+          "status": "reviewed",
+          "method": "isolated packaged-engine execution",
+          "reason": "Protected woodworking materials block recursive launcher construction; invalid quantities/maps reject without mutation. Local outputs retain own inventory identities; partial use is exactly accounted."
+        },
+        "recursive-crafting-rules": {
+          "status": "reviewed",
+          "method": "isolated packaged-engine execution + data-ledger comparison",
+          "reason": "All135 recipes completed with exact allowed inputs; every empty state rejected unchanged. Launcher direct chain64hours, raw closure104hours/four operations. Five new designs plus two component recipes checked; source fidelity adjudication belongs to rules reviewers."
+        },
+        "plans-gathering": {
+          "status": "reviewed",
+          "method": "isolated packaged-engine execution + source inspection",
+          "reason": "Two launcher goals sharing one crossbow reserve it once. First can start, second rejects unchanged. All51 existing enchantment saved-plan workflows pass. UI gathering/basket paths inspected read-only."
+        },
+        "timed-projects": {
+          "status": "reviewed",
+          "method": "isolated packaged-engine execution",
+          "reason": "Launcher has no output at63hours, gives exactly one at64 and rejects repeated completion. Five new output agreements migrate/complete after recipe removal. Existing changed-output/duration fixture retains its original80hour one-item promise."
+        },
+        "regional-daily-shops": {
+          "status": "reviewed",
+          "method": "isolated dated stock fixtures + directory validation",
+          "reason": "All11 shops have stable stock on repeated date fixtures. New Wayfarer’s Workshop has shared identity, original-campaign provenance and consistent region/town. New special-gear offerings are actual stable shop stock, not guaranteed official-world availability."
+        },
+        "basket-pricing": {
+          "status": "reviewed",
+          "method": "isolated packaged-engine transactions",
+          "reason": "All217 offers for2026-11-19 purchased to stock limit; quote equals debit and standard per-item price, exhausted offer rejects unchanged, undo returns purse/inventory/stock. All merchants ignore legacy markup/Persuasion as intended."
+        },
+        "history-undo": {
+          "status": "reviewed",
+          "method": "isolated packaged-engine transactions + existing regressions",
+          "reason": "Purchase reversal conserves stock and purse; dependent events/transfers prevent inappropriate reversal. Full31 engine suite includes long-session compaction and duplicate-protected transfer receipts."
+        },
+        "save-restore-lifecycle": {
+          "status": "reviewed",
+          "method": "isolated JSON roundtrip/mutation + native source inspection",
+          "reason": "Malformed maps/types and unknown IDs reject. Old149-record baseline preserved byte-for-byte in newpack; new timed output snapshots survive JSON save and recipe removal. No OS lifecycle injection or user save changes performed here."
+        },
+        "exchange-deep-links": {
+          "status": "reviewed",
+          "method": "isolated engine + DEX/JavaScript inspection",
+          "reason": "All144 mapped identities roundtrip with duplicate and wrong-ruleset rejections. All5 local definitions reject outgoing and forged incoming transfers before ledger change. ActualDEX of BOTH APKs enforces companion392/CF8; JavaDEX and packagedJS guidance says0.5.0. Intent/deep-link code inspected; Android live dispatch belongs to separate reviewer."
+        },
+        "about-sources-credits": {
+          "status": "reviewed",
+          "method": "packaged UI/card/source inspection",
+          "reason": "Inline cards disclose reskin/homebrew basis, approved base identity, estimated standard value and unsupported Armory transfer. Central source/attribution credits retained; no new art family created. Actual compact rendering belongs to visual/platform reviewers."
+        }
+      },
+      "limitations": [
+        "No live Android/emulator/physical-device operation. Code inspection is distinguished from isolated engine and actual packaged assets.",
+        "This review does not adjudicate every gameplay interpretation; source/legacy balance belongs to the rules and conversion reviewers.",
+        "Five newly defined ordinary/cultural items deliberately cannot transfer to Armory until a canonical catalog integration is made. Their cards state this; supportedHook/Rope transfer mappings are present.",
+        "Manual inventory bookkeeping and editable exported backups are not treated as a secure multiplayer authority."
+      ]
+    },
+    {
+      "personality": "Apprentice Crafter",
+      "verdict": "passed_with_limits",
+      "reports": [
+        {
+          "path": "apps/crafttable/reviews/panel-0.5.0/experience/apprentice-crafter.json",
+          "sha256": "4b5adf8e088168672ce0726b2efcc83db0ec45f4cd29c74a1b738ade8a7fd5ed"
+        },
+        {
+          "path": "apps/crafttable/reviews/panel-0.5.0/experience/patch-recheck.json",
+          "sha256": "82915f208851e6d226bd30a9db66a8f9e2fbbe70457a84ce59006984076cc2f0"
+        }
+      ],
+      "acceptance": {
+        "path": "apps/crafttable/reviews/panel-0.5.0/experience/patch-recheck.json",
+        "sha256": "82915f208851e6d226bd30a9db66a8f9e2fbbe70457a84ce59006984076cc2f0",
+        "pointer": "/per_lens_verdicts/Apprentice Crafter/verdict",
+        "value": "passed_with_limits"
+      },
+      "features": {
+        "discovery-filters": {
+          "status": "reviewed",
+          "reason": "All 135 recipes and 149 cards load. Tool/rules filters and recursive herb search passed full UAT. Exact-name search finds all seven new recipes.",
+          "method": "Actual Android interaction"
+        },
+        "ingredient-item-cards": {
+          "status": "reviewed",
+          "reason": "Inspected all seven finished cards from recipes and My supplies. Five inline cards show full rules and provenance, without false Armory handoff. Viewed all five at 320/360/800/1280 px.",
+          "method": "Actual Android interaction+settled screenshots"
+        },
+        "workshop-setup": {
+          "status": "reviewed",
+          "reason": "A failed native save retains the 100 gp draft for retry. Tool saves cannot recreate spent gold. LatinIME enters 77.75 gp; Back preserves the draft and Save records it.",
+          "method": "Actual Android interaction"
+        },
+        "inventory-protection": {
+          "status": "reviewed",
+          "reason": "New outputs appear once. The actual Protect checkbox excludes a raw herb from recursive crafting. Unprotect restores Ready; a negative quantity is rejected without changing stock.",
+          "method": "Actual Android interaction"
+        },
+        "recursive-crafting-rules": {
+          "status": "reviewed",
+          "reason": "All seven new routes use real cancel/start/log controls. The launcher raw-material plan shows three prerequisites and 104 hours. Eyepatch, Rope and Launcher require physical-material confirmation. Source fidelity belongs to the rules panel.",
+          "method": "Actual Android interaction+UI preview"
+        },
+        "plans-gathering": {
+          "status": "reviewed",
+          "reason": "Full UAT saves ordered healing/antidote plans, shows shared shortages, fills a basket and consumes resources once. An empty gathering list cannot erase an existing basket.",
+          "method": "Actual Android interaction"
+        },
+        "timed-projects": {
+          "status": "reviewed",
+          "reason": "All seven new routes start timed projects. Logging their required work awards exactly one output and removes the repeat-award controls. Launcher prerequisite work is visible.",
+          "method": "Actual Android interaction"
+        },
+        "regional-daily-shops": {
+          "status": "reviewed",
+          "reason": "Actual setting, region and town selectors find Wayfarer’s Workshop in Thyatis. Its new equipment offers and device-date label render. Alternate-date engine invariants belong to the integrity panel.",
+          "method": "Actual Android interaction+code inspection"
+        },
+        "basket-pricing": {
+          "status": "reviewed",
+          "reason": "Native checkout cancellation preserves state. Acceptance debits the quoted total and clears the basket. A new Katana purchase debits exactly 15 gp.",
+          "method": "Actual Android interaction"
+        },
+        "history-undo": {
+          "status": "reviewed",
+          "reason": "Full UAT corrects the latest eligible crafting transaction once, restores resources and removes its correction button. History includes manual adjustments and receipts.",
+          "method": "Actual Android interaction"
+        },
+        "save-restore-lifecycle": {
+          "status": "reviewed",
+          "reason": "Real restore cancel/accept passed. Exact saves survive APK reinstall/process restart; new custom gear and purse survive Home/resume and force-stop. Failed-storage retry and keyboard Back were exercised.",
+          "method": "Actual Android interaction"
+        },
+        "exchange-deep-links": {
+          "status": "reviewed",
+          "reason": "Bidirectional potion exchange conserves quantity; duplicate retry grants nothing extra. Stable-ID item handoff and two warm recipe links work. The five unmapped designs expose no Send/Open in Armory action and explain the limitation.",
+          "method": "Actual Android interaction+packaged UI inspection"
+        },
+        "about-sources-credits": {
+          "status": "reviewed",
+          "reason": "New cards contain source anchors. Expanded About wraps attribution URLs at all four widths, including font scale 1.3. The final patch recheck covers Carl Olsen authorship.",
+          "method": "Actual Android interaction+settled screenshots"
+        }
+      },
+      "limitations": [
+        "Source interpretation and balance belong to the separate Rules Lawyer, DM, Purist and Legacy Converter reviews.",
+        "Observed Android 10/API29/WebView 74.0.3729.185 on disposable emulator 5584. Physical SM-T290, API23 runtime, TalkBack and future iOS remain unverified.",
+        "Every feature family was reviewed, not every possible action sequence.",
+        "Original baseline evidence is retained; the subsequent Rope-unit/Carl Olsen credit patch receives a separate final recheck."
+      ]
+    },
+    {
+      "personality": "Device & Platform Reviewer",
+      "verdict": "passed_with_limits",
+      "reports": [
+        {
+          "path": "apps/crafttable/reviews/panel-0.5.0/experience/device-platform.json",
+          "sha256": "ac7c659e32fb1dc51e4c7cf83e0217adccc609b09445c641661bf5eef187fe94"
+        },
+        {
+          "path": "apps/crafttable/reviews/panel-0.5.0/experience/patch-recheck.json",
+          "sha256": "82915f208851e6d226bd30a9db66a8f9e2fbbe70457a84ce59006984076cc2f0"
+        }
+      ],
+      "acceptance": {
+        "path": "apps/crafttable/reviews/panel-0.5.0/experience/patch-recheck.json",
+        "sha256": "82915f208851e6d226bd30a9db66a8f9e2fbbe70457a84ce59006984076cc2f0",
+        "pointer": "/per_lens_verdicts/Device & Platform Reviewer/verdict",
+        "value": "passed_with_limits"
+      },
+      "features": {
+        "discovery-filters": {
+          "status": "reviewed",
+          "reason": "All 135 recipes and 149 cards load. Tool/rules filters and recursive herb search passed full UAT. Exact-name search finds all seven new recipes.",
+          "method": "Actual Android interaction"
+        },
+        "ingredient-item-cards": {
+          "status": "reviewed",
+          "reason": "Inspected all seven finished cards from recipes and My supplies. Five inline cards show full rules and provenance, without false Armory handoff. Viewed all five at 320/360/800/1280 px.",
+          "method": "Actual Android interaction+settled screenshots"
+        },
+        "workshop-setup": {
+          "status": "reviewed",
+          "reason": "A failed native save retains the 100 gp draft for retry. Tool saves cannot recreate spent gold. LatinIME enters 77.75 gp; Back preserves the draft and Save records it.",
+          "method": "Actual Android interaction"
+        },
+        "inventory-protection": {
+          "status": "reviewed",
+          "reason": "New outputs appear once. The actual Protect checkbox excludes a raw herb from recursive crafting. Unprotect restores Ready; a negative quantity is rejected without changing stock.",
+          "method": "Actual Android interaction"
+        },
+        "recursive-crafting-rules": {
+          "status": "reviewed",
+          "reason": "All seven new routes use real cancel/start/log controls. The launcher raw-material plan shows three prerequisites and 104 hours. Eyepatch, Rope and Launcher require physical-material confirmation. Source fidelity belongs to the rules panel.",
+          "method": "Actual Android interaction+UI preview"
+        },
+        "plans-gathering": {
+          "status": "reviewed",
+          "reason": "Full UAT saves ordered healing/antidote plans, shows shared shortages, fills a basket and consumes resources once. An empty gathering list cannot erase an existing basket.",
+          "method": "Actual Android interaction"
+        },
+        "timed-projects": {
+          "status": "reviewed",
+          "reason": "All seven new routes start timed projects. Logging their required work awards exactly one output and removes the repeat-award controls. Launcher prerequisite work is visible.",
+          "method": "Actual Android interaction"
+        },
+        "regional-daily-shops": {
+          "status": "reviewed",
+          "reason": "Actual setting, region and town selectors find Wayfarer’s Workshop in Thyatis. Its new equipment offers and device-date label render. Alternate-date engine invariants belong to the integrity panel.",
+          "method": "Actual Android interaction+code inspection"
+        },
+        "basket-pricing": {
+          "status": "reviewed",
+          "reason": "Native checkout cancellation preserves state. Acceptance debits the quoted total and clears the basket. A new Katana purchase debits exactly 15 gp.",
+          "method": "Actual Android interaction"
+        },
+        "history-undo": {
+          "status": "reviewed",
+          "reason": "Full UAT corrects the latest eligible crafting transaction once, restores resources and removes its correction button. History includes manual adjustments and receipts.",
+          "method": "Actual Android interaction"
+        },
+        "save-restore-lifecycle": {
+          "status": "reviewed",
+          "reason": "Real restore cancel/accept passed. Exact saves survive APK reinstall/process restart; new custom gear and purse survive Home/resume and force-stop. Failed-storage retry and keyboard Back were exercised.",
+          "method": "Actual Android interaction"
+        },
+        "exchange-deep-links": {
+          "status": "reviewed",
+          "reason": "Bidirectional potion exchange conserves quantity; duplicate retry grants nothing extra. Stable-ID item handoff and two warm recipe links work. The five unmapped designs expose no Send/Open in Armory action and explain the limitation.",
+          "method": "Actual Android interaction+packaged UI inspection"
+        },
+        "about-sources-credits": {
+          "status": "reviewed",
+          "reason": "New cards contain source anchors. Expanded About wraps attribution URLs at all four widths, including font scale 1.3. The final patch recheck covers Carl Olsen authorship.",
+          "method": "Actual Android interaction+settled screenshots"
+        }
+      },
+      "limitations": [
+        "Source interpretation and balance belong to the separate Rules Lawyer, DM, Purist and Legacy Converter reviews.",
+        "Observed Android 10/API29/WebView 74.0.3729.185 on disposable emulator 5584. Physical SM-T290, API23 runtime, TalkBack and future iOS remain unverified.",
+        "Every feature family was reviewed, not every possible action sequence.",
+        "Original baseline evidence is retained; the subsequent Rope-unit/Carl Olsen credit patch receives a separate final recheck."
+      ]
+    },
+    {
+      "personality": "Distracted Player",
+      "verdict": "passed_with_limits",
+      "reports": [
+        {
+          "path": "apps/crafttable/reviews/panel-0.5.0/experience/distracted-player.json",
+          "sha256": "ea517a4b564eff45ee6f809c0b1254493f92f2dff7cc98b688caed784946112b"
+        },
+        {
+          "path": "apps/crafttable/reviews/panel-0.5.0/experience/patch-recheck.json",
+          "sha256": "82915f208851e6d226bd30a9db66a8f9e2fbbe70457a84ce59006984076cc2f0"
+        }
+      ],
+      "acceptance": {
+        "path": "apps/crafttable/reviews/panel-0.5.0/experience/patch-recheck.json",
+        "sha256": "82915f208851e6d226bd30a9db66a8f9e2fbbe70457a84ce59006984076cc2f0",
+        "pointer": "/per_lens_verdicts/Distracted Player/verdict",
+        "value": "passed_with_limits"
+      },
+      "features": {
+        "discovery-filters": {
+          "status": "reviewed",
+          "reason": "All 135 recipes and 149 cards load. Tool/rules filters and recursive herb search passed full UAT. Exact-name search finds all seven new recipes.",
+          "method": "Actual Android interaction"
+        },
+        "ingredient-item-cards": {
+          "status": "reviewed",
+          "reason": "Inspected all seven finished cards from recipes and My supplies. Five inline cards show full rules and provenance, without false Armory handoff. Viewed all five at 320/360/800/1280 px.",
+          "method": "Actual Android interaction+settled screenshots"
+        },
+        "workshop-setup": {
+          "status": "reviewed",
+          "reason": "A failed native save retains the 100 gp draft for retry. Tool saves cannot recreate spent gold. LatinIME enters 77.75 gp; Back preserves the draft and Save records it.",
+          "method": "Actual Android interaction"
+        },
+        "inventory-protection": {
+          "status": "reviewed",
+          "reason": "New outputs appear once. The actual Protect checkbox excludes a raw herb from recursive crafting. Unprotect restores Ready; a negative quantity is rejected without changing stock.",
+          "method": "Actual Android interaction"
+        },
+        "recursive-crafting-rules": {
+          "status": "reviewed",
+          "reason": "All seven new routes use real cancel/start/log controls. The launcher raw-material plan shows three prerequisites and 104 hours. Eyepatch, Rope and Launcher require physical-material confirmation. Source fidelity belongs to the rules panel.",
+          "method": "Actual Android interaction+UI preview"
+        },
+        "plans-gathering": {
+          "status": "reviewed",
+          "reason": "Full UAT saves ordered healing/antidote plans, shows shared shortages, fills a basket and consumes resources once. An empty gathering list cannot erase an existing basket.",
+          "method": "Actual Android interaction"
+        },
+        "timed-projects": {
+          "status": "reviewed",
+          "reason": "All seven new routes start timed projects. Logging their required work awards exactly one output and removes the repeat-award controls. Launcher prerequisite work is visible.",
+          "method": "Actual Android interaction"
+        },
+        "regional-daily-shops": {
+          "status": "reviewed",
+          "reason": "Actual setting, region and town selectors find Wayfarer’s Workshop in Thyatis. Its new equipment offers and device-date label render. Alternate-date engine invariants belong to the integrity panel.",
+          "method": "Actual Android interaction+code inspection"
+        },
+        "basket-pricing": {
+          "status": "reviewed",
+          "reason": "Native checkout cancellation preserves state. Acceptance debits the quoted total and clears the basket. A new Katana purchase debits exactly 15 gp.",
+          "method": "Actual Android interaction"
+        },
+        "history-undo": {
+          "status": "reviewed",
+          "reason": "Full UAT corrects the latest eligible crafting transaction once, restores resources and removes its correction button. History includes manual adjustments and receipts.",
+          "method": "Actual Android interaction"
+        },
+        "save-restore-lifecycle": {
+          "status": "reviewed",
+          "reason": "Real restore cancel/accept passed. Exact saves survive APK reinstall/process restart; new custom gear and purse survive Home/resume and force-stop. Failed-storage retry and keyboard Back were exercised.",
+          "method": "Actual Android interaction"
+        },
+        "exchange-deep-links": {
+          "status": "reviewed",
+          "reason": "Bidirectional potion exchange conserves quantity; duplicate retry grants nothing extra. Stable-ID item handoff and two warm recipe links work. The five unmapped designs expose no Send/Open in Armory action and explain the limitation.",
+          "method": "Actual Android interaction+packaged UI inspection"
+        },
+        "about-sources-credits": {
+          "status": "reviewed",
+          "reason": "New cards contain source anchors. Expanded About wraps attribution URLs at all four widths, including font scale 1.3. The final patch recheck covers Carl Olsen authorship.",
+          "method": "Actual Android interaction+settled screenshots"
+        }
+      },
+      "limitations": [
+        "Source interpretation and balance belong to the separate Rules Lawyer, DM, Purist and Legacy Converter reviews.",
+        "Observed Android 10/API29/WebView 74.0.3729.185 on disposable emulator 5584. Physical SM-T290, API23 runtime, TalkBack and future iOS remain unverified.",
+        "Every feature family was reviewed, not every possible action sequence.",
+        "Original baseline evidence is retained; the subsequent Rope-unit/Carl Olsen credit patch receives a separate final recheck."
+      ]
+    },
+    {
+      "personality": "Visual Presentation",
+      "verdict": "passed_with_limits",
+      "reports": [
+        {
+          "path": "apps/crafttable/reviews/panel-0.5.0/experience/visual-presentation.json",
+          "sha256": "0b55b7304fe61a212e23e7971b04d238807aef9cb1f9ec44aad889deb9013ead"
+        },
+        {
+          "path": "apps/crafttable/reviews/panel-0.5.0/experience/patch-recheck.json",
+          "sha256": "82915f208851e6d226bd30a9db66a8f9e2fbbe70457a84ce59006984076cc2f0"
+        }
+      ],
+      "acceptance": {
+        "path": "apps/crafttable/reviews/panel-0.5.0/experience/patch-recheck.json",
+        "sha256": "82915f208851e6d226bd30a9db66a8f9e2fbbe70457a84ce59006984076cc2f0",
+        "pointer": "/per_lens_verdicts/Visual Presentation/verdict",
+        "value": "passed_with_limits"
+      },
+      "features": {
+        "discovery-filters": {
+          "status": "reviewed",
+          "reason": "All 135 recipes and 149 cards load. Tool/rules filters and recursive herb search passed full UAT. Exact-name search finds all seven new recipes.",
+          "method": "Actual Android interaction"
+        },
+        "ingredient-item-cards": {
+          "status": "reviewed",
+          "reason": "Inspected all seven finished cards from recipes and My supplies. Five inline cards show full rules and provenance, without false Armory handoff. Viewed all five at 320/360/800/1280 px.",
+          "method": "Actual Android interaction+settled screenshots"
+        },
+        "workshop-setup": {
+          "status": "reviewed",
+          "reason": "A failed native save retains the 100 gp draft for retry. Tool saves cannot recreate spent gold. LatinIME enters 77.75 gp; Back preserves the draft and Save records it.",
+          "method": "Actual Android interaction"
+        },
+        "inventory-protection": {
+          "status": "reviewed",
+          "reason": "New outputs appear once. The actual Protect checkbox excludes a raw herb from recursive crafting. Unprotect restores Ready; a negative quantity is rejected without changing stock.",
+          "method": "Actual Android interaction"
+        },
+        "recursive-crafting-rules": {
+          "status": "reviewed",
+          "reason": "All seven new routes use real cancel/start/log controls. The launcher raw-material plan shows three prerequisites and 104 hours. Eyepatch, Rope and Launcher require physical-material confirmation. Source fidelity belongs to the rules panel.",
+          "method": "Actual Android interaction+UI preview"
+        },
+        "plans-gathering": {
+          "status": "reviewed",
+          "reason": "Full UAT saves ordered healing/antidote plans, shows shared shortages, fills a basket and consumes resources once. An empty gathering list cannot erase an existing basket.",
+          "method": "Actual Android interaction"
+        },
+        "timed-projects": {
+          "status": "reviewed",
+          "reason": "All seven new routes start timed projects. Logging their required work awards exactly one output and removes the repeat-award controls. Launcher prerequisite work is visible.",
+          "method": "Actual Android interaction"
+        },
+        "regional-daily-shops": {
+          "status": "reviewed",
+          "reason": "Actual setting, region and town selectors find Wayfarer’s Workshop in Thyatis. Its new equipment offers and device-date label render. Alternate-date engine invariants belong to the integrity panel.",
+          "method": "Actual Android interaction+code inspection"
+        },
+        "basket-pricing": {
+          "status": "reviewed",
+          "reason": "Native checkout cancellation preserves state. Acceptance debits the quoted total and clears the basket. A new Katana purchase debits exactly 15 gp.",
+          "method": "Actual Android interaction"
+        },
+        "history-undo": {
+          "status": "reviewed",
+          "reason": "Full UAT corrects the latest eligible crafting transaction once, restores resources and removes its correction button. History includes manual adjustments and receipts.",
+          "method": "Actual Android interaction"
+        },
+        "save-restore-lifecycle": {
+          "status": "reviewed",
+          "reason": "Real restore cancel/accept passed. Exact saves survive APK reinstall/process restart; new custom gear and purse survive Home/resume and force-stop. Failed-storage retry and keyboard Back were exercised.",
+          "method": "Actual Android interaction"
+        },
+        "exchange-deep-links": {
+          "status": "reviewed",
+          "reason": "Bidirectional potion exchange conserves quantity; duplicate retry grants nothing extra. Stable-ID item handoff and two warm recipe links work. The five unmapped designs expose no Send/Open in Armory action and explain the limitation.",
+          "method": "Actual Android interaction+packaged UI inspection"
+        },
+        "about-sources-credits": {
+          "status": "reviewed",
+          "reason": "New cards contain source anchors. Expanded About wraps attribution URLs at all four widths, including font scale 1.3. The final patch recheck covers Carl Olsen authorship.",
+          "method": "Actual Android interaction+settled screenshots"
+        }
+      },
+      "limitations": [
+        "Source interpretation and balance belong to the separate Rules Lawyer, DM, Purist and Legacy Converter reviews.",
+        "Observed Android 10/API29/WebView 74.0.3729.185 on disposable emulator 5584. Physical SM-T290, API23 runtime, TalkBack and future iOS remain unverified.",
+        "Every feature family was reviewed, not every possible action sequence.",
+        "Original baseline evidence is retained; the subsequent Rope-unit/Carl Olsen credit patch receives a separate final recheck."
+      ]
+    }
+  ],
+  "legacy_conversion_required": true,
+  "additional_reviews": [
+    {
+      "personality": "Legacy Converter",
+      "verdict": "passed_with_limits",
+      "reports": [
+        {
+          "path": "apps/crafttable/reviews/panel-0.5.0/rules/legacy-converter.json",
+          "sha256": "854af27c59be4d8438d95e3738455732060da07eb2a64e3b2f1388fb7e8423dc"
+        },
+        {
+          "path": "apps/crafttable/reviews/panel-0.5.0/rules/patch-recheck.json",
+          "sha256": "aa745a48b1f9e5d582ad98f96ba3931cf880ae31286a334f9f82320c6f45e9d2"
+        }
+      ],
+      "acceptance": {
+        "path": "apps/crafttable/reviews/panel-0.5.0/rules/patch-recheck.json",
+        "sha256": "aa745a48b1f9e5d582ad98f96ba3931cf880ae31286a334f9f82320c6f45e9d2",
+        "pointer": "/per_lens_verdicts/Legacy Converter/verdict",
+        "value": "passed_with_limits"
+      },
+      "features": {
+        "discovery-filters": {
+          "status": "reviewed",
+          "reason": "Read renderRecipes/ingredientNames/matchesRules and item names; all7new recipes are indexed by native tabletop ruleset and Special Gear category. Five requested ordinary names are distinct local identities. Lens: Prefer verified modern comparators; every carriedlegacyfield and newdecision must discloseprovenance and pricedesign.",
+          "method": "code inspection and packaged data"
+        },
+        "ingredient-item-cards": {
+          "status": "reviewed",
+          "reason": "Inspected all5new local cards and2canonicalcomponentcards. Katana retainsLongsword stats and mastery qualifier; lamellar retainsScaleMail training/Dexcap/don/doff. Rope length source attribution needs correction. Lens: Prefer verified modern comparators; every carriedlegacyfield and newdecision must discloseprovenance and pricedesign.",
+          "method": "actual packaged cards and primary-source comparison"
+        },
+        "workshop-setup": {
+          "status": "reviewed",
+          "reason": "All7newdirect recipes reject without tool proficiency; three material-gated recipes reject without confirmation. DM-assigned leather/tinker routes are disclosed, not silently published. Lens: Prefer verified modern comparators; every carriedlegacyfield and newdecision must discloseprovenance and pricedesign.",
+          "method": "isolated packaged-engine controls and source inspection"
+        },
+        "inventory-protection": {
+          "status": "reviewed",
+          "reason": "Protected ordinarycrossbow cannot supply launcher recipe. Local designs do not borrow BG3Katana/MolEyepatch IDs. Recipe starts and failed transfers preserve original input fixture. Lens: Prefer verified modern comparators; every carriedlegacyfield and newdecision must discloseprovenance and pricedesign.",
+          "method": "isolated packaged-engine controls"
+        },
+        "recursive-crafting-rules": {
+          "status": "reviewed",
+          "reason": "All135recipes completed from installed dependencyclosure; all135empty starts rejected unchanged. Launcher consumes ordinarycrossbow/hook/rope+10gptinker and its custom component cost is explicitly exempt from the publishedhalfprice claim. Lens: Prefer verified modern comparators; every carriedlegacyfield and newdecision must discloseprovenance and pricedesign.",
+          "method": "isolated packaged-engine controls and source rules comparison"
+        },
+        "plans-gathering": {
+          "status": "reviewed",
+          "reason": "Read planAll, reservations and gathering lists; new concreteingredient IDs share established consumption accounting. All7newtwo-batch outputs awardexactly2; launcherintermediates have installedrecipes rather than unexplained missingdefinitions. Lens: Prefer verified modern comparators; every carriedlegacyfield and newdecision must discloseprovenance and pricedesign.",
+          "method": "code inspection and isolated packaged-engine controls"
+        },
+        "timed-projects": {
+          "status": "reviewed",
+          "reason": "All7newdirect work times matchstoredprocesses; all7two-batch projects finishonce and rejectanotheraward. Source solo8hworkday framework is applied; zero monetary inputs do not imply instantcraft. Lens: Prefer verified modern comparators; every carriedlegacyfield and newdecision must discloseprovenance and pricedesign.",
+          "method": "isolated packaged-engine controls"
+        },
+        "regional-daily-shops": {
+          "status": "reviewed",
+          "reason": "All5newlocaldesigns appear in originalcampaignWayfarerworkshop stock; itsregion/provenance are defined. Read date-seededstock and locationANDfilter; authoredshopavailability is not a publishedcanon merchant claim. Lens: Prefer verified modern comparators; every carriedlegacyfield and newdecision must discloseprovenance and pricedesign.",
+          "method": "isolated stock controls and code inspection"
+        },
+        "basket-pricing": {
+          "status": "reviewed",
+          "reason": "Every newlocaldesign quotes its exactguideprice at newshop even withpersuasion30. Samurai/katana inherit50/15gp basevalues; boomerang/eyepatch/launcher prices are explicitlycampaign estimates. Read basketatomiccheckout and sourcevalueprecedence. Lens: Prefer verified modern comparators; every carriedlegacyfield and newdecision must discloseprovenance and pricedesign.",
+          "method": "isolated price controls and code inspection"
+        },
+        "history-undo": {
+          "status": "reviewed",
+          "reason": "Read finish/craft/work/canUndo and originalworkflowregressions. Newstarts use established ledgertransactions; components are consumed once and timedawards are pinned. Thislens didnotinjectnativehistory interruptions. Lens: Prefer verified modern comparators; every carriedlegacyfield and newdecision must discloseprovenance and pricedesign.",
+          "method": "code inspection with isolated immutable-state controls"
+        },
+        "save-restore-lifecycle": {
+          "status": "reviewed",
+          "reason": "All135finishedfixtures validate after JSONroundtrip. NewlocalIDs are part of installedpack; savevalidation stillrequiresknownIDs. Read migration/projectSnapshot and native compare-and-save, not a device lifecycle claim. Lens: Prefer verified modern comparators; every carriedlegacyfield and newdecision must discloseprovenance and pricedesign.",
+          "method": "isolated serialization and code inspection"
+        },
+        "exchange-deep-links": {
+          "status": "reviewed",
+          "reason": "All5localdesigns explicitly lackArmorycatalogmapping; transfers reject before inventorydebit and localcard explainsunavailability. Canonicalhook/rope retainordinarySRDIDs. Read inspect/backnavigation and transfergate; no unsupported mapping is invented. Lens: Prefer verified modern comparators; every carriedlegacyfield and newdecision must discloseprovenance and pricedesign.",
+          "method": "isolated negative transfers plus source inspection"
+        },
+        "about-sources-credits": {
+          "status": "reviewed",
+          "reason": "Read sharedcredits/source links and newlocalProvenance sections. Publishedbase names, authoredmechanics andestimatedprices are explicit. New source-material copy is paraphrase; no newartassets are added. Ropeunit provenance needs correction. Lens: Prefer verified modern comparators; every carriedlegacyfield and newdecision must discloseprovenance and pricedesign.",
+          "method": "packaged data and code inspection"
+        }
+      },
+      "limitations": [
+        "No Android interaction by this reviewer; device/native lifecycle/visual evidence belongs to other panel members.",
+        "All135recipes executed mechanically; freshprimary-source comparison focused on7newrecipes/5newlocalcards, while128historicalrecords were checked append-only and retainprior source review.",
+        "Arbitrary gameplayuse is descriptive rules text rather than an automatedcombat simulator.",
+        "LegacyConverter approval is supplemental to fourteen corelenses."
+      ]
+    }
+  ],
+  "findings": [
+    {
+      "id": "RULES-SG-ROPE-LENGTH",
+      "status": "verified_fixed",
+      "resolution": "ActualpackagedRope summary, recipe/process and card explicitly identify50ft as campaign supply-unit convention while preserving canonical2024Rope identity/value/weight/use rules.",
+      "recheck": {
+        "path": "apps/crafttable/reviews/panel-0.5.0/rules/patch-recheck.json",
+        "sha256": "aa745a48b1f9e5d582ad98f96ba3931cf880ae31286a334f9f82320c6f45e9d2"
+      },
+      "initial_finding": {
+        "id": "RULES-SG-ROPE-LENGTH",
+        "severity": "P2",
+        "classification": "observed source attribution error in packaged new Rope recipe and summary",
+        "repro": "Read srd:rope summary and recipe:make-rope changes/process in actual0.5.0 initialAPK. Compare2024BasicRules Rope entry and linked officialequipment/415-rope.",
+        "expected": "1gp,5lb and knot/binding rules can be sourced to2024. A50ft supply-unit convention must be identified as campaign-defined because the verified2024entries do not specify length.",
+        "actual": "Packaged summary says Ordinary2024Rope(50ft), and changes/process describe one50ftRope as published2024gear without disclosing the unit convention.",
+        "source": "https://www.dndbeyond.com/equipment/415-rope",
+        "lesson": {
+          "onboarding": "Source-check unit length independently from price/weight and avoid carrying a conventional legacy length forward as an explicit modern source fact.",
+          "reviewer": "Compare unit/name fields as well as quoted description; identify campaign unit policy next to the source claim.",
+          "regression": "Require a visible supply-unit note separating the50ft campaign convention from2024price/weight; retain canonical Rope ID and gameplay text."
+        }
+      }
+    }
+  ],
+  "lessons": {
+    "onboarding": "Separate cultural reskins, legacy adaptations, campaign supply units and source-listed facts; preserve actual component ownership and show full local item cards.",
+    "agents": "All fourteen feature matrices plus Legacy Converter for this adapted batch; record engine/source evidence separately from Android interaction.",
+    "regressions": "Inline-card schema/provenance negatives; exact requested gear mechanics; material gates; reusable components; unmapped transfer rejection; actual icon-author credits; compact item-card inspection."
+  },
+  "limitations": [
+    "Physical SM-T290, API23 runtime, TalkBack and iOS remain unverified. See individual scope/method limits.",
+    "Five new local item designs can be crafted and inspected here but are not mapped for Armory transfer yet. Hook and Rope retain canonical identities."
+  ]
+}

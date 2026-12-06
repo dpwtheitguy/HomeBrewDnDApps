@@ -1,0 +1,7 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="org.kahns.content.tests" android:versionCode="1" android:versionName="1.0">
+ <uses-sdk android:minSdkVersion="23" android:targetSdkVersion="34"/>
+ <uses-permission android:name="org.kahns.permission.SHARED_CONTENT"/>
+ <queries><package android:name="org.completeguide.armory"/><package android:name="org.kahns.crafttable"/></queries>
+ <application android:label="Kahn Content QA" android:debuggable="true"/>
+ <instrumentation android:name="org.kahns.content.QaInstrumentation" android:targetPackage="org.kahns.crafttable" android:functionalTest="true"/>
+</manifest>

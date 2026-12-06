@@ -1,0 +1,204 @@
+50 MISSING CRAFTING FEATURES — KAHN’S CRAFTTABLE
+Research snapshot: 2026-11-26; current app 0.6.0
+These are proposed gaps/extensions, not implemented or release-approved features.
+
+F01. Qualified assistants [D&D 2024; P1]
+    Track each helper’s required proficiencies and divide eligible work time; current rules_policy is solo-only.
+    Source: https://www.dndbeyond.com/sources/dnd/br-2024/magic-items
+
+F02. Daily spell preparation [D&D 2024; P1]
+    Require the spells actually cast by an item on every crafting day; generic Arcana and tool checkboxes do not establish this.
+    Source: https://www.dndbeyond.com/sources/dnd/br-2024/magic-items
+
+F03. Spell Scroll recipes, cantrip through level 9 [D&D 2024; P1]
+    Add level-specific scribing time, cost, spell access and source qualifiers; current pack has no scribing recipes.
+    Source: https://www.dndbeyond.com/sources/dnd/br-2024/equipment
+
+F04. Full wand crafting [D&D 2024; P1]
+    Support wand construction, spell prerequisites, attunement, charges, recharge and final-charge risks.
+    Source: https://www.dndbeyond.com/sources/dnd/br-2024/magic-items
+
+F05. Rings, rods, staffs and wondrous items [D&D 2024; P1]
+    Expand beyond current equipment upgrades and healing recipes using category-specific tools and complete individual powers.
+    Source: https://www.dndbeyond.com/sources/dnd/br-2024/magic-items
+
+F06. Higher-rarity equipment upgrades [D&D 2024; P2]
+    Add +2/+3 equipment with the correct weapon/armor rarity differences and preserve the owned item's identity.
+    Source: https://www.dndbeyond.com/sources/dnd/br-2024/magic-items
+
+F07. Consumable-specific cost rules [D&D 2024; P1]
+    Centralize rarity time/cost and applicable consumable reductions, keeping Spell Scrolls on their separate schedule.
+    Source: https://www.dndbeyond.com/sources/dnd/br-2024/magic-items
+
+F08. Settlement material-availability checks [D&D 2024; P2]
+    Record actual availability decisions, settlement context and seven-day retries; current shop stock and explanatory note do not perform this check.
+    Source: https://www.dndbeyond.com/sources/dnd/br-2024/magic-items
+
+F09. Complete artisan-tool product catalog [D&D 2024; P2]
+    Add source-backed products for all artisan tools, rather than treating a proficiency checkbox as full recipe coverage.
+    Source: https://www.dndbeyond.com/sources/dnd/br-2024/equipment
+
+F10. Hireling assistance contracts [D&D 2024 plus campaign policy; P2]
+    Track qualified hired assistants, agreed wages, assigned days and ownership; wages must be sourced or explicitly estimated.
+    Source: https://www.dndbeyond.com/posts/1836-help-your-players-get-crafty-with-the-2024-dungeon
+
+F11. Remaining native alchemy recipes [BG3; P1]
+    Reconcile the full pinned Alchemy list against our 13 finished native brews and their extraction dependencies.
+    Source: https://bg3.wiki/wiki/Alchemy
+
+F12. Recipe discovery and knowledge [BG3; P2]
+    Track which recipes are known instead of assuming all catalog recipes are already discovered.
+    Source: https://bg3.wiki/wiki/Alchemy
+
+F13. Extract-all with a consumption preview [BG3-inspired UI; P2]
+    Offer a single reviewed extraction batch that respects protected stock and shows every ingredient consumed before committing.
+    Source: https://bg3.wiki/wiki/Alchemy
+
+F14. Dedicated alchemy pouch [BG3-inspired UI; P2]
+    Provide extract-family and raw-ingredient organization without mixing their quantities or source rulesets.
+    Source: https://bg3.wiki/wiki/Alchemy
+
+F15. Extraction-based recipe unlocks [BG3; P2]
+    Connect verified ingredient extraction to its specific recipe-discovery event; do not invent unlocks for every ingredient.
+    Source: https://bg3.wiki/wiki/Alchemy
+
+F16. Location-specific crafting stations [BG3; P1]
+    Enforce forge or other environmental-object requirements on recipes that require them.
+    Source: https://bg3.wiki/wiki/Combining
+
+F17. Reusable moulds and nonconsumed tooling [BG3; P1]
+    Distinguish retained moulds and tools from ingredients that disappear during crafting.
+    Source: https://bg3.wiki/wiki/Combining
+
+F18. Finite special-resource tracking [BG3; P2]
+    Track limited ore and other quest resources per campaign rather than replenishing them through ordinary daily shop stock.
+    Source: https://bg3.wiki/wiki/Combining
+
+F19. Relic assembly from named fragments [BG3; P1]
+    Support constructions such as Mourning Frost and Vision of the Absolute from their verified parts.
+    Source: https://bg3.wiki/wiki/Combining
+
+F20. Equipment dyes and dye removal [BG3; P1]
+    Change one owned item's appearance, consume the dye, replace previous dye correctly and retain all gameplay properties.
+    Source: https://bg3.wiki/wiki/Dyes
+
+F21. Custom base-item editor [Original app feature; P1]
+    Create a new physical base with explicit form, weight, cost, tool route and gameplay profile instead of faking a canonical catalog identity.
+    Source: Original app/fantasy design proposal; no published universal rule claimed.
+
+F22. Power-package editor [Homebrew design; P1]
+    Define triggers, actions, targets, range, saves, duration, charges, recharge and exclusions for custom enchantments.
+    Source: Original app/fantasy design proposal; no published universal rule claimed.
+
+F23. Inspiration-to-new-form transformations [Homebrew design; P1]
+    Keep an Excalibur inspiration reference while deliberately changing its chassis to a club; do not silently inherit sword statistics.
+    Source: Original app/fantasy design proposal; no published universal rule claimed.
+
+F24. Cosmetics and ornamentation ledger [Original app feature; P1]
+    Track paint, finish, diamonds and engraving separately from combat powers, including their independent material and labor costs.
+    Source: Original app/fantasy design proposal; no published universal rule claimed.
+
+F25. Combined-power balance review [Homebrew design; P1]
+    Require a whole-item rarity and action-economy review; adding two Rare powers does not automatically yield an officially priced Rare item.
+    Source: Original app/fantasy design proposal; no published universal rule claimed.
+
+F26. Versioned recipe editor [Original app feature; P1]
+    Copy and amend a recipe under a new identity while preserving the source version, authored changes and existing project agreements.
+    Source: Original app/fantasy design proposal; no published universal rule claimed.
+
+F27. Additional modification families [Homebrew design; P2]
+    Expand beyond armor spikes to compatible shield, weapon, scabbard and utility modifications with explicit use rules.
+    Source: Original app/fantasy design proposal; no published universal rule claimed.
+
+F28. Modification removal and replacement [Homebrew design; P2]
+    Specify labor, damage, salvage and refund policies instead of assuming installations can be removed for free.
+    Source: Original app/fantasy design proposal; no published universal rule claimed.
+
+F29. Modification conflicts and stacking groups [Original app feature; P1]
+    Make compatibility, installation slots, mutually exclusive effects and shared trigger limits machine-checkable.
+    Source: Original app/fantasy design proposal; no published universal rule claimed.
+
+F30. Gem sockets and rune systems [Original fantasy extension; P3]
+    Offer an optional authored system with slot budgets and replacement costs; neither BG3 nor core 2024 provides a universal socket system.
+    Source: Original app/fantasy design proposal; no published universal rule claimed.
+
+F31. Harvest-to-material routes [Source-specific or homebrew; P2]
+    Model harvesting permissions, checks, yields and processing instead of assuming every defeated monster creates a usable reagent.
+    Source: Original app/fantasy design proposal; no published universal rule claimed.
+
+F32. Refining and intermediate materials [Original fantasy extension; P2]
+    Support smelting, alloying, tanning, weaving and component fabrication with explicit yields and losses.
+    Source: Original app/fantasy design proposal; no published universal rule claimed.
+
+F33. Station capacity and production batches [Original fantasy extension; P3]
+    Track shared furnaces, benches, capacity and work-in-progress without cloning tools or reserved ingredients.
+    Source: Original app/fantasy design proposal; no published universal rule claimed.
+
+F34. Bastion workshop facilities [D&D 2024; P2]
+    Represent the actual facility prerequisites and permitted crafting options rather than treating any owned building as a universal forge.
+    Source: https://www.dndbeyond.com/posts/1828-exploring-bastions-from-the-2024-dungeon-masters
+
+F35. Bastion turns and production orders [D&D 2024; P2]
+    Track facility orders on their own published cadence instead of equating a Bastion turn with one ordinary crafting day.
+    Source: https://www.dndbeyond.com/posts/1828-exploring-bastions-from-the-2024-dungeon-masters
+
+F36. Bastion hireling production [D&D 2024; P2]
+    Allocate the relevant hirelings and enforce when the player must personally prepare spells and participate.
+    Source: https://www.dndbeyond.com/posts/1836-help-your-players-get-crafty-with-the-2024-dungeon
+
+F37. Camps and fortification projects [Homebrew construction extension; P3]
+    Break tents, palisades, gates and forts into material quantities, labor and completed stages.
+    Source: Original app/fantasy design proposal; no published universal rule claimed.
+
+F38. Siege engines and their ammunition [Source-specific or homebrew; P3]
+    Build complete engines separately from their ammunition with crew, loading, operation and deployment rules.
+    Source: Original app/fantasy design proposal; no published universal rule claimed.
+
+F39. Vehicles, boats and mount equipment [Source-specific or homebrew; P3]
+    Support assembly stages, fitting, carrying capacity and crew-specific operation rather than a single generic equipment recipe.
+    Source: Original app/fantasy design proposal; no published universal rule claimed.
+
+F40. Food, brewing and preservation [Source-specific or homebrew; P3]
+    Add cooking and preservation products; do not mislabel BG3 camp-supply consumption as a native meal-crafting system.
+    Source: Original app/fantasy design proposal; no published universal rule claimed.
+
+F41. Multiple character and campaign workshops [Original app feature; P1]
+    Separate inventories, proficiencies, calendars, permissions and house rules while sharing the read-only recipe library.
+    Source: Original app/fantasy design proposal; no published universal rule claimed.
+
+F42. Party-owned projects and contributions [Original app feature; P2]
+    Record who owns each material and finished item; existing local receipts do not establish authenticated multiplayer ownership.
+    Source: Original app/fantasy design proposal; no published universal rule claimed.
+
+F43. Customized-item transfer protocol [Original app feature; P1]
+    Move the full owned-instance definition, modifications, name and notes without flattening it to an ordinary catalog quantity.
+    Source: Original app/fantasy design proposal; no published universal rule claimed.
+
+F44. Crafting PDFs and commission sheets [Original app feature; P2]
+    Print the approved blueprint, cost ledger, dependencies, progress and finished-item rules; current backup sharing is not PDF export.
+    Source: Original app/fantasy design proposal; no published universal rule claimed.
+
+F45. NPC commissions and labor quotes [Original app feature; P2]
+    Separate buying materials from hiring a maker, with agreed labor, deadlines, deposits and delivery ownership.
+    Source: Original app/fantasy design proposal; no published universal rule claimed.
+
+F46. Blueprint research journal [Original app feature; P2]
+    Connect experiments, source references, DM rulings and discovered plans without overwriting canonical recipes.
+    Source: Original app/fantasy design proposal; no published universal rule claimed.
+
+F47. Campaign-day work budgets [Original app feature; P2]
+    Record workdays, prepared spells and assistant availability; manual hour logging currently does not enforce a campaign calendar.
+    Source: Original app/fantasy design proposal; no published universal rule claimed.
+
+F48. Optional repair and salvage policy [Homebrew or item-specific rules; P3]
+    Make breakage, repair, disassembly and material recovery explicit; core 2024 has no universal equipment durability meter.
+    Source: Original app/fantasy design proposal; no published universal rule claimed.
+
+F49. Charged-item and consumable lifecycle [Source-specific rules; P1]
+    Track the crafted item's actual uses, recharge and destruction rules after completion instead of only storing its quantity.
+    Source: https://www.dndbeyond.com/sources/dnd/br-2024/magic-items
+
+F50. Source-to-recipe coverage dashboard [Original app feature; P1]
+    Show which sourced items have complete construction plans, known blockers, conversion approval and actual gameplay review.
+    Source: Original app/fantasy design proposal; no published universal rule claimed.
+

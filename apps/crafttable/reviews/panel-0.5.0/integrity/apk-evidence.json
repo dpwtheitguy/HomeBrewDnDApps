@@ -1,0 +1,23 @@
+{
+  "outputs/kahns-crafttable-debug.apk": {
+    "sha256": "880333872a9528cbb4407316cfcddd1bdd1aa0a3aa071d02157bc0629a6ccc85",
+    "content_sha256": "392e0426a0757c33f74673879c446726a0b3dc5a11f361241ea602dd824b5abe",
+    "version": "2026-11-19.3",
+    "matches_source": true,
+    "engine_matches_source": true,
+    "ui_matches_source": true,
+    "package_version": "package: name='org.kahns.crafttable' versionCode='8' versionName='0.5.0' platformBuildVersionName='15' platformBuildVersionCode='35' compileSdkVersion='35' compileSdkVersionCodename='15'",
+    "floor_evidence_file": "crafttable-available-dex.txt"
+  },
+  "outputs/arms-and-equipment-guide-debug.apk": {
+    "sha256": "0a1f7523287bb0169274e50ef3c4c5d6333df6c4e6d4b8ca614ca6efca2716dd",
+    "content_sha256": "392e0426a0757c33f74673879c446726a0b3dc5a11f361241ea602dd824b5abe",
+    "version": "2026-11-19.3",
+    "matches_source": true,
+    "package_version": "package: name='org.completeguide.armory' versionCode='392' versionName='0.4.386' platformBuildVersionName='15' platformBuildVersionCode='35' compileSdkVersion='35' compileSdkVersionCodename='15'",
+    "native_guidance": [
+      "003fea: 1a0a 4000                              |00b7: const-string v10, \"Install Crafttable 0.5.0 or newer first.\" // string@0040"
+    ],
+    "floor_evidence_file": "armory-available-dex.txt"
+  }
+}

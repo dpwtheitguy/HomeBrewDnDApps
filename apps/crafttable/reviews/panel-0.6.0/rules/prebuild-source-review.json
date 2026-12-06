@@ -1,0 +1,42 @@
+{
+  "stage": "pre-build source review only",
+  "content_version": "2026-11-19.4",
+  "definition": "mod:armor-spikes",
+  "definition_version": 1,
+  "source_pages": [
+    {
+      "url": "https://www.dndbeyond.com/posts/860-barbarian-101-path-of-the-battlerager",
+      "locator": "Benefits/Drawbacks: subclass1d4spikeattack,3piercinggrapple;armorACbonusnotattackbonuswithoutDMagreement."
+    },
+    {
+      "url": "https://www.dndbeyond.com/sources/dnd/br-2024/rules-glossary#UnarmedStrike",
+      "locator": "UnarmedStrike>Grapple:targetStr/Dexsave,DC8+Str+PB,freehand,targetwithin5ftandatmostonesizelarger;Grappling>EndingGrapple."
+    }
+  ],
+  "confirmed_data_qualifiers": [
+    "Declaredhomebrew\u2014notpublished2024equipmentproperty",
+    "ArmortrainingrequirementdistinctfromSimpleweaponproficiency",
+    "NormalAttack-actionattack1d4+Str,reach5ft",
+    "Optionalflat1d4whenestablishingnewgrapplethroughAttackactiononownturn",
+    "Noautomaticongoingdamage,incominggrapple,touch,crit,weaponhitrider,magicACinheritance",
+    "Materialvalue25gp,time16h,weight3lb,valuepremium50gpdisclosedcampaignestimates",
+    "25DNDarmorprofilesallowed,shield/BG3/ordinaryweaponsnotallowed"
+  ],
+  "prebuild_suggestions": [
+    {
+      "id": "PRE-SOURCE-LINKS",
+      "severity": "clarity",
+      "note": "Renderbothsource_url/source_urls so moderngrapplelinkisavailableaswellaslegacycomparator."
+    },
+    {
+      "id": "PRE-GRAPPLE-QUALIFIERS",
+      "severity": "clarity",
+      "note": "Restatewearing/traininginstandalonegrappleblock;clarifyflatdamagebonusridersifstrictlyflat1d4intended."
+    }
+  ],
+  "limitations": [
+    "No0.6.0APKyet;notreleaseapproval.",
+    "NoAndroidinteraction.",
+    "Combat is paper/tabletop rules text;automaticcombatrollengine notclaimed."
+  ]
+}

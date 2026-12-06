@@ -1,0 +1,94 @@
+{
+  "source": "https://d1vzi28wh99zvq.cloudfront.net/pdf_previews/17346-sample.pdf",
+  "records": {
+    "gaz9-minrothad:2efdb412db8a1592": {
+      "name": "Elendaen Pearl Holy Symbol",
+      "summary": "A water-elf holy symbol of pearl and mother-of-pearl.",
+      "legacy": "Water-elf followers of the Ocean Path use a pearl set in mother-of-pearl.",
+      "rules_source": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+      "changes": "Uses ordinary 2024 equipment rules. The local description and appraisal are recorded independently of game bonuses.",
+      "price_basis": "5 GP standard Holy Symbol plus 5 GP for the materials and shellwork.",
+      "price_scope": "One symbol",
+      "rarity": null,
+      "requires_attunement": false,
+      "fields": {
+        "Use": "May be used as a Holy Symbol by a class that can use one. Follow that class’s focus rules for spell components.",
+        "Sale unit": "One symbol",
+        "Creative use": "Wear it to identify yourself to followers of the Ocean Path."
+      },
+      "pdf_page": 14,
+      "page": 12,
+      "type": "spellcasting-focus",
+      "value_gp": "10"
+    },
+    "gaz9-minrothad:d7608b1ec9dc1baa": {
+      "name": "Minrothad Dwarf-Made Tufa Brick",
+      "summary": "A building brick made in Minrothad using local tufa.",
+      "legacy": "Compacted volcanic ash forms the tufa bricks used in two- and three-story homes alongside quarried stone. Stronghold’s tufa bricks are in demand and command a high price, with no exact price given. The guild separately experiments with forming cooled lava into bricks.",
+      "rules_source": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+      "changes": "Uses ordinary 2024 equipment rules. The local description and appraisal are recorded independently of game bonuses.",
+      "price_basis": "Two 1 GP common material parcels for a small lot of shaped masonry.",
+      "price_scope": "One lot of 20 bricks",
+      "rarity": null,
+      "requires_attunement": false,
+      "fields": {
+        "Use": "Buy a small batch for ordinary masonry, inserts, or repairs.",
+        "Sale unit": "One lot of 20 bricks",
+        "Creative use": "Carry matching bricks when repairing a Minrothad facade."
+      },
+      "pdf_page": 80,
+      "page": 46,
+      "type": "material",
+      "value_gp": "2"
+    },
+    "gaz9-minrothad:d2d7b95de729eae6": {
+      "name": "Potion of Water Movement",
+      "summary": "Move underwater without the normal movement penalty for one day.",
+      "legacy": "Ground pearl fragment is the principal ingredient. For one day the drinker can move underwater as though in air. It does not provide water breathing.",
+      "rules_source": "https://www.dndbeyond.com/sources/dnd/br-2024/magic-items",
+      "changes": "Interprets the legacy movement effect as ordinary swimming speed for the original one-day duration.",
+      "price_basis": "One consumable dose at half the Uncommon 400 GP benchmark.",
+      "price_scope": "One dose",
+      "rarity": "uncommon",
+      "requires_attunement": false,
+      "fields": {
+        "Activation": "Drink or administer one dose as a Bonus Action. The dose is consumed.",
+        "Effect": "For 24 hours, swimming costs no extra movement. You can still benefit from a higher Swim Speed if you have one.",
+        "Limits": "You must still breathe or hold your breath normally. The potion does not change underwater attacks, current, or visibility.",
+        "Creative use": "Use it together with a separate source of water breathing to explore a deep wreck."
+      },
+      "pdf_page": 76,
+      "page": 42,
+      "type": "potion",
+      "value_gp": "200"
+    },
+    "gaz9-minrothad:3cfc4d0b0b3be2b9": {
+      "name": "Erundal Kelar’s Sword Against Sea Creatures",
+      "summary": "Kelar’s blade is +1 normally and +3 against creatures adapted to swimming.",
+      "legacy": "Legacy sword +1 with a conditional +3 against sea creatures.",
+      "rules_source": "https://www.dndbeyond.com/sources/dnd/br-2024/magic-items",
+      "changes": "Uses a 2024 Longsword chassis and defines the legacy target category as creatures with a Swim Speed.",
+      "price_basis": "Very Rare benchmark of 40,000 GP plus 15 GP for the Longsword chassis.",
+      "price_scope": "One item",
+      "rarity": "very-rare",
+      "requires_attunement": true,
+      "fields": {
+        "Activation": "Attack with the sword normally.",
+        "Category": "Martial melee weapon.",
+        "Properties": "Versatile (1d10).",
+        "Range": "5 ft melee.",
+        "Attack bonus": "Strength modifier + 1 and Proficiency Bonus if proficient. Use +3 in place of +1 against creatures with a Swim Speed.",
+        "Damage": "1d8 Slashing + Strength modifier + 1, or 1d10 with two hands. Use +3 instead of +1 against creatures with a Swim Speed.",
+        "Mastery": "Sap if you can use this weapon’s mastery.",
+        "Attunement": "Required.",
+        "Limits": "Follow normal underwater combat rules. The weapon does not grant a Swim Speed.",
+        "Creative use": "Keep it ready when boarding a vessel surrounded by aquatic attackers."
+      },
+      "pdf_page": 95,
+      "page": 61,
+      "type": "weapon",
+      "value_gp": "40015",
+      "base_item_id": "open5e-srd-2024:srd-2024_longsword"
+    }
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "release": "Crafttable0.4.1/code7; Armory0.4.385/code391",
+  "content_version": "2026-11-19.2",
+  "apk_sha256": "1f19ac2de4891ed5928ef7d84b63d125f8823e5d5a6950085d5d9a01b52c2feb",
+  "companion_apk_sha256": "97390c79a40d3472eff149212ce8d59cffdb887cfe6085b0222ebfe88907b5a7",
+  "packaged_content_sha256": "4014bdc990d58431c19c8dd0ae6b388d53ce08fd1e316951a34e86966030962e",
+  "review_method": "Targeted reviewer turn: source-qualified packaged card/recipe/JS inspection and isolated execution using the APK engine and pack. No Android operation.",
+  "checks": {
+    "128_packaged_recipe_positive_cases": 128,
+    "128_packaged_empty_state_negative_cases": 128,
+    "input_state_immutability": true,
+    "cross_ruleset_rejections": 2,
+    "protected_chassis_rejection": true,
+    "firearm_source_claim_negatives": 4,
+    "firearm_DM_route_positives": 2,
+    "shield_card_and_summary_training": 2,
+    "BG3_notice_scope": 26,
+    "enchanting_note_scope": 51,
+    "packaged_source_correspondence": true
+  },
+  "issue_rechecks": [
+    {
+      "id": "RULES-SHIELD-TRAINING",
+      "status": "verified_fixed",
+      "evidence": "Both actual packaged Shield summaries and Shield use sections require Shield training; +2/+3 bonuses remain bonuses, not absolute AC."
+    },
+    {
+      "id": "RULES-FIREARM-TOOL",
+      "status": "verified_fixed",
+      "evidence": "Both actual packaged recipes version2 require explicit DM-approved tool; four Smith/Tinker-only negatives reject unchanged states; two explicit-DM-route positives succeed."
+    },
+    {
+      "id": "RULES-BG3-PROCESS-LIMITS",
+      "status": "verified_fixed",
+      "evidence": "One unconditional ruleset===bg3 notice in packaged openRecipe covers all26 nativeBG3 recipes, including initial8; known recipe/out-of-combat/native-game/tabletop-approval limits present."
+    }
+  ],
+  "additional_shared_enchanting_note": "One-crafter/eight-hour-days, DM materials,75% city/25% another-settlement availability,seven-dayretry and stock-not-replacing-check are present.",
+  "per_lens_verdicts": {
+    "Player": {
+      "verdict": "passed_with_limits",
+      "coverage": "All13 feature areas initially reviewed; cited failures targeted rechecked on this patch.",
+      "limits": [
+        "Original role report source/runtime scope remains applicable.",
+        "No new live Android interaction; device/native lifecycle evidence belongs to separately assigned reviewers.",
+        "No publisher PDF MD5 byte-verbatim certification."
+      ]
+    },
+    "DM": {
+      "verdict": "passed_with_limits",
+      "coverage": "All13 feature areas initially reviewed; cited failures targeted rechecked on this patch.",
+      "limits": [
+        "Original role report source/runtime scope remains applicable.",
+        "No new live Android interaction; device/native lifecycle evidence belongs to separately assigned reviewers.",
+        "No publisher PDF MD5 byte-verbatim certification."
+      ]
+    },
+    "Rules Lawyer": {
+      "verdict": "passed_with_limits",
+      "coverage": "All13 feature areas initially reviewed; cited failures targeted rechecked on this patch.",
+      "limits": [
+        "Original role report source/runtime scope remains applicable.",
+        "No new live Android interaction; device/native lifecycle evidence belongs to separately assigned reviewers.",
+        "No publisher PDF MD5 byte-verbatim certification."
+      ]
+    },
+    "BG3 Tabletop Enthusiast": {
+      "verdict": "passed_with_limits",
+      "coverage": "All13 feature areas initially reviewed; cited failures targeted rechecked on this patch.",
+      "limits": [
+        "Original role report source/runtime scope remains applicable.",
+        "No new live Android interaction; device/native lifecycle evidence belongs to separately assigned reviewers.",
+        "No publisher PDF MD5 byte-verbatim certification."
+      ]
+    },
+    "D&D 2024 Purist": {
+      "verdict": "passed_with_limits",
+      "coverage": "All13 feature areas initially reviewed; cited failures targeted rechecked on this patch.",
+      "limits": [
+        "Original role report source/runtime scope remains applicable.",
+        "No new live Android interaction; device/native lifecycle evidence belongs to separately assigned reviewers.",
+        "No publisher PDF MD5 byte-verbatim certification."
+      ]
+    }
+  },
+  "original_findings_retained": true,
+  "new_blocking_findings": []
+}

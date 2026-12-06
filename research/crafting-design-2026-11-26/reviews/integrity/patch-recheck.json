@@ -1,0 +1,72 @@
+{
+  "review_kind": "Targeted research/prototype patch recheck; not Android, item conversion or release acceptance",
+  "per_lens_verdicts": {
+    "Database Admin": {
+      "verdict": "passed_with_limits",
+      "scope": "Recorded research/prototype contracts and source-corpus integrity; not production readiness or1000verifiedrecipes."
+    },
+    "Exploit Hunter": {
+      "verdict": "passed_with_limits",
+      "scope": "Recorded research/prototype contracts and source-corpus integrity; not production readiness or1000verifiedrecipes."
+    },
+    "Quartermaster": {
+      "verdict": "passed_with_limits",
+      "scope": "Recorded research/prototype contracts and source-corpus integrity; not production readiness or1000verifiedrecipes."
+    },
+    "Campaign Tinkerer": {
+      "verdict": "passed_with_limits",
+      "scope": "Recorded research/prototype contracts and source-corpus integrity; not production readiness or1000verifiedrecipes."
+    },
+    "Kahn’s Suite Architect": {
+      "verdict": "passed_with_limits",
+      "scope": "Recorded research/prototype contracts and source-corpus integrity; not production readiness or1000verifiedrecipes."
+    }
+  },
+  "findings_closure": [
+    {
+      "id": "RESEARCH-INT-01",
+      "status": "verified_fixed",
+      "evidence": "All original malformed chassis, bool-as-int, truthy-string approval/completeness and source-list fixtures now reject before returning a plan. Valid example remains232505cp/424hours."
+    },
+    {
+      "id": "RESEARCH-INT-02",
+      "status": "verified_fixed",
+      "evidence": "DirectduplicateID and renamed-identical mechanical payload now bothreject. This is exact structural signature protection, not a general semantic-equivalence proof."
+    },
+    {
+      "id": "RESEARCH-INT-03",
+      "status": "verified_fixed",
+      "evidence": "Empty, cyclic, unresolved and disconnected graphs reject. Reports now say acyclic_planning_paths and paths_with_blocking_reviews, not verifiedbuildability. All1000routes retainblockingreview and0playableapprovals."
+    }
+  ],
+  "checks": {
+    "prototype_unit_tests": 11,
+    "valid_example_cost_cp": 232505,
+    "valid_example_hours": 424,
+    "catalog_source_hashes_checked": 975,
+    "bad_source_hashes": 0,
+    "unique_corpus_families": 1000,
+    "unresolved_base_refs": 0,
+    "unknown_schedules_left_null": 639,
+    "approved_recipes": 0
+  },
+  "evidence": [
+    "patch_probe.py",
+    "patch-probe-results.json",
+    "tests/test_crafting_blueprint_research.py"
+  ],
+  "fingerprints": {
+    "scripts/crafting_blueprint_prototype.py": "9ba999daf15ea178ab67aa0e1f0cd4a39cf853487ab70642057842ad8e5662c0",
+    "scripts/build_crafting_research_backlog.py": "35250608d59d6ab64b90305686449b9043d93c3e689f9c8530544e6277134d95",
+    "research/crafting-design-2026-11-26/magic-item-corpus-1000.json": "0ee7837183996ce7f5e390aad485c6d8fa82b66bf0895d2bfa2e0b7ad4459892",
+    "research/crafting-design-2026-11-26/excalibur-fireball-club-example.json": "2c53187d1ceb4a6781a5dd1c180e64e96c776dd5d6354a1e0d32e3479b3420dc"
+  },
+  "limits": [
+    "NoAndroidorAPKtesting; liveapp anduser savesunchanged.",
+    "Manually asserted complete_rules and simulated approval are fixture decisions; not primary-source audits or a realDMruling.",
+    "Prototype supports spellcasting packages only; ordinary sourceitems need additionalpower-schema families before execution.",
+    "An acyclic single-output graph does not establish bills-of-material completeness, availability, fairrarity, exactpowerconversion or feasible magic.",
+    "Approval remainswhole-itemhomebrew judgment; no universal additivepower-price formula is claimed.",
+    "25mythological/legendary objects are index-level discoveries;975otherrows are publishedfantasycatalogrecords, not975historicalartifacts."
+  ]
+}

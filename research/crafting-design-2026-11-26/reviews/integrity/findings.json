@@ -1,0 +1,47 @@
+[
+  {
+    "id": "RESEARCH-INT-01",
+    "severity": "P2-prototype-contract",
+    "classification": "Observed malformed-input acceptance; not a live Android exploit",
+    "affected": "scripts/crafting_blueprint_prototype.py:compose",
+    "repro": "Copy the valid Excalibur fixture; set chassis.raw_material_cp=-300000 and craft_hours=-8; call compose with approval=True. Also try approval=\"false\", complete_rules=\"false\", and source_urls=\"not-a-url\".",
+    "expected": "Reject invalid nonnegative integer monetary/time values, nonboolean approval/completeness markers and malformed source lists before producing a plan.",
+    "actual": "Negative monetary total -67500cp returned; boolean craft hours and truthy string flags accepted; a non-URL source string accepted. Valid example remains232505cp/424hours.",
+    "evidence": "probe-results.json:negative_chassis_cost_and_hours,boolean_chassis_hours,truthy_string_approval,truthy_string_complete_rules,source_urls_string",
+    "lesson": {
+      "onboarding": "Validate every caller-supplied accounting and rule-contract field, including chassis and approval metadata; validating cosmetic lines alone is insufficient.",
+      "reviewer": "Probe bool-as-int, negative values and truthy strings on every domain boundary. Treat manually asserted source-completeness as a research assertion, not verified evidence.",
+      "regression": "All five malformed fixtures reject; valid fixture stays232505cp and424hours; rejection leaves inputs unchanged."
+    }
+  },
+  {
+    "id": "RESEARCH-INT-02",
+    "severity": "P2-prototype-identity",
+    "classification": "Observed duplicate-looking power package accepted after renaming its ID; gameplay stacking requires interpretation",
+    "affected": "scripts/crafting_blueprint_prototype.py:compose duplicate module guard",
+    "repro": "Append an exact copy of the Fireball module under id=\"other-id\" while leaving all other fields unchanged.",
+    "expected": "Require explicit semantic-duplicate/stacking adjudication rather than treating different IDs as proof of independent approved effects.",
+    "actual": "Two otherwise-identical modules return at the same approved Rare budget and total; guard only compares IDs. No double-cast engine exists, so a duplicate mechanical award has not been demonstrated.",
+    "evidence": "probe-results.json:renamed_identical_module",
+    "lesson": {
+      "onboarding": "Preserve effect/source identities separately from user module instance IDs; detect accidental duplicate signatures before whole-item approval.",
+      "reviewer": "Use renamed copies as negative controls and distinguish visual copies from intentionally independent charge pools.",
+      "regression": "Identical-source/effect module copy under newID is rejected or produces an explicit unresolved-stacking disposition until reviewed."
+    }
+  },
+  {
+    "id": "RESEARCH-INT-03",
+    "severity": "proof-limit",
+    "classification": "Acyclicity helper does not establish construction completeness; current generated routes are connected",
+    "affected": "scripts/crafting_blueprint_prototype.py:graph_check and corpus structural_routes_passed reporting",
+    "repro": "graph_check([]) and graph_check([{id:\"a\",requires:[]},{id:\"b\",requires:[]}]) returnTrue.",
+    "expected": "If used as proof of buildability, require a raw-input root, a finished-output target and reachability/coverage. Otherwise call the result an acyclicity check only.",
+    "actual": "Empty/disconnected graphs accepted. Current1000 generatedgraphs have a shared five-step structure and a blockingreview stage, so their acceptance does not establish source-complete crafting or faircost.",
+    "evidence": "probe-results.json:empty_graph,disconnected_graph,corpus",
+    "lesson": {
+      "onboarding": "Separate source discovery, draft route shape, complete billofmaterials, whole-item budget approval and gameplay acceptance.",
+      "reviewer": "Do not let a large passing count strengthen a weaker predicate into a stronger claim.",
+      "regression": "A construction-specific validator rejects missingroot/finalnode/disconnectedoperations; acyclicity-only tests are named as such."
+    }
+  }
+]

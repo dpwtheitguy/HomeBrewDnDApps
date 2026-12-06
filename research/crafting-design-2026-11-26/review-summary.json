@@ -1,0 +1,136 @@
+{
+  "date": "2026-11-26",
+  "scope": "Research design and the worked spellcasting blueprint prototype only; no app release or1000recipeacceptance.",
+  "role_reports": [
+    {
+      "personality": "BG3 Tabletop Enthusiast",
+      "report": "research/crafting-design-2026-11-26/reviews/rules/bg3-tabletop-enthusiast.json",
+      "sha256": "38c0fd52b4430870943ae83893d2780ac14eb3f64a5f78e939f8ca771e32e187",
+      "verdict": "passed_with_limits"
+    },
+    {
+      "personality": "DM",
+      "report": "research/crafting-design-2026-11-26/reviews/rules/dm.json",
+      "sha256": "3ed8488f1f37455f838916a0a583c63161cf271851c1f0d063a69028d2412c6d",
+      "verdict": "passed_with_limits"
+    },
+    {
+      "personality": "D&D 2024 Purist",
+      "report": "research/crafting-design-2026-11-26/reviews/rules/dnd2024-purist.json",
+      "sha256": "547bf78f75b72d3cba0965cbe234cbf309851b43dd353b5732a665fe0e23fc13",
+      "verdict": "passed_with_limits"
+    },
+    {
+      "personality": "Legacy Converter",
+      "report": "research/crafting-design-2026-11-26/reviews/rules/legacy-converter.json",
+      "sha256": "945d33e0a88705e27ecffbb902e5bb368ede7cde924175f3f1af49c4183528a3",
+      "verdict": "passed_with_limits"
+    },
+    {
+      "personality": "Player",
+      "report": "research/crafting-design-2026-11-26/reviews/rules/player.json",
+      "sha256": "aa377b2958a0b37cd7ddb25e9eec5fc5df5e6556ef6066d766770e5ec4faaeef",
+      "verdict": "passed_with_limits"
+    },
+    {
+      "personality": "Rules Lawyer",
+      "report": "research/crafting-design-2026-11-26/reviews/rules/rules-lawyer.json",
+      "sha256": "0aa77b64b86608167780646ea3ca20adfe02eeee64d3b4dff69482e9ac082d86",
+      "verdict": "passed_with_limits"
+    },
+    {
+      "personality": "Campaign Tinkerer",
+      "report": "research/crafting-design-2026-11-26/reviews/integrity/campaign-tinkerer.json",
+      "sha256": "d7489455ddc011efd1f2e383daedb7b149c26f21f8dc80b81fed69de9b5af19d",
+      "verdict": {
+        "source_corpus": "passed for recorded discovery/provenance scope",
+        "worked_example_arithmetic": "passed",
+        "prototype_contract": "revise before production use",
+        "1000_buildable_items": "unverified; zero approved recipes in corpus"
+      }
+    },
+    {
+      "personality": "Database Admin",
+      "report": "research/crafting-design-2026-11-26/reviews/integrity/database-admin.json",
+      "sha256": "c3e24f0a5d31e1f78d5f01fbfc2b1796f5b2ed099a8497de5b8d18bdd3658f67",
+      "verdict": {
+        "source_corpus": "passed for recorded discovery/provenance scope",
+        "worked_example_arithmetic": "passed",
+        "prototype_contract": "revise before production use",
+        "1000_buildable_items": "unverified; zero approved recipes in corpus"
+      }
+    },
+    {
+      "personality": "Exploit Hunter",
+      "report": "research/crafting-design-2026-11-26/reviews/integrity/exploit-hunter.json",
+      "sha256": "faa757122259c9899cd5111b9bd7c65cdbada7bfa736370e3efa36056caa906c",
+      "verdict": {
+        "source_corpus": "passed for recorded discovery/provenance scope",
+        "worked_example_arithmetic": "passed",
+        "prototype_contract": "revise before production use",
+        "1000_buildable_items": "unverified; zero approved recipes in corpus"
+      }
+    },
+    {
+      "personality": "Quartermaster",
+      "report": "research/crafting-design-2026-11-26/reviews/integrity/quartermaster.json",
+      "sha256": "ffdb5e82b9c7e3f4ef1d724203e488f9023839f0374c25a5229d822c3c49dd4c",
+      "verdict": {
+        "source_corpus": "passed for recorded discovery/provenance scope",
+        "worked_example_arithmetic": "passed",
+        "prototype_contract": "revise before production use",
+        "1000_buildable_items": "unverified; zero approved recipes in corpus"
+      }
+    },
+    {
+      "personality": "Kahn’s Suite Architect",
+      "report": "research/crafting-design-2026-11-26/reviews/integrity/suite-architect.json",
+      "sha256": "78df1b955f707d691ab7bd2699b3cc8cc0341f3dd70cefddd35c1d5edf9a6e01",
+      "verdict": {
+        "source_corpus": "passed for recorded discovery/provenance scope",
+        "worked_example_arithmetic": "passed",
+        "prototype_contract": "revise before production use",
+        "1000_buildable_items": "unverified; zero approved recipes in corpus"
+      }
+    },
+    {
+      "personality": "Apprentice Crafter",
+      "report": "research/crafting-design-2026-11-26/reviews/experience/apprentice-crafter.json",
+      "sha256": "402e80e55e824ba8fe2f2451615a6ffcc4c4e6d95345b9dd7c659348e25cdd0f",
+      "verdict": "revise_prerequisite_summary"
+    },
+    {
+      "personality": "Device & Platform Reviewer",
+      "report": "research/crafting-design-2026-11-26/reviews/experience/device-platform.json",
+      "sha256": "bc3952bf9e3c7d347260717ed92b6ecee649f29d0dd389ab51711a10094506ba",
+      "verdict": "design_direction_supported_runtime_unverified"
+    },
+    {
+      "personality": "Distracted Player",
+      "report": "research/crafting-design-2026-11-26/reviews/experience/distracted-player.json",
+      "sha256": "ba7d8a12b8179e80ca4119184228750a84ae3479a56e8ec5b01a9442e47f9c89",
+      "verdict": "supported_with_required_status_clarification"
+    },
+    {
+      "personality": "Visual Presentation",
+      "report": "research/crafting-design-2026-11-26/reviews/experience/visual-presentation.json",
+      "sha256": "0e2638ab48d78c6e8dd2ec37103c6dfcfc1cd6f50dd18145ac7416f5df07c45f",
+      "verdict": "revise_before_user_facing_delivery"
+    }
+  ],
+  "test_suite": "tests/test_crafting_blueprint_research.py",
+  "prototype_tests_passed": 11,
+  "corpus_readiness": {
+    "examples": 1000,
+    "paths_requiring_review": 1000,
+    "new_playable_recipes_approved": 0
+  },
+  "source_classification": {
+    "Mythology-and-legend": 25,
+    "D&D 2024 SRD": 366,
+    "Published-setting-adaptation": 29,
+    "BG3": 580
+  },
+  "app_changed": false,
+  "next_acceptance_requirement": "Complete item-specific powers/prerequisites/budget and execute the real app crafting chain for each approved candidate; retain negative and unsupported cases honestly."
+}

@@ -1,9 +1,13 @@
-<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="org.completeguide.armory" android:versionCode="372" android:versionName="0.4.366">
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="org.completeguide.armory" android:versionCode="396" android:versionName="0.5.0">
+    <permission android:name="org.kahns.permission.SHARED_CONTENT" android:protectionLevel="signature"/>
+    <uses-permission android:name="org.kahns.permission.SHARED_CONTENT"/>
     <uses-sdk android:minSdkVersion="23" android:targetSdkVersion="34"/>
+    <queries><package android:name="org.kahns.crafttable"/></queries>
     <application android:label="Kahn’s Complete Guide to Arms and Equipment" android:theme="@style/ArmoryTheme" android:icon="@mipmap/ic_launcher" android:roundIcon="@mipmap/ic_launcher" android:allowBackup="false" android:usesCleartextTraffic="false">
         <provider android:name=".EntryPdfProvider" android:authorities="org.completeguide.armory.entry-pdf"
             android:exported="false" android:grantUriPermissions="true"/>
-        <activity android:name=".MainActivity" android:label="Arms and Equipment" android:exported="true" android:configChanges="orientation|screenSize|keyboardHidden">
+        <provider android:name="org.kahns.content.ContentPackProvider" android:authorities="org.completeguide.armory.content" android:exported="true" android:readPermission="org.kahns.permission.SHARED_CONTENT"/>
+        <activity android:name=".MainActivity" android:label="Arms and Equipment" android:exported="true" android:launchMode="singleTask" android:configChanges="orientation|screenSize|keyboardHidden">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN"/>
                 <category android:name="android.intent.category.LAUNCHER"/>

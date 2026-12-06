@@ -1,0 +1,94 @@
+{
+  "personality": "D&D Schema Expert",
+  "phase": "initial semantic review and authorized source-backed variant authoring",
+  "verdict": "pending_final_database_and_APK_review",
+  "scope": {
+    "catalog_definitions": 3352,
+    "crafttable_definitions": 156,
+    "mapped_definitions": 144,
+    "recipes": 135,
+    "processes": 135,
+    "shops": 11,
+    "authored_variant_families": 1,
+    "authored_variants": 6
+  },
+  "methods": [
+    "Read source catalog SQLite, current crafting schema/data and prior interoperability findings.",
+    "Independently executed all current mapping/recipe-reference and bounded variant-contract probes.",
+    "Reopened official2024 Potion of Giant Strength and Magic Item Rarity guidance on2026-11-28.",
+    "Authored only assigned canonical variantJSON, documentation and review/probe files; no emulator/native/build changes."
+  ],
+  "findings": [
+    {
+      "id": "SCHEMA-001",
+      "status": "source_confirmed_implementation_pending",
+      "issue": "Mixed-rarity Giant Strength family uses one low category appraisal; must require concrete variant and a typed guide estimate/range across card/filter/shop consumers.",
+      "proposal": "Six exact children authored in canonicalitem-variants.json; parent scalarNULL, rangeandrequiredchoice."
+    },
+    {
+      "id": "SCHEMA-002",
+      "status": "source_confirmed_implementation_pending",
+      "issue": "Null rarity currently normalized as magic:false/mundane for a magical family.",
+      "proposal": "Independent magic_status and rarity_mode; effective source-backed overlay while original JSON/transcription remains preserved."
+    },
+    {
+      "id": "SCHEMA-003",
+      "status": "reference_repair_proposed",
+      "issue": "Frozen taxonomy omits referenced region:known-world, but canonical repository taxonomy already defines exactlabel/alias/Mystara parent.",
+      "proposal": "Resolve only missing referencedrow from canonicalregistry with provenance/hash, preserve frozen source document."
+    }
+  ],
+  "evidence": [
+    {
+      "path": "docs/shared-content/dnd-schema-review.md",
+      "sha256": "14d2416115ad8c53424c0850ac50bd3e6a1689a1f55a6af70fff8be870096da5"
+    },
+    {
+      "path": "shared/content/item-variants.json",
+      "sha256": "4470f1d41e47c82755b65cf7c3795a7d4a622db60c81f16b8f31360fee3c1edb"
+    },
+    {
+      "path": "outputs/shared-db-2026-11-28/schema/current-schema-audit.json",
+      "sha256": "22ab314af2372eca3663f685a6c86a70200ec6f282c40aac1a36c8980ab225f2"
+    },
+    {
+      "path": "outputs/shared-db-2026-11-28/schema/variant-contract-results.json",
+      "sha256": "e079756299f1c66748c6cbca021363834d4008c86278ece664923342e644f414"
+    },
+    {
+      "path": "outputs/shared-db-2026-11-28/schema/variable-rarity-magic-candidates.json",
+      "sha256": "64e4ec63ced0d76b2e465c6dbc38bcd6db48fa23819693ab89e99e48ef370ec7"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.dndbeyond.com/sources/dnd/br-2024/magic-items-a-z#PotionofGiantStrength",
+      "verified_on": "2026-11-28",
+      "scope": "Six giant types,Strength scores,variant rarities,effectduration andthreshold."
+    },
+    {
+      "url": "https://www.dndbeyond.com/sources/dnd/br-2024/magic-items#MagicItemRarity",
+      "verified_on": "2026-11-28",
+      "scope": "Rarity-valueguidance,consumablehalfvalue,SpellScrollexception."
+    }
+  ],
+  "current_probe_results": {
+    "mapping_orphans": 0,
+    "duplicate_mappings": 0,
+    "missing_explicit_recipe_refs": 0,
+    "canonical_variant_fixture": "passed"
+  },
+  "lessons": [
+    "A missing rarity is not a mundane classification.",
+    "A family/variant/owned instance/stack must be separate entities.",
+    "One scalar guideprice cannot represent allvariants of a rarityvarying family.",
+    "Preserve source facts and transcription hashes separately from reviewed effective overlays.",
+    "Pending projects/receipts can outlive content updates; activation must validate references and unit/identity compatibility.",
+    "Future class/species/culture/effect extensions should use namespaced definitions and explicit capabilities; no speculative mechanics are populated."
+  ],
+  "limitations": [
+    "No finalshared database,APK runtime,update migration,rendered UI or physicaldevice approval yet.",
+    "Current probes check references and authoredvariantsemantics; they do not manually reconcileall3352sourcebooks.",
+    "Final consumer search/card/shop consistency remains root/native implementation and finalrecheck work."
+  ]
+}

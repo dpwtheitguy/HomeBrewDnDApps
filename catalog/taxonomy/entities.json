@@ -60,6 +60,16 @@
       "note": "Fictional clan association. This is not an authentic label for a real Indigenous nation."
     },
     {
+      "id": "culture:chultan",
+      "kind": "culture",
+      "label": "Chultan",
+      "aliases": [],
+      "parent_ids": [
+        "region:chult"
+      ],
+      "note": "Cultural association for Chultan equipment and traditions."
+    },
+    {
       "id": "culture:glantrian",
       "kind": "culture",
       "label": "Glantrian",
@@ -318,6 +328,28 @@
       "evidence_url": "https://www.pandius.com/cultbias.html",
       "registry_status": "research-scope-not-fully-audited",
       "note": "Cultural identity; not automatic proficiency or a 2024 species."
+    },
+    {
+      "id": "culture:ancient-traldar",
+      "kind": "culture",
+      "label": "Ancient Traldar",
+      "aliases": [
+        "Traldar of Lavv"
+      ],
+      "parent_ids": [
+        "region:karameikos"
+      ],
+      "note": "Ancient Karameikos cultural association."
+    },
+    {
+      "id": "culture:ylari",
+      "kind": "culture",
+      "label": "Ylari",
+      "aliases": [
+        "Ylaruam"
+      ],
+      "parent_ids": [],
+      "note": "Cultural association with the Emirates of Ylaruam."
     },
     {
       "id": "culture:karameikan",

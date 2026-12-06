@@ -1,0 +1,16 @@
+[
+  {
+    "id": "RULES-SG-ROPE-LENGTH",
+    "severity": "P2",
+    "classification": "observed source attribution error in packaged new Rope recipe and summary",
+    "repro": "Read srd:rope summary and recipe:make-rope changes/process in actual0.5.0 initialAPK. Compare2024BasicRules Rope entry and linked officialequipment/415-rope.",
+    "expected": "1gp,5lb and knot/binding rules can be sourced to2024. A50ft supply-unit convention must be identified as campaign-defined because the verified2024entries do not specify length.",
+    "actual": "Packaged summary says Ordinary2024Rope(50ft), and changes/process describe one50ftRope as published2024gear without disclosing the unit convention.",
+    "source": "https://www.dndbeyond.com/equipment/415-rope",
+    "lesson": {
+      "onboarding": "Source-check unit length independently from price/weight and avoid carrying a conventional legacy length forward as an explicit modern source fact.",
+      "reviewer": "Compare unit/name fields as well as quoted description; identify campaign unit policy next to the source claim.",
+      "regression": "Require a visible supply-unit note separating the50ft campaign convention from2024price/weight; retain canonical Rope ID and gameplay text."
+    }
+  }
+]

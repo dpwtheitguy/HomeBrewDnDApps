@@ -1,0 +1,145 @@
+{
+  "personality": "Builder_minmax",
+  "verdict": "passed for reviewed scope; no open shipped findings",
+  "features": {
+    "discovery-filters": {
+      "status": "reviewed",
+      "reason": "Inspected ruleset filter boundaries; recipe engine executed all135 routes at1/3batches in all3views; mode is library view rather than permission to convert ingredients.",
+      "method": "isolated packaged JS/data execution, current source inspection and rule-source comparison; Android interaction not performed by this lens"
+    },
+    "ingredient-item-cards": {
+      "status": "reviewed",
+      "reason": "Inspected local card and item-link routes; armor/Samurai profiles distinguish attack and grapple modes. Offline renderer149cards exercised by content regression.",
+      "method": "isolated packaged JS/data execution, current source inspection and rule-source comparison; Android interaction not performed by this lens"
+    },
+    "workshop-setup": {
+      "status": "reviewed",
+      "reason": "Confirmed Smith and Arcana requirements, strictDM bool, and training distinct from installation proficiency.",
+      "method": "isolated packaged JS/data execution, current source inspection and rule-source comparison; Android interaction not performed by this lens"
+    },
+    "inventory-protection": {
+      "status": "reviewed",
+      "reason": "Exercised protected suit/material baseline; unreserved exact quantities and competing49material two-suit denial in novel probe.",
+      "method": "isolated packaged JS/data execution, current source inspection and rule-source comparison; Android interaction not performed by this lens"
+    },
+    "recursive-crafting-rules": {
+      "status": "reviewed",
+      "reason": "810 route executions, expected final outputs and no negative stock; source rules never promoted by mode setting.",
+      "method": "isolated packaged JS/data execution, current source inspection and rule-source comparison; Android interaction not performed by this lens"
+    },
+    "plans-gathering": {
+      "status": "reviewed",
+      "reason": "Saved750smith plan blocks installation; releasing it permits exactly25consumption. Named armor cannot feed aggregate plans.",
+      "method": "isolated packaged JS/data execution, current source inspection and rule-source comparison; Android interaction not performed by this lens"
+    },
+    "timed-projects": {
+      "status": "reviewed",
+      "reason": "All25profiles finish16hours; concurrent two-suit partialwork/undo/restore; early output absent.",
+      "method": "isolated packaged JS/data execution, current source inspection and rule-source comparison; Android interaction not performed by this lens"
+    },
+    "regional-daily-shops": {
+      "status": "reviewed",
+      "reason": "Deterministic same-date stock and exact daily depletion at all11shops; no automatic regional price advantage.",
+      "method": "isolated packaged JS/data execution, current source inspection and rule-source comparison; Android interaction not performed by this lens"
+    },
+    "basket-pricing": {
+      "status": "reviewed",
+      "reason": "156items\u00d711shops prices ignore Persuasion differences; identified and fixed98stale bargaining descriptions.",
+      "method": "isolated packaged JS/data execution, current source inspection and rule-source comparison; Android interaction not performed by this lens"
+    },
+    "history-undo": {
+      "status": "reviewed",
+      "reason": "Exact purchase undo, mixed-suit completion undo then recompletion without duplicated armor or materials.",
+      "method": "isolated packaged JS/data execution, current source inspection and rule-source comparison; Android interaction not performed by this lens"
+    },
+    "save-restore-lifecycle": {
+      "status": "reviewed",
+      "reason": "All25suits/all810recipe states migrated JSON roundtrip; old-v2 and removeddefinition suites pass.",
+      "method": "isolated packaged JS/data execution, current source inspection and rule-source comparison; Android interaction not performed by this lens"
+    },
+    "exchange-deep-links": {
+      "status": "reviewed",
+      "reason": "Named armor cannot transfer as stack after individualization; baseline receipt/transfer tests run. No native intent interaction in this lens.",
+      "method": "isolated packaged JS/data execution, current source inspection and rule-source comparison; Android interaction not performed by this lens"
+    },
+    "about-sources-credits": {
+      "status": "reviewed",
+      "reason": "Inspected HTTPS source links, About source entries and explicit homebrew approval/source declarations; checked official current2024rules.",
+      "method": "isolated packaged JS/data execution, current source inspection and rule-source comparison; Android interaction not performed by this lens"
+    },
+    "armor-customization": {
+      "status": "reviewed",
+      "reason": "All25 profiles plus28 adversarial/combo families, including training/Rage/crit/action economy/AC inheritance; installation/accounting engine independently tested.",
+      "method": "isolated packaged JS/data execution, current source inspection and rule-source comparison; Android interaction not performed by this lens"
+    }
+  },
+  "findings": [
+    {
+      "id": "MM-PRICE-NOTES",
+      "severity": "minor",
+      "scope": "shipped content",
+      "status": "closed; final APK packaged text and all37novel probes passed",
+      "reproduction": "Inspect supplies:magic or98other stale bargaining notes while same item remains equal-priced at every shop.",
+      "expected": "Universal reference prices described consistently.",
+      "actual_initial": "98notes claimed bargaining/merchant quote modifiers despite universal engine prices.",
+      "fix": "Canonical notes and active ledger compatibility fingerprints updated; new idempotent normalization and all-item wording regression; no numeric/rule changes.",
+      "evidence": "outputs/regression-2026-11-28/minmax/pricing-note-migration.json"
+    },
+    {
+      "id": "MM-RESEARCH-DUPLICATE",
+      "severity": "medium research safeguard",
+      "scope": "research only; never Android executable",
+      "status": "fixed and12research tests passed",
+      "reproduction": "Copy Fireball module; changeID/name; add flavor extra field; call compose with simulated approval.",
+      "expected": "Nonmechanical annotations cannot disguise duplicate mechanics.",
+      "actual_initial": "Duplicate accepted because whole-object fingerprint included arbitrary extra metadata.",
+      "fix": "Recognized mechanical-field fingerprint; independent-object negative fixtures plus positive single-module annotation.",
+      "evidence": "outputs/regression-2026-11-28/minmax/prototype-probes.json"
+    }
+  ],
+  "limitations": [
+    "No device/Android UI manipulation; QA emulator ownership remains root. Physical tablet/save untouched.",
+    "App does not execute combat rules;28family combat dispositions assess text, source interactions and explicit homebrew policy, not enforcement in combat.",
+    "Research composer cannot prove power balance, semantic rule paraphrase equivalence or legitimate whole-item DM approval.7000charges accepted with simulated approval is not represented as balanced or shipped.",
+    "Final post-fix APK0.6.1code10 rechecked; exact initial hashes retained under initial_artifacts."
+  ],
+  "apk_sha256": "c35b96088dee48bc24348eec058eeb703c41a2db78efb92629a31a60915351e8",
+  "content_sha256": "577d28e99c8fded5aa6514489ee13a97c576c8497d3c321f855f0e62c7c7967c",
+  "evidence": {
+    "novel_engine_checks": 37,
+    "recipe_route_executions": 810,
+    "armor_profiles": 25,
+    "combat_families": 28,
+    "rounds": [
+      "lawful strong-build baseline",
+      "stacking/action/charge/prerequisite abuse",
+      "stateful workshop/undo/restore/upgrade conservation"
+    ]
+  },
+  "lessons": {
+    "onboarding": "Retired economic policy wording must be updated across all active rows and manifests, not merely hidden controls. Keep attire, weapon mode and grapple rider separate.",
+    "reviewers": "Pair a strongest legal build with forbidden trigger examples; distinguish text enforcement from app execution and approved epic research from balance guarantees.",
+    "regression": "Independent copied fixtures prevent aliasing from making a renamed-duplicate test accidentally test duplicateID only. Fingerprint recognized mechanical fields; add negative metadata-bypass and positive creative annotation tests."
+  },
+  "initial_artifacts": {
+    "apk_sha256": "b6b82ba6be74acd66fcda24267404ab98caf7e1e0a8315e3b89e9cdcf7e93a8b",
+    "content_sha256": "872221acae3e9b63ec7252489e7a59574dd55353626371ca25d4594f94c3979a"
+  },
+  "sources": [
+    {
+      "url": "https://www.dndbeyond.com/sources/dnd/br-2024/rules-glossary",
+      "accessed": "2026-11-28",
+      "use": "Official 2024 rules checked live; armor spike changes remain explicitly authored homebrew."
+    },
+    {
+      "url": "https://www.dndbeyond.com/sources/dnd/br-2024/character-classes",
+      "accessed": "2026-11-28",
+      "use": "Official 2024 rules checked live; armor spike changes remain explicitly authored homebrew."
+    },
+    {
+      "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+      "accessed": "2026-11-28",
+      "use": "Official 2024 rules checked live; armor spike changes remain explicitly authored homebrew."
+    }
+  ]
+}

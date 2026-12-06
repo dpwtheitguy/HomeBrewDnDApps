@@ -1,0 +1,189 @@
+{
+  "source": "https://www.dmsguild.com/product/124832/GAZ2-The-Emirates-of-Ylaruam-Basic",
+  "records": {
+    "gaz2-ylaruam-local:28fce03e427ccf58": {
+      "name": "Kouglar",
+      "page": 36,
+      "summary": "The glossary identifies a curved dagger. Uses the 2024 Dagger rules.",
+      "legacy": "The glossary identifies a curved dagger.",
+      "rules_source": "https://media.dndbeyond.com/compendium-images/srd/5.2/SRD_CC_v5.2.1.pdf#page=91",
+      "rarity": null,
+      "counterpart": "open5e-srd-2024:srd-2024_dagger",
+      "base_item_id": "open5e-srd-2024:srd-2024_dagger",
+      "culture_ids": [
+        "ylari"
+      ],
+      "changes": "Uses the modern weapon profile. Blade shape and the glossary’s size description grant no additional combat features.",
+      "price_basis": "Uses the published 2024 Dagger equipment value per weapon.",
+      "fields": {
+        "Activation": "Make an attack with the weapon.",
+        "Category": "Simple melee weapon.",
+        "Damage": "1d4 Piercing plus your Strength or Dexterity modifier.",
+        "Range": "5 ft melee or 20/60 ft thrown.",
+        "Attack bonus": "Strength or Dexterity modifier plus Proficiency Bonus if proficient.",
+        "Properties": "Finesse, Light, Thrown (20/60 ft).",
+        "Mastery": "Nick if you can use this weapon’s mastery.",
+        "Attunement": "None.",
+        "Creative use": "Carry it as a backup when a larger weapon is awkward."
+      }
+    },
+    "gaz2-ylaruam-local:6fd567f2851a11c8": {
+      "name": "Yataghan",
+      "page": 36,
+      "summary": "The glossary describes a large, double-edged scimitar. Uses the 2024 Scimitar rules.",
+      "legacy": "The glossary describes a large, double-edged scimitar.",
+      "rules_source": "https://media.dndbeyond.com/compendium-images/srd/5.2/SRD_CC_v5.2.1.pdf#page=91",
+      "rarity": null,
+      "counterpart": "open5e-srd-2024:srd-2024_scimitar",
+      "base_item_id": "open5e-srd-2024:srd-2024_scimitar",
+      "culture_ids": [
+        "ylari"
+      ],
+      "changes": "Uses the modern weapon profile. Blade shape and the glossary’s size description grant no additional combat features.",
+      "price_basis": "Uses the published 2024 Scimitar equipment value per weapon.",
+      "fields": {
+        "Activation": "Make an attack with the weapon.",
+        "Category": "Martial melee weapon.",
+        "Damage": "1d6 Slashing plus your Strength or Dexterity modifier.",
+        "Range": "5 ft melee.",
+        "Attack bonus": "Strength or Dexterity modifier plus Proficiency Bonus if proficient.",
+        "Properties": "Finesse, Light.",
+        "Mastery": "Nick if you can use this weapon’s mastery.",
+        "Attunement": "None.",
+        "Creative use": "Use the Light property when you have a second eligible weapon ready."
+      }
+    },
+    "gaz2-ylaruam-local:e6ad6cb106e03857": {
+      "name": "Dendan Oil",
+      "page": 59,
+      "summary": "Drink one dose to breathe underwater for 24 hours.",
+      "legacy": "Oil from a dendan is treated as a Potion of Water Breathing.",
+      "rules_source": "https://media.dndbeyond.com/compendium-images/srd/5.2/SRD_CC_v5.2.1.pdf#page=236",
+      "rarity": "uncommon",
+      "counterpart": "open5e-srd-2024:srd-2024_potion-of-water-breathing",
+      "culture_ids": [
+        "ylari"
+      ],
+      "changes": "Uses the explicit 2024 potion equivalent. The source’s dendan legend does not affect activation.",
+      "price_basis": "200 gp per dose, half the 400 gp Uncommon benchmark for a consumable.",
+      "price_scope": "One dose",
+      "fields": {
+        "Activation": "Drink or administer one dose as a Bonus Action. The dose is consumed.",
+        "Effect": "The drinker can breathe underwater for 24 hours.",
+        "Concentration": "None.",
+        "Creative use": "Drink it before an extended search of a flooded ruin."
+      }
+    },
+    "gaz2-ylaruam-local:031c0297d2998f41": {
+      "name": "Ylari Qahwa",
+      "summary": "Strong dark coffee served in Ylari hospitality rituals.",
+      "legacy": "The glossary defines qahwa as strong dark coffee. Serving coffee before business extends the Water Ritual. A separate hospitality example advises a guest to drink three cups.",
+      "rules_source": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+      "changes": "Uses ordinary 2024 equipment rules. The local description and appraisal are recorded independently of game bonuses.",
+      "price_basis": "One 1 SP modest-meal benchmark for a served pot and three small cups.",
+      "price_scope": "One hospitality serving of three small cups",
+      "rarity": null,
+      "requires_attunement": false,
+      "fields": {
+        "Use": "Brew a serving before a negotiation or share it during a social call. The guest etiquette cited in GAZ2 calls for three cups.",
+        "Sale unit": "One hospitality serving of three small cups",
+        "Creative use": "Bring a serving to begin a difficult conversation on familiar terms."
+      },
+      "pdf_page": 37,
+      "page": 36,
+      "type": "food",
+      "value_gp": "0.1"
+    },
+    "gaz2-ylaruam-local:41be6aa77494fd59": {
+      "name": "Ylari Chechia",
+      "summary": "A cylindrical Ylari cloth cap.",
+      "legacy": "Cylindrical cloth headgear. Include it as recognizable regional clothing for outfits and outfitter stock.",
+      "rules_source": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+      "changes": "Uses ordinary 2024 equipment rules. The local description and appraisal are recorded independently of game bonuses.",
+      "price_basis": "One quarter of the standard 2 GP Traveler’s Clothes set.",
+      "price_scope": "One cap",
+      "rarity": null,
+      "requires_attunement": false,
+      "fields": {
+        "Use": "Wear it as part of a regional outfit.",
+        "Sale unit": "One cap",
+        "Creative use": "Pair it with a locally cut outfit when attending a market.",
+        "Crafting": "Use Weaver’s Tools and the ordinary equipment crafting rules."
+      },
+      "pdf_page": 37,
+      "page": 36,
+      "type": "clothing",
+      "value_gp": "0.5"
+    },
+    "gaz2-ylaruam-local:2cfd288503ec98f3": {
+      "name": "Ylari Robe of Honor",
+      "summary": "A jeweled silk robe bestowed for distinguished service.",
+      "legacy": "A patron awards this silk robe embroidered in gold and jeweled for valued service or stories. Legacy examples run from 1,000 to 100,000 dinars depending on patron and service.",
+      "rules_source": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+      "changes": "Uses ordinary 2024 equipment rules. The local description and appraisal are recorded independently of game bonuses.",
+      "price_basis": "Estimate for a presentation garment. 15 GP Fine Clothes plus 985 GP of gemstones, gold work, and specialist labor. Exceptional patron gifts vary.",
+      "price_scope": "One patron-grade robe",
+      "rarity": null,
+      "requires_attunement": false,
+      "fields": {
+        "Use": "Wear it as formal clothing. The significance comes from the patron and the occasion.",
+        "Sale unit": "One patron-grade robe",
+        "Creative use": "Use the patron’s gift as evidence of a past connection."
+      },
+      "pdf_page": 38,
+      "page": 37,
+      "type": "clothing",
+      "value_gp": "1000"
+    },
+    "gaz2-ylaruam-local:9218341ac5154ebe": {
+      "name": "The Sparkling Spear",
+      "summary": "Farid’s spear warns of nearby Fire Plane natives and strikes them harder.",
+      "legacy": "Farid’s spear has legacy bonuses against natives of the Plane of Fire, increased on that plane. It reveals invisible things and flashes when a native of the Plane of Fire approaches within 300 ft.",
+      "rules_source": "https://www.dndbeyond.com/sources/dnd/br-2024/spell-descriptions#SeeInvisibility",
+      "changes": "Reduces legacy +4 and +6 to a conditional +3 and an on-plane damage rider. Defines the trigger by planar origin and preserves the 300-foot warning.",
+      "price_basis": "Very Rare 40,000 GP plus 1 GP for the Spear chassis. Conditional enhancement and divination drive the rarity.",
+      "price_scope": "One item",
+      "rarity": "very-rare",
+      "requires_attunement": true,
+      "fields": {
+        "Activation": "Attack with the spear normally. While holding it, use a Magic action to cast See Invisibility on yourself, regaining this use at dawn.",
+        "Category": "Simple melee weapon.",
+        "Properties": "Thrown (20/60 ft), Versatile (1d8).",
+        "Range": "5 ft melee or 20/60 ft thrown.",
+        "Attack bonus": "Strength modifier + 1, plus Proficiency Bonus if proficient. Use +3 in place of +1 against a qualifying planar native.",
+        "Damage": "1d6 Piercing + Strength modifier + 1, or 1d8 with two hands in melee. Use +3 in place of +1 against a qualifying planar native. On the Plane of Fire, a hit against a qualifying native deals 1d6 additional Cold damage.",
+        "Planar warning": "While held, the spear sheds Dim Light in a 5-foot radius when an efreeti or other creature native to the Elemental Plane of Fire comes within 300 ft. The light gives no direction or identities.",
+        "Mastery": "Sap if you can use this weapon’s mastery.",
+        "Attunement": "Required.",
+        "Creative use": "Use the warning glow to decide when to stop travelling and scout ahead."
+      },
+      "pdf_page": 60,
+      "page": 59,
+      "type": "weapon",
+      "value_gp": "40001",
+      "base_item_id": "open5e-srd-2024:srd-2024_spear"
+    },
+    "gaz2-ylaruam-local:954099aae3cfd57f": {
+      "name": "The Magic Saddlebags",
+      "summary": "Command these saddlebags to set out a lavish meal for your party.",
+      "legacy": "A djinn gave the saddlebags to a fisherman. They provide a sumptuous feast three times per day. The description continues on the next page.",
+      "rules_source": "https://www.dndbeyond.com/sources/dnd/br-2024/magic-items",
+      "changes": "Retains the three daily feasts. Defines serving count, action, and expiry and keeps the created feast separate from the Heroes’ Feast spell.",
+      "price_basis": "Rare 4,000 GP permanent item benchmark for three full group meals per day.",
+      "price_scope": "One item",
+      "rarity": "rare",
+      "requires_attunement": false,
+      "fields": {
+        "Activation": "As a Magic action, speak the command word and draw food and drink from the saddlebags.",
+        "Uses": "Three uses, all restored at dawn.",
+        "Effect": "Each use provides a fresh meal for up to six Medium creatures. Food nourishes like ordinary food and spoils after 24 hours.",
+        "Limits": "No combat bonuses or restoration beyond ordinary nourishment.",
+        "Creative use": "Produce a shared meal when attempting to establish a truce."
+      },
+      "pdf_page": 60,
+      "page": 59,
+      "type": "wondrous-item",
+      "value_gp": "4000"
+    }
+  }
+}

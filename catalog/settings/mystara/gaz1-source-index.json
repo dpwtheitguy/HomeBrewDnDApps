@@ -1,0 +1,2773 @@
+{
+  "source_id": "gaz1-karameikos-local",
+  "label": "GAZ1 The Grand Duchy of Karameikos local item references",
+  "entity_id": "topic:mystara-frontiers",
+  "setting_id": "mystara",
+  "ruleset": "dnd-edition-unverified",
+  "retrieved_at": "2026-11-09",
+  "coverage": "GAZ1 item and construction sweep of the 77 supplied PDF pages, including historical notes, NPC chapters and foldout plans. The second OCR-assisted pass cross-checked distinctive magical and combat objects against the source index. The disposition records the equipment scope. A follow-up pass added supplies with a specific regional trade or cultural use.",
+  "records": [
+    {
+      "evidence_kind": "user-supplied-pdf-visual-reference",
+      "source_author": "Aaron Allston",
+      "local_pdf": "pdfs/Grand Duchy of Karameikos.pdf",
+      "pdf_sha256": "3f90c788cfe58b4cc0d411e7ed34d0b06984bfb700abdc73afba17250c6ec92c",
+      "name": "The Song of King Halav",
+      "source_type": "misc",
+      "locator": {
+        "pdf_page": 4,
+        "printed_page": 3,
+        "section": "The Song of King Halav"
+      },
+      "source_note": "Traldar epic preserved by bards and eventually committed to writing.",
+      "url": "https://www.dmsguild.com/product/16974/GAZ1-The-Grand-Duchy-of-Karameikos-Basic",
+      "cross_references": [
+        {
+          "locator": {
+            "pdf_page": 16,
+            "printed_page": 15,
+            "section": "Timeline"
+          },
+          "note": "GAZ1 dates the first written transcription by Thyatian clerics to AC 400."
+        }
+      ],
+      "attested_appearances": [
+        {
+          "url": "https://pandius.com/Books_of_Mystara_03.xlsx",
+          "locator": {
+            "sheet": "Books",
+            "row": 73,
+            "cell_range": "A73:M73"
+          },
+          "source_file_sha256": "f508e63d8cca9afe71eee7bbf175506e3eb5b56ea0583a04701d71cf606f0275",
+          "reported_original_source": "KKoA Hail the Heroes page 4",
+          "reported_location": "",
+          "evidence_kind": "fan-compiled-bibliography-original-unverified"
+        },
+        {
+          "url": "https://pandius.com/mystlbry.html",
+          "locator": {
+            "section": "Song of King Halav"
+          },
+          "source_author": "Benoit Houde",
+          "source_file_sha256": "871325d6004ea69167a83f12ccb1c1e903a5e7cb4174f03801ac6664510a9c24",
+          "evidence_kind": "secondary-fan-book-list",
+          "note": "Title appearance only. This article supplies no original-book page citation; descriptive claims are not adopted as verified facts."
+        },
+        {
+          "url": "https://d1vzi28wh99zvq.cloudfront.net/pdf_previews/17351-sample.pdf",
+          "locator": {
+            "pdf_pages": [
+              2,
+              4,
+              5
+            ],
+            "section": "Introduction / Background / Plot Synopsis"
+          },
+          "preview_sha256": "d85f9b23ebad31a549ea7361bd88d47860bcf20d63c6bfb3cd4d3e55617fa3fc",
+          "note": "The preview cites a modern prose translation by Barris, describes the song’s history, and supplies a copy to the party."
+        }
+      ],
+      "armory_disposition": "lore-or-administrative-reference"
+    },
+    {
+      "evidence_kind": "user-supplied-pdf-visual-reference",
+      "source_author": "Aaron Allston",
+      "local_pdf": "pdfs/Grand Duchy of Karameikos.pdf",
+      "pdf_sha256": "3f90c788cfe58b4cc0d411e7ed34d0b06984bfb700abdc73afba17250c6ec92c",
+      "name": "Beast-King’s Great Axe",
+      "source_type": "weapon",
+      "locator": {
+        "pdf_page": 4,
+        "printed_page": 3,
+        "section": "The Song of King Halav"
+      },
+      "source_note": "The beast-men’s king wields this axe in his final duel against Halav.",
+      "url": "https://www.dmsguild.com/product/16974/GAZ1-The-Grand-Duchy-of-Karameikos-Basic",
+      "armory_disposition": "2024-counterpart"
+    },
+    {
+      "evidence_kind": "user-supplied-pdf-visual-reference",
+      "source_author": "Aaron Allston",
+      "local_pdf": "pdfs/Grand Duchy of Karameikos.pdf",
+      "pdf_sha256": "3f90c788cfe58b4cc0d411e7ed34d0b06984bfb700abdc73afba17250c6ec92c",
+      "name": "Traldar Stone Knife",
+      "source_type": "weapon",
+      "locator": {
+        "pdf_page": 4,
+        "printed_page": 3,
+        "section": "The Song of King Halav"
+      },
+      "source_note": "Halav made stone knives before learning bronze forging from the Immortals.",
+      "url": "https://www.dmsguild.com/product/16974/GAZ1-The-Grand-Duchy-of-Karameikos-Basic",
+      "armory_disposition": "2024-counterpart"
+    },
+    {
+      "evidence_kind": "user-supplied-pdf-visual-reference",
+      "source_author": "Aaron Allston",
+      "local_pdf": "pdfs/Grand Duchy of Karameikos.pdf",
+      "pdf_sha256": "3f90c788cfe58b4cc0d411e7ed34d0b06984bfb700abdc73afba17250c6ec92c",
+      "name": "Petra’s Potter’s Wheel",
+      "source_type": "tool",
+      "locator": {
+        "pdf_page": 4,
+        "printed_page": 3,
+        "section": "The Song of King Halav"
+      },
+      "source_note": "The Immortals taught Petra to use the potter’s wheel.",
+      "url": "https://www.dmsguild.com/product/16974/GAZ1-The-Grand-Duchy-of-Karameikos-Basic",
+      "armory_disposition": "mundane-cultural-reference"
+    },
+    {
+      "evidence_kind": "user-supplied-pdf-visual-reference",
+      "source_author": "Aaron Allston",
+      "local_pdf": "pdfs/Grand Duchy of Karameikos.pdf",
+      "pdf_sha256": "3f90c788cfe58b4cc0d411e7ed34d0b06984bfb700abdc73afba17250c6ec92c",
+      "name": "Petra’s Loom",
+      "source_type": "tool",
+      "locator": {
+        "pdf_page": 4,
+        "printed_page": 3,
+        "section": "The Song of King Halav"
+      },
+      "source_note": "The Immortals taught Petra to spin flax and use the loom.",
+      "url": "https://www.dmsguild.com/product/16974/GAZ1-The-Grand-Duchy-of-Karameikos-Basic",
+      "armory_disposition": "mundane-cultural-reference"
+    },
+    {
+      "url": "https://www.dmsguild.com/product/16974/GAZ1-The-Grand-Duchy-of-Karameikos-Basic",
+      "evidence_kind": "user-supplied-pdf-visual-reference",
+      "source_author": "Aaron Allston",
+      "local_pdf": "pdfs/Grand Duchy of Karameikos.pdf",
+      "pdf_sha256": "3f90c788cfe58b4cc0d411e7ed34d0b06984bfb700abdc73afba17250c6ec92c",
+      "name": "Callarii Leaf-Embroidered Robe",
+      "source_type": "clothing",
+      "locator": {
+        "pdf_page": 6,
+        "printed_page": 5,
+        "section": "Elves"
+      },
+      "source_note": "Callarii elves commonly wear green robes or tunics embroidered with leaf patterns. The source describes both cuts as customary dress.",
+      "armory_disposition": "mundane-cultural-reference"
+    },
+    {
+      "url": "https://www.dmsguild.com/product/16974/GAZ1-The-Grand-Duchy-of-Karameikos-Basic",
+      "evidence_kind": "user-supplied-pdf-visual-reference",
+      "source_author": "Aaron Allston",
+      "local_pdf": "pdfs/Grand Duchy of Karameikos.pdf",
+      "pdf_sha256": "3f90c788cfe58b4cc0d411e7ed34d0b06984bfb700abdc73afba17250c6ec92c",
+      "name": "Karameikan Shearing Cloak",
+      "source_type": "cloak",
+      "locator": {
+        "pdf_page": 7,
+        "printed_page": 6,
+        "section": "The Shearing Ceremony"
+      },
+      "source_note": "The cloak hem is cut and left ragged to mark a youth as an impoverished traveler during the Shearing Ceremony.",
+      "armory_disposition": "mundane-cultural-reference"
+    },
+    {
+      "url": "https://www.dmsguild.com/product/16974/GAZ1-The-Grand-Duchy-of-Karameikos-Basic",
+      "evidence_kind": "user-supplied-pdf-visual-reference",
+      "source_author": "Aaron Allston",
+      "local_pdf": "pdfs/Grand Duchy of Karameikos.pdf",
+      "pdf_sha256": "3f90c788cfe58b4cc0d411e7ed34d0b06984bfb700abdc73afba17250c6ec92c",
+      "name": "Karameikan Clan-Marked Return Garment",
+      "source_type": "clothing",
+      "locator": {
+        "pdf_page": 7,
+        "printed_page": 6,
+        "section": "The Shearing Ceremony"
+      },
+      "source_note": "A returning youth is presented with a garment bearing the clan markings or arms when formally accepted back into the family.",
+      "armory_disposition": "mundane-cultural-reference"
+    },
+    {
+      "url": "https://www.dmsguild.com/product/16974/GAZ1-The-Grand-Duchy-of-Karameikos-Basic",
+      "evidence_kind": "user-supplied-pdf-visual-reference",
+      "source_author": "Aaron Allston",
+      "local_pdf": "pdfs/Grand Duchy of Karameikos.pdf",
+      "pdf_sha256": "3f90c788cfe58b4cc0d411e7ed34d0b06984bfb700abdc73afba17250c6ec92c",
+      "name": "Early Traldar Dugout Canoe",
+      "source_type": "vehicle",
+      "locator": {
+        "pdf_page": 13,
+        "printed_page": 12,
+        "section": "Ancient History as the Characters Know It"
+      },
+      "source_note": "Archaeological evidence describes simple dugout canoes used for transport in the oldest Traldar settlements.",
+      "armory_disposition": "vehicle-reference-outside-gaz1-request"
+    },
+    {
+      "url": "https://www.dmsguild.com/product/16974/GAZ1-The-Grand-Duchy-of-Karameikos-Basic",
+      "evidence_kind": "user-supplied-pdf-visual-reference",
+      "source_author": "Aaron Allston",
+      "local_pdf": "pdfs/Grand Duchy of Karameikos.pdf",
+      "pdf_sha256": "3f90c788cfe58b4cc0d411e7ed34d0b06984bfb700abdc73afba17250c6ec92c",
+      "name": "Traldar Beast-Man Pottery Sherd",
+      "source_type": "misc",
+      "locator": {
+        "pdf_page": 13,
+        "printed_page": 12,
+        "section": "Ancient History as the Characters Know It"
+      },
+      "source_note": "Scholars cite broken pottery depicting beastlike humanoids fighting people as evidence for the Halav legend.",
+      "armory_disposition": "lore-or-administrative-reference"
+    },
+    {
+      "url": "https://www.dmsguild.com/product/16974/GAZ1-The-Grand-Duchy-of-Karameikos-Basic",
+      "evidence_kind": "user-supplied-pdf-visual-reference",
+      "source_author": "Aaron Allston",
+      "local_pdf": "pdfs/Grand Duchy of Karameikos.pdf",
+      "pdf_sha256": "3f90c788cfe58b4cc0d411e7ed34d0b06984bfb700abdc73afba17250c6ec92c",
+      "name": "Thyatis–Karameikos Mutual Defense Decrees",
+      "source_type": "misc",
+      "locator": {
+        "pdf_page": 14,
+        "printed_page": 13,
+        "section": "Stefan Karameikos III"
+      },
+      "source_note": "Stefan and the Emperor of Thyatis signed decrees of friendship and mutual defense in the event of invasion as part of the agreement recognizing Karameikos as a sovereign grand duchy. Editorial title.",
+      "armory_disposition": "lore-or-administrative-reference"
+    },
+    {
+      "url": "https://www.dmsguild.com/product/16974/GAZ1-The-Grand-Duchy-of-Karameikos-Basic",
+      "evidence_kind": "user-supplied-pdf-visual-reference",
+      "source_author": "Aaron Allston",
+      "local_pdf": "pdfs/Grand Duchy of Karameikos.pdf",
+      "pdf_sha256": "3f90c788cfe58b4cc0d411e7ed34d0b06984bfb700abdc73afba17250c6ec92c",
+      "name": "Duke Stefan’s Homesteading Documents",
+      "source_type": "misc",
+      "locator": {
+        "pdf_page": 15,
+        "printed_page": 14,
+        "section": "Karameikos’ Growth"
+      },
+      "source_note": "Duke Stefan issued documents for homesteading. Some Thyatian settlers used them fraudulently to seize land from existing holders. Catalog title is editorial.",
+      "armory_disposition": "lore-or-administrative-reference"
+    },
+    {
+      "url": "https://www.dmsguild.com/product/16974/GAZ1-The-Grand-Duchy-of-Karameikos-Basic",
+      "evidence_kind": "user-supplied-pdf-visual-reference",
+      "source_author": "Aaron Allston",
+      "local_pdf": "pdfs/Grand Duchy of Karameikos.pdf",
+      "pdf_sha256": "3f90c788cfe58b4cc0d411e7ed34d0b06984bfb700abdc73afba17250c6ec92c",
+      "name": "Karameikan Court Lord Commendation",
+      "source_type": "misc",
+      "locator": {
+        "pdf_page": 20,
+        "printed_page": 19,
+        "section": "Court Lord/Lady"
+      },
+      "source_note": "A noble sends the Duke a written commendation for someone who performed a special service. A knight may also write to the Duke to obtain a court lordship for their squire. The name is editorial.",
+      "cross_references": [
+        {
+          "locator": {
+            "pdf_page": 21,
+            "printed_page": 20,
+            "section": "How Characters Climb Through the Ranks — Court Lord"
+          },
+          "note": "The example shows a noble writing to the Duke about a hero’s deeds and receiving approval to present the award. The award’s physical form is unspecified."
+        }
+      ],
+      "armory_disposition": "lore-or-administrative-reference"
+    },
+    {
+      "url": "https://www.dmsguild.com/product/16974/GAZ1-The-Grand-Duchy-of-Karameikos-Basic",
+      "evidence_kind": "user-supplied-pdf-visual-reference",
+      "source_author": "Aaron Allston",
+      "local_pdf": "pdfs/Grand Duchy of Karameikos.pdf",
+      "pdf_sha256": "3f90c788cfe58b4cc0d411e7ed34d0b06984bfb700abdc73afba17250c6ec92c",
+      "name": "Karameikan Court Lord Investiture Scroll",
+      "source_type": "misc",
+      "locator": {
+        "pdf_page": 24,
+        "printed_page": 23,
+        "section": "Ceremonies"
+      },
+      "source_note": "A calligraphed scroll signed by the Duke is presented to the new Court Lord.",
+      "armory_disposition": "lore-or-administrative-reference"
+    },
+    {
+      "url": "https://www.dmsguild.com/product/16974/GAZ1-The-Grand-Duchy-of-Karameikos-Basic",
+      "evidence_kind": "user-supplied-pdf-visual-reference",
+      "source_author": "Aaron Allston",
+      "local_pdf": "pdfs/Grand Duchy of Karameikos.pdf",
+      "pdf_sha256": "3f90c788cfe58b4cc0d411e7ed34d0b06984bfb700abdc73afba17250c6ec92c",
+      "name": "Karameikan Landed Lord Investiture Scroll",
+      "source_type": "misc",
+      "locator": {
+        "pdf_page": 24,
+        "printed_page": 23,
+        "section": "Ceremonies"
+      },
+      "source_note": "The herald presents a scroll confirming the new office after the exchange of oaths.",
+      "armory_disposition": "lore-or-administrative-reference"
+    },
+    {
+      "url": "https://www.dmsguild.com/product/16974/GAZ1-The-Grand-Duchy-of-Karameikos-Basic",
+      "evidence_kind": "user-supplied-pdf-visual-reference",
+      "source_author": "Aaron Allston",
+      "local_pdf": "pdfs/Grand Duchy of Karameikos.pdf",
+      "pdf_sha256": "3f90c788cfe58b4cc0d411e7ed34d0b06984bfb700abdc73afba17250c6ec92c",
+      "name": "Karameikan Knight’s Vigil Garments",
+      "source_type": "clothing",
+      "locator": {
+        "pdf_page": 24,
+        "printed_page": 23,
+        "section": "Ceremonies"
+      },
+      "source_note": "The candidate wears white during the vigil to symbolize purity of purpose.",
+      "armory_disposition": "mundane-cultural-reference"
+    },
+    {
+      "url": "https://www.dmsguild.com/product/16974/GAZ1-The-Grand-Duchy-of-Karameikos-Basic",
+      "evidence_kind": "user-supplied-pdf-visual-reference",
+      "source_author": "Aaron Allston",
+      "local_pdf": "pdfs/Grand Duchy of Karameikos.pdf",
+      "pdf_sha256": "3f90c788cfe58b4cc0d411e7ed34d0b06984bfb700abdc73afba17250c6ec92c",
+      "name": "Karameikan Baronial Investiture Scroll",
+      "source_type": "misc",
+      "locator": {
+        "pdf_page": 24,
+        "printed_page": 23,
+        "section": "Ceremonies"
+      },
+      "source_note": "The herald reads the document proclaiming the new Baron, who then receives the scroll confirming the title.",
+      "armory_disposition": "lore-or-administrative-reference"
+    },
+    {
+      "url": "https://www.dmsguild.com/product/16974/GAZ1-The-Grand-Duchy-of-Karameikos-Basic",
+      "evidence_kind": "user-supplied-pdf-visual-reference",
+      "source_author": "Aaron Allston",
+      "local_pdf": "pdfs/Grand Duchy of Karameikos.pdf",
+      "pdf_sha256": "3f90c788cfe58b4cc0d411e7ed34d0b06984bfb700abdc73afba17250c6ec92c",
+      "name": "Karameikan Ducal Accession Scroll",
+      "source_type": "misc",
+      "locator": {
+        "pdf_page": 24,
+        "printed_page": 23,
+        "section": "Ceremonies"
+      },
+      "source_note": "The herald reads a scroll written by the incoming Duke that states his claim and duties.",
+      "armory_disposition": "lore-or-administrative-reference"
+    },
+    {
+      "url": "https://www.dmsguild.com/product/16974/GAZ1-The-Grand-Duchy-of-Karameikos-Basic",
+      "evidence_kind": "user-supplied-pdf-visual-reference",
+      "source_author": "Aaron Allston",
+      "local_pdf": "pdfs/Grand Duchy of Karameikos.pdf",
+      "pdf_sha256": "3f90c788cfe58b4cc0d411e7ed34d0b06984bfb700abdc73afba17250c6ec92c",
+      "name": "Karameikan Ducal Crown",
+      "source_type": "headwear",
+      "locator": {
+        "pdf_page": 24,
+        "printed_page": 23,
+        "section": "Ceremonies"
+      },
+      "source_note": "The head of the Church of Karameikos or the Church of Traladara places the ducal crown on the incoming ruler.",
+      "armory_disposition": "mundane-cultural-reference"
+    },
+    {
+      "url": "https://www.dmsguild.com/product/16974/GAZ1-The-Grand-Duchy-of-Karameikos-Basic",
+      "evidence_kind": "user-supplied-pdf-visual-reference",
+      "source_author": "Aaron Allston",
+      "local_pdf": "pdfs/Grand Duchy of Karameikos.pdf",
+      "pdf_sha256": "3f90c788cfe58b4cc0d411e7ed34d0b06984bfb700abdc73afba17250c6ec92c",
+      "name": "Order of the Griffon Membership Badge",
+      "source_type": "misc",
+      "locator": {
+        "pdf_page": 26,
+        "printed_page": 25,
+        "section": "The Order of the Griffon"
+      },
+      "source_note": "Members wear a badge identifying them as part of the Order. It may be worn on the shoulder, as a cloak or belt clasp, or elsewhere on the clothing. The guide does not describe the badge design.",
+      "cross_references": [
+        {
+          "locator": {
+            "pdf_page": 33,
+            "printed_page": 32,
+            "section": "Devices, Clan Markings, and Coats of Arms"
+          },
+          "note": "The illustration shows the Order’s griffon device. The prose identifies badges as one way to display such devices."
+        }
+      ],
+      "armory_disposition": "lore-or-administrative-reference"
+    },
+    {
+      "url": "https://www.dmsguild.com/product/16974/GAZ1-The-Grand-Duchy-of-Karameikos-Basic",
+      "evidence_kind": "user-supplied-pdf-visual-reference",
+      "source_author": "Aaron Allston",
+      "local_pdf": "pdfs/Grand Duchy of Karameikos.pdf",
+      "pdf_sha256": "3f90c788cfe58b4cc0d411e7ed34d0b06984bfb700abdc73afba17250c6ec92c",
+      "name": "Karameikan Small Tavern Floor Plan",
+      "source_type": "construction-component",
+      "record_kind": "construction-component",
+      "locator": {
+        "pdf_page": 27,
+        "printed_page": 26,
+        "section": "Typical Small Tavern"
+      },
+      "source_note": "Two-floor plan with a five-foot grid. The ground floor has a bar, kitchen, seating, cellar stairs, and stable access. The second floor contains guest rooms.",
+      "armory_disposition": "2024-campaign-conversion"
+    },
+    {
+      "url": "https://www.dmsguild.com/product/16974/GAZ1-The-Grand-Duchy-of-Karameikos-Basic",
+      "evidence_kind": "user-supplied-pdf-visual-reference",
+      "source_author": "Aaron Allston",
+      "local_pdf": "pdfs/Grand Duchy of Karameikos.pdf",
+      "pdf_sha256": "3f90c788cfe58b4cc0d411e7ed34d0b06984bfb700abdc73afba17250c6ec92c",
+      "name": "Traladaran Cloak Brooch",
+      "source_type": "jewelry",
+      "locator": {
+        "pdf_page": 31,
+        "printed_page": 30,
+        "section": "Costume in General"
+      },
+      "source_note": "Men commonly wear showy cloak brooches among other jewelry.",
+      "armory_disposition": "mundane-cultural-reference"
+    },
+    {
+      "url": "https://www.dmsguild.com/product/16974/GAZ1-The-Grand-Duchy-of-Karameikos-Basic",
+      "evidence_kind": "user-supplied-pdf-visual-reference",
+      "source_author": "Aaron Allston",
+      "local_pdf": "pdfs/Grand Duchy of Karameikos.pdf",
+      "pdf_sha256": "3f90c788cfe58b4cc0d411e7ed34d0b06984bfb700abdc73afba17250c6ec92c",
+      "name": "Traladaran Bright Winter Outfit",
+      "source_type": "clothing",
+      "locator": {
+        "pdf_page": 31,
+        "printed_page": 30,
+        "section": "Costume in General"
+      },
+      "source_note": "The example pairs black boots, yellow trousers, a red sash and matching scarf, a white tunic, and a bright blue winter cloak.",
+      "armory_disposition": "mundane-cultural-reference"
+    },
+    {
+      "url": "https://www.dmsguild.com/product/16974/GAZ1-The-Grand-Duchy-of-Karameikos-Basic",
+      "evidence_kind": "user-supplied-pdf-visual-reference",
+      "source_author": "Aaron Allston",
+      "local_pdf": "pdfs/Grand Duchy of Karameikos.pdf",
+      "pdf_sha256": "3f90c788cfe58b4cc0d411e7ed34d0b06984bfb700abdc73afba17250c6ec92c",
+      "name": "Thyatian Medallion Necklace",
+      "source_type": "jewelry",
+      "locator": {
+        "pdf_page": 31,
+        "printed_page": 30,
+        "section": "Costume in General"
+      },
+      "source_note": "Thyatian men sometimes wear necklaces bearing medallions. The guide does not specify their designs.",
+      "armory_disposition": "mundane-cultural-reference"
+    },
+    {
+      "url": "https://www.dmsguild.com/product/16974/GAZ1-The-Grand-Duchy-of-Karameikos-Basic",
+      "evidence_kind": "user-supplied-pdf-visual-reference",
+      "source_author": "Aaron Allston",
+      "local_pdf": "pdfs/Grand Duchy of Karameikos.pdf",
+      "pdf_sha256": "3f90c788cfe58b4cc0d411e7ed34d0b06984bfb700abdc73afba17250c6ec92c",
+      "name": "Karameikan Noble Coronet",
+      "source_type": "headwear",
+      "locator": {
+        "pdf_page": 32,
+        "printed_page": 31,
+        "section": "Formal Dress"
+      },
+      "source_note": "Narrow undecorated crown worn by landed lords or higher ranks.",
+      "armory_disposition": "mundane-cultural-reference"
+    },
+    {
+      "url": "https://www.dmsguild.com/product/16974/GAZ1-The-Grand-Duchy-of-Karameikos-Basic",
+      "evidence_kind": "user-supplied-pdf-visual-reference",
+      "source_author": "Aaron Allston",
+      "local_pdf": "pdfs/Grand Duchy of Karameikos.pdf",
+      "pdf_sha256": "3f90c788cfe58b4cc0d411e7ed34d0b06984bfb700abdc73afba17250c6ec92c",
+      "name": "Karameikan Baronial Coronet",
+      "source_type": "headwear",
+      "locator": {
+        "pdf_page": 32,
+        "printed_page": 31,
+        "section": "Formal Dress"
+      },
+      "source_note": "Narrow crown typically inlaid with gems or engraved with patterns.",
+      "armory_disposition": "mundane-cultural-reference"
+    },
+    {
+      "url": "https://www.dmsguild.com/product/16974/GAZ1-The-Grand-Duchy-of-Karameikos-Basic",
+      "evidence_kind": "user-supplied-pdf-visual-reference",
+      "source_author": "Aaron Allston",
+      "local_pdf": "pdfs/Grand Duchy of Karameikos.pdf",
+      "pdf_sha256": "3f90c788cfe58b4cc0d411e7ed34d0b06984bfb700abdc73afba17250c6ec92c",
+      "name": "Church of Karameikos Formal Gown",
+      "source_type": "clothing",
+      "locator": {
+        "pdf_page": 32,
+        "printed_page": 31,
+        "section": "Formal Clerical Robes"
+      },
+      "source_note": "Full-sleeved, floor-length gown bearing church or Order of the Griffon arms.",
+      "armory_disposition": "mundane-cultural-reference"
+    },
+    {
+      "url": "https://www.dmsguild.com/product/16974/GAZ1-The-Grand-Duchy-of-Karameikos-Basic",
+      "evidence_kind": "user-supplied-pdf-visual-reference",
+      "source_author": "Aaron Allston",
+      "local_pdf": "pdfs/Grand Duchy of Karameikos.pdf",
+      "pdf_sha256": "3f90c788cfe58b4cc0d411e7ed34d0b06984bfb700abdc73afba17250c6ec92c",
+      "name": "Church of Karameikos Clerical Sceptre",
+      "source_type": "misc",
+      "locator": {
+        "pdf_page": 32,
+        "printed_page": 31,
+        "section": "Formal Clerical Robes"
+      },
+      "source_note": "Metal sceptre identifies the bearer’s clerical profession.",
+      "cross_references": [
+        {
+          "locator": {
+            "pdf_page": 51,
+            "printed_page": 50,
+            "section": "Alfric Oderbry"
+          },
+          "note": "Oderbry carries the sceptre of his office at all times."
+        }
+      ],
+      "armory_disposition": "lore-or-administrative-reference"
+    },
+    {
+      "url": "https://www.dmsguild.com/product/16974/GAZ1-The-Grand-Duchy-of-Karameikos-Basic",
+      "evidence_kind": "user-supplied-pdf-visual-reference",
+      "source_author": "Aaron Allston",
+      "local_pdf": "pdfs/Grand Duchy of Karameikos.pdf",
+      "pdf_sha256": "3f90c788cfe58b4cc0d411e7ed34d0b06984bfb700abdc73afba17250c6ec92c",
+      "name": "Church of Traladara Formal Surcoat",
+      "source_type": "clothing",
+      "locator": {
+        "pdf_page": 32,
+        "printed_page": 31,
+        "section": "Formal Clerical Robes"
+      },
+      "source_note": "Full-sleeved knee-length surcoat dyed the brown associated with the church.",
+      "armory_disposition": "mundane-cultural-reference"
+    },
+    {
+      "url": "https://www.dmsguild.com/product/16974/GAZ1-The-Grand-Duchy-of-Karameikos-Basic",
+      "evidence_kind": "user-supplied-pdf-visual-reference",
+      "source_author": "Aaron Allston",
+      "local_pdf": "pdfs/Grand Duchy of Karameikos.pdf",
+      "pdf_sha256": "3f90c788cfe58b4cc0d411e7ed34d0b06984bfb700abdc73afba17250c6ec92c",
+      "name": "Karameikan Manor House Floor Plan",
+      "source_type": "construction-component",
+      "locator": {
+        "pdf_page": 32,
+        "printed_page": 31,
+        "section": "Typical Manor House"
+      },
+      "source_note": "Two-floor plan with a five-foot grid, central hall, kitchens, staff quarters, and upper bedrooms.",
+      "record_kind": "construction-component",
+      "armory_disposition": "2024-campaign-conversion"
+    },
+    {
+      "url": "https://www.dmsguild.com/product/16974/GAZ1-The-Grand-Duchy-of-Karameikos-Basic",
+      "evidence_kind": "user-supplied-pdf-visual-reference",
+      "source_author": "Aaron Allston",
+      "local_pdf": "pdfs/Grand Duchy of Karameikos.pdf",
+      "pdf_sha256": "3f90c788cfe58b4cc0d411e7ed34d0b06984bfb700abdc73afba17250c6ec92c",
+      "name": "Church of Traladara Wooden Sceptre",
+      "source_type": "misc",
+      "locator": {
+        "pdf_page": 32,
+        "printed_page": 31,
+        "section": "Formal Clerical Robes"
+      },
+      "source_note": "A gnarled wooden staff identifies a cleric of the Church of Traladara.",
+      "cross_references": [
+        {
+          "locator": {
+            "pdf_page": 33,
+            "printed_page": 32,
+            "section": "Formal Clerical Robes"
+          },
+          "note": "The continuation calls the staff a sceptre and confirms its role as a mark of office."
+        }
+      ],
+      "armory_disposition": "lore-or-administrative-reference"
+    },
+    {
+      "url": "https://www.dmsguild.com/product/16974/GAZ1-The-Grand-Duchy-of-Karameikos-Basic",
+      "evidence_kind": "user-supplied-pdf-visual-reference",
+      "source_author": "Aaron Allston",
+      "local_pdf": "pdfs/Grand Duchy of Karameikos.pdf",
+      "pdf_sha256": "3f90c788cfe58b4cc0d411e7ed34d0b06984bfb700abdc73afba17250c6ec92c",
+      "name": "Beast’s Day Beast-Man Costume",
+      "source_type": "clothing",
+      "locator": {
+        "pdf_page": 34,
+        "printed_page": 33,
+        "section": "Dates of Importance"
+      },
+      "source_note": "Participants dress as beast-men for parades and mock battles on 1 Felmont, commemorating King Halav’s final battle. The source gives no specific costume construction.",
+      "armory_disposition": "mundane-cultural-reference"
+    },
+    {
+      "url": "https://www.dmsguild.com/product/16974/GAZ1-The-Grand-Duchy-of-Karameikos-Basic",
+      "evidence_kind": "user-supplied-pdf-visual-reference",
+      "source_author": "Aaron Allston",
+      "local_pdf": "pdfs/Grand Duchy of Karameikos.pdf",
+      "pdf_sha256": "3f90c788cfe58b4cc0d411e7ed34d0b06984bfb700abdc73afba17250c6ec92c",
+      "name": "Karameikan Gold Royal",
+      "source_type": "trade-good",
+      "locator": {
+        "pdf_page": 35,
+        "printed_page": 34,
+        "section": "Coinage"
+      },
+      "source_note": "Gold piece. The obverse shows helmeted King Halav in profile. The reverse names the duchy and denomination and bears the motto Glory in All Deeds.",
+      "armory_disposition": "mundane-cultural-reference"
+    },
+    {
+      "url": "https://www.dmsguild.com/product/16974/GAZ1-The-Grand-Duchy-of-Karameikos-Basic",
+      "evidence_kind": "user-supplied-pdf-visual-reference",
+      "source_author": "Aaron Allston",
+      "local_pdf": "pdfs/Grand Duchy of Karameikos.pdf",
+      "pdf_sha256": "3f90c788cfe58b4cc0d411e7ed34d0b06984bfb700abdc73afba17250c6ec92c",
+      "name": "Karameikan Silver Crona",
+      "source_type": "trade-good",
+      "locator": {
+        "pdf_page": 35,
+        "printed_page": 34,
+        "section": "Coinage"
+      },
+      "source_note": "Silver piece. The obverse shows the royal palace in Specularum. The reverse names the duchy and denomination.",
+      "armory_disposition": "mundane-cultural-reference"
+    },
+    {
+      "url": "https://www.dmsguild.com/product/16974/GAZ1-The-Grand-Duchy-of-Karameikos-Basic",
+      "evidence_kind": "user-supplied-pdf-visual-reference",
+      "source_author": "Aaron Allston",
+      "local_pdf": "pdfs/Grand Duchy of Karameikos.pdf",
+      "pdf_sha256": "3f90c788cfe58b4cc0d411e7ed34d0b06984bfb700abdc73afba17250c6ec92c",
+      "name": "Karameikan Copper Kopec",
+      "source_type": "trade-good",
+      "locator": {
+        "pdf_page": 35,
+        "printed_page": 34,
+        "section": "Coinage"
+      },
+      "source_note": "Copper piece. The obverse shows the great wolf of the inland forests. The reverse names the duchy and denomination.",
+      "armory_disposition": "mundane-cultural-reference"
+    },
+    {
+      "url": "https://www.dmsguild.com/product/16974/GAZ1-The-Grand-Duchy-of-Karameikos-Basic",
+      "evidence_kind": "user-supplied-pdf-visual-reference",
+      "source_author": "Aaron Allston",
+      "local_pdf": "pdfs/Grand Duchy of Karameikos.pdf",
+      "pdf_sha256": "3f90c788cfe58b4cc0d411e7ed34d0b06984bfb700abdc73afba17250c6ec92c",
+      "name": "Specularum Weapon-Binding Cloth Tie",
+      "source_type": "misc",
+      "locator": {
+        "pdf_page": 37,
+        "printed_page": 36,
+        "section": "Specularum — Laws"
+      },
+      "source_note": "Specularum requires weapons other than daggers to be tied in their sheaths or otherwise secured with cloth ties. Carrying an unbound weapon is a Class 2 crime. Catalog name is editorial.",
+      "armory_disposition": "2024-campaign-conversion"
+    },
+    {
+      "url": "https://www.dmsguild.com/product/16974/GAZ1-The-Grand-Duchy-of-Karameikos-Basic",
+      "evidence_kind": "user-supplied-pdf-visual-reference",
+      "source_author": "Aaron Allston",
+      "local_pdf": "pdfs/Grand Duchy of Karameikos.pdf",
+      "pdf_sha256": "3f90c788cfe58b4cc0d411e7ed34d0b06984bfb700abdc73afba17250c6ec92c",
+      "name": "Black-Heart Lily Tavern Floor Plan",
+      "source_type": "construction-component",
+      "record_kind": "construction-component",
+      "locator": {
+        "pdf_page": 38,
+        "printed_page": 37,
+        "section": "Typical Large Tavern"
+      },
+      "source_note": "The guide identifies its large tavern plan as the Black-Heart Lily. The ground floor has a stage, bar, seating, access to an adjoining kitchen and stables, and stairs to guest rooms.",
+      "armory_disposition": "2024-campaign-conversion"
+    },
+    {
+      "url": "https://www.dmsguild.com/product/16974/GAZ1-The-Grand-Duchy-of-Karameikos-Basic",
+      "evidence_kind": "user-supplied-pdf-visual-reference",
+      "source_author": "Aaron Allston",
+      "local_pdf": "pdfs/Grand Duchy of Karameikos.pdf",
+      "pdf_sha256": "3f90c788cfe58b4cc0d411e7ed34d0b06984bfb700abdc73afba17250c6ec92c",
+      "name": "Specularum Hightower Oil Beacon",
+      "source_type": "construction-component",
+      "record_kind": "construction-component",
+      "locator": {
+        "pdf_page": 38,
+        "printed_page": 37,
+        "section": "The Hightower"
+      },
+      "source_note": "A large oil fire is lit at night in the combined lighthouse and watchtower to guide ships into the bay.",
+      "armory_disposition": "2024-campaign-conversion"
+    },
+    {
+      "url": "https://www.dmsguild.com/product/16974/GAZ1-The-Grand-Duchy-of-Karameikos-Basic",
+      "evidence_kind": "user-supplied-pdf-visual-reference",
+      "source_author": "Aaron Allston",
+      "local_pdf": "pdfs/Grand Duchy of Karameikos.pdf",
+      "pdf_sha256": "3f90c788cfe58b4cc0d411e7ed34d0b06984bfb700abdc73afba17250c6ec92c",
+      "name": "Threshold Weapon Confiscation Receipt",
+      "source_type": "misc",
+      "locator": {
+        "pdf_page": 40,
+        "printed_page": 39,
+        "section": "Threshold — Laws"
+      },
+      "source_note": "Town guards issue a receipt when they confiscate a prohibited weapon. The weapon is held at the town hall and returned when its owner leaves Threshold. Catalog name is editorial.",
+      "armory_disposition": "lore-or-administrative-reference"
+    },
+    {
+      "url": "https://www.dmsguild.com/product/16974/GAZ1-The-Grand-Duchy-of-Karameikos-Basic",
+      "evidence_kind": "user-supplied-pdf-visual-reference",
+      "source_author": "Aaron Allston",
+      "local_pdf": "pdfs/Grand Duchy of Karameikos.pdf",
+      "pdf_sha256": "3f90c788cfe58b4cc0d411e7ed34d0b06984bfb700abdc73afba17250c6ec92c",
+      "name": "Threshold Removable Fishing Weir",
+      "source_type": "construction-component",
+      "record_kind": "construction-component",
+      "locator": {
+        "pdf_page": 41,
+        "printed_page": 40,
+        "section": "Weir and Dam"
+      },
+      "source_note": "A screen dam catches fish and can be dragged aside when logs come downriver.",
+      "armory_disposition": "2024-campaign-conversion",
+      "cross_references": [
+        {
+          "locator": {
+            "pdf_page": 71,
+            "section": "Threshold map"
+          },
+          "note": "Threshold foldout labels the same weir on the Windrush."
+        }
+      ]
+    },
+    {
+      "url": "https://www.dmsguild.com/product/16974/GAZ1-The-Grand-Duchy-of-Karameikos-Basic",
+      "evidence_kind": "user-supplied-pdf-visual-reference",
+      "source_author": "Aaron Allston",
+      "local_pdf": "pdfs/Grand Duchy of Karameikos.pdf",
+      "pdf_sha256": "3f90c788cfe58b4cc0d411e7ed34d0b06984bfb700abdc73afba17250c6ec92c",
+      "name": "Tarnskeep Royal Mint",
+      "source_type": "construction-component",
+      "record_kind": "construction-component",
+      "locator": {
+        "pdf_page": 41,
+        "printed_page": 40,
+        "section": "Tarnskeep"
+      },
+      "source_note": "A secret lower dungeon level contains a mint that makes silver crona from silver delivered upriver by the Elvenguard.",
+      "armory_disposition": "2024-campaign-conversion"
+    },
+    {
+      "url": "https://www.dmsguild.com/product/16974/GAZ1-The-Grand-Duchy-of-Karameikos-Basic",
+      "evidence_kind": "user-supplied-pdf-visual-reference",
+      "source_author": "Aaron Allston",
+      "local_pdf": "pdfs/Grand Duchy of Karameikos.pdf",
+      "pdf_sha256": "3f90c788cfe58b4cc0d411e7ed34d0b06984bfb700abdc73afba17250c6ec92c",
+      "name": "Koriszegy Keep Ruin and Cavern Plan",
+      "source_type": "construction-component",
+      "locator": {
+        "pdf_page": 42,
+        "printed_page": 41,
+        "section": "Koriszegy Keep"
+      },
+      "source_note": "Keyed plan shows the ruined perimeter and guard towers, a well, and the underground lair with a pool chamber and concealed room.",
+      "record_kind": "construction-component",
+      "armory_disposition": "2024-campaign-conversion"
+    },
+    {
+      "url": "https://www.dmsguild.com/product/16974/GAZ1-The-Grand-Duchy-of-Karameikos-Basic",
+      "evidence_kind": "user-supplied-pdf-visual-reference",
+      "source_author": "Aaron Allston",
+      "local_pdf": "pdfs/Grand Duchy of Karameikos.pdf",
+      "pdf_sha256": "3f90c788cfe58b4cc0d411e7ed34d0b06984bfb700abdc73afba17250c6ec92c",
+      "name": "Vampire Koriszegy’s Coffin",
+      "source_type": "furnishing",
+      "locator": {
+        "pdf_page": 42,
+        "printed_page": 41,
+        "section": "Koriszegy Keep"
+      },
+      "source_note": "Koriszegy keeps his coffin in the hidden chamber marked 8 on the keep map. The guide does not describe its materials or construction.",
+      "record_kind": "furnishing-reference",
+      "armory_disposition": "2024-campaign-conversion"
+    },
+    {
+      "url": "https://www.dmsguild.com/product/16974/GAZ1-The-Grand-Duchy-of-Karameikos-Basic",
+      "evidence_kind": "user-supplied-pdf-visual-reference",
+      "source_author": "Aaron Allston",
+      "local_pdf": "pdfs/Grand Duchy of Karameikos.pdf",
+      "pdf_sha256": "3f90c788cfe58b4cc0d411e7ed34d0b06984bfb700abdc73afba17250c6ec92c",
+      "name": "Duke Stefan’s Ring of Protection +1",
+      "source_type": "ring",
+      "locator": {
+        "pdf_page": 43,
+        "printed_page": 42,
+        "section": "Duke Stefan Karameikos III"
+      },
+      "source_note": "The Duke wears the +1 ring at court and in battle.",
+      "armory_disposition": "2024-counterpart"
+    },
+    {
+      "url": "https://www.dmsguild.com/product/16974/GAZ1-The-Grand-Duchy-of-Karameikos-Basic",
+      "evidence_kind": "user-supplied-pdf-visual-reference",
+      "source_author": "Aaron Allston",
+      "local_pdf": "pdfs/Grand Duchy of Karameikos.pdf",
+      "pdf_sha256": "3f90c788cfe58b4cc0d411e7ed34d0b06984bfb700abdc73afba17250c6ec92c",
+      "name": "Duke Stefan’s War Shield +2",
+      "source_type": "shield",
+      "locator": {
+        "pdf_page": 43,
+        "printed_page": 42,
+        "section": "Duke Stefan Karameikos III"
+      },
+      "source_note": "The Duke uses a +2 shield with plate mail in battle.",
+      "armory_disposition": "2024-counterpart"
+    },
+    {
+      "url": "https://www.dmsguild.com/product/16974/GAZ1-The-Grand-Duchy-of-Karameikos-Basic",
+      "evidence_kind": "user-supplied-pdf-visual-reference",
+      "source_author": "Aaron Allston",
+      "local_pdf": "pdfs/Grand Duchy of Karameikos.pdf",
+      "pdf_sha256": "3f90c788cfe58b4cc0d411e7ed34d0b06984bfb700abdc73afba17250c6ec92c",
+      "name": "Duke Stefan’s Sword +2",
+      "source_type": "weapon",
+      "locator": {
+        "pdf_page": 43,
+        "printed_page": 42,
+        "section": "Duke Stefan Karameikos III"
+      },
+      "source_note": "The combat profile lists a sword +2. The remaining damage bonus comes from Strength.",
+      "armory_disposition": "2024-counterpart"
+    },
+    {
+      "url": "https://www.dmsguild.com/product/16974/GAZ1-The-Grand-Duchy-of-Karameikos-Basic",
+      "evidence_kind": "user-supplied-pdf-visual-reference",
+      "source_author": "Aaron Allston",
+      "local_pdf": "pdfs/Grand Duchy of Karameikos.pdf",
+      "pdf_sha256": "3f90c788cfe58b4cc0d411e7ed34d0b06984bfb700abdc73afba17250c6ec92c",
+      "name": "Duchess Olivia’s Court Dagger",
+      "source_type": "weapon",
+      "locator": {
+        "pdf_page": 43,
+        "printed_page": 42,
+        "section": "Duchess Olivia Karameikos"
+      },
+      "source_note": "Olivia can attack with a concealed court dagger or a hairpin. The source gives 1d4 damage for either.",
+      "armory_disposition": "2024-counterpart"
+    },
+    {
+      "url": "https://www.dmsguild.com/product/16974/GAZ1-The-Grand-Duchy-of-Karameikos-Basic",
+      "evidence_kind": "user-supplied-pdf-visual-reference",
+      "source_author": "Aaron Allston",
+      "local_pdf": "pdfs/Grand Duchy of Karameikos.pdf",
+      "pdf_sha256": "3f90c788cfe58b4cc0d411e7ed34d0b06984bfb700abdc73afba17250c6ec92c",
+      "name": "Duchess Olivia’s Hairpin",
+      "source_type": "weapon",
+      "locator": {
+        "pdf_page": 43,
+        "printed_page": 42,
+        "section": "Duchess Olivia Karameikos"
+      },
+      "source_note": "The hairpin can serve as an improvised weapon in Olivia’s combat profile, which lists 1d4 damage.",
+      "armory_disposition": "2024-campaign-conversion"
+    },
+    {
+      "url": "https://www.dmsguild.com/product/16974/GAZ1-The-Grand-Duchy-of-Karameikos-Basic",
+      "evidence_kind": "user-supplied-pdf-visual-reference",
+      "source_author": "Aaron Allston",
+      "local_pdf": "pdfs/Grand Duchy of Karameikos.pdf",
+      "pdf_sha256": "3f90c788cfe58b4cc0d411e7ed34d0b06984bfb700abdc73afba17250c6ec92c",
+      "name": "Lady Adriana’s Broadsword",
+      "source_type": "weapon",
+      "locator": {
+        "pdf_page": 44,
+        "printed_page": 43,
+        "section": "Lady Adriana Karameikos"
+      },
+      "source_note": "Her combat profile specifies a broadsword. Its +1 damage comes from Strength.",
+      "armory_disposition": "2024-counterpart"
+    },
+    {
+      "url": "https://www.dmsguild.com/product/16974/GAZ1-The-Grand-Duchy-of-Karameikos-Basic",
+      "evidence_kind": "user-supplied-pdf-visual-reference",
+      "source_author": "Aaron Allston",
+      "local_pdf": "pdfs/Grand Duchy of Karameikos.pdf",
+      "pdf_sha256": "3f90c788cfe58b4cc0d411e7ed34d0b06984bfb700abdc73afba17250c6ec92c",
+      "name": "Lord Justin’s Merchant Commendation Letters",
+      "source_type": "misc",
+      "locator": {
+        "pdf_page": 44,
+        "printed_page": 43,
+        "section": "Lord Justin Karameikos"
+      },
+      "source_note": "Justin returns from his apprenticeship with letters of commendation from his last employer.",
+      "armory_disposition": "lore-or-administrative-reference"
+    },
+    {
+      "url": "https://www.dmsguild.com/product/16974/GAZ1-The-Grand-Duchy-of-Karameikos-Basic",
+      "evidence_kind": "user-supplied-pdf-visual-reference",
+      "source_author": "Aaron Allston",
+      "local_pdf": "pdfs/Grand Duchy of Karameikos.pdf",
+      "pdf_sha256": "3f90c788cfe58b4cc0d411e7ed34d0b06984bfb700abdc73afba17250c6ec92c",
+      "name": "Admiral Hyraksos’s Ring of Protection +1",
+      "source_type": "ring",
+      "locator": {
+        "pdf_page": 46,
+        "printed_page": 45,
+        "section": "Admiral Lucius Hyraksos"
+      },
+      "source_note": "The admiral wears this ring at court and in war.",
+      "armory_disposition": "2024-counterpart"
+    },
+    {
+      "url": "https://www.dmsguild.com/product/16974/GAZ1-The-Grand-Duchy-of-Karameikos-Basic",
+      "evidence_kind": "user-supplied-pdf-visual-reference",
+      "source_author": "Aaron Allston",
+      "local_pdf": "pdfs/Grand Duchy of Karameikos.pdf",
+      "pdf_sha256": "3f90c788cfe58b4cc0d411e7ed34d0b06984bfb700abdc73afba17250c6ec92c",
+      "name": "Admiral Hyraksos’s Chain Mail +3",
+      "source_type": "armor",
+      "locator": {
+        "pdf_page": 46,
+        "printed_page": 45,
+        "section": "Admiral Lucius Hyraksos"
+      },
+      "source_note": "The admiral’s wartime armor is chain mail +3, worn with an ordinary shield.",
+      "armory_disposition": "2024-counterpart"
+    },
+    {
+      "url": "https://www.dmsguild.com/product/16974/GAZ1-The-Grand-Duchy-of-Karameikos-Basic",
+      "evidence_kind": "user-supplied-pdf-visual-reference",
+      "source_author": "Aaron Allston",
+      "local_pdf": "pdfs/Grand Duchy of Karameikos.pdf",
+      "pdf_sha256": "3f90c788cfe58b4cc0d411e7ed34d0b06984bfb700abdc73afba17250c6ec92c",
+      "name": "Admiral Hyraksos’s Sword +1",
+      "source_type": "weapon",
+      "locator": {
+        "pdf_page": 46,
+        "printed_page": 45,
+        "section": "Admiral Lucius Hyraksos"
+      },
+      "source_note": "His combat notes distinguish the sword’s +1 from an additional +2 due to Strength.",
+      "armory_disposition": "2024-counterpart"
+    },
+    {
+      "url": "https://www.dmsguild.com/product/16974/GAZ1-The-Grand-Duchy-of-Karameikos-Basic",
+      "evidence_kind": "user-supplied-pdf-visual-reference",
+      "source_author": "Aaron Allston",
+      "local_pdf": "pdfs/Grand Duchy of Karameikos.pdf",
+      "pdf_sha256": "3f90c788cfe58b4cc0d411e7ed34d0b06984bfb700abdc73afba17250c6ec92c",
+      "name": "Karameikan Ministry of Trade Badge",
+      "source_type": "misc",
+      "locator": {
+        "pdf_page": 46,
+        "printed_page": 45,
+        "section": "Lord Bartran Cordelius"
+      },
+      "source_note": "The Minister of Trade wears his ministry’s badge on plain blue robes. Its design is unspecified.",
+      "armory_disposition": "lore-or-administrative-reference"
+    },
+    {
+      "url": "https://www.dmsguild.com/product/16974/GAZ1-The-Grand-Duchy-of-Karameikos-Basic",
+      "evidence_kind": "user-supplied-pdf-visual-reference",
+      "source_author": "Aaron Allston",
+      "local_pdf": "pdfs/Grand Duchy of Karameikos.pdf",
+      "pdf_sha256": "3f90c788cfe58b4cc0d411e7ed34d0b06984bfb700abdc73afba17250c6ec92c",
+      "name": "Osteric’s Bracers of Defence",
+      "source_type": "bracers",
+      "locator": {
+        "pdf_page": 47,
+        "printed_page": 46,
+        "section": "Lord Cornel Osteric"
+      },
+      "source_note": "The bracers supply descending AC 2 before Dexterity adjustments.",
+      "armory_disposition": "2024-counterpart"
+    },
+    {
+      "url": "https://www.dmsguild.com/product/16974/GAZ1-The-Grand-Duchy-of-Karameikos-Basic",
+      "evidence_kind": "user-supplied-pdf-visual-reference",
+      "source_author": "Aaron Allston",
+      "local_pdf": "pdfs/Grand Duchy of Karameikos.pdf",
+      "pdf_sha256": "3f90c788cfe58b4cc0d411e7ed34d0b06984bfb700abdc73afba17250c6ec92c",
+      "name": "Osteric’s Sword +1",
+      "source_type": "weapon",
+      "locator": {
+        "pdf_page": 47,
+        "printed_page": 46,
+        "section": "Lord Cornel Osteric"
+      },
+      "source_note": "The sword supplies +1 damage separately from Strength.",
+      "armory_disposition": "2024-counterpart"
+    },
+    {
+      "url": "https://www.dmsguild.com/product/16974/GAZ1-The-Grand-Duchy-of-Karameikos-Basic",
+      "evidence_kind": "user-supplied-pdf-visual-reference",
+      "source_author": "Aaron Allston",
+      "local_pdf": "pdfs/Grand Duchy of Karameikos.pdf",
+      "pdf_sha256": "3f90c788cfe58b4cc0d411e7ed34d0b06984bfb700abdc73afba17250c6ec92c",
+      "name": "Marianita’s Ivory Fan",
+      "source_type": "misc",
+      "locator": {
+        "pdf_page": 47,
+        "printed_page": 46,
+        "section": "Lady Marianita"
+      },
+      "source_note": "Hand-carved ivory fan used for gestures and cooling.",
+      "armory_disposition": "lore-or-administrative-reference"
+    },
+    {
+      "url": "https://www.dmsguild.com/product/16974/GAZ1-The-Grand-Duchy-of-Karameikos-Basic",
+      "evidence_kind": "user-supplied-pdf-visual-reference",
+      "source_author": "Aaron Allston",
+      "local_pdf": "pdfs/Grand Duchy of Karameikos.pdf",
+      "pdf_sha256": "3f90c788cfe58b4cc0d411e7ed34d0b06984bfb700abdc73afba17250c6ec92c",
+      "name": "Marianita’s Ring of Protection +2",
+      "source_type": "ring",
+      "locator": {
+        "pdf_page": 47,
+        "printed_page": 46,
+        "section": "Lady Marianita"
+      },
+      "source_note": "Listed in the combat profile alongside her Dexterity adjustment.",
+      "armory_disposition": "2024-campaign-conversion"
+    },
+    {
+      "url": "https://www.dmsguild.com/product/16974/GAZ1-The-Grand-Duchy-of-Karameikos-Basic",
+      "evidence_kind": "user-supplied-pdf-visual-reference",
+      "source_author": "Aaron Allston",
+      "local_pdf": "pdfs/Grand Duchy of Karameikos.pdf",
+      "pdf_sha256": "3f90c788cfe58b4cc0d411e7ed34d0b06984bfb700abdc73afba17250c6ec92c",
+      "name": "Marianita’s Dagger +2",
+      "source_type": "weapon",
+      "locator": {
+        "pdf_page": 47,
+        "printed_page": 46,
+        "section": "Lady Marianita"
+      },
+      "source_note": "Listed in her combat profile as a dagger +2.",
+      "armory_disposition": "2024-counterpart"
+    },
+    {
+      "url": "https://www.dmsguild.com/product/16974/GAZ1-The-Grand-Duchy-of-Karameikos-Basic",
+      "evidence_kind": "user-supplied-pdf-visual-reference",
+      "source_author": "Aaron Allston",
+      "local_pdf": "pdfs/Grand Duchy of Karameikos.pdf",
+      "pdf_sha256": "3f90c788cfe58b4cc0d411e7ed34d0b06984bfb700abdc73afba17250c6ec92c",
+      "name": "Marianita’s Potions of Longevity",
+      "source_type": "potion",
+      "locator": {
+        "pdf_page": 47,
+        "printed_page": 46,
+        "section": "Lady Marianita"
+      },
+      "source_note": "The profile attributes her youthful appearance to use of these potions.",
+      "armory_disposition": "2024-counterpart"
+    },
+    {
+      "url": "https://www.dmsguild.com/product/16974/GAZ1-The-Grand-Duchy-of-Karameikos-Basic",
+      "evidence_kind": "user-supplied-pdf-visual-reference",
+      "source_author": "Aaron Allston",
+      "local_pdf": "pdfs/Grand Duchy of Karameikos.pdf",
+      "pdf_sha256": "3f90c788cfe58b4cc0d411e7ed34d0b06984bfb700abdc73afba17250c6ec92c",
+      "name": "Marianita’s Spellbooks",
+      "source_type": "book",
+      "locator": {
+        "pdf_page": 47,
+        "printed_page": 46,
+        "section": "Lady Marianita"
+      },
+      "source_note": "The profile lists the spells in her books through eighth level. The number of volumes is unspecified.",
+      "armory_disposition": "2024-campaign-conversion"
+    },
+    {
+      "url": "https://www.dmsguild.com/product/16974/GAZ1-The-Grand-Duchy-of-Karameikos-Basic",
+      "evidence_kind": "user-supplied-pdf-visual-reference",
+      "source_author": "Aaron Allston",
+      "local_pdf": "pdfs/Grand Duchy of Karameikos.pdf",
+      "pdf_sha256": "3f90c788cfe58b4cc0d411e7ed34d0b06984bfb700abdc73afba17250c6ec92c",
+      "name": "Shalander’s Chain Mail +1",
+      "source_type": "armor",
+      "locator": {
+        "pdf_page": 49,
+        "printed_page": 48,
+        "section": "Shalander"
+      },
+      "source_note": "The Alfheim ambassador wears this armor with a shield in battle.",
+      "armory_disposition": "2024-counterpart"
+    },
+    {
+      "url": "https://www.dmsguild.com/product/16974/GAZ1-The-Grand-Duchy-of-Karameikos-Basic",
+      "evidence_kind": "user-supplied-pdf-visual-reference",
+      "source_author": "Aaron Allston",
+      "local_pdf": "pdfs/Grand Duchy of Karameikos.pdf",
+      "pdf_sha256": "3f90c788cfe58b4cc0d411e7ed34d0b06984bfb700abdc73afba17250c6ec92c",
+      "name": "Shalander’s Spellbooks",
+      "source_type": "book",
+      "locator": {
+        "pdf_page": 49,
+        "printed_page": 48,
+        "section": "Shalander"
+      },
+      "source_note": "The profile lists spells in the books through fourth level without giving a volume count.",
+      "armory_disposition": "2024-campaign-conversion"
+    },
+    {
+      "url": "https://www.dmsguild.com/product/16974/GAZ1-The-Grand-Duchy-of-Karameikos-Basic",
+      "evidence_kind": "user-supplied-pdf-visual-reference",
+      "source_author": "Aaron Allston",
+      "local_pdf": "pdfs/Grand Duchy of Karameikos.pdf",
+      "pdf_sha256": "3f90c788cfe58b4cc0d411e7ed34d0b06984bfb700abdc73afba17250c6ec92c",
+      "name": "Gunter Schonberg’s Bearskin Cloak",
+      "source_type": "cloak",
+      "locator": {
+        "pdf_page": 49,
+        "printed_page": 48,
+        "section": "Gunter Schonberg"
+      },
+      "source_note": "He wears this trophy of an encounter with a wounded bear even when changing between travel and ceremonial clothes.",
+      "armory_disposition": "mundane-cultural-reference"
+    },
+    {
+      "url": "https://www.dmsguild.com/product/16974/GAZ1-The-Grand-Duchy-of-Karameikos-Basic",
+      "evidence_kind": "user-supplied-pdf-visual-reference",
+      "source_author": "Aaron Allston",
+      "local_pdf": "pdfs/Grand Duchy of Karameikos.pdf",
+      "pdf_sha256": "3f90c788cfe58b4cc0d411e7ed34d0b06984bfb700abdc73afba17250c6ec92c",
+      "name": "Gunter Schonberg’s Sword +1, +3 Against Undead",
+      "source_type": "weapon",
+      "locator": {
+        "pdf_page": 49,
+        "printed_page": 48,
+        "section": "Gunter Schonberg"
+      },
+      "source_note": "Original profile gives +1 generally and +3 against undead.",
+      "armory_disposition": "2024-campaign-conversion"
+    },
+    {
+      "url": "https://www.dmsguild.com/product/16974/GAZ1-The-Grand-Duchy-of-Karameikos-Basic",
+      "evidence_kind": "user-supplied-pdf-visual-reference",
+      "source_author": "Aaron Allston",
+      "local_pdf": "pdfs/Grand Duchy of Karameikos.pdf",
+      "pdf_sha256": "3f90c788cfe58b4cc0d411e7ed34d0b06984bfb700abdc73afba17250c6ec92c",
+      "name": "Aladan Voll’s Nautical Robes",
+      "source_type": "clothing",
+      "locator": {
+        "pdf_page": 49,
+        "printed_page": 48,
+        "section": "Aladan Voll"
+      },
+      "source_note": "Comfortable robes embroidered with waves, ships and marine life.",
+      "armory_disposition": "mundane-cultural-reference"
+    },
+    {
+      "url": "https://www.dmsguild.com/product/16974/GAZ1-The-Grand-Duchy-of-Karameikos-Basic",
+      "evidence_kind": "user-supplied-pdf-visual-reference",
+      "source_author": "Aaron Allston",
+      "local_pdf": "pdfs/Grand Duchy of Karameikos.pdf",
+      "pdf_sha256": "3f90c788cfe58b4cc0d411e7ed34d0b06984bfb700abdc73afba17250c6ec92c",
+      "name": "Abdallah ibn Hamid’s Bejewelled Scimitar",
+      "source_type": "weapon",
+      "locator": {
+        "pdf_page": 50,
+        "printed_page": 49,
+        "section": "Sheik Abdallah ibn Hamid"
+      },
+      "source_note": "The Ylaruam ambassador always carries a bejewelled scimitar. The combat profile lists a sword with no enhancement.",
+      "armory_disposition": "2024-counterpart"
+    },
+    {
+      "url": "https://www.dmsguild.com/product/16974/GAZ1-The-Grand-Duchy-of-Karameikos-Basic",
+      "evidence_kind": "user-supplied-pdf-visual-reference",
+      "source_author": "Aaron Allston",
+      "local_pdf": "pdfs/Grand Duchy of Karameikos.pdf",
+      "pdf_sha256": "3f90c788cfe58b4cc0d411e7ed34d0b06984bfb700abdc73afba17250c6ec92c",
+      "name": "Olliver Jowett’s Mace +3",
+      "source_type": "weapon",
+      "locator": {
+        "pdf_page": 51,
+        "printed_page": 50,
+        "section": "Lord Olliver Jowett"
+      },
+      "source_note": "The patriarch’s mace gives +3 of the +4 total damage bonus. The remaining point comes from Strength.",
+      "armory_disposition": "2024-counterpart"
+    },
+    {
+      "url": "https://www.dmsguild.com/product/16974/GAZ1-The-Grand-Duchy-of-Karameikos-Basic",
+      "evidence_kind": "user-supplied-pdf-visual-reference",
+      "source_author": "Aaron Allston",
+      "local_pdf": "pdfs/Grand Duchy of Karameikos.pdf",
+      "pdf_sha256": "3f90c788cfe58b4cc0d411e7ed34d0b06984bfb700abdc73afba17250c6ec92c",
+      "name": "Alfric Oderbry’s Chain Mail +2",
+      "source_type": "armor",
+      "locator": {
+        "pdf_page": 51,
+        "printed_page": 50,
+        "section": "Alfric Oderbry"
+      },
+      "source_note": "The combat profile lists chain mail +2 and a separate Dexterity adjustment.",
+      "armory_disposition": "2024-counterpart"
+    },
+    {
+      "url": "https://www.dmsguild.com/product/16974/GAZ1-The-Grand-Duchy-of-Karameikos-Basic",
+      "evidence_kind": "user-supplied-pdf-visual-reference",
+      "source_author": "Aaron Allston",
+      "local_pdf": "pdfs/Grand Duchy of Karameikos.pdf",
+      "pdf_sha256": "3f90c788cfe58b4cc0d411e7ed34d0b06984bfb700abdc73afba17250c6ec92c",
+      "name": "Alfric Oderbry’s Mace +1",
+      "source_type": "weapon",
+      "locator": {
+        "pdf_page": 51,
+        "printed_page": 50,
+        "section": "Alfric Oderbry"
+      },
+      "source_note": "The mace gives +1 of the +2 total damage bonus. The remaining point comes from Strength.",
+      "armory_disposition": "2024-counterpart"
+    },
+    {
+      "url": "https://www.dmsguild.com/product/16974/GAZ1-The-Grand-Duchy-of-Karameikos-Basic",
+      "evidence_kind": "user-supplied-pdf-visual-reference",
+      "source_author": "Aaron Allston",
+      "local_pdf": "pdfs/Grand Duchy of Karameikos.pdf",
+      "pdf_sha256": "3f90c788cfe58b4cc0d411e7ed34d0b06984bfb700abdc73afba17250c6ec92c",
+      "name": "Aleksyev’s Inherited War Hammer +2",
+      "source_type": "weapon",
+      "locator": {
+        "pdf_page": 52,
+        "printed_page": 51,
+        "section": "Aleksyev Nikelnevich"
+      },
+      "source_note": "The patriarch carries his father’s war hammer in battle. The original combat profile lists a +2 enhancement, separate from his Strength bonus.",
+      "armory_disposition": "2024-counterpart"
+    },
+    {
+      "url": "https://www.dmsguild.com/product/16974/GAZ1-The-Grand-Duchy-of-Karameikos-Basic",
+      "evidence_kind": "user-supplied-pdf-visual-reference",
+      "source_author": "Aaron Allston",
+      "local_pdf": "pdfs/Grand Duchy of Karameikos.pdf",
+      "pdf_sha256": "3f90c788cfe58b4cc0d411e7ed34d0b06984bfb700abdc73afba17250c6ec92c",
+      "name": "Flameflicker’s Leather Armor +2",
+      "source_type": "armor",
+      "locator": {
+        "pdf_page": 53,
+        "printed_page": 52,
+        "section": "Flameflicker"
+      },
+      "source_note": "Her combat notes list leather armor +2 with a separate Dexterity adjustment.",
+      "armory_disposition": "2024-counterpart"
+    },
+    {
+      "url": "https://www.dmsguild.com/product/16974/GAZ1-The-Grand-Duchy-of-Karameikos-Basic",
+      "evidence_kind": "user-supplied-pdf-visual-reference",
+      "source_author": "Aaron Allston",
+      "local_pdf": "pdfs/Grand Duchy of Karameikos.pdf",
+      "pdf_sha256": "3f90c788cfe58b4cc0d411e7ed34d0b06984bfb700abdc73afba17250c6ec92c",
+      "name": "Flameflicker’s Sword +1",
+      "source_type": "weapon",
+      "locator": {
+        "pdf_page": 53,
+        "printed_page": 52,
+        "section": "Flameflicker"
+      },
+      "source_note": "The thief leader’s combat profile lists a sword +1.",
+      "armory_disposition": "2024-counterpart"
+    },
+    {
+      "url": "https://www.dmsguild.com/product/16974/GAZ1-The-Grand-Duchy-of-Karameikos-Basic",
+      "evidence_kind": "user-supplied-pdf-visual-reference",
+      "source_author": "Aaron Allston",
+      "local_pdf": "pdfs/Grand Duchy of Karameikos.pdf",
+      "pdf_sha256": "3f90c788cfe58b4cc0d411e7ed34d0b06984bfb700abdc73afba17250c6ec92c",
+      "name": "Teldon’s Bracers of Defence",
+      "source_type": "bracers",
+      "locator": {
+        "pdf_page": 53,
+        "printed_page": 52,
+        "section": "Teldon"
+      },
+      "source_note": "The bracers provide descending AC 2 in the original combat profile.",
+      "armory_disposition": "2024-counterpart"
+    },
+    {
+      "url": "https://www.dmsguild.com/product/16974/GAZ1-The-Grand-Duchy-of-Karameikos-Basic",
+      "evidence_kind": "user-supplied-pdf-visual-reference",
+      "source_author": "Aaron Allston",
+      "local_pdf": "pdfs/Grand Duchy of Karameikos.pdf",
+      "pdf_sha256": "3f90c788cfe58b4cc0d411e7ed34d0b06984bfb700abdc73afba17250c6ec92c",
+      "name": "Teldon’s Rune-Embroidered Robes",
+      "source_type": "clothing",
+      "locator": {
+        "pdf_page": 53,
+        "printed_page": 52,
+        "section": "Teldon"
+      },
+      "source_note": "The guildmaster admits that the embroidered runes have no meaning.",
+      "armory_disposition": "mundane-cultural-reference"
+    },
+    {
+      "url": "https://www.dmsguild.com/product/16974/GAZ1-The-Grand-Duchy-of-Karameikos-Basic",
+      "evidence_kind": "user-supplied-pdf-visual-reference",
+      "source_author": "Aaron Allston",
+      "local_pdf": "pdfs/Grand Duchy of Karameikos.pdf",
+      "pdf_sha256": "3f90c788cfe58b4cc0d411e7ed34d0b06984bfb700abdc73afba17250c6ec92c",
+      "name": "Teldon’s Spellbooks",
+      "source_type": "book",
+      "locator": {
+        "pdf_page": 53,
+        "printed_page": 52,
+        "section": "Teldon"
+      },
+      "source_note": "The profile points to the Specularum Magicians’ Guild spell list for the contents of his books.",
+      "armory_disposition": "2024-campaign-conversion"
+    },
+    {
+      "url": "https://www.dmsguild.com/product/16974/GAZ1-The-Grand-Duchy-of-Karameikos-Basic",
+      "evidence_kind": "user-supplied-pdf-visual-reference",
+      "source_author": "Aaron Allston",
+      "local_pdf": "pdfs/Grand Duchy of Karameikos.pdf",
+      "pdf_sha256": "3f90c788cfe58b4cc0d411e7ed34d0b06984bfb700abdc73afba17250c6ec92c",
+      "name": "Christoph Torenescu’s Succession Document",
+      "source_type": "misc",
+      "locator": {
+        "pdf_page": 54,
+        "printed_page": 53,
+        "section": "Boris Torenescu"
+      },
+      "source_note": "Christoph left a document naming Aleksander as his heir.",
+      "armory_disposition": "lore-or-administrative-reference"
+    },
+    {
+      "url": "https://www.dmsguild.com/product/16974/GAZ1-The-Grand-Duchy-of-Karameikos-Basic",
+      "evidence_kind": "user-supplied-pdf-visual-reference",
+      "source_author": "Aaron Allston",
+      "local_pdf": "pdfs/Grand Duchy of Karameikos.pdf",
+      "pdf_sha256": "3f90c788cfe58b4cc0d411e7ed34d0b06984bfb700abdc73afba17250c6ec92c",
+      "name": "Boris Torenescu’s Poison Bottle",
+      "source_type": "poison",
+      "locator": {
+        "pdf_page": 54,
+        "printed_page": 53,
+        "section": "Boris Torenescu"
+      },
+      "source_note": "Boris secretly poisoned Christoph over time. The profile refers to a poison bottle but gives no composition or game statistics.",
+      "cross_references": [
+        {
+          "locator": {
+            "pdf_page": 63,
+            "printed_page": 62,
+            "section": "Poisoners in the Night"
+          },
+          "note": "An alchemist supplies Boris with a nearly undetectable poison. The adventure implies it is added to Aleksander’s food but gives no formula or statistics."
+        }
+      ],
+      "armory_disposition": "2024-campaign-conversion"
+    },
+    {
+      "url": "https://www.dmsguild.com/product/16974/GAZ1-The-Grand-Duchy-of-Karameikos-Basic",
+      "evidence_kind": "user-supplied-pdf-visual-reference",
+      "source_author": "Aaron Allston",
+      "local_pdf": "pdfs/Grand Duchy of Karameikos.pdf",
+      "pdf_sha256": "3f90c788cfe58b4cc0d411e7ed34d0b06984bfb700abdc73afba17250c6ec92c",
+      "name": "Anton Radu’s Ring of Protection +1",
+      "source_type": "ring",
+      "locator": {
+        "pdf_page": 54,
+        "printed_page": 53,
+        "section": "Anton Radu"
+      },
+      "source_note": "The combat profile lists a ring of protection +1 alongside ordinary leather armor and a Dexterity adjustment.",
+      "armory_disposition": "2024-counterpart"
+    },
+    {
+      "url": "https://www.dmsguild.com/product/16974/GAZ1-The-Grand-Duchy-of-Karameikos-Basic",
+      "evidence_kind": "user-supplied-pdf-visual-reference",
+      "source_author": "Aaron Allston",
+      "local_pdf": "pdfs/Grand Duchy of Karameikos.pdf",
+      "pdf_sha256": "3f90c788cfe58b4cc0d411e7ed34d0b06984bfb700abdc73afba17250c6ec92c",
+      "name": "Emilio the Great’s Silver-Headed Cane",
+      "source_type": "misc",
+      "locator": {
+        "pdf_page": 55,
+        "printed_page": 54,
+        "section": "Emilio the Great"
+      },
+      "source_note": "Emilio carries a silver-headed cane with no magical function. His original combat profile lists 1d4 damage with the cane.",
+      "armory_disposition": "2024-campaign-conversion"
+    },
+    {
+      "url": "https://www.dmsguild.com/product/16974/GAZ1-The-Grand-Duchy-of-Karameikos-Basic",
+      "evidence_kind": "user-supplied-pdf-visual-reference",
+      "source_author": "Aaron Allston",
+      "local_pdf": "pdfs/Grand Duchy of Karameikos.pdf",
+      "pdf_sha256": "3f90c788cfe58b4cc0d411e7ed34d0b06984bfb700abdc73afba17250c6ec92c",
+      "name": "Yolanda of Luln’s Hairpin",
+      "source_type": "weapon",
+      "locator": {
+        "pdf_page": 56,
+        "printed_page": 55,
+        "section": "Yolanda of Luln"
+      },
+      "source_note": "The entertainer’s combat profile lists her hairpin as an attack dealing 1d3 damage.",
+      "armory_disposition": "2024-campaign-conversion"
+    },
+    {
+      "url": "https://www.dmsguild.com/product/16974/GAZ1-The-Grand-Duchy-of-Karameikos-Basic",
+      "evidence_kind": "user-supplied-pdf-visual-reference",
+      "source_author": "Aaron Allston",
+      "local_pdf": "pdfs/Grand Duchy of Karameikos.pdf",
+      "pdf_sha256": "3f90c788cfe58b4cc0d411e7ed34d0b06984bfb700abdc73afba17250c6ec92c",
+      "name": "Dmitrios’s Patched Beggar Tunic",
+      "source_type": "clothing",
+      "locator": {
+        "pdf_page": 56,
+        "printed_page": 55,
+        "section": "Lord Dmitrios"
+      },
+      "source_note": "A ragged tunic with colorful patches is part of his street-performer appearance.",
+      "armory_disposition": "mundane-cultural-reference"
+    },
+    {
+      "url": "https://www.dmsguild.com/product/16974/GAZ1-The-Grand-Duchy-of-Karameikos-Basic",
+      "evidence_kind": "user-supplied-pdf-visual-reference",
+      "source_author": "Aaron Allston",
+      "local_pdf": "pdfs/Grand Duchy of Karameikos.pdf",
+      "pdf_sha256": "3f90c788cfe58b4cc0d411e7ed34d0b06984bfb700abdc73afba17250c6ec92c",
+      "name": "Baron Desmond Kelvin II’s Mace +1",
+      "source_type": "weapon",
+      "locator": {
+        "pdf_page": 57,
+        "printed_page": 56,
+        "section": "Baron Desmond Kelvin II"
+      },
+      "source_note": "His combat profile lists a mace +1. The total damage modifier also includes Strength.",
+      "armory_disposition": "2024-counterpart"
+    },
+    {
+      "url": "https://www.dmsguild.com/product/16974/GAZ1-The-Grand-Duchy-of-Karameikos-Basic",
+      "evidence_kind": "user-supplied-pdf-visual-reference",
+      "source_author": "Aaron Allston",
+      "local_pdf": "pdfs/Grand Duchy of Karameikos.pdf",
+      "pdf_sha256": "3f90c788cfe58b4cc0d411e7ed34d0b06984bfb700abdc73afba17250c6ec92c",
+      "name": "Mistress Sascia’s Ring of Protection +1",
+      "source_type": "ring",
+      "locator": {
+        "pdf_page": 57,
+        "printed_page": 56,
+        "section": "Mistress Sascia"
+      },
+      "source_note": "Her combat profile lists the ring alongside chain mail, shield, and Dexterity.",
+      "armory_disposition": "2024-counterpart"
+    },
+    {
+      "url": "https://www.dmsguild.com/product/16974/GAZ1-The-Grand-Duchy-of-Karameikos-Basic",
+      "evidence_kind": "user-supplied-pdf-visual-reference",
+      "source_author": "Aaron Allston",
+      "local_pdf": "pdfs/Grand Duchy of Karameikos.pdf",
+      "pdf_sha256": "3f90c788cfe58b4cc0d411e7ed34d0b06984bfb700abdc73afba17250c6ec92c",
+      "name": "Mistress Sascia’s Sword +1",
+      "source_type": "weapon",
+      "locator": {
+        "pdf_page": 57,
+        "printed_page": 56,
+        "section": "Mistress Sascia"
+      },
+      "source_note": "Her combat profile distinguishes the sword’s +1 enhancement from the total +3 damage modifier.",
+      "armory_disposition": "2024-counterpart"
+    },
+    {
+      "url": "https://www.dmsguild.com/product/16974/GAZ1-The-Grand-Duchy-of-Karameikos-Basic",
+      "evidence_kind": "user-supplied-pdf-visual-reference",
+      "source_author": "Aaron Allston",
+      "local_pdf": "pdfs/Grand Duchy of Karameikos.pdf",
+      "pdf_sha256": "3f90c788cfe58b4cc0d411e7ed34d0b06984bfb700abdc73afba17250c6ec92c",
+      "name": "Aleena Halaran’s Mace +2",
+      "source_type": "weapon",
+      "locator": {
+        "pdf_page": 58,
+        "printed_page": 57,
+        "section": "Aleena Halaran"
+      },
+      "source_note": "Aleena’s combat profile lists a mace +2 and a separate +1 from Strength.",
+      "armory_disposition": "2024-counterpart"
+    },
+    {
+      "url": "https://www.dmsguild.com/product/16974/GAZ1-The-Grand-Duchy-of-Karameikos-Basic",
+      "evidence_kind": "user-supplied-pdf-visual-reference",
+      "source_author": "Aaron Allston",
+      "local_pdf": "pdfs/Grand Duchy of Karameikos.pdf",
+      "pdf_sha256": "3f90c788cfe58b4cc0d411e7ed34d0b06984bfb700abdc73afba17250c6ec92c",
+      "name": "Halia Antonic’s Magicians’ Guild Rank Brooch",
+      "source_type": "jewelry",
+      "locator": {
+        "pdf_page": 58,
+        "printed_page": 57,
+        "section": "Lady Halia Antonic"
+      },
+      "source_note": "A golden brooch bears Halia’s rank mark for the Specularum Magicians’ Guild.",
+      "armory_disposition": "mundane-cultural-reference"
+    },
+    {
+      "url": "https://www.dmsguild.com/product/16974/GAZ1-The-Grand-Duchy-of-Karameikos-Basic",
+      "evidence_kind": "user-supplied-pdf-visual-reference",
+      "source_author": "Aaron Allston",
+      "local_pdf": "pdfs/Grand Duchy of Karameikos.pdf",
+      "pdf_sha256": "3f90c788cfe58b4cc0d411e7ed34d0b06984bfb700abdc73afba17250c6ec92c",
+      "name": "Halia Antonic’s Wand of Cold",
+      "source_type": "wand",
+      "locator": {
+        "pdf_page": 59,
+        "printed_page": 58,
+        "section": "Lady Halia Antonic"
+      },
+      "source_note": "The possession list records 18 charges remaining.",
+      "armory_disposition": "2024-campaign-conversion"
+    },
+    {
+      "url": "https://www.dmsguild.com/product/16974/GAZ1-The-Grand-Duchy-of-Karameikos-Basic",
+      "evidence_kind": "user-supplied-pdf-visual-reference",
+      "source_author": "Aaron Allston",
+      "local_pdf": "pdfs/Grand Duchy of Karameikos.pdf",
+      "pdf_sha256": "3f90c788cfe58b4cc0d411e7ed34d0b06984bfb700abdc73afba17250c6ec92c",
+      "name": "Halia Antonic’s Ring of Telekinesis",
+      "source_type": "ring",
+      "locator": {
+        "pdf_page": 59,
+        "printed_page": 58,
+        "section": "Lady Halia Antonic"
+      },
+      "source_note": "Listed among her possessions.",
+      "armory_disposition": "2024-counterpart"
+    },
+    {
+      "url": "https://www.dmsguild.com/product/16974/GAZ1-The-Grand-Duchy-of-Karameikos-Basic",
+      "evidence_kind": "user-supplied-pdf-visual-reference",
+      "source_author": "Aaron Allston",
+      "local_pdf": "pdfs/Grand Duchy of Karameikos.pdf",
+      "pdf_sha256": "3f90c788cfe58b4cc0d411e7ed34d0b06984bfb700abdc73afba17250c6ec92c",
+      "name": "Halia Antonic’s Spellbooks",
+      "source_type": "book",
+      "locator": {
+        "pdf_page": 59,
+        "printed_page": 58,
+        "section": "Lady Halia Antonic"
+      },
+      "source_note": "Her books contain spells through fourth level.",
+      "armory_disposition": "2024-campaign-conversion"
+    },
+    {
+      "url": "https://www.dmsguild.com/product/16974/GAZ1-The-Grand-Duchy-of-Karameikos-Basic",
+      "evidence_kind": "user-supplied-pdf-visual-reference",
+      "source_author": "Aaron Allston",
+      "local_pdf": "pdfs/Grand Duchy of Karameikos.pdf",
+      "pdf_sha256": "3f90c788cfe58b4cc0d411e7ed34d0b06984bfb700abdc73afba17250c6ec92c",
+      "name": "Retameron Antonic’s Sword +2",
+      "source_type": "weapon",
+      "locator": {
+        "pdf_page": 59,
+        "printed_page": 58,
+        "section": "Sir Retameron Antonic"
+      },
+      "source_note": "The weapon’s +2 is separate from the remaining Strength bonus.",
+      "armory_disposition": "2024-counterpart"
+    },
+    {
+      "url": "https://www.dmsguild.com/product/16974/GAZ1-The-Grand-Duchy-of-Karameikos-Basic",
+      "evidence_kind": "user-supplied-pdf-visual-reference",
+      "source_author": "Aaron Allston",
+      "local_pdf": "pdfs/Grand Duchy of Karameikos.pdf",
+      "pdf_sha256": "3f90c788cfe58b4cc0d411e7ed34d0b06984bfb700abdc73afba17250c6ec92c",
+      "name": "Retameron Antonic’s Girdle of Giant Strength",
+      "source_type": "belt",
+      "locator": {
+        "pdf_page": 59,
+        "printed_page": 58,
+        "section": "Sir Retameron Antonic"
+      },
+      "source_note": "Listed among his magic items.",
+      "armory_disposition": "2024-counterpart"
+    },
+    {
+      "url": "https://www.dmsguild.com/product/16974/GAZ1-The-Grand-Duchy-of-Karameikos-Basic",
+      "evidence_kind": "user-supplied-pdf-visual-reference",
+      "source_author": "Aaron Allston",
+      "local_pdf": "pdfs/Grand Duchy of Karameikos.pdf",
+      "pdf_sha256": "3f90c788cfe58b4cc0d411e7ed34d0b06984bfb700abdc73afba17250c6ec92c",
+      "name": "Black Eagle Baron’s Black-Enamelled Plate +2",
+      "source_type": "armor",
+      "locator": {
+        "pdf_page": 59,
+        "printed_page": 58,
+        "section": "Baron Ludwig von Hendriks"
+      },
+      "source_note": "The baron wears black-enamelled armor and his combat profile specifies plate mail +2.",
+      "armory_disposition": "2024-counterpart"
+    },
+    {
+      "url": "https://www.dmsguild.com/product/16974/GAZ1-The-Grand-Duchy-of-Karameikos-Basic",
+      "evidence_kind": "user-supplied-pdf-visual-reference",
+      "source_author": "Aaron Allston",
+      "local_pdf": "pdfs/Grand Duchy of Karameikos.pdf",
+      "pdf_sha256": "3f90c788cfe58b4cc0d411e7ed34d0b06984bfb700abdc73afba17250c6ec92c",
+      "name": "Black Eagle Baron’s Sword +2",
+      "source_type": "weapon",
+      "locator": {
+        "pdf_page": 59,
+        "printed_page": 58,
+        "section": "Baron Ludwig von Hendriks"
+      },
+      "source_note": "The combat profile lists a sword +2, with a total damage bonus of +4.",
+      "armory_disposition": "2024-counterpart"
+    },
+    {
+      "url": "https://www.dmsguild.com/product/16974/GAZ1-The-Grand-Duchy-of-Karameikos-Basic",
+      "evidence_kind": "user-supplied-pdf-visual-reference",
+      "source_author": "Aaron Allston",
+      "local_pdf": "pdfs/Grand Duchy of Karameikos.pdf",
+      "pdf_sha256": "3f90c788cfe58b4cc0d411e7ed34d0b06984bfb700abdc73afba17250c6ec92c",
+      "name": "Bargle’s Stolen Apprentice Spellbook",
+      "source_type": "book",
+      "locator": {
+        "pdf_page": 59,
+        "printed_page": 58,
+        "section": "Bargle the Infamous"
+      },
+      "source_note": "Bargle stole the book from a slain apprentice. Its contents are unspecified.",
+      "armory_disposition": "2024-campaign-conversion"
+    },
+    {
+      "url": "https://www.dmsguild.com/product/16974/GAZ1-The-Grand-Duchy-of-Karameikos-Basic",
+      "evidence_kind": "user-supplied-pdf-visual-reference",
+      "source_author": "Aaron Allston",
+      "local_pdf": "pdfs/Grand Duchy of Karameikos.pdf",
+      "pdf_sha256": "3f90c788cfe58b4cc0d411e7ed34d0b06984bfb700abdc73afba17250c6ec92c",
+      "name": "Bargle’s Stolen Magical Primer",
+      "source_type": "book",
+      "locator": {
+        "pdf_page": 59,
+        "printed_page": 58,
+        "section": "Bargle the Infamous"
+      },
+      "source_note": "Bargle stole a magical primer along with a separate spellbook. The title is unspecified.",
+      "armory_disposition": "2024-campaign-conversion"
+    },
+    {
+      "url": "https://www.dmsguild.com/product/16974/GAZ1-The-Grand-Duchy-of-Karameikos-Basic",
+      "evidence_kind": "user-supplied-pdf-visual-reference",
+      "source_author": "Aaron Allston",
+      "local_pdf": "pdfs/Grand Duchy of Karameikos.pdf",
+      "pdf_sha256": "3f90c788cfe58b4cc0d411e7ed34d0b06984bfb700abdc73afba17250c6ec92c",
+      "name": "Bargle’s Bracers of Defense",
+      "source_type": "bracers",
+      "locator": {
+        "pdf_page": 60,
+        "printed_page": 59,
+        "section": "Bargle the Infamous"
+      },
+      "source_note": "The bracers give descending AC 2 before Dexterity.",
+      "armory_disposition": "2024-counterpart"
+    },
+    {
+      "url": "https://www.dmsguild.com/product/16974/GAZ1-The-Grand-Duchy-of-Karameikos-Basic",
+      "evidence_kind": "user-supplied-pdf-visual-reference",
+      "source_author": "Aaron Allston",
+      "local_pdf": "pdfs/Grand Duchy of Karameikos.pdf",
+      "pdf_sha256": "3f90c788cfe58b4cc0d411e7ed34d0b06984bfb700abdc73afba17250c6ec92c",
+      "name": "Bargle’s Dagger +2, +3 Against Spellcasters",
+      "source_type": "weapon",
+      "locator": {
+        "pdf_page": 60,
+        "printed_page": 59,
+        "section": "Bargle the Infamous"
+      },
+      "source_note": "His original attack profile lists a +2 dagger with +3 against spellcasters.",
+      "armory_disposition": "2024-campaign-conversion"
+    },
+    {
+      "url": "https://www.dmsguild.com/product/16974/GAZ1-The-Grand-Duchy-of-Karameikos-Basic",
+      "evidence_kind": "user-supplied-pdf-visual-reference",
+      "source_author": "Aaron Allston",
+      "local_pdf": "pdfs/Grand Duchy of Karameikos.pdf",
+      "pdf_sha256": "3f90c788cfe58b4cc0d411e7ed34d0b06984bfb700abdc73afba17250c6ec92c",
+      "name": "Bargle’s Scroll of Protection from Magic",
+      "source_type": "scroll",
+      "locator": {
+        "pdf_page": 60,
+        "printed_page": 59,
+        "section": "Bargle the Infamous"
+      },
+      "source_note": "Listed among Bargle’s magic possessions.",
+      "armory_disposition": "2024-campaign-conversion"
+    },
+    {
+      "url": "https://www.dmsguild.com/product/16974/GAZ1-The-Grand-Duchy-of-Karameikos-Basic",
+      "evidence_kind": "user-supplied-pdf-visual-reference",
+      "source_author": "Aaron Allston",
+      "local_pdf": "pdfs/Grand Duchy of Karameikos.pdf",
+      "pdf_sha256": "3f90c788cfe58b4cc0d411e7ed34d0b06984bfb700abdc73afba17250c6ec92c",
+      "name": "Bargle’s Ring of Regeneration",
+      "source_type": "ring",
+      "locator": {
+        "pdf_page": 60,
+        "printed_page": 59,
+        "section": "Bargle the Infamous"
+      },
+      "source_note": "Listed among Bargle’s magic possessions.",
+      "armory_disposition": "2024-counterpart"
+    },
+    {
+      "url": "https://www.dmsguild.com/product/16974/GAZ1-The-Grand-Duchy-of-Karameikos-Basic",
+      "evidence_kind": "user-supplied-pdf-visual-reference",
+      "source_author": "Aaron Allston",
+      "local_pdf": "pdfs/Grand Duchy of Karameikos.pdf",
+      "pdf_sha256": "3f90c788cfe58b4cc0d411e7ed34d0b06984bfb700abdc73afba17250c6ec92c",
+      "name": "Bargle’s Drums of Panic",
+      "source_type": "wondrous-item",
+      "locator": {
+        "pdf_page": 60,
+        "printed_page": 59,
+        "section": "Bargle the Infamous"
+      },
+      "source_note": "Listed among Bargle’s magic possessions.",
+      "armory_disposition": "2024-campaign-conversion"
+    },
+    {
+      "url": "https://www.dmsguild.com/product/16974/GAZ1-The-Grand-Duchy-of-Karameikos-Basic",
+      "evidence_kind": "user-supplied-pdf-visual-reference",
+      "source_author": "Aaron Allston",
+      "local_pdf": "pdfs/Grand Duchy of Karameikos.pdf",
+      "pdf_sha256": "3f90c788cfe58b4cc0d411e7ed34d0b06984bfb700abdc73afba17250c6ec92c",
+      "name": "Bargle’s Spellbooks",
+      "source_type": "book",
+      "locator": {
+        "pdf_page": 60,
+        "printed_page": 59,
+        "section": "Bargle the Infamous"
+      },
+      "source_note": "The profile lists spells through seventh level. It does not identify these volumes with the apprentice book from his youth.",
+      "armory_disposition": "2024-campaign-conversion"
+    },
+    {
+      "url": "https://www.dmsguild.com/product/16974/GAZ1-The-Grand-Duchy-of-Karameikos-Basic",
+      "evidence_kind": "user-supplied-pdf-visual-reference",
+      "source_author": "Aaron Allston",
+      "local_pdf": "pdfs/Grand Duchy of Karameikos.pdf",
+      "pdf_sha256": "3f90c788cfe58b4cc0d411e7ed34d0b06984bfb700abdc73afba17250c6ec92c",
+      "name": "Valdo Tisza’s Leaked Ierendi Trade Memorandum",
+      "source_type": "misc",
+      "locator": {
+        "pdf_page": 63,
+        "printed_page": 62,
+        "section": "The Sins of Valdo Tisza"
+      },
+      "source_note": "Found on a slain messenger, the document outlines trade negotiations with Ierendi. Addressed to Alek and signed V. Catalog title is editorial.",
+      "armory_disposition": "lore-or-administrative-reference"
+    },
+    {
+      "evidence_kind": "user-supplied-pdf-visual-reference",
+      "source_author": "Aaron Allston",
+      "local_pdf": "pdfs/Grand Duchy of Karameikos.pdf",
+      "pdf_sha256": "3f90c788cfe58b4cc0d411e7ed34d0b06984bfb700abdc73afba17250c6ec92c",
+      "url": "https://www.dmsguild.com/product/16974/GAZ1-The-Grand-Duchy-of-Karameikos-Basic",
+      "name": "Sascia’s Knighting Documents",
+      "source_type": "misc",
+      "locator": {
+        "pdf_page": 64,
+        "printed_page": 63,
+        "section": "Knight of Luin"
+      },
+      "source_note": "The Duke sends Lord Alexius Korrigan to Luin with documents proclaiming Mistress Sascia’s knighthood. Catalog name describes the documents.",
+      "armory_disposition": "lore-or-administrative-reference"
+    },
+    {
+      "evidence_kind": "user-supplied-pdf-visual-reference",
+      "source_author": "Aaron Allston",
+      "local_pdf": "pdfs/Grand Duchy of Karameikos.pdf",
+      "pdf_sha256": "3f90c788cfe58b4cc0d411e7ed34d0b06984bfb700abdc73afba17250c6ec92c",
+      "url": "https://www.dmsguild.com/product/16974/GAZ1-The-Grand-Duchy-of-Karameikos-Basic",
+      "name": "Hyraksos’s Halag Patrol Ship",
+      "source_type": "vehicle",
+      "locator": {
+        "pdf_page": 65,
+        "printed_page": 64,
+        "section": "The Pirates of Halag"
+      },
+      "source_note": "Admiral Hyraksos commissions an unnamed ship for the adventurers to patrol the Gulf of Halag against Black Eagle pirates. Catalog title describes the vessel.",
+      "armory_disposition": "vehicle-reference-outside-gaz1-request"
+    },
+    {
+      "evidence_kind": "user-supplied-pdf-visual-reference",
+      "source_author": "Aaron Allston",
+      "local_pdf": "pdfs/Grand Duchy of Karameikos.pdf",
+      "pdf_sha256": "3f90c788cfe58b4cc0d411e7ed34d0b06984bfb700abdc73afba17250c6ec92c",
+      "url": "https://www.dmsguild.com/product/16974/GAZ1-The-Grand-Duchy-of-Karameikos-Basic",
+      "name": "Duke’s Stronghold Gardener’s Shack",
+      "source_type": "construction",
+      "locator": {
+        "pdf_page": 66,
+        "section": "The Duke’s Stronghold map"
+      },
+      "source_note": "Labeled building or facility on the stronghold plan. Catalog title includes the stronghold name for context.",
+      "armory_disposition": "2024-campaign-conversion"
+    },
+    {
+      "evidence_kind": "user-supplied-pdf-visual-reference",
+      "source_author": "Aaron Allston",
+      "local_pdf": "pdfs/Grand Duchy of Karameikos.pdf",
+      "pdf_sha256": "3f90c788cfe58b4cc0d411e7ed34d0b06984bfb700abdc73afba17250c6ec92c",
+      "url": "https://www.dmsguild.com/product/16974/GAZ1-The-Grand-Duchy-of-Karameikos-Basic",
+      "name": "Duke’s Stronghold Administration Buildings",
+      "source_type": "construction",
+      "locator": {
+        "pdf_page": 66,
+        "section": "The Duke’s Stronghold map"
+      },
+      "source_note": "Labeled building or facility on the stronghold plan. Catalog title includes the stronghold name for context.",
+      "armory_disposition": "2024-campaign-conversion"
+    },
+    {
+      "evidence_kind": "user-supplied-pdf-visual-reference",
+      "source_author": "Aaron Allston",
+      "local_pdf": "pdfs/Grand Duchy of Karameikos.pdf",
+      "pdf_sha256": "3f90c788cfe58b4cc0d411e7ed34d0b06984bfb700abdc73afba17250c6ec92c",
+      "url": "https://www.dmsguild.com/product/16974/GAZ1-The-Grand-Duchy-of-Karameikos-Basic",
+      "name": "Duke’s Stronghold Granaries",
+      "source_type": "construction",
+      "locator": {
+        "pdf_page": 66,
+        "section": "The Duke’s Stronghold map"
+      },
+      "source_note": "Labeled building or facility on the stronghold plan. Catalog title includes the stronghold name for context.",
+      "armory_disposition": "2024-campaign-conversion"
+    },
+    {
+      "evidence_kind": "user-supplied-pdf-visual-reference",
+      "source_author": "Aaron Allston",
+      "local_pdf": "pdfs/Grand Duchy of Karameikos.pdf",
+      "pdf_sha256": "3f90c788cfe58b4cc0d411e7ed34d0b06984bfb700abdc73afba17250c6ec92c",
+      "url": "https://www.dmsguild.com/product/16974/GAZ1-The-Grand-Duchy-of-Karameikos-Basic",
+      "name": "Duke’s Stronghold Human Garrison",
+      "source_type": "construction",
+      "locator": {
+        "pdf_page": 66,
+        "section": "The Duke’s Stronghold map"
+      },
+      "source_note": "Labeled building or facility on the stronghold plan. Catalog title includes the stronghold name for context.",
+      "armory_disposition": "2024-campaign-conversion"
+    },
+    {
+      "evidence_kind": "user-supplied-pdf-visual-reference",
+      "source_author": "Aaron Allston",
+      "local_pdf": "pdfs/Grand Duchy of Karameikos.pdf",
+      "pdf_sha256": "3f90c788cfe58b4cc0d411e7ed34d0b06984bfb700abdc73afba17250c6ec92c",
+      "url": "https://www.dmsguild.com/product/16974/GAZ1-The-Grand-Duchy-of-Karameikos-Basic",
+      "name": "Duke’s Stronghold Elf Garrison",
+      "source_type": "construction",
+      "locator": {
+        "pdf_page": 66,
+        "section": "The Duke’s Stronghold map"
+      },
+      "source_note": "Labeled building or facility on the stronghold plan. Catalog title includes the stronghold name for context.",
+      "armory_disposition": "2024-campaign-conversion"
+    },
+    {
+      "evidence_kind": "user-supplied-pdf-visual-reference",
+      "source_author": "Aaron Allston",
+      "local_pdf": "pdfs/Grand Duchy of Karameikos.pdf",
+      "pdf_sha256": "3f90c788cfe58b4cc0d411e7ed34d0b06984bfb700abdc73afba17250c6ec92c",
+      "url": "https://www.dmsguild.com/product/16974/GAZ1-The-Grand-Duchy-of-Karameikos-Basic",
+      "name": "Duke’s Stronghold Low Palace",
+      "source_type": "construction",
+      "locator": {
+        "pdf_page": 66,
+        "section": "The Duke’s Stronghold map"
+      },
+      "source_note": "Labeled building or facility on the stronghold plan. Catalog title includes the stronghold name for context.",
+      "armory_disposition": "2024-campaign-conversion"
+    },
+    {
+      "evidence_kind": "user-supplied-pdf-visual-reference",
+      "source_author": "Aaron Allston",
+      "local_pdf": "pdfs/Grand Duchy of Karameikos.pdf",
+      "pdf_sha256": "3f90c788cfe58b4cc0d411e7ed34d0b06984bfb700abdc73afba17250c6ec92c",
+      "url": "https://www.dmsguild.com/product/16974/GAZ1-The-Grand-Duchy-of-Karameikos-Basic",
+      "name": "Duke’s Stronghold Abandoned Palace",
+      "source_type": "construction",
+      "locator": {
+        "pdf_page": 66,
+        "section": "The Duke’s Stronghold map"
+      },
+      "source_note": "Labeled building or facility on the stronghold plan. Catalog title includes the stronghold name for context.",
+      "armory_disposition": "2024-campaign-conversion"
+    },
+    {
+      "evidence_kind": "user-supplied-pdf-visual-reference",
+      "source_author": "Aaron Allston",
+      "local_pdf": "pdfs/Grand Duchy of Karameikos.pdf",
+      "pdf_sha256": "3f90c788cfe58b4cc0d411e7ed34d0b06984bfb700abdc73afba17250c6ec92c",
+      "url": "https://www.dmsguild.com/product/16974/GAZ1-The-Grand-Duchy-of-Karameikos-Basic",
+      "name": "Duke’s Stronghold High Palace",
+      "source_type": "construction",
+      "locator": {
+        "pdf_page": 66,
+        "section": "The Duke’s Stronghold map"
+      },
+      "source_note": "Labeled building or facility on the stronghold plan. Catalog title includes the stronghold name for context.",
+      "armory_disposition": "2024-campaign-conversion"
+    },
+    {
+      "evidence_kind": "user-supplied-pdf-visual-reference",
+      "source_author": "Aaron Allston",
+      "local_pdf": "pdfs/Grand Duchy of Karameikos.pdf",
+      "pdf_sha256": "3f90c788cfe58b4cc0d411e7ed34d0b06984bfb700abdc73afba17250c6ec92c",
+      "url": "https://www.dmsguild.com/product/16974/GAZ1-The-Grand-Duchy-of-Karameikos-Basic",
+      "name": "Specularum Inner Sea Gate",
+      "source_type": "construction",
+      "locator": {
+        "pdf_page": 67,
+        "section": "Specularum Harbor map"
+      },
+      "source_note": "Labeled harbor defense or emplacement type depicted on the Specularum Harbor map. Catalog name includes location context.",
+      "armory_disposition": "2024-campaign-conversion"
+    },
+    {
+      "evidence_kind": "user-supplied-pdf-visual-reference",
+      "source_author": "Aaron Allston",
+      "local_pdf": "pdfs/Grand Duchy of Karameikos.pdf",
+      "pdf_sha256": "3f90c788cfe58b4cc0d411e7ed34d0b06984bfb700abdc73afba17250c6ec92c",
+      "url": "https://www.dmsguild.com/product/16974/GAZ1-The-Grand-Duchy-of-Karameikos-Basic",
+      "name": "Specularum Outer Sea Gate",
+      "source_type": "construction",
+      "locator": {
+        "pdf_page": 67,
+        "section": "Specularum Harbor map"
+      },
+      "source_note": "Labeled harbor defense or emplacement type depicted on the Specularum Harbor map. Catalog name includes location context.",
+      "armory_disposition": "2024-campaign-conversion"
+    },
+    {
+      "evidence_kind": "user-supplied-pdf-visual-reference",
+      "source_author": "Aaron Allston",
+      "local_pdf": "pdfs/Grand Duchy of Karameikos.pdf",
+      "pdf_sha256": "3f90c788cfe58b4cc0d411e7ed34d0b06984bfb700abdc73afba17250c6ec92c",
+      "url": "https://www.dmsguild.com/product/16974/GAZ1-The-Grand-Duchy-of-Karameikos-Basic",
+      "name": "Specularum River Fort",
+      "source_type": "construction",
+      "locator": {
+        "pdf_page": 67,
+        "section": "Specularum Harbor map"
+      },
+      "source_note": "Labeled harbor defense or emplacement type depicted on the Specularum Harbor map. Catalog name includes location context.",
+      "armory_disposition": "2024-campaign-conversion"
+    },
+    {
+      "evidence_kind": "user-supplied-pdf-visual-reference",
+      "source_author": "Aaron Allston",
+      "local_pdf": "pdfs/Grand Duchy of Karameikos.pdf",
+      "pdf_sha256": "3f90c788cfe58b4cc0d411e7ed34d0b06984bfb700abdc73afba17250c6ec92c",
+      "url": "https://www.dmsguild.com/product/16974/GAZ1-The-Grand-Duchy-of-Karameikos-Basic",
+      "name": "Specularum Harbor Catapults",
+      "source_type": "construction",
+      "locator": {
+        "pdf_page": 67,
+        "section": "Specularum Harbor map"
+      },
+      "source_note": "Labeled harbor defense or emplacement type depicted on the Specularum Harbor map. Catalog name includes location context.",
+      "armory_disposition": "2024-campaign-conversion"
+    },
+    {
+      "evidence_kind": "user-supplied-pdf-visual-reference",
+      "source_author": "Aaron Allston",
+      "local_pdf": "pdfs/Grand Duchy of Karameikos.pdf",
+      "pdf_sha256": "3f90c788cfe58b4cc0d411e7ed34d0b06984bfb700abdc73afba17250c6ec92c",
+      "url": "https://www.dmsguild.com/product/16974/GAZ1-The-Grand-Duchy-of-Karameikos-Basic",
+      "name": "Specularum Harbor Ballistas",
+      "source_type": "construction",
+      "locator": {
+        "pdf_page": 67,
+        "section": "Specularum Harbor map"
+      },
+      "source_note": "Labeled harbor defense or emplacement type depicted on the Specularum Harbor map. Catalog name includes location context.",
+      "armory_disposition": "2024-campaign-conversion"
+    },
+    {
+      "evidence_kind": "user-supplied-pdf-visual-reference",
+      "source_author": "Aaron Allston",
+      "local_pdf": "pdfs/Grand Duchy of Karameikos.pdf",
+      "pdf_sha256": "3f90c788cfe58b4cc0d411e7ed34d0b06984bfb700abdc73afba17250c6ec92c",
+      "url": "https://www.dmsguild.com/product/16974/GAZ1-The-Grand-Duchy-of-Karameikos-Basic",
+      "name": "Duke’s Wall",
+      "source_type": "construction",
+      "locator": {
+        "pdf_page": 69,
+        "section": "City of Specularum map"
+      },
+      "source_note": "Labeled structure on the supplied map. The catalog title adds location context where needed.",
+      "armory_disposition": "2024-campaign-conversion"
+    },
+    {
+      "evidence_kind": "user-supplied-pdf-visual-reference",
+      "source_author": "Aaron Allston",
+      "local_pdf": "pdfs/Grand Duchy of Karameikos.pdf",
+      "pdf_sha256": "3f90c788cfe58b4cc0d411e7ed34d0b06984bfb700abdc73afba17250c6ec92c",
+      "url": "https://www.dmsguild.com/product/16974/GAZ1-The-Grand-Duchy-of-Karameikos-Basic",
+      "name": "Specularum Old Wall",
+      "source_type": "construction",
+      "locator": {
+        "pdf_page": 69,
+        "section": "City of Specularum map"
+      },
+      "source_note": "Labeled structure on the supplied map. The catalog title adds location context where needed.",
+      "armory_disposition": "2024-campaign-conversion"
+    },
+    {
+      "evidence_kind": "user-supplied-pdf-visual-reference",
+      "source_author": "Aaron Allston",
+      "local_pdf": "pdfs/Grand Duchy of Karameikos.pdf",
+      "pdf_sha256": "3f90c788cfe58b4cc0d411e7ed34d0b06984bfb700abdc73afba17250c6ec92c",
+      "url": "https://www.dmsguild.com/product/16974/GAZ1-The-Grand-Duchy-of-Karameikos-Basic",
+      "name": "Specularum Naval Docks",
+      "source_type": "construction",
+      "locator": {
+        "pdf_page": 70,
+        "section": "City of Specularum map"
+      },
+      "source_note": "Labeled structure on the supplied map. The catalog title adds location context where needed.",
+      "armory_disposition": "2024-campaign-conversion"
+    },
+    {
+      "evidence_kind": "user-supplied-pdf-visual-reference",
+      "source_author": "Aaron Allston",
+      "local_pdf": "pdfs/Grand Duchy of Karameikos.pdf",
+      "pdf_sha256": "3f90c788cfe58b4cc0d411e7ed34d0b06984bfb700abdc73afba17250c6ec92c",
+      "url": "https://www.dmsguild.com/product/16974/GAZ1-The-Grand-Duchy-of-Karameikos-Basic",
+      "name": "Specularum Hightower",
+      "source_type": "construction",
+      "locator": {
+        "pdf_page": 70,
+        "section": "City of Specularum map"
+      },
+      "source_note": "Labeled structure on the supplied map. The catalog title adds location context where needed.",
+      "armory_disposition": "2024-campaign-conversion"
+    },
+    {
+      "evidence_kind": "user-supplied-pdf-visual-reference",
+      "source_author": "Aaron Allston",
+      "local_pdf": "pdfs/Grand Duchy of Karameikos.pdf",
+      "pdf_sha256": "3f90c788cfe58b4cc0d411e7ed34d0b06984bfb700abdc73afba17250c6ec92c",
+      "url": "https://www.dmsguild.com/product/16974/GAZ1-The-Grand-Duchy-of-Karameikos-Basic",
+      "name": "Threshold Old Mill",
+      "source_type": "construction",
+      "locator": {
+        "pdf_page": 71,
+        "section": "Threshold map"
+      },
+      "source_note": "Labeled structure on the supplied map. The catalog title adds location context where needed.",
+      "armory_disposition": "2024-campaign-conversion"
+    },
+    {
+      "evidence_kind": "user-supplied-pdf-visual-reference",
+      "source_author": "Aaron Allston",
+      "local_pdf": "pdfs/Grand Duchy of Karameikos.pdf",
+      "pdf_sha256": "3f90c788cfe58b4cc0d411e7ed34d0b06984bfb700abdc73afba17250c6ec92c",
+      "url": "https://www.dmsguild.com/product/16974/GAZ1-The-Grand-Duchy-of-Karameikos-Basic",
+      "name": "Threshold Town Hall",
+      "source_type": "construction",
+      "locator": {
+        "pdf_page": 71,
+        "section": "Threshold map"
+      },
+      "source_note": "Labeled structure on the supplied map. The catalog title adds location context where needed.",
+      "armory_disposition": "2024-campaign-conversion"
+    },
+    {
+      "evidence_kind": "user-supplied-pdf-visual-reference",
+      "source_author": "Aaron Allston",
+      "local_pdf": "pdfs/Grand Duchy of Karameikos.pdf",
+      "pdf_sha256": "3f90c788cfe58b4cc0d411e7ed34d0b06984bfb700abdc73afba17250c6ec92c",
+      "url": "https://www.dmsguild.com/product/16974/GAZ1-The-Grand-Duchy-of-Karameikos-Basic",
+      "name": "Windrush Dam",
+      "source_type": "construction",
+      "locator": {
+        "pdf_page": 71,
+        "section": "Threshold map"
+      },
+      "source_note": "Labeled structure on the supplied map. The catalog title adds location context where needed.",
+      "armory_disposition": "2024-campaign-conversion"
+    },
+    {
+      "evidence_kind": "user-supplied-pdf-visual-reference",
+      "source_author": "Aaron Allston",
+      "local_pdf": "pdfs/Grand Duchy of Karameikos.pdf",
+      "pdf_sha256": "3f90c788cfe58b4cc0d411e7ed34d0b06984bfb700abdc73afba17250c6ec92c",
+      "url": "https://www.dmsguild.com/product/16974/GAZ1-The-Grand-Duchy-of-Karameikos-Basic",
+      "name": "Windrush Weir",
+      "source_type": "construction",
+      "locator": {
+        "pdf_page": 71,
+        "section": "Threshold map"
+      },
+      "source_note": "Labeled structure on the supplied map. The catalog title adds location context where needed.",
+      "armory_disposition": "duplicate-source-reference",
+      "armory_link_target": "gaz1-karameikos-local:67117dc5e1100f86"
+    },
+    {
+      "evidence_kind": "user-supplied-pdf-visual-reference",
+      "source_author": "Aaron Allston",
+      "local_pdf": "pdfs/Grand Duchy of Karameikos.pdf",
+      "pdf_sha256": "3f90c788cfe58b4cc0d411e7ed34d0b06984bfb700abdc73afba17250c6ec92c",
+      "url": "https://www.dmsguild.com/product/16974/GAZ1-The-Grand-Duchy-of-Karameikos-Basic",
+      "name": "Tarnskeep",
+      "source_type": "construction",
+      "locator": {
+        "pdf_page": 71,
+        "section": "Threshold map"
+      },
+      "source_note": "Labeled structure on the supplied map. The catalog title adds location context where needed.",
+      "armory_disposition": "2024-campaign-conversion"
+    },
+    {
+      "evidence_kind": "user-supplied-pdf-visual-reference",
+      "source_author": "Aaron Allston",
+      "local_pdf": "pdfs/Grand Duchy of Karameikos.pdf",
+      "pdf_sha256": "3f90c788cfe58b4cc0d411e7ed34d0b06984bfb700abdc73afba17250c6ec92c",
+      "url": "https://www.dmsguild.com/product/16974/GAZ1-The-Grand-Duchy-of-Karameikos-Basic",
+      "name": "Kelvin Bridge",
+      "source_type": "construction",
+      "locator": {
+        "pdf_page": 72,
+        "section": "Foldout map"
+      },
+      "source_note": "Labeled structure or fortification on the foldout map. Catalog titles add locality where needed.",
+      "armory_disposition": "2024-campaign-conversion"
+    },
+    {
+      "evidence_kind": "user-supplied-pdf-visual-reference",
+      "source_author": "Aaron Allston",
+      "local_pdf": "pdfs/Grand Duchy of Karameikos.pdf",
+      "pdf_sha256": "3f90c788cfe58b4cc0d411e7ed34d0b06984bfb700abdc73afba17250c6ec92c",
+      "url": "https://www.dmsguild.com/product/16974/GAZ1-The-Grand-Duchy-of-Karameikos-Basic",
+      "name": "Castle Kelvin",
+      "source_type": "construction",
+      "locator": {
+        "pdf_page": 72,
+        "section": "Foldout map"
+      },
+      "source_note": "Labeled structure or fortification on the foldout map. Catalog titles add locality where needed.",
+      "armory_disposition": "2024-campaign-conversion"
+    },
+    {
+      "evidence_kind": "user-supplied-pdf-visual-reference",
+      "source_author": "Aaron Allston",
+      "local_pdf": "pdfs/Grand Duchy of Karameikos.pdf",
+      "pdf_sha256": "3f90c788cfe58b4cc0d411e7ed34d0b06984bfb700abdc73afba17250c6ec92c",
+      "url": "https://www.dmsguild.com/product/16974/GAZ1-The-Grand-Duchy-of-Karameikos-Basic",
+      "name": "Castle Kelvin Mansion",
+      "source_type": "construction",
+      "locator": {
+        "pdf_page": 72,
+        "section": "Foldout map"
+      },
+      "source_note": "Labeled structure or fortification on the foldout map. Catalog titles add locality where needed.",
+      "armory_disposition": "2024-campaign-conversion"
+    },
+    {
+      "evidence_kind": "user-supplied-pdf-visual-reference",
+      "source_author": "Aaron Allston",
+      "local_pdf": "pdfs/Grand Duchy of Karameikos.pdf",
+      "pdf_sha256": "3f90c788cfe58b4cc0d411e7ed34d0b06984bfb700abdc73afba17250c6ec92c",
+      "url": "https://www.dmsguild.com/product/16974/GAZ1-The-Grand-Duchy-of-Karameikos-Basic",
+      "name": "Castle Kelvin Stables",
+      "source_type": "construction",
+      "locator": {
+        "pdf_page": 72,
+        "section": "Foldout map"
+      },
+      "source_note": "Labeled structure or fortification on the foldout map. Catalog titles add locality where needed.",
+      "armory_disposition": "2024-campaign-conversion"
+    },
+    {
+      "evidence_kind": "user-supplied-pdf-visual-reference",
+      "source_author": "Aaron Allston",
+      "local_pdf": "pdfs/Grand Duchy of Karameikos.pdf",
+      "pdf_sha256": "3f90c788cfe58b4cc0d411e7ed34d0b06984bfb700abdc73afba17250c6ec92c",
+      "url": "https://www.dmsguild.com/product/16974/GAZ1-The-Grand-Duchy-of-Karameikos-Basic",
+      "name": "Castle Kelvin Garrison",
+      "source_type": "construction",
+      "locator": {
+        "pdf_page": 72,
+        "section": "Foldout map"
+      },
+      "source_note": "Labeled structure or fortification on the foldout map. Catalog titles add locality where needed.",
+      "armory_disposition": "2024-campaign-conversion"
+    },
+    {
+      "evidence_kind": "user-supplied-pdf-visual-reference",
+      "source_author": "Aaron Allston",
+      "local_pdf": "pdfs/Grand Duchy of Karameikos.pdf",
+      "pdf_sha256": "3f90c788cfe58b4cc0d411e7ed34d0b06984bfb700abdc73afba17250c6ec92c",
+      "url": "https://www.dmsguild.com/product/16974/GAZ1-The-Grand-Duchy-of-Karameikos-Basic",
+      "name": "Castle Kelvin Workshops",
+      "source_type": "construction",
+      "locator": {
+        "pdf_page": 72,
+        "section": "Foldout map"
+      },
+      "source_note": "Labeled structure or fortification on the foldout map. Catalog titles add locality where needed.",
+      "armory_disposition": "2024-campaign-conversion"
+    },
+    {
+      "evidence_kind": "user-supplied-pdf-visual-reference",
+      "source_author": "Aaron Allston",
+      "local_pdf": "pdfs/Grand Duchy of Karameikos.pdf",
+      "pdf_sha256": "3f90c788cfe58b4cc0d411e7ed34d0b06984bfb700abdc73afba17250c6ec92c",
+      "url": "https://www.dmsguild.com/product/16974/GAZ1-The-Grand-Duchy-of-Karameikos-Basic",
+      "name": "Kelvin Campgrounds",
+      "source_type": "construction",
+      "locator": {
+        "pdf_page": 72,
+        "section": "Foldout map"
+      },
+      "source_note": "Labeled structure or fortification on the foldout map. Catalog titles add locality where needed.",
+      "armory_disposition": "2024-campaign-conversion"
+    },
+    {
+      "evidence_kind": "user-supplied-pdf-visual-reference",
+      "source_author": "Aaron Allston",
+      "local_pdf": "pdfs/Grand Duchy of Karameikos.pdf",
+      "pdf_sha256": "3f90c788cfe58b4cc0d411e7ed34d0b06984bfb700abdc73afba17250c6ec92c",
+      "url": "https://www.dmsguild.com/product/16974/GAZ1-The-Grand-Duchy-of-Karameikos-Basic",
+      "name": "Specularum Ambassadors’ Quarters",
+      "source_type": "construction",
+      "locator": {
+        "pdf_page": 73,
+        "section": "Foldout map"
+      },
+      "source_note": "Labeled structure or fortification on the foldout map. Catalog titles add locality where needed.",
+      "armory_disposition": "2024-campaign-conversion"
+    },
+    {
+      "evidence_kind": "user-supplied-pdf-visual-reference",
+      "source_author": "Aaron Allston",
+      "local_pdf": "pdfs/Grand Duchy of Karameikos.pdf",
+      "pdf_sha256": "3f90c788cfe58b4cc0d411e7ed34d0b06984bfb700abdc73afba17250c6ec92c",
+      "url": "https://www.dmsguild.com/product/16974/GAZ1-The-Grand-Duchy-of-Karameikos-Basic",
+      "name": "Specularum Naval Shipbuilders",
+      "source_type": "construction",
+      "locator": {
+        "pdf_page": 73,
+        "section": "Foldout map"
+      },
+      "source_note": "Labeled structure or fortification on the foldout map. Catalog titles add locality where needed.",
+      "armory_disposition": "2024-campaign-conversion"
+    },
+    {
+      "evidence_kind": "user-supplied-pdf-visual-reference",
+      "source_author": "Aaron Allston",
+      "local_pdf": "pdfs/Grand Duchy of Karameikos.pdf",
+      "pdf_sha256": "3f90c788cfe58b4cc0d411e7ed34d0b06984bfb700abdc73afba17250c6ec92c",
+      "url": "https://www.dmsguild.com/product/16974/GAZ1-The-Grand-Duchy-of-Karameikos-Basic",
+      "name": "Great Church of Karameikos",
+      "source_type": "construction",
+      "locator": {
+        "pdf_page": 73,
+        "section": "Foldout map"
+      },
+      "source_note": "Labeled structure or fortification on the foldout map. Catalog titles add locality where needed.",
+      "armory_disposition": "2024-campaign-conversion"
+    },
+    {
+      "evidence_kind": "user-supplied-pdf-visual-reference",
+      "source_author": "Aaron Allston",
+      "local_pdf": "pdfs/Grand Duchy of Karameikos.pdf",
+      "pdf_sha256": "3f90c788cfe58b4cc0d411e7ed34d0b06984bfb700abdc73afba17250c6ec92c",
+      "url": "https://www.dmsguild.com/product/16974/GAZ1-The-Grand-Duchy-of-Karameikos-Basic",
+      "name": "Great Church of Traladara",
+      "source_type": "construction",
+      "locator": {
+        "pdf_page": 73,
+        "section": "Foldout map"
+      },
+      "source_note": "Labeled structure or fortification on the foldout map. Catalog titles add locality where needed.",
+      "armory_disposition": "2024-campaign-conversion"
+    },
+    {
+      "evidence_kind": "user-supplied-pdf-visual-reference",
+      "source_author": "Aaron Allston",
+      "local_pdf": "pdfs/Grand Duchy of Karameikos.pdf",
+      "pdf_sha256": "3f90c788cfe58b4cc0d411e7ed34d0b06984bfb700abdc73afba17250c6ec92c",
+      "url": "https://www.dmsguild.com/product/16974/GAZ1-The-Grand-Duchy-of-Karameikos-Basic",
+      "name": "Hall of the Order of the Griffon",
+      "source_type": "construction",
+      "locator": {
+        "pdf_page": 73,
+        "section": "Foldout map"
+      },
+      "source_note": "Labeled structure or fortification on the foldout map. Catalog titles add locality where needed.",
+      "armory_disposition": "2024-campaign-conversion"
+    },
+    {
+      "evidence_kind": "user-supplied-pdf-visual-reference",
+      "source_author": "Aaron Allston",
+      "local_pdf": "pdfs/Grand Duchy of Karameikos.pdf",
+      "pdf_sha256": "3f90c788cfe58b4cc0d411e7ed34d0b06984bfb700abdc73afba17250c6ec92c",
+      "url": "https://www.dmsguild.com/product/16974/GAZ1-The-Grand-Duchy-of-Karameikos-Basic",
+      "name": "Specularum Magicians’ Guild Hall",
+      "source_type": "construction",
+      "locator": {
+        "pdf_page": 73,
+        "section": "Foldout map"
+      },
+      "source_note": "Labeled structure or fortification on the foldout map. Catalog titles add locality where needed.",
+      "armory_disposition": "2024-campaign-conversion"
+    },
+    {
+      "evidence_kind": "user-supplied-pdf-visual-reference",
+      "source_author": "Aaron Allston",
+      "local_pdf": "pdfs/Grand Duchy of Karameikos.pdf",
+      "pdf_sha256": "3f90c788cfe58b4cc0d411e7ed34d0b06984bfb700abdc73afba17250c6ec92c",
+      "url": "https://www.dmsguild.com/product/16974/GAZ1-The-Grand-Duchy-of-Karameikos-Basic",
+      "name": "Specularum Wall Tower",
+      "source_type": "construction",
+      "locator": {
+        "pdf_page": 74,
+        "section": "Foldout map"
+      },
+      "source_note": "Labeled structure or fortification on the foldout map. Catalog titles add locality where needed.",
+      "armory_disposition": "2024-campaign-conversion"
+    },
+    {
+      "evidence_kind": "user-supplied-pdf-visual-reference",
+      "source_author": "Aaron Allston",
+      "local_pdf": "pdfs/Grand Duchy of Karameikos.pdf",
+      "pdf_sha256": "3f90c788cfe58b4cc0d411e7ed34d0b06984bfb700abdc73afba17250c6ec92c",
+      "url": "https://www.dmsguild.com/product/16974/GAZ1-The-Grand-Duchy-of-Karameikos-Basic",
+      "name": "Specularum Main City Gate",
+      "source_type": "construction",
+      "locator": {
+        "pdf_page": 74,
+        "section": "Foldout map"
+      },
+      "source_note": "Labeled structure or fortification on the foldout map. Catalog titles add locality where needed.",
+      "armory_disposition": "2024-campaign-conversion"
+    },
+    {
+      "evidence_kind": "user-supplied-pdf-visual-reference",
+      "source_author": "Aaron Allston",
+      "local_pdf": "pdfs/Grand Duchy of Karameikos.pdf",
+      "pdf_sha256": "3f90c788cfe58b4cc0d411e7ed34d0b06984bfb700abdc73afba17250c6ec92c",
+      "url": "https://www.dmsguild.com/product/16974/GAZ1-The-Grand-Duchy-of-Karameikos-Basic",
+      "name": "Specularum Postern Gate",
+      "source_type": "construction",
+      "locator": {
+        "pdf_page": 74,
+        "section": "Foldout map"
+      },
+      "source_note": "Labeled structure or fortification on the foldout map. Catalog titles add locality where needed.",
+      "armory_disposition": "2024-campaign-conversion"
+    },
+    {
+      "evidence_kind": "user-supplied-pdf-visual-reference",
+      "source_author": "Aaron Allston",
+      "local_pdf": "pdfs/Grand Duchy of Karameikos.pdf",
+      "pdf_sha256": "3f90c788cfe58b4cc0d411e7ed34d0b06984bfb700abdc73afba17250c6ec92c",
+      "url": "https://www.dmsguild.com/product/16974/GAZ1-The-Grand-Duchy-of-Karameikos-Basic",
+      "name": "Castellan Keep",
+      "source_type": "construction",
+      "locator": {
+        "pdf_page": 75,
+        "section": "Foldout map"
+      },
+      "source_note": "Labeled structure or fortification on the foldout map. Catalog titles add locality where needed.",
+      "armory_disposition": "2024-campaign-conversion"
+    },
+    {
+      "evidence_kind": "user-supplied-pdf-visual-reference",
+      "source_author": "Aaron Allston",
+      "local_pdf": "pdfs/Grand Duchy of Karameikos.pdf",
+      "pdf_sha256": "3f90c788cfe58b4cc0d411e7ed34d0b06984bfb700abdc73afba17250c6ec92c",
+      "url": "https://www.dmsguild.com/product/16974/GAZ1-The-Grand-Duchy-of-Karameikos-Basic",
+      "name": "Duke’s Road Keep",
+      "source_type": "construction",
+      "locator": {
+        "pdf_page": 75,
+        "section": "Foldout map"
+      },
+      "source_note": "Labeled structure or fortification on the foldout map. Catalog titles add locality where needed.",
+      "armory_disposition": "2024-campaign-conversion"
+    },
+    {
+      "evidence_kind": "user-supplied-pdf-visual-reference",
+      "source_author": "Aaron Allston",
+      "local_pdf": "pdfs/Grand Duchy of Karameikos.pdf",
+      "pdf_sha256": "3f90c788cfe58b4cc0d411e7ed34d0b06984bfb700abdc73afba17250c6ec92c",
+      "url": "https://www.dmsguild.com/product/16974/GAZ1-The-Grand-Duchy-of-Karameikos-Basic",
+      "name": "Rugalov Keep",
+      "source_type": "construction",
+      "locator": {
+        "pdf_page": 75,
+        "section": "Foldout map"
+      },
+      "source_note": "Labeled structure or fortification on the foldout map. Catalog titles add locality where needed.",
+      "armory_disposition": "2024-campaign-conversion"
+    },
+    {
+      "evidence_kind": "user-supplied-pdf-visual-reference",
+      "source_author": "Aaron Allston",
+      "local_pdf": "pdfs/Grand Duchy of Karameikos.pdf",
+      "pdf_sha256": "3f90c788cfe58b4cc0d411e7ed34d0b06984bfb700abdc73afba17250c6ec92c",
+      "url": "https://www.dmsguild.com/product/16974/GAZ1-The-Grand-Duchy-of-Karameikos-Basic",
+      "name": "Riverfork Keep",
+      "source_type": "construction",
+      "locator": {
+        "pdf_page": 76,
+        "section": "Foldout map"
+      },
+      "source_note": "Labeled structure or fortification on the foldout map. Catalog titles add locality where needed.",
+      "armory_disposition": "2024-campaign-conversion"
+    },
+    {
+      "evidence_kind": "user-supplied-pdf-visual-reference",
+      "source_author": "Aaron Allston",
+      "local_pdf": "pdfs/Grand Duchy of Karameikos.pdf",
+      "pdf_sha256": "3f90c788cfe58b4cc0d411e7ed34d0b06984bfb700abdc73afba17250c6ec92c",
+      "url": "https://www.dmsguild.com/product/16974/GAZ1-The-Grand-Duchy-of-Karameikos-Basic",
+      "name": "Koriszegy Keep",
+      "source_type": "construction",
+      "locator": {
+        "pdf_page": 76,
+        "section": "Foldout map"
+      },
+      "source_note": "Labeled structure or fortification on the foldout map. Catalog titles add locality where needed.",
+      "armory_disposition": "2024-campaign-conversion"
+    },
+    {
+      "evidence_kind": "user-supplied-pdf-visual-reference",
+      "source_author": "Aaron Allston",
+      "local_pdf": "pdfs/Grand Duchy of Karameikos.pdf",
+      "pdf_sha256": "3f90c788cfe58b4cc0d411e7ed34d0b06984bfb700abdc73afba17250c6ec92c",
+      "url": "https://www.dmsguild.com/product/16974/GAZ1-The-Grand-Duchy-of-Karameikos-Basic",
+      "name": "Radlebb Keep",
+      "source_type": "construction",
+      "locator": {
+        "pdf_page": 76,
+        "section": "Foldout map"
+      },
+      "source_note": "Labeled structure or fortification on the foldout map. Catalog titles add locality where needed.",
+      "armory_disposition": "2024-campaign-conversion"
+    },
+    {
+      "evidence_kind": "user-supplied-pdf-visual-reference",
+      "source_author": "Aaron Allston",
+      "local_pdf": "pdfs/Grand Duchy of Karameikos.pdf",
+      "pdf_sha256": "3f90c788cfe58b4cc0d411e7ed34d0b06984bfb700abdc73afba17250c6ec92c",
+      "url": "https://www.dmsguild.com/product/16974/GAZ1-The-Grand-Duchy-of-Karameikos-Basic",
+      "name": "Fort Doom",
+      "source_type": "construction",
+      "locator": {
+        "pdf_page": 76,
+        "section": "Foldout map"
+      },
+      "source_note": "Labeled structure or fortification on the foldout map. Catalog titles add locality where needed.",
+      "armory_disposition": "2024-campaign-conversion"
+    },
+    {
+      "evidence_kind": "user-supplied-pdf-visual-reference",
+      "source_author": "Aaron Allston",
+      "local_pdf": "pdfs/Grand Duchy of Karameikos.pdf",
+      "pdf_sha256": "3f90c788cfe58b4cc0d411e7ed34d0b06984bfb700abdc73afba17250c6ec92c",
+      "name": "King Halav’s Bronze Sword",
+      "source_type": "weapon",
+      "locator": {
+        "pdf_page": 4,
+        "printed_page": 3,
+        "section": "The Song of King Halav"
+      },
+      "source_note": "The epic credits the Immortals with giving Halav the sword he wielded against the Beast-King. It provides no combat statistics.",
+      "url": "https://www.dmsguild.com/product/16974/GAZ1-The-Grand-Duchy-of-Karameikos-Basic",
+      "armory_disposition": "2024-counterpart"
+    },
+    {
+      "evidence_kind": "user-supplied-pdf-visual-reference",
+      "source_author": "Aaron Allston",
+      "local_pdf": "pdfs/Grand Duchy of Karameikos.pdf",
+      "pdf_sha256": "3f90c788cfe58b4cc0d411e7ed34d0b06984bfb700abdc73afba17250c6ec92c",
+      "name": "Royal Karameikan Navy Cutlass",
+      "source_type": "weapon",
+      "locator": {
+        "pdf_page": 27,
+        "printed_page": 26,
+        "section": "3rd Division, Royal Navy"
+      },
+      "source_note": "Sailors in the Karameikan Navy carry cutlasses, crossbows, and daggers.",
+      "url": "https://www.dmsguild.com/product/16974/GAZ1-The-Grand-Duchy-of-Karameikos-Basic",
+      "armory_disposition": "2024-counterpart"
+    },
+    {
+      "evidence_kind": "user-supplied-pdf-visual-reference",
+      "source_author": "Aaron Allston",
+      "local_pdf": "pdfs/Grand Duchy of Karameikos.pdf",
+      "pdf_sha256": "3f90c788cfe58b4cc0d411e7ed34d0b06984bfb700abdc73afba17250c6ec92c",
+      "name": "Karameikan Elvenguard Longbow",
+      "source_type": "weapon",
+      "locator": {
+        "pdf_page": 27,
+        "printed_page": 26,
+        "section": "2nd Division, Elite Guard Units"
+      },
+      "source_note": "GAZ1 names the longbow as standard Elvenguard equipment.",
+      "url": "https://www.dmsguild.com/product/16974/GAZ1-The-Grand-Duchy-of-Karameikos-Basic",
+      "armory_disposition": "2024-counterpart"
+    },
+    {
+      "evidence_kind": "user-supplied-pdf-visual-reference",
+      "source_author": "Aaron Allston",
+      "local_pdf": "pdfs/Grand Duchy of Karameikos.pdf",
+      "pdf_sha256": "3f90c788cfe58b4cc0d411e7ed34d0b06984bfb700abdc73afba17250c6ec92c",
+      "name": "Duke’s Guard Two-Handed Sword",
+      "source_type": "weapon",
+      "locator": {
+        "pdf_page": 27,
+        "printed_page": 26,
+        "section": "2nd Division, Elite Guard Units"
+      },
+      "source_note": "The Duke’s foot guard carries two-handed swords.",
+      "url": "https://www.dmsguild.com/product/16974/GAZ1-The-Grand-Duchy-of-Karameikos-Basic",
+      "armory_disposition": "2024-counterpart"
+    },
+    {
+      "evidence_kind": "user-supplied-pdf-visual-reference",
+      "source_author": "Aaron Allston",
+      "local_pdf": "pdfs/Grand Duchy of Karameikos.pdf",
+      "pdf_sha256": "3f90c788cfe58b4cc0d411e7ed34d0b06984bfb700abdc73afba17250c6ec92c",
+      "name": "Karameikan Guard Crossbow",
+      "source_type": "weapon",
+      "locator": {
+        "pdf_page": 26,
+        "printed_page": 25,
+        "section": "Guard Phorsis"
+      },
+      "source_note": "Specularum’s guard carries crossbows alongside swords and daggers.",
+      "url": "https://www.dmsguild.com/product/16974/GAZ1-The-Grand-Duchy-of-Karameikos-Basic",
+      "armory_disposition": "2024-counterpart"
+    },
+    {
+      "evidence_kind": "user-supplied-pdf-visual-reference",
+      "source_author": "Aaron Allston",
+      "local_pdf": "pdfs/Grand Duchy of Karameikos.pdf",
+      "pdf_sha256": "3f90c788cfe58b4cc0d411e7ed34d0b06984bfb700abdc73afba17250c6ec92c",
+      "name": "Shalander’s Court Sword",
+      "source_type": "weapon",
+      "locator": {
+        "pdf_page": 49,
+        "printed_page": 48,
+        "section": "Shalander"
+      },
+      "source_note": "Shalander wears a sword and dagger at court. His sword has legacy damage 1d6, with Strength listed separately.",
+      "url": "https://www.dmsguild.com/product/16974/GAZ1-The-Grand-Duchy-of-Karameikos-Basic",
+      "armory_disposition": "2024-counterpart"
+    },
+    {
+      "evidence_kind": "user-supplied-pdf-visual-reference",
+      "source_author": "Aaron Allston",
+      "local_pdf": "pdfs/Grand Duchy of Karameikos.pdf",
+      "pdf_sha256": "3f90c788cfe58b4cc0d411e7ed34d0b06984bfb700abdc73afba17250c6ec92c",
+      "name": "Zogrev Yarol’s Staff",
+      "source_type": "weapon",
+      "locator": {
+        "pdf_page": 52,
+        "printed_page": 51,
+        "section": "Cult of Halav"
+      },
+      "source_note": "The cult priest carries a staff and uses it to attack.",
+      "url": "https://www.dmsguild.com/product/16974/GAZ1-The-Grand-Duchy-of-Karameikos-Basic",
+      "armory_disposition": "2024-counterpart"
+    },
+    {
+      "evidence_kind": "user-supplied-pdf-visual-reference",
+      "source_author": "Aaron Allston",
+      "local_pdf": "pdfs/Grand Duchy of Karameikos.pdf",
+      "pdf_sha256": "3f90c788cfe58b4cc0d411e7ed34d0b06984bfb700abdc73afba17250c6ec92c",
+      "name": "Traldar Bronze Armor",
+      "source_type": "armor",
+      "locator": {
+        "pdf_page": 4,
+        "printed_page": 3,
+        "section": "The Song of King Halav"
+      },
+      "source_note": "Traldar warriors wore bronze armor in the war against the Beast-King.",
+      "url": "https://www.dmsguild.com/product/16974/GAZ1-The-Grand-Duchy-of-Karameikos-Basic",
+      "armory_disposition": "2024-counterpart"
+    },
+    {
+      "evidence_kind": "user-supplied-pdf-visual-reference",
+      "source_author": "Aaron Allston",
+      "local_pdf": "pdfs/Grand Duchy of Karameikos.pdf",
+      "pdf_sha256": "3f90c788cfe58b4cc0d411e7ed34d0b06984bfb700abdc73afba17250c6ec92c",
+      "name": "Duke Stefan’s Court Leather Armor",
+      "source_type": "armor",
+      "locator": {
+        "pdf_page": 43,
+        "printed_page": 42,
+        "section": "Duke Stefan Karameikos III"
+      },
+      "source_note": "Stefan wears leather armor under his court clothes.",
+      "url": "https://www.dmsguild.com/product/16974/GAZ1-The-Grand-Duchy-of-Karameikos-Basic",
+      "armory_disposition": "2024-counterpart"
+    },
+    {
+      "evidence_kind": "user-supplied-pdf-visual-reference",
+      "source_author": "Aaron Allston",
+      "local_pdf": "pdfs/Grand Duchy of Karameikos.pdf",
+      "pdf_sha256": "3f90c788cfe58b4cc0d411e7ed34d0b06984bfb700abdc73afba17250c6ec92c",
+      "name": "Duke Stefan’s War Plate",
+      "source_type": "armor",
+      "locator": {
+        "pdf_page": 43,
+        "printed_page": 42,
+        "section": "Duke Stefan Karameikos III"
+      },
+      "source_note": "Stefan wears fine but battered plate in battle, with a separate magical shield.",
+      "url": "https://www.dmsguild.com/product/16974/GAZ1-The-Grand-Duchy-of-Karameikos-Basic",
+      "armory_disposition": "2024-counterpart"
+    },
+    {
+      "evidence_kind": "user-supplied-pdf-visual-reference",
+      "source_author": "Aaron Allston",
+      "local_pdf": "pdfs/Grand Duchy of Karameikos.pdf",
+      "pdf_sha256": "3f90c788cfe58b4cc0d411e7ed34d0b06984bfb700abdc73afba17250c6ec92c",
+      "name": "Duke’s Stronghold Armory",
+      "source_type": "construction-component",
+      "locator": {
+        "pdf_page": 38,
+        "printed_page": 37,
+        "section": "The Garrison"
+      },
+      "source_note": "The eastern garrison building houses the Duke’s Guard and the armory.",
+      "url": "https://www.dmsguild.com/product/16974/GAZ1-The-Grand-Duchy-of-Karameikos-Basic",
+      "armory_disposition": "2024-campaign-conversion"
+    },
+    {
+      "evidence_kind": "user-supplied-pdf-visual-reference",
+      "source_author": "Aaron Allston",
+      "local_pdf": "pdfs/Grand Duchy of Karameikos.pdf",
+      "pdf_sha256": "3f90c788cfe58b4cc0d411e7ed34d0b06984bfb700abdc73afba17250c6ec92c",
+      "name": "Duke’s Stronghold",
+      "source_type": "structure",
+      "locator": {
+        "pdf_page": 37,
+        "printed_page": 36,
+        "section": "Specularum, the Hill"
+      },
+      "source_note": "The ducal stronghold is a walled compound. The foldout shows several wards, towers and distinct buildings.",
+      "url": "https://www.dmsguild.com/product/16974/GAZ1-The-Grand-Duchy-of-Karameikos-Basic",
+      "armory_disposition": "2024-campaign-conversion"
+    },
+    {
+      "evidence_kind": "user-supplied-pdf-visual-reference",
+      "source_author": "Aaron Allston",
+      "local_pdf": "pdfs/Grand Duchy of Karameikos.pdf",
+      "pdf_sha256": "3f90c788cfe58b4cc0d411e7ed34d0b06984bfb700abdc73afba17250c6ec92c",
+      "name": "Ducal Stables",
+      "source_type": "construction-component",
+      "locator": {
+        "pdf_page": 37,
+        "printed_page": 36,
+        "section": "Specularum, the Hill"
+      },
+      "source_note": "The text identifies the royal family’s personal stables on the grounds below the High Palace.",
+      "url": "https://www.dmsguild.com/product/16974/GAZ1-The-Grand-Duchy-of-Karameikos-Basic",
+      "armory_disposition": "2024-campaign-conversion"
+    },
+    {
+      "evidence_kind": "user-supplied-pdf-visual-reference",
+      "source_author": "Aaron Allston",
+      "local_pdf": "pdfs/Grand Duchy of Karameikos.pdf",
+      "pdf_sha256": "3f90c788cfe58b4cc0d411e7ed34d0b06984bfb700abdc73afba17250c6ec92c",
+      "name": "Specularum City Guardhouse",
+      "source_type": "construction-component",
+      "locator": {
+        "pdf_page": 39,
+        "printed_page": 38,
+        "section": "Specularum, Guardhouses"
+      },
+      "source_note": "GAZ1 describes twelve city guardhouses, eight shown on the map. The two by the Grand Market and the Old Quarter each house two squadrons.",
+      "url": "https://www.dmsguild.com/product/16974/GAZ1-The-Grand-Duchy-of-Karameikos-Basic",
+      "armory_disposition": "2024-campaign-conversion"
+    },
+    {
+      "evidence_kind": "user-supplied-pdf-visual-reference",
+      "source_author": "Aaron Allston",
+      "local_pdf": "pdfs/Grand Duchy of Karameikos.pdf",
+      "pdf_sha256": "3f90c788cfe58b4cc0d411e7ed34d0b06984bfb700abdc73afba17250c6ec92c",
+      "name": "Order of the Griffon Walled Training Yard",
+      "source_type": "construction-component",
+      "locator": {
+        "pdf_page": 39,
+        "printed_page": 38,
+        "section": "Hall of the Order of the Griffon"
+      },
+      "source_note": "The order’s hall includes a walled enclosure to reduce the noise of training.",
+      "url": "https://www.dmsguild.com/product/16974/GAZ1-The-Grand-Duchy-of-Karameikos-Basic",
+      "armory_disposition": "2024-campaign-conversion"
+    },
+    {
+      "evidence_kind": "user-supplied-pdf-visual-reference",
+      "source_author": "Aaron Allston",
+      "local_pdf": "pdfs/Grand Duchy of Karameikos.pdf",
+      "pdf_sha256": "3f90c788cfe58b4cc0d411e7ed34d0b06984bfb700abdc73afba17250c6ec92c",
+      "name": "Teldon’s Guild Tower",
+      "source_type": "construction-component",
+      "locator": {
+        "pdf_page": 39,
+        "printed_page": 38,
+        "section": "Magicians’ Guild Hall"
+      },
+      "source_note": "The guildhall includes a tower used as Teldon’s residence and an adjacent school and laboratory.",
+      "url": "https://www.dmsguild.com/product/16974/GAZ1-The-Grand-Duchy-of-Karameikos-Basic",
+      "armory_disposition": "2024-campaign-conversion"
+    },
+    {
+      "evidence_kind": "user-supplied-pdf-visual-reference",
+      "source_author": "Aaron Allston",
+      "local_pdf": "pdfs/Grand Duchy of Karameikos.pdf",
+      "pdf_sha256": "3f90c788cfe58b4cc0d411e7ed34d0b06984bfb700abdc73afba17250c6ec92c",
+      "name": "Verge Stronghold",
+      "source_type": "structure",
+      "locator": {
+        "pdf_page": 59,
+        "printed_page": 58,
+        "section": "Sir Retameron Antonic"
+      },
+      "source_note": "Retameron built a stronghold at Verge and divides his time there and in Specularum.",
+      "url": "https://www.dmsguild.com/product/16974/GAZ1-The-Grand-Duchy-of-Karameikos-Basic",
+      "armory_disposition": "2024-campaign-conversion"
+    },
+    {
+      "name": "Marilenev Fur Bundle",
+      "source_type": "material",
+      "locator": {
+        "pdf_page": 4,
+        "printed_page": 3,
+        "section": "Modern Traladara"
+      },
+      "source_note": "Historically, Traladaran traders at Marilenev exchanged valuable furs for weapons, wine, and spirits. Bundle size and price are open for catalog appraisal.",
+      "url": "https://www.dmsguild.com/product/16974/GAZ1-The-Grand-Duchy-of-Karameikos-Basic",
+      "local_pdf": "pdfs/Grand Duchy of Karameikos.pdf",
+      "pdf_sha256": "3f90c788cfe58b4cc0d411e7ed34d0b06984bfb700abdc73afba17250c6ec92c",
+      "source_author": "Aaron Allston",
+      "evidence_kind": "user-supplied-pdf-visual-reference",
+      "regional_entity_id": "culture:traladaran",
+      "regional_role": "origin",
+      "regional_status": "original-page-verified",
+      "armory_disposition": "2024-campaign-conversion"
+    }
+  ],
+  "source_url": "https://www.dmsguild.com/product/16974/GAZ1-The-Grand-Duchy-of-Karameikos-Basic"
+}

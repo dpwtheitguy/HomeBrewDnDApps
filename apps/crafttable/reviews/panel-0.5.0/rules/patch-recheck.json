@@ -1,0 +1,81 @@
+{
+  "release": "Crafttable0.5.0/code8; companion0.4.386/code392",
+  "content_version": "2026-11-19.3",
+  "apk_sha256": "334a8f2b06d76807b9263707888507974617c47b5b630ee7c328afcc68e6ec91",
+  "companion_apk_sha256": "9c7100285dab2bf82d76bd26b8a91ec4d3503bbc5f43a7500ca39facacafab50",
+  "content_sha256": "6eed5af853adec3a6541d87685bb6ae48b22adcac7bdc9a55761189622f83a4f",
+  "method": "Targeted actualAPK/source comparison, newcard/rule inspection and isolated actualpackagedengine execution. NoAndroidinteraction.",
+  "checks": {
+    "completed": 135,
+    "rejected": 135,
+    "direct": 7,
+    "batch": 7,
+    "toolNegatives": 7,
+    "materialNegatives": 3,
+    "localTransferRejectedUnchanged": 5,
+    "crossRulesetNegatives": 2,
+    "protectedChassis": true,
+    "newShopLocalDesigns": 5
+  },
+  "issue_rechecks": [
+    {
+      "id": "RULES-SG-ROPE-LENGTH",
+      "status": "verified_fixed",
+      "resolution": "ActualpackagedRope summary, recipe/process and card explicitly identify50ft as campaign supply-unit convention while preserving canonical2024Rope identity/value/weight/use rules."
+    }
+  ],
+  "per_lens_verdicts": {
+    "Player": {
+      "verdict": "passed_with_limits",
+      "initial_report": "player.json",
+      "rechecked_findings": [
+        "RULES-SG-ROPE-LENGTH"
+      ],
+      "open_actionable_findings": []
+    },
+    "DM": {
+      "verdict": "passed_with_limits",
+      "initial_report": "dm.json",
+      "rechecked_findings": [
+        "RULES-SG-ROPE-LENGTH"
+      ],
+      "open_actionable_findings": []
+    },
+    "Rules Lawyer": {
+      "verdict": "passed_with_limits",
+      "initial_report": "rules-lawyer.json",
+      "rechecked_findings": [
+        "RULES-SG-ROPE-LENGTH"
+      ],
+      "open_actionable_findings": []
+    },
+    "BG3 Tabletop Enthusiast": {
+      "verdict": "passed_with_limits",
+      "initial_report": "bg3-tabletop-enthusiast.json",
+      "rechecked_findings": [
+        "RULES-SG-ROPE-LENGTH"
+      ],
+      "open_actionable_findings": []
+    },
+    "D&D 2024 Purist": {
+      "verdict": "passed_with_limits",
+      "initial_report": "dnd2024-purist.json",
+      "rechecked_findings": [
+        "RULES-SG-ROPE-LENGTH"
+      ],
+      "open_actionable_findings": []
+    },
+    "Legacy Converter": {
+      "verdict": "passed_with_limits",
+      "initial_report": "legacy-converter.json",
+      "rechecked_findings": [
+        "RULES-SG-ROPE-LENGTH"
+      ],
+      "open_actionable_findings": []
+    }
+  },
+  "limits": [
+    "All13featurefamilies retain original6lensreviewevidence. Patch recheck targets citedsourceissue and changedrender/card path; no new liveAndroidoperation by thisreviewer.",
+    "Fiveresearchproposals are comparators, not canonicalrequirements for authoredlauncherweight/loadrating/materials."
+  ]
+}

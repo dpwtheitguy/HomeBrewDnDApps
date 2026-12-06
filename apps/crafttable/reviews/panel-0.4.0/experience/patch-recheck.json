@@ -1,0 +1,173 @@
+{
+  "version": "0.4.1",
+  "serial": "emulator-5584",
+  "checks": [
+    "Empty plans explain next step rather than claiming instant alchemy",
+    "Expanded credits URLs wrap within actual320px layout and paragraph bounds",
+    "Every rendered Compare shops button is at least44px high",
+    "All sample action preserves filter and describes source without claiming mode change",
+    "All26 nativeBG3 recipe dialogs disclose known-recipe/out-of-combat/tabletop-approval limits",
+    "Ordinary and+1 shield cards require shield training",
+    "Firearm exception and exact settlement availability policy are visible"
+  ],
+  "credits_bounds": {
+    "layout": 320,
+    "scroll": 320,
+    "inner": 320,
+    "paragraphs": [
+      {
+        "width": 246,
+        "scroll": 246
+      }
+    ]
+  },
+  "compare_shop_heights": [
+    44,
+    44
+  ],
+  "bg3_recipe_checks": [
+    {
+      "id": "recipe:extract-rogues",
+      "ok": true
+    },
+    {
+      "id": "recipe:extract-mugwort",
+      "ok": true
+    },
+    {
+      "id": "recipe:extract-balsam",
+      "ok": true
+    },
+    {
+      "id": "recipe:extract-bullywug",
+      "ok": true
+    },
+    {
+      "id": "recipe:extract-mergrass",
+      "ok": true
+    },
+    {
+      "id": "recipe:brew-healing",
+      "ok": true
+    },
+    {
+      "id": "recipe:brew-greater-healing",
+      "ok": true
+    },
+    {
+      "id": "recipe:brew-antidote",
+      "ok": true
+    },
+    {
+      "id": "recipe:extract-hyena-ear",
+      "ok": true
+    },
+    {
+      "id": "recipe:extract-imp-patagium",
+      "ok": true
+    },
+    {
+      "id": "recipe:extract-acorn-truffle",
+      "ok": true
+    },
+    {
+      "id": "recipe:extract-autumncrocus",
+      "ok": true
+    },
+    {
+      "id": "recipe:extract-daggerroot",
+      "ok": true
+    },
+    {
+      "id": "recipe:extract-putrefied-tumour",
+      "ok": true
+    },
+    {
+      "id": "recipe:extract-bonecap",
+      "ok": true
+    },
+    {
+      "id": "recipe:brew-speed",
+      "ok": true
+    },
+    {
+      "id": "recipe:brew-invisibility",
+      "ok": true
+    },
+    {
+      "id": "recipe:brew-animal-speaking",
+      "ok": true
+    },
+    {
+      "id": "recipe:brew-mind-reading",
+      "ok": true
+    },
+    {
+      "id": "recipe:brew-feather-fall",
+      "ok": true
+    },
+    {
+      "id": "recipe:brew-oil-accuracy",
+      "ok": true
+    },
+    {
+      "id": "recipe:brew-oil-bane",
+      "ok": true
+    },
+    {
+      "id": "recipe:brew-basic-poison",
+      "ok": true
+    },
+    {
+      "id": "recipe:brew-simple-toxin",
+      "ok": true
+    },
+    {
+      "id": "recipe:extract-yellow-musk-creeper",
+      "ok": true
+    },
+    {
+      "id": "recipe:brew-superior-healing",
+      "ok": true
+    }
+  ],
+  "supplemental_checks": [
+    "Real+1Longsword start/log80hours awards one output and removes repeated-award controls",
+    "Firearm start blocked by ordinarySmith/Arcana; unlocked only with DM-approved firearm tool and Arcana",
+    "All final packaged UI/data/engine assets match current reviewed source byte for byte",
+    "Exact workshopJSON preserved across install-r from0.4.0 to0.4.1"
+  ],
+  "artifacts": {
+    "crafttable-0.4.1": "1f19ac2de4891ed5928ef7d84b63d125f8823e5d5a6950085d5d9a01b52c2feb",
+    "companion-0.4.385": "97390c79a40d3472eff149212ce8d59cffdb887cfe6085b0222ebfe88907b5a7"
+  },
+  "fixed_findings": [
+    "UX1:Compare shops44px",
+    "UX2:sample notice correctly describesBG3source while All staysselected",
+    "UX3:expandedcreditsURL wraps within320pxparagraph"
+  ],
+  "per_lens_final_verdicts": {
+    "Visual Presentation": {
+      "verdict": "passed for reviewed current-feature scope after targeted patch recheck",
+      "baseline_report": "experience/visual-presentation.json"
+    },
+    "Distracted Player": {
+      "verdict": "passed for reviewed current-feature scope after targeted patch recheck",
+      "baseline_report": "experience/distracted-player.json"
+    },
+    "Apprentice Crafter": {
+      "verdict": "passed for reviewed current-feature scope after targeted patch recheck",
+      "baseline_report": "experience/apprentice-crafter.json"
+    },
+    "Device & Platform Reviewer": {
+      "verdict": "passed for reviewed current-feature scope after targeted patch recheck",
+      "baseline_report": "experience/device-platform.json"
+    }
+  },
+  "limits": [
+    "Baseline13fullAndroidscenarios plus7experience groups,7regionalgroups and3guard/keyboardgroups ran on0.4.0; targeted7+4patchchecks on0.4.1. This is not a claim of every possible interaction.",
+    "PhysicalSM-T290, API23 runtime, TalkBack andiOS remain unverified. Android10/API29 WebView74 measured.",
+    "Per-lens source fidelity on all128recipes belongs to separate rules reviewers.",
+    "Unmodified user-visible5582 was not used for reviewfixtures."
+  ]
+}

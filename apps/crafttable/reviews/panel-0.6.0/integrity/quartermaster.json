@@ -1,0 +1,190 @@
+{
+  "personality": "Quartermaster",
+  "verdict": "passed_with_limits",
+  "release": "Crafttable0.6.0/code9; companion0.4.387/code393",
+  "content_version": "2026-11-19.4",
+  "review_execution": "One assigned read-only reviewer applied five distinct named integrity lenses.",
+  "apk_sha256": "b6b82ba6be74acd66fcda24267404ab98caf7e1e0a8315e3b89e9cdcf7e93a8b",
+  "content_sha256": "872221acae3e9b63ec7252489e7a59574dd55353626371ca25d4594f94c3979a",
+  "features": {
+    "discovery-filters": {
+      "status": "reviewed",
+      "method": "code inspection and isolated planner",
+      "reason": "Read combined rules view, recursive ingredient discovery/category/tool/time/Ready filters; all135positive/empty-negative craft routes still pass. Lens conclusion: Base quantity and fitting materials conserve; exact time and guide value units remain separate from purse debits. Current50armorstress and native2Mbudget are bounded rather than unlimited."
+    },
+    "ingredient-item-cards": {
+      "status": "reviewed",
+      "method": "packaged asset inspection",
+      "reason": "149offline cards retain canonical/local separation; modification rules render from definition/project snapshots rather than overwriting base armor; both governing and comparator sources are present. Lens conclusion: Base quantity and fitting materials conserve; exact time and guide value units remain separate from purse debits. Current50armorstress and native2Mbudget are bounded rather than unlimited."
+    },
+    "workshop-setup": {
+      "status": "reviewed",
+      "method": "code inspection and isolated fixtures",
+      "reason": "Smith’s Tools access/proficiency gates installation; Arcana is not silently imposed on this nonmagical job. Armor training is a use-rule prerequisite, not an installation prerequisite. Lens conclusion: Base quantity and fitting materials conserve; exact time and guide value units remain separate from purse debits. Current50armorstress and native2Mbudget are bounded rather than unlimited."
+    },
+    "inventory-protection": {
+      "status": "reviewed",
+      "method": "isolated packaged engine",
+      "reason": "All25baseprofiles conserve2owned suits as1stack+1namedinstance; protected/reserved armor and material checks reject immutably; metadata cannot flatten installed modifications into stack transfers. Lens conclusion: Base quantity and fitting materials conserve; exact time and guide value units remain separate from purse debits. Current50armorstress and native2Mbudget are bounded rather than unlimited."
+    },
+    "recursive-crafting-rules": {
+      "status": "reviewed",
+      "method": "isolated packaged engine",
+      "reason": "All135recipe positives/negatives and51upgrade routes pass. New modification consumes exact25smithing materials once; ordinary crafting remains independent. Lens conclusion: Base quantity and fitting materials conserve; exact time and guide value units remain separate from purse debits. Current50armorstress and native2Mbudget are bounded rather than unlimited."
+    },
+    "plans-gathering": {
+      "status": "reviewed",
+      "method": "isolated packaged engine",
+      "reason": "Saved-plan reservations exclude shared materials from installation and bases from personalization; competing crossbow goals still cannot double-reserve a chassis. Lens conclusion: Base quantity and fitting materials conserve; exact time and guide value units remain separate from purse debits. Current50armorstress and native2Mbudget are bounded rather than unlimited."
+    },
+    "timed-projects": {
+      "status": "reviewed",
+      "method": "isolated packaged engine",
+      "reason": "Ordinary output agreements survive updates; exact16h armor installation cannot complete early or twice; original terms and source links survive removed definitions. Lens conclusion: Base quantity and fitting materials conserve; exact time and guide value units remain separate from purse debits. Current50armorstress and native2Mbudget are bounded rather than unlimited."
+    },
+    "regional-daily-shops": {
+      "status": "reviewed",
+      "method": "isolated fixtures and code inspection",
+      "reason": "All11regional stock sources use local-date keyed purchase tracking;217dated offers reconcile, exhaust and reverse; global clock not changed. Lens conclusion: Base quantity and fitting materials conserve; exact time and guide value units remain separate from purse debits. Current50armorstress and native2Mbudget are bounded rather than unlimited."
+    },
+    "basket-pricing": {
+      "status": "reviewed",
+      "method": "isolated packaged engine",
+      "reason": "All217offers use the same per-item guide value; checkout/debit/stock/undo remain atomic.50gp installed appraisal increment is separate from25gp materials already consumed. Lens conclusion: Base quantity and fitting materials conserve; exact time and guide value units remain separate from purse debits. Current50armorstress and native2Mbudget are bounded rather than unlimited."
+    },
+    "history-undo": {
+      "status": "reviewed",
+      "method": "isolated packaged engine and source regression",
+      "reason": "Latest personalization/start/work/notes changes can be reversed safely; archived equipment deltas are summarized and nonundoable.50completed armor stress is bounded beneath the native2Mcharacter budget. Lens conclusion: Base quantity and fitting materials conserve; exact time and guide value units remain separate from purse debits. Current50armorstress and native2Mbudget are bounded rather than unlimited."
+    },
+    "save-restore-lifecycle": {
+      "status": "reviewed",
+      "method": "actual old APK fixture and packaged engine",
+      "reason": "Actual0.5.0v2save migrates once to3 with inventories/purse/plans/4-of-8hordinaryproject preserved; malformedv3graphs reject immutably. Nativev3arrayguard inspected, not exercised through device here. Lens conclusion: Base quantity and fitting materials conserve; exact time and guide value units remain separate from purse debits. Current50armorstress and native2Mbudget are bounded rather than unlimited."
+    },
+    "exchange-deep-links": {
+      "status": "reviewed",
+      "method": "isolated packaged engine and code inspection",
+      "reason": "All144mapped stack transfers preserve ownership and reject duplicates/wrongruleset; five local identities reject before debit. Namedarmor stays separate/nontransferable rather than losing modifications. Lens conclusion: Base quantity and fitting materials conserve; exact time and guide value units remain separate from purse debits. Current50armorstress and native2Mbudget are bounded rather than unlimited."
+    },
+    "about-sources-credits": {
+      "status": "reviewed",
+      "method": "packaged UI inspection",
+      "reason": "Central credits and source links remain; current modification comparison and2024grapple URLs are preserved in snapshotted terms. No device rendering operated by this reviewer. Lens conclusion: Base quantity and fitting materials conserve; exact time and guide value units remain separate from purse debits. Current50armorstress and native2Mbudget are bounded rather than unlimited."
+    },
+    "armor-customization": {
+      "status": "reviewed",
+      "method": "all25profile isolated packaged fixtures",
+      "reason": "One owned suit receives stable identity, label and notes; installation locks that instance, consumes25materials and after16h adds oneversioned modification. Base+1identity and notes survive interrupted JSONrestore and completion. Lens conclusion: Base quantity and fitting materials conserve; exact time and guide value units remain separate from purse debits. Current50armorstress and native2Mbudget are bounded rather than unlimited."
+    }
+  },
+  "findings": [],
+  "positive_controls": {
+    "all_135_recipes_allowed_and_unready_negative_controls": {
+      "status": "passed",
+      "evidence": "135 recipes: exact inputs, output quantity, negative rejection preserves original fixture."
+    },
+    "all_51_upgrades_cannot_double_claim_or_consume_reserved_chassis": {
+      "status": "passed",
+      "evidence": "51 exact output identities and owned chassis consumed after saved-plan allocation."
+    },
+    "universal_prices_checkout_conservation_and_stock_rollback": {
+      "status": "passed",
+      "evidence": "217 current-date offers reconciled, exhausted and reversed without partial change."
+    },
+    "date_stock_stable_across_intervening_dates": {
+      "status": "passed",
+      "evidence": "All eleven shops use stateless local-date fixtures; rollback does not clear date-keyed purchases."
+    },
+    "malformed_save_types_and_unknown_ids_rejected": {
+      "status": "passed",
+      "evidence": "9 rejected malformed fixture types/IDs."
+    },
+    "active_project_terms_survive_changed_recipe_requirements_duration_and_output": {
+      "status": "passed",
+      "evidence": "The old 80-hour one-longsword agreement survives a version2 nine-output one-hour content fixture."
+    },
+    "transfer_roundtrip_all144_mapped_identities_and_duplicates": {
+      "status": "passed",
+      "evidence": "144 mappings preserve one owner per quantity and reject duplicate receipt/wrong ruleset."
+    },
+    "physical_material_flag_nonempty_recipe_contract": {
+      "status": "passed",
+      "evidence": {
+        "declared": true,
+        "actualGate": true,
+        "readyWithoutConfirmation": false,
+        "expectedReady": false
+      }
+    },
+    "new_local_items_reject_transfer_before_any_debit": {
+      "status": "passed",
+      "evidence": "5 local definitions rejected without changing any ledger"
+    },
+    "new_kit_direct_and_recursive_paths_conserve_owned_components": {
+      "status": "passed",
+      "evidence": {
+        "direct_hours": 64,
+        "recursive_hours": 104,
+        "operations": 4,
+        "protected_material_rejected": true
+      }
+    },
+    "saved_kit_and_cultural_outputs_survive_recipe_removal": {
+      "status": "passed",
+      "evidence": "5 new output agreements survive recipe removal"
+    },
+    "two_saved_kit_goals_cannot_reserve_one_crossbow_twice": {
+      "status": "passed",
+      "evidence": "One owned crossbow reserved once; later goal rejected unchanged"
+    },
+    "all25_modifiable_armor_instances_preserve_identity_and_conserve_components": {
+      "status": "passed",
+      "evidence": {
+        "profiles": 25,
+        "owning_total_each": 2,
+        "unmodified_stack_each": 1,
+        "modified_instance_each": 1
+      }
+    },
+    "instance_isolation_reserved_parts_and_aggregate_transfer_do_not_flatten_modifications": {
+      "status": "passed",
+      "evidence": "Instances excluded from aggregate transfer; recipe-reserved or protected materials remain untouched."
+    },
+    "removed_and_changed_modifier_definitions_cannot_rewrite_existing_agreement": {
+      "status": "passed",
+      "evidence": "Original16h/rules/version/both sources preserved after definition removal."
+    },
+    "malformed_v3_equipment_and_completion_graphs_reject": {
+      "status": "passed",
+      "evidence": "6 malformedbackups rejectedwithoutmutation"
+    }
+  },
+  "old_apk_migration": {
+    "actual_old_apk_schema2_migration": "passed",
+    "ordinary_agreement_4_of_8_hours": "preserved",
+    "once_only_migration": "passed",
+    "reserved_base_exclusion": "passed",
+    "named_plus_one_pending_restore_completion": "passed",
+    "final_schema": 3
+  },
+  "limitations": [
+    "One reviewer applied five explicitly separate profile lenses; not five independent agents or human testers.",
+    "No emulator, physicaldevice, Android lifecycle or UI rendering interaction performed by this reviewer. Live Android evidence belongs to separate experience reviewers.",
+    "Backup JSON is editable bookkeeping, not authenticated multiplayer ownership enforcement.",
+    "The50armorinstallation stress is bounded under2Mcharacters; large multi-character workshops need future term-registry deduplication and native-storage budget work.",
+    "Future shared character/campaign IDs and instance-aware transport remain deferred; current stack transfer deliberately excludes customized armor."
+  ],
+  "evidence": [
+    "packaged-probe-results.json",
+    "packaged-migration-results.json",
+    "equipment-tests.txt"
+  ],
+  "lessons": {
+    "onboarding": "Add owned-instance/save-schema tests before exposing installed modifications; preserve base identity and snapshot exact effects/units.",
+    "reviewer": "Check whole-ledger conservation, removed definitions, completed-reference graph and nativebudget separately from source-gameplay fidelity.",
+    "regression": "All25armorprofiles; v2actualAPK migration; duplicate completion/start, reservedcomponents, unsupportedflattransfers and latest-history rollback."
+  },
+  "current_release_verdict": "ready in reviewed scope",
+  "future_integration_verdict": "instance/data seam ready for incremental integration; shared owner namespaces, normalized agreement registry and instance transfer protocol remain deferred"
+}

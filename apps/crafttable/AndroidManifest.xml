@@ -1,0 +1,13 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="org.kahns.crafttable" android:versionCode="11" android:versionName="0.7.0">
+    <permission android:name="org.kahns.permission.SHARED_CONTENT" android:protectionLevel="signature"/>
+    <uses-permission android:name="org.kahns.permission.SHARED_CONTENT"/>
+    <uses-sdk android:minSdkVersion="23" android:targetSdkVersion="34"/>
+    <queries><package android:name="org.completeguide.armory"/></queries>
+    <application android:label="Kahn’s Crafttable" android:theme="@style/ArmoryTheme" android:icon="@mipmap/ic_launcher" android:roundIcon="@mipmap/ic_launcher" android:allowBackup="true" android:usesCleartextTraffic="false">
+        <provider android:name="org.kahns.content.ContentPackProvider" android:authorities="org.kahns.crafttable.content" android:exported="true" android:readPermission="org.kahns.permission.SHARED_CONTENT"/>
+        <activity android:name=".MainActivity" android:label="Crafttable" android:exported="true" android:launchMode="singleTask" android:configChanges="orientation|screenSize|keyboardHidden">
+            <intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter>
+            <intent-filter><action android:name="android.intent.action.VIEW"/><category android:name="android.intent.category.DEFAULT"/><category android:name="android.intent.category.BROWSABLE"/><data android:scheme="crafttable" android:host="recipe"/></intent-filter>
+        </activity>
+    </application>
+</manifest>

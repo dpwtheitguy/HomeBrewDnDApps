@@ -1,0 +1,207 @@
+{
+  "source": "https://www.dndbeyond.com/sources/dnd/toa",
+  "records": {
+    "tomb-annihilation:1dce3bc04287055f": {
+      "summary": "Chultan thrusting weapon. Deals 1d8 piercing and can be thrown 10/30 ft. Sap applies if you have unlocked its Weapon Mastery.",
+      "legacy": "Chultan simple melee weapon with 1d8 piercing damage, the Thrown property and a 10/30-foot range. Ekene-Afa sells yklwas for 1 gp. Her inventory includes obsidian-tipped versions.",
+      "rules_source": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+      "legacy_rules_source": "https://www.dndbeyond.com/equipment?page=40",
+      "changes": "Preserved the published Yklwa rules and added Sap as an optional 2024 adaptation. D&D Beyond lists the weight as 2 lb. Chultan origin has no effect on proficiency.",
+      "price_basis": "1 gp is the published Port Nyanzaru price. The app applies the standard merchant estimate to buy and sell quotes.",
+      "base_value_status": "source-reported-verified",
+      "price_method": "source-retail",
+      "value_gp": "1",
+      "icon": "spear",
+      "tags": [
+        "category:weapon",
+        "property:melee"
+      ],
+      "rarity": null,
+      "culture_ids": [
+        "chultan"
+      ],
+      "mechanics": {
+        "source_fields": {
+          "weight": 2,
+          "category": "weapon"
+        },
+        "weapon": {
+          "name": "Yklwa",
+          "damage_dice": "1d8",
+          "damage_type": "piercing",
+          "is_simple": true,
+          "is_improvised": false,
+          "range": 10,
+          "long_range": 30,
+          "distance_unit": "ft"
+        },
+        "properties": [
+          {
+            "assignment": {
+              "detail": null,
+              "document": "srd-2024",
+              "property": "srd-2024_sap-mastery",
+              "weapon": "yklwa"
+            },
+            "property": {
+              "desc": "If you hit a creature with this weapon, that creature has Disadvantage on its next attack roll before the start of your next turn.",
+              "document": "srd-2024",
+              "name": "Sap",
+              "type": "Mastery"
+            }
+          },
+          {
+            "assignment": {
+              "detail": "Range 10/30",
+              "document": "srd-2024",
+              "property": "srd-2024_thrown-wp",
+              "weapon": "yklwa"
+            },
+            "property": {
+              "desc": "If a weapon has the Thrown property, you can throw the weapon to make a ranged attack, and you can draw that weapon as part of the attack. If the weapon is a Melee weapon, use the same ability modifier for the attack and damage rolls that you use for a melee attack with that weapon.",
+              "document": "srd-2024",
+              "name": "Thrown",
+              "type": null
+            }
+          }
+        ]
+      },
+      "fields": {
+        "Damage": "1d8 + Strength modifier piercing, in melee or when thrown.",
+        "Attack roll": "d20 + Strength modifier + Proficiency Bonus if proficient.",
+        "Range": "Melee reach 5 ft. Thrown 10/30 ft. Attacks beyond 10 ft. have Disadvantage. Maximum thrown range 30 ft.",
+        "Activation": "One weapon attack. You can draw the Yklwa as part of the thrown attack.",
+        "Training": "Simple melee weapon.",
+        "Properties": "Thrown. Wielded in one hand.",
+        "Weapon Mastery": "Sap, a 2024 adaptation. With mastery unlocked for this weapon, a hit gives the creature Disadvantage on its next attack roll before the start of your next turn.",
+        "Weight": "2 lb.",
+        "Attunement": "None.",
+        "Crafting": "2024 estimate for a steel-tipped yklwa: 1 workday, 5 sp in materials, and proficiency with Smith’s Tools. The DM sets tools and materials for a stone-tipped version.",
+        "Acquisition": "Sold by Ekene-Afa in Port Nyanzaru. The yklwa is a traditional Chultan weapon.",
+        "Creative use": "Throw it at an enemy threatening an exposed ally. With Sap unlocked, a hit can hinder that enemy’s next attack."
+      },
+      "name": "Yklwa",
+      "page": 32,
+      "source_page": "https://online.anyflip.com/tqblu/jphj/files/basic-html/page33.html"
+    },
+    "tomb-annihilation:ae15f405f39415d6": {
+      "summary": "+1 battleaxe that floats on liquids and gives you Advantage on Strength (Athletics) checks to swim while you carry it.",
+      "legacy": "A dwarven +1 battleaxe found in Tinder’s hoard. Dethek runes spell its name. It floats on liquids and helps its bearer swim. The Adventurers League lists Bob as uncommon.",
+      "rules_source": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+      "legacy_rules_source": "https://media.dndbeyond.com/compendium-images/ddal/reference-docs/03-2024/d%26d-adventurers-league-adaptation-guides-v2.4.pdf",
+      "changes": "Retained the enhancement, flotation, and swimming benefit. The 2024 Battleaxe supplies its weight, Versatile dice, and Topple mastery.",
+      "price_basis": "400 gp for the 2024 uncommon-magic benchmark plus 10 gp for the Battleaxe. The adventure gives no sale price for Bob.",
+      "value_gp": "410",
+      "rarity": "uncommon",
+      "icon": "axe",
+      "base_item_id": "open5e-srd-2024:srd-2024_battleaxe",
+      "mechanics": {
+        "source_fields": {
+          "weight": 4,
+          "category": "weapon"
+        },
+        "weapon": {
+          "name": "Battleaxe",
+          "damage_dice": "1d8",
+          "damage_type": "slashing",
+          "is_simple": false,
+          "is_improvised": false
+        },
+        "properties": [
+          {
+            "assignment": {
+              "detail": null,
+              "document": "srd-2024",
+              "property": "srd-2024_topple-mastery",
+              "weapon": "srd-2024_battleaxe"
+            },
+            "property": {
+              "desc": "If you hit a creature with this weapon, you can force the creature to make a Constitution saving throw (DC 8 plus the ability modifier used to make the attack roll and your Proficiency Bonus). On a failed save, the creature has the Prone condition.",
+              "document": "srd-2024",
+              "name": "Topple",
+              "type": "Mastery"
+            }
+          },
+          {
+            "assignment": {
+              "detail": "1d10",
+              "document": "srd-2024",
+              "property": "srd-2024_versatile-wp",
+              "weapon": "srd-2024_battleaxe"
+            },
+            "property": {
+              "desc": "A Versatile weapon can be used with one or two hands. A damage value in parentheses appears with the property. The weapon deals that damage when used with two hands to make a melee attack.",
+              "document": "srd-2024",
+              "name": "Versatile",
+              "type": null
+            }
+          }
+        ]
+      },
+      "fields": {
+        "Damage": "1d8 + Strength modifier + 1 slashing with one hand. Versatile: 1d10 + Strength modifier + 1 slashing with two hands.",
+        "Attack roll": "d20 + Strength modifier + 1, plus Proficiency Bonus if proficient.",
+        "Range": "Melee reach 5 ft.",
+        "Activation": "The +1 applies on attacks with Bob. The swimming benefit applies while you carry it. Bob floats whenever placed or dropped in liquid.",
+        "Training": "Martial melee weapon.",
+        "Properties": "Versatile (1d10).",
+        "Weapon Mastery": "Topple with mastery unlocked for Battleaxe. On a hit, you can force a Constitution save (DC 8 + Strength modifier + Proficiency Bonus). Failure makes the target Prone.",
+        "Special powers": "Advantage on Strength (Athletics) checks to swim while carrying Bob. This does not grant a Swim Speed.",
+        "Weight": "4 lb.",
+        "Attunement": "None.",
+        "Crafting": "For a DM-approved reproduction, the 2024 uncommon benchmark is 10 workdays and 200 gp in materials plus a Battleaxe. Requires Arcana and Smith’s Tools proficiency.",
+        "Acquisition": "Part of the red dragon Tinder’s hoard in Wyrmheart Mine, Chult.",
+        "Creative use": "Have the strongest swimmer take Bob when crossing a current. If dropped into the water, Bob stays on the surface, where it may still drift."
+      },
+      "name": "Bob",
+      "page": 89,
+      "source_page": "https://online.anyflip.com/tqblu/jphj/files/basic-html/page90.html",
+      "price_rules_source": "https://www.dndbeyond.com/sources/dnd/br-2024/magic-items"
+    },
+    "tomb-annihilation:9d8f64321a04877b": {
+      "summary": "Rare cursed plate. +5 Initiative unless Incapacitated and no Stealth penalty from the armor. Putting it on or taking it off triggers a DC 15 Constitution save against 10d10 + 45 poison damage, half on success.",
+      "legacy": "Chitin plate made from a giant scorpion. Grants +5 Initiative unless Incapacitated and removes the armor drawbacks for Stealth and extreme-heat saves. The cursed donning and doffing save deals 10d10 + 45 poison damage on failure, half on success. Only Wish removes the curse from the armor.",
+      "rules_source": "https://www.dndbeyond.com/sources/dnd/br-2024/magic-items",
+      "changes": "Preserved the published powers and curse, including both triggers. Used the 2024 plate chassis for AC, Strength, training, weight and donning or doffing time. The armor does not impose the plate penalties specified by the item.",
+      "price_basis": "4,000 gp for the 2024 rare-magic benchmark plus 1,500 gp for Plate Armor. The curse makes actual availability and negotiated prices campaign dependent.",
+      "value_gp": "5500",
+      "rarity": "rare",
+      "icon": "heavy-armor",
+      "requires_attunement": true,
+      "base_item_id": "open5e-srd-2024:srd-2024_plate-armor",
+      "tags": [
+        "property:cursed"
+      ],
+      "mechanics": {
+        "source_fields": {
+          "weight": 65,
+          "category": "armor"
+        },
+        "armor": {
+          "name": "Plate Armor",
+          "ac_base": 18,
+          "ac_add_dexmod": false,
+          "ac_cap_dexmod": null,
+          "strength_score_required": 15,
+          "grants_stealth_disadvantage": false
+        }
+      },
+      "fields": {
+        "Armor class": "18. Dexterity does not modify this AC.",
+        "Training": "Heavy armor. Strength 15 avoids the 10 ft. Speed reduction.",
+        "Activation": "Passive benefits while attuned and wearing it. Donning takes 10 minutes and doffing takes 5 minutes.",
+        "Special powers": "+5 to Initiative unless Incapacitated. The armor imposes no Disadvantage on Dexterity (Stealth) checks or saves against extreme heat.",
+        "Curse": "Every time you don or doff the armor, make a DC 15 Constitution save. Take 10d10 + 45 poison damage on failure or half on success. The trigger is donning or doffing, regardless of attunement.",
+        "Ending the curse": "Only Wish removes the curse from the armor itself. Ending attunement does not remove the armor’s donning or doffing trigger.",
+        "Attunement": "Required. No class restriction in the item description.",
+        "Weight": "65 lb. from the 2024 plate chassis.",
+        "Crafting": "No recipe in the adventure. If the DM approves reproduction, use the 2024 rare benchmark of 50 workdays and 2,000 gp plus the base suit. Use Arcana and the tool proficiency the DM assigns for chitin plate.",
+        "Acquisition": "Appendix C identifies the item. The Tomb of the Nine Gods has a wearer in area 50.",
+        "Creative use": "A poison-resistant scout can plan to wear the armor throughout an expedition to benefit from quiet movement in heavy armor. Arrange for both dangerous armor changes."
+      },
+      "name": "Scorpion Armor",
+      "page": 208,
+      "source_page": "https://online.anyflip.com/tqblu/jphj/files/basic-html/page209.html"
+    }
+  }
+}

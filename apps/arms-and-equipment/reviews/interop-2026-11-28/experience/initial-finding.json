@@ -1,0 +1,11 @@
+{
+  "id": "UX-UNSUPPORTED-BAG-001",
+  "severity": "P3",
+  "affected_id": "bg3-wiki:10185",
+  "name": "Shield of Devotion",
+  "build": "Armory companion0.4.388/code394",
+  "evidence": "outputs/armory-crafttable-interop-2026-11-28/experience/unsupported-initial.json",
+  "finding": "An unsupported selected item is offered an ownership adjustment that can only fail. Native rejection safely preserves the bag byte-for-byte, but support should be explained before offering Set owned quantity.",
+  "status": "confirmed_original_build",
+  "proposed_fix": "Expose native supportsWorkshopItem(id), then gate unsupported selected-item adjustment controls and show an explicit installed-pack limitation."
+}

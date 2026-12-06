@@ -1,0 +1,231 @@
+{
+  "personality": "D&D Schema Expert",
+  "verdict": "passed_with_limits",
+  "scope": "Exact packaged shared-content schema, source preservation, variants, values, mappings, future extension seams; no independent Android interaction.",
+  "armory_version": "0.5.0/code396",
+  "crafttable_version": "0.7.0/code11",
+  "armory_apk_sha256": "4449cedfee47adfdb452a92a30a692db17d32944c456b9b11862b53cb156d89e",
+  "crafttable_apk_sha256": "25fcd0354a45319ff62dc75ce455feb2af80df2bed581909f030a2fa0749f0e7",
+  "database_sha256": "a3fd26ced895e9f955cc70663e4ee89d8b4e9509af61dd8bb114cdcc10c13de7",
+  "content_version": "1.2e5c08851c276dd162dea004",
+  "package_checks": {
+    "status": "equal_and_manifest_verified",
+    "method": "Read actualtwo APKassets/nestedZIP/manifest/digest; not Androidinteraction",
+    "artifacts": [
+      {
+        "path": "outputs/arms-and-equipment-guide-debug.apk",
+        "apk_sha256": "4449cedfee47adfdb452a92a30a692db17d32944c456b9b11862b53cb156d89e",
+        "database_sha256": "a3fd26ced895e9f955cc70663e4ee89d8b4e9509af61dd8bb114cdcc10c13de7",
+        "content_version": "1.2e5c08851c276dd162dea004",
+        "loose_json_documents": [],
+        "domain_counts": {
+          "crafting_items": 156,
+          "documents": 72,
+          "items": 3352,
+          "mappings": 144,
+          "merchants": 12,
+          "offline_cards": 149,
+          "processes": 135,
+          "recipes": 135,
+          "shops": 11,
+          "unresolved_entity_refs": 0,
+          "variants": 6
+        }
+      },
+      {
+        "path": "outputs/kahns-crafttable-debug.apk",
+        "apk_sha256": "25fcd0354a45319ff62dc75ce455feb2af80df2bed581909f030a2fa0749f0e7",
+        "database_sha256": "a3fd26ced895e9f955cc70663e4ee89d8b4e9509af61dd8bb114cdcc10c13de7",
+        "content_version": "1.2e5c08851c276dd162dea004",
+        "loose_json_documents": [],
+        "domain_counts": {
+          "crafting_items": 156,
+          "documents": 72,
+          "items": 3352,
+          "mappings": 144,
+          "merchants": 12,
+          "offline_cards": 149,
+          "processes": 135,
+          "recipes": 135,
+          "shops": 11,
+          "unresolved_entity_refs": 0,
+          "variants": 6
+        }
+      }
+    ],
+    "identical_database_bytes": true
+  },
+  "database_checks": {
+    "personality": "D&D Schema Expert",
+    "verdict": "passed_database_semantics_runtime_pending",
+    "method": "Independent directSQLite/sourcearchive/approvedcard checks; did not call builder validation to derive expected answers.",
+    "content_version": "1.2e5c08851c276dd162dea004",
+    "database_sha256": "a3fd26ced895e9f955cc70663e4ee89d8b4e9509af61dd8bb114cdcc10c13de7",
+    "counts": {
+      "items": 3352,
+      "crafting": 156,
+      "maps": 144,
+      "recipes": 135,
+      "processes": 135,
+      "shops": 11,
+      "variants": 6
+    },
+    "offline_cards": 149,
+    "source_rows_exact": 3352,
+    "source_documents_exact": true,
+    "universal_index_parity": true,
+    "family_quote_null_and_magical": true,
+    "six_variants_source_semantics": true,
+    "known_world_closed_without_rawmutation": true,
+    "limitations": [
+      "FinaltwoAPKbytes/nativeconsumer/renderedUI/update-savecompatibility stillpending."
+    ]
+  },
+  "source_varies_checks": {
+    "passed": true,
+    "source_declared_varies": 4,
+    "authored_overlay_varies": 1,
+    "no_additional_quote_policy_changes": true,
+    "records": [
+      {
+        "id": "open5e-srd-2024:srd-2024_horn-of-valhalla",
+        "name": "Horn of Valhalla",
+        "raw_rarity": "varies",
+        "rarity_mode": "varies",
+        "quote_status": "reference_value",
+        "prepared_rarity": "Varies",
+        "rarity_key": "varies"
+      },
+      {
+        "id": "open5e-srd-2024:srd-2024_ioun-stone",
+        "name": "Ioun Stone",
+        "raw_rarity": "varies",
+        "rarity_mode": "varies",
+        "quote_status": "reference_value",
+        "prepared_rarity": "Varies",
+        "rarity_key": "varies"
+      },
+      {
+        "id": "open5e-srd-2024:srd-2024_potion-of-giant-strength",
+        "name": "Potion of Giant Strength",
+        "raw_rarity": null,
+        "rarity_mode": "varies",
+        "quote_status": "requires_variant",
+        "prepared_rarity": "Varies",
+        "rarity_key": "varies"
+      },
+      {
+        "id": "open5e-srd-2024:srd-2024_potions-of-healing",
+        "name": "Potions of Healing",
+        "raw_rarity": "varies",
+        "rarity_mode": "varies",
+        "quote_status": "reference_value",
+        "prepared_rarity": "Varies",
+        "rarity_key": "varies"
+      },
+      {
+        "id": "open5e-srd-2024:srd-2024_spell-scroll",
+        "name": "Spell Scroll",
+        "raw_rarity": "varies",
+        "rarity_mode": "varies",
+        "quote_status": "reference_value",
+        "prepared_rarity": "Varies",
+        "rarity_key": "varies"
+      }
+    ]
+  },
+  "checks": [
+    "Both actual APKs embed byte-identical sharedDB and matching inner/outer manifests; no duplicated looseJSON content assets.",
+    "All3352original source rows and supplements are byte-preserved; effective data does not overwrite source transcripts.",
+    "Current156craftdefinitions/144mappings/135recipes/processes/11shops/149offlinecards retain exact source identity and rule/unit boundaries.",
+    "SixGiantStrength variants preserve exactscores,rarities,durations,source links and guideestimates; parent is magical/varies, requireschoice and has no scalarquote.",
+    "Both price/budget indices agree with effective universalguidecp; legacybuy/sellmetadata remains separate.",
+    "Fourrawsource-varies families plus authoredGiant overlay remainvaries with correctly normalizedpreparedrarity; no otherquote-policy changes.",
+    "KnownWorld reference closes againstexistingcanonicalregistry while preserving frozentaxonomy.",
+    "Shareddatabase excludes mutableuser inventory/notes/custominstances/receipts and stores source-backed definitions only.",
+    "Class/species/background/feat/proficiency and effect/action/spell extensions are explicitly extension-seam domains; no falseclaimallclasses/mechanicsimplemented.",
+    "BothAPKsshared content JS/CSS bytes match; source/runtime consumption semantics are tested separately by root."
+  ],
+  "tests": {
+    "shared_content_tests": 39,
+    "failed": 0,
+    "independent_semantic_tests": 19
+  },
+  "issue_rechecks": [
+    {
+      "id": "SCHEMA-001",
+      "status": "verified_fixed",
+      "scope": "packagedDB/sourcecontract",
+      "evidence": "ConcreteGiantStrength family/variants andnullscalarquote verified."
+    },
+    {
+      "id": "SCHEMA-002",
+      "status": "verified_fixed",
+      "scope": "packagedDB/sourcecontract",
+      "evidence": "Effective magical/varies classification without sourceoverwrite verified."
+    },
+    {
+      "id": "SCHEMA-003",
+      "status": "verified_fixed",
+      "scope": "packagedDB/sourcecontract",
+      "evidence": "KnownWorldreferentialclosure andsourceprovenance verified."
+    },
+    {
+      "id": "SCHEMA-004",
+      "status": "verified_fixed",
+      "scope": "packagedDB/sourcecontract",
+      "evidence": "Semanticprojection/variantparentruleset guards plusmutationtests verified."
+    },
+    {
+      "id": "SCHEMA-005",
+      "status": "verified_fixed",
+      "scope": "packagedDB/sourcecontract",
+      "evidence": "Universalguidepriceindex parity across3352rows verified."
+    },
+    {
+      "id": "SCHEMA-006",
+      "status": "verified_fixed",
+      "scope": "packagedDB/sourcecontract",
+      "evidence": "RawsourceVariesclassification preserved case-insensitively; all5preparedfamilies verified."
+    }
+  ],
+  "open_schema_findings": [],
+  "future_recommendations": [
+    "Onboardadditional mixed-rarity familyvariants explicitly before claiming their subtype pricing/recipes complete; currentpatch deliberately changes nootherfamilyquote policies.",
+    "Future class/effect modules should declare optional per-domain capability/schema versions to avoid making unusednewmoduledata imply oldArmory engine support.",
+    "Keep fullcontentfreshness distinct from identity/ruleset/unit compatibility for pending project/receipt migrations."
+  ],
+  "evidence": [
+    {
+      "path": "outputs/shared-db-2026-11-28/schema/package-byte-recheck.json",
+      "sha256": "3d2471fec62070e1b52ee23ddd8f141c03d612468cc604930a8d9ccf5f2f627a"
+    },
+    {
+      "path": "outputs/shared-db-2026-11-28/schema/final-database-results.json",
+      "sha256": "0ff2137df88b0386b7c2be664d8cd3a5b810beddce536cc656f8b7b8050328cf"
+    },
+    {
+      "path": "outputs/shared-db-2026-11-28/schema/source-varies-final.json",
+      "sha256": "c593bab5e87dc00926164fe4cbde5950a41facc9d97e995dd516a216e1fde0bd"
+    },
+    {
+      "path": "outputs/shared-db-2026-11-28/schema/current-final-tests.log",
+      "sha256": "4bb0ca81aedc4acc8fddc74402f835553cf24cbfaa4b52b0b77066cfc7ece92f"
+    },
+    {
+      "path": "outputs/shared-db-2026-11-28/schema/rarity-mode-tests.log",
+      "sha256": "ea2f16c0c223a423bd3f6b653f0368c40311a6ece654effa042c5955e2df8636"
+    },
+    {
+      "path": "shared/content/item-variants.json",
+      "sha256": "4470f1d41e47c82755b65cf7c3795a7d4a622db60c81f16b8f31360fee3c1edb"
+    }
+  ],
+  "limits": [
+    "This reviewer executed source/SQLite/package/isolatedtests and primary-source checks, not emulator interaction.",
+    "Root is separately rerunning latest native import/update/save/transfer andmassivecard/UI regression; this verdict does not inventthose results.",
+    "No newcharacter engine,fullygeneric effect composer,fullsourcebook completeness orphysicalSM-T290/API23/TalkBack/iOS certification.",
+    "Rawsource preservation doesnot certifyeveryold3352gameplayclaim againstfreshprimarysource reading.",
+    "The otherrawVariesfamilies retainexistingquote policies; theirfulltypedvariant onboarding is futurework."
+  ]
+}

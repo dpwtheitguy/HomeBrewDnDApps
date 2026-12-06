@@ -1,0 +1,1542 @@
+{
+  "reviewer": "Rules Lawyer",
+  "review_method": "One reviewer explicitly adopted this named lens; role reports are distinct perspectives, not a claim of five independent humans or live Android sessions.",
+  "release": "Crafttable0.4.0/code6; Armory companion0.4.384/code390",
+  "content_version": "2026-11-19.1",
+  "apk_evidence": "a8e58439d91b6e9ffe19c9bd3f451119d2ba44eecfa20e913e7082e112e06906",
+  "scope": {
+    "items": 149,
+    "recipes": 128,
+    "enhancements": 51,
+    "bg3_recipes": 26,
+    "tabletop_recipes": 102,
+    "offline_cards": 142,
+    "feature_areas": 13
+  },
+  "initial_verdict": "failed pending cited corrections",
+  "feature_dispositions": [
+    {
+      "feature": "discovery/filters",
+      "initial_disposition": "passed within inspection/isolated-engine scope",
+      "evidence": "Read renderRecipes/matchesRules/ingredientNames; recipe/category/tool/time and owned-only filtering. Existing regression tests cover All as view only. No new live Android interaction by this reviewer.",
+      "findings": [],
+      "runtime_limit": "No new live device operation by this reviewer."
+    },
+    {
+      "feature": "ingredient/item cards",
+      "initial_disposition": "failed",
+      "evidence": "Inspected142 packaged card keys and all13 finished BG3 card texts, plus +1 weapon/armor/Shield families. Confirmed actual Shield training omission.",
+      "findings": [
+        "RULES-SHIELD-TRAINING"
+      ],
+      "runtime_limit": "No new live device operation by this reviewer."
+    },
+    {
+      "feature": "setup",
+      "initial_disposition": "failed",
+      "evidence": "Read renderSettings/settingsPatch and engine requirements. Missing requirements reject every affected source path; API confirmation tested by root, not independently here.",
+      "findings": [
+        "RULES-FIREARM-TOOL"
+      ],
+      "runtime_limit": "No new live device operation by this reviewer."
+    },
+    {
+      "feature": "inventory/protection",
+      "initial_disposition": "passed within inspection/isolated-engine scope",
+      "evidence": "Isolated controls reject protected Longsword chassis. Read setQuantity/setProtected and reserved transfer checks; manual inventory edits are labeled in history.",
+      "findings": [],
+      "runtime_limit": "No new live device operation by this reviewer."
+    },
+    {
+      "feature": "recursive crafting/rules",
+      "initial_disposition": "failed",
+      "evidence": "Isolated controls completed all128 recipes from their installed raw dependency closure; all128 empty cases rejected without input-state mutation. Reviewed official crafting/tool/cost/time tables and pinned BG3 extraction/brew recipes.",
+      "findings": [
+        "RULES-FIREARM-TOOL",
+        "RULES-BG3-PROCESS-LIMITS"
+      ],
+      "runtime_limit": "No new live device operation by this reviewer."
+    },
+    {
+      "feature": "plans/gathering",
+      "initial_disposition": "passed within inspection/isolated-engine scope",
+      "evidence": "Read planAll/craftSavedPlan and plan UI. Existing engine cases cover ordered reservations, no phantom ingredients, and substitutions; root provides separate Android evidence.",
+      "findings": [],
+      "runtime_limit": "No new live device operation by this reviewer."
+    },
+    {
+      "feature": "projects",
+      "initial_disposition": "passed within inspection/isolated-engine scope",
+      "evidence": "All102 tabletop routes exercised to completion in isolated engine controls.51 enhancement routes also tested missing proficiency, no early award, and award-once. Read snapshot process UI and recipe-version retention.",
+      "findings": [],
+      "runtime_limit": "No new live device operation by this reviewer."
+    },
+    {
+      "feature": "regional/date shops",
+      "initial_disposition": "passed within inspection/isolated-engine scope",
+      "evidence": "Read geography AND rules-mode intersection, deterministic local-date stock and purchase keys. Existing regional UAT is historical evidence, not a new live persona action.",
+      "findings": [],
+      "runtime_limit": "No new live device operation by this reviewer."
+    },
+    {
+      "feature": "basket/prices",
+      "initial_disposition": "passed within inspection/isolated-engine scope",
+      "evidence": "Read offer/quote/checkout price identity and fixed unit price function.31 existing engine tests include universal source-value pricing and all-or-nothing checkout.",
+      "findings": [],
+      "runtime_limit": "No new live device operation by this reviewer."
+    },
+    {
+      "feature": "history/undo",
+      "initial_disposition": "passed within inspection/isolated-engine scope",
+      "evidence": "Read latest-unchanged transaction gate, immutable snapshots and nonundoable transfers. Existing engine cases include correction accounting and archived-history protection.",
+      "findings": [],
+      "runtime_limit": "No new live device operation by this reviewer."
+    },
+    {
+      "feature": "save/restore/lifecycle",
+      "initial_disposition": "passed within inspection/isolated-engine scope",
+      "evidence": "Read migrate/validate, native expected-revision persistence and restore confirmation. No lifecycle device interaction assigned; code/test scope only, OS-lifecycle runtime remains unverified by this reviewer.",
+      "findings": [],
+      "runtime_limit": "No new live device operation by this reviewer."
+    },
+    {
+      "feature": "exchange/deep links",
+      "initial_disposition": "passed within inspection/isolated-engine scope",
+      "evidence": "Read stable canonical-ID+ruleset transfer matching, supported-companion minimum check, debit/receipt/resend and receiving duplicate guards. No live native exchange performed by this reviewer.",
+      "findings": [],
+      "runtime_limit": "No new live device operation by this reviewer."
+    },
+    {
+      "feature": "about/source/credits",
+      "initial_disposition": "passed within inspection/isolated-engine scope",
+      "evidence": "Inspected actual APK attribution payload and centralized credit rendering; per-item source links retained and no per-card licensing panel.",
+      "findings": [],
+      "runtime_limit": "No new live device operation by this reviewer."
+    }
+  ],
+  "findings": [
+    {
+      "id": "RULES-SHIELD-TRAINING",
+      "severity": "P1",
+      "classification": "observed packaged rule omission",
+      "roles": [
+        "Player",
+        "DM",
+        "Rules Lawyer",
+        "D&D 2024 Purist"
+      ],
+      "affected_ids": [
+        "srd:shield",
+        "srd:shield-plus-1"
+      ],
+      "initial_state": "Read a packaged Shield or Shield+1 card as a character without Shield training.",
+      "actions": "Inspect the item and apply the stated holding-only AC benefit.",
+      "expected": "Shield training is required for the normal shield AC benefit; the +1 card must preserve the qualification rather than imply that any holder gets +3 AC.",
+      "actual": "Shield use says hold shield to gain its AC bonus and omits the training prerequisite; both summaries omit training.",
+      "evidence": "initial-apk-evidence.json captures the packaged Shield+1 sections.",
+      "source": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment#ArmorTraining",
+      "source_locator": "Armor Training > Shield: gain AC benefit only with training.",
+      "lesson": {
+        "onboarding": "Inherited item handling must include type-specific training restrictions; a subtype cannot use the suit-of-armor restriction as a substitute.",
+        "reviewer": "Read both the trained and untrained Shield case on the actual final card and summary.",
+        "regression": "Assert Shield and Shield+1 cards and summaries require Shield training, retain +2/+3, and do not assign absolute AC3."
+      }
+    },
+    {
+      "id": "RULES-FIREARM-TOOL",
+      "severity": "P2",
+      "classification": "observed source assignment error",
+      "roles": [
+        "DM",
+        "Rules Lawyer",
+        "D&D 2024 Purist"
+      ],
+      "affected_ids": [
+        "recipe:enchant-pistol",
+        "recipe:enchant-musket"
+      ],
+      "initial_state": "Own a mundane Pistol or Musket, 200gp materials, Arcana and Smith’s Tools only.",
+      "actions": "Plan the +1 enhancement.",
+      "expected": "Flag the source-table gap and require an explicit DM-approved firearm enchanting tool route; the ordinary firearm route remains Tinker’s Tools.",
+      "actual": "Onboarding silently replaces Tinker’s Tools with Smith’s Tools and presents it as canonical. Smith’s crafting entry covers melee weapons, not firearms.",
+      "source": "https://www.dndbeyond.com/sources/dnd/br-2024/magic-items#CraftingMagicItems",
+      "source_locator": "Magic Item Tools Weapon row together with Equipment Smith’s Tools/Tinker’s Tools craft entries.",
+      "evidence": "Initial packaged recipes and scripts/onboard_crafting_plus_one.py substitution.",
+      "lesson": {
+        "onboarding": "Validate the selected magic-tool route against the exact ordinary tool description, not a broad metal-weapon assumption.",
+        "reviewer": "Check firearms and Shield as explicit source-table exceptions and distinguish a DM route from published rules.",
+        "regression": "Owned firearm plus Arcana+Smith only must not satisfy the exception route; selected DM-approved route must satisfy it."
+      }
+    },
+    {
+      "id": "RULES-BG3-PROCESS-LIMITS",
+      "severity": "P2",
+      "classification": "observed inconsistent disclosure",
+      "roles": [
+        "Player",
+        "DM",
+        "BG3 Tabletop Enthusiast",
+        "Rules Lawyer"
+      ],
+      "affected_ids": [
+        "recipe:extract-rogues",
+        "recipe:extract-mugwort",
+        "recipe:extract-balsam",
+        "recipe:extract-bullywug",
+        "recipe:extract-mergrass",
+        "recipe:brew-healing",
+        "recipe:brew-greater-healing",
+        "recipe:brew-antidote"
+      ],
+      "initial_state": "Open one of the eight initial BG3 recipe dialogs.",
+      "actions": "Read the process and its limits.",
+      "expected": "All26 native BG3 dialogs disclose recipe-known, out-of-combat assumptions and DM approval for tabletop use.",
+      "actual": "Initial8 recipes have empty changes; later18 explicitly disclose these limits. The general rules banner supplies DM approval but does not explain recipe-known or out-of-combat limits.",
+      "source": "https://bg3.wiki/w/index.php?title=Alchemy&oldid=408872",
+      "source_locator": "Basic process, out-of-combat Alchemy access and recipe discovery.",
+      "evidence": "Initial packaged recipe changes and crafttable.js conditional changes rendering.",
+      "lesson": {
+        "onboarding": "Shared native-BG3 process assumptions should be a mandatory common UI rule, not optional per-entry prose.",
+        "reviewer": "Include oldest baseline recipes when auditing a shared rule introduced during a later import.",
+        "regression": "Open each of26 BG3 recipe dialogs and assert the same native-game/recipe-known/out-of-combat/tabletop-approval notice."
+      }
+    }
+  ],
+  "per_recipe_dispositions": [
+    {
+      "recipe_id": "recipe:extract-rogues",
+      "ruleset": "bg3",
+      "output_ids": [
+        "bg3:rogues-salts"
+      ],
+      "initial_disposition": "needs correction",
+      "findings": [
+        "RULES-BG3-PROCESS-LIMITS"
+      ],
+      "evidence": "controls.js all128 positive/negative cases; source-family review and packaged item-card inspection. This is not a byte-verbatim source certification."
+    },
+    {
+      "recipe_id": "recipe:extract-mugwort",
+      "ruleset": "bg3",
+      "output_ids": [
+        "bg3:mugwort-salts"
+      ],
+      "initial_disposition": "needs correction",
+      "findings": [
+        "RULES-BG3-PROCESS-LIMITS"
+      ],
+      "evidence": "controls.js all128 positive/negative cases; source-family review and packaged item-card inspection. This is not a byte-verbatim source certification."
+    },
+    {
+      "recipe_id": "recipe:extract-balsam",
+      "ruleset": "bg3",
+      "output_ids": [
+        "bg3:balsam-ashes"
+      ],
+      "initial_disposition": "needs correction",
+      "findings": [
+        "RULES-BG3-PROCESS-LIMITS"
+      ],
+      "evidence": "controls.js all128 positive/negative cases; source-family review and packaged item-card inspection. This is not a byte-verbatim source certification."
+    },
+    {
+      "recipe_id": "recipe:extract-bullywug",
+      "ruleset": "bg3",
+      "output_ids": [
+        "bg3:bullywug-suspension"
+      ],
+      "initial_disposition": "needs correction",
+      "findings": [
+        "RULES-BG3-PROCESS-LIMITS"
+      ],
+      "evidence": "controls.js all128 positive/negative cases; source-family review and packaged item-card inspection. This is not a byte-verbatim source certification."
+    },
+    {
+      "recipe_id": "recipe:extract-mergrass",
+      "ruleset": "bg3",
+      "output_ids": [
+        "bg3:mergrass-suspension"
+      ],
+      "initial_disposition": "needs correction",
+      "findings": [
+        "RULES-BG3-PROCESS-LIMITS"
+      ],
+      "evidence": "controls.js all128 positive/negative cases; source-family review and packaged item-card inspection. This is not a byte-verbatim source certification."
+    },
+    {
+      "recipe_id": "recipe:brew-healing",
+      "ruleset": "bg3",
+      "output_ids": [
+        "bg3:healing"
+      ],
+      "initial_disposition": "needs correction",
+      "findings": [
+        "RULES-BG3-PROCESS-LIMITS"
+      ],
+      "evidence": "controls.js all128 positive/negative cases; source-family review and packaged item-card inspection. This is not a byte-verbatim source certification."
+    },
+    {
+      "recipe_id": "recipe:brew-greater-healing",
+      "ruleset": "bg3",
+      "output_ids": [
+        "bg3:greater-healing"
+      ],
+      "initial_disposition": "needs correction",
+      "findings": [
+        "RULES-BG3-PROCESS-LIMITS"
+      ],
+      "evidence": "controls.js all128 positive/negative cases; source-family review and packaged item-card inspection. This is not a byte-verbatim source certification."
+    },
+    {
+      "recipe_id": "recipe:brew-antidote",
+      "ruleset": "bg3",
+      "output_ids": [
+        "bg3:antidote"
+      ],
+      "initial_disposition": "needs correction",
+      "findings": [
+        "RULES-BG3-PROCESS-LIMITS"
+      ],
+      "evidence": "controls.js all128 positive/negative cases; source-family review and packaged item-card inspection. This is not a byte-verbatim source certification."
+    },
+    {
+      "recipe_id": "recipe:make-dagger",
+      "ruleset": "dnd-2024",
+      "output_ids": [
+        "srd:dagger"
+      ],
+      "initial_disposition": "installed dependency/transaction verified; family source review found no additional issue",
+      "findings": [],
+      "evidence": "controls.js all128 positive/negative cases; source-family review and packaged item-card inspection. This is not a byte-verbatim source certification."
+    },
+    {
+      "recipe_id": "recipe:make-longsword",
+      "ruleset": "dnd-2024",
+      "output_ids": [
+        "srd:longsword"
+      ],
+      "initial_disposition": "installed dependency/transaction verified; family source review found no additional issue",
+      "findings": [],
+      "evidence": "controls.js all128 positive/negative cases; source-family review and packaged item-card inspection. This is not a byte-verbatim source certification."
+    },
+    {
+      "recipe_id": "recipe:make-battleaxe",
+      "ruleset": "dnd-2024",
+      "output_ids": [
+        "srd:battleaxe"
+      ],
+      "initial_disposition": "installed dependency/transaction verified; family source review found no additional issue",
+      "findings": [],
+      "evidence": "controls.js all128 positive/negative cases; source-family review and packaged item-card inspection. This is not a byte-verbatim source certification."
+    },
+    {
+      "recipe_id": "recipe:make-spear",
+      "ruleset": "dnd-2024",
+      "output_ids": [
+        "srd:spear"
+      ],
+      "initial_disposition": "installed dependency/transaction verified; family source review found no additional issue",
+      "findings": [],
+      "evidence": "controls.js all128 positive/negative cases; source-family review and packaged item-card inspection. This is not a byte-verbatim source certification."
+    },
+    {
+      "recipe_id": "recipe:make-chain-mail",
+      "ruleset": "dnd-2024",
+      "output_ids": [
+        "srd:chain-mail"
+      ],
+      "initial_disposition": "installed dependency/transaction verified; family source review found no additional issue",
+      "findings": [],
+      "evidence": "controls.js all128 positive/negative cases; source-family review and packaged item-card inspection. This is not a byte-verbatim source certification."
+    },
+    {
+      "recipe_id": "recipe:make-plate-armor",
+      "ruleset": "dnd-2024",
+      "output_ids": [
+        "srd:plate-armor"
+      ],
+      "initial_disposition": "installed dependency/transaction verified; family source review found no additional issue",
+      "findings": [],
+      "evidence": "controls.js all128 positive/negative cases; source-family review and packaged item-card inspection. This is not a byte-verbatim source certification."
+    },
+    {
+      "recipe_id": "recipe:brew-srd-healing",
+      "ruleset": "dnd-2024",
+      "output_ids": [
+        "srd:potion-of-healing"
+      ],
+      "initial_disposition": "installed dependency/transaction verified; family source review found no additional issue",
+      "findings": [],
+      "evidence": "controls.js all128 positive/negative cases; source-family review and packaged item-card inspection. This is not a byte-verbatim source certification."
+    },
+    {
+      "recipe_id": "recipe:enchant-battleaxe",
+      "ruleset": "dnd-2024",
+      "output_ids": [
+        "srd:battleaxe-plus-1"
+      ],
+      "initial_disposition": "installed dependency/transaction verified; family source review found no additional issue",
+      "findings": [],
+      "evidence": "controls.js all128 positive/negative cases; source-family review and packaged item-card inspection. This is not a byte-verbatim source certification."
+    },
+    {
+      "recipe_id": "recipe:make-blowgun",
+      "ruleset": "dnd-2024",
+      "output_ids": [
+        "srd:blowgun"
+      ],
+      "initial_disposition": "installed dependency/transaction verified; family source review found no additional issue",
+      "findings": [],
+      "evidence": "controls.js all128 positive/negative cases; source-family review and packaged item-card inspection. This is not a byte-verbatim source certification."
+    },
+    {
+      "recipe_id": "recipe:make-breastplate",
+      "ruleset": "dnd-2024",
+      "output_ids": [
+        "srd:breastplate"
+      ],
+      "initial_disposition": "installed dependency/transaction verified; family source review found no additional issue",
+      "findings": [],
+      "evidence": "controls.js all128 positive/negative cases; source-family review and packaged item-card inspection. This is not a byte-verbatim source certification."
+    },
+    {
+      "recipe_id": "recipe:make-chain-shirt",
+      "ruleset": "dnd-2024",
+      "output_ids": [
+        "srd:chain-shirt"
+      ],
+      "initial_disposition": "installed dependency/transaction verified; family source review found no additional issue",
+      "findings": [],
+      "evidence": "controls.js all128 positive/negative cases; source-family review and packaged item-card inspection. This is not a byte-verbatim source certification."
+    },
+    {
+      "recipe_id": "recipe:make-club",
+      "ruleset": "dnd-2024",
+      "output_ids": [
+        "srd:club"
+      ],
+      "initial_disposition": "installed dependency/transaction verified; family source review found no additional issue",
+      "findings": [],
+      "evidence": "controls.js all128 positive/negative cases; source-family review and packaged item-card inspection. This is not a byte-verbatim source certification."
+    },
+    {
+      "recipe_id": "recipe:make-dart",
+      "ruleset": "dnd-2024",
+      "output_ids": [
+        "srd:dart"
+      ],
+      "initial_disposition": "installed dependency/transaction verified; family source review found no additional issue",
+      "findings": [],
+      "evidence": "controls.js all128 positive/negative cases; source-family review and packaged item-card inspection. This is not a byte-verbatim source certification."
+    },
+    {
+      "recipe_id": "recipe:make-flail",
+      "ruleset": "dnd-2024",
+      "output_ids": [
+        "srd:flail"
+      ],
+      "initial_disposition": "installed dependency/transaction verified; family source review found no additional issue",
+      "findings": [],
+      "evidence": "controls.js all128 positive/negative cases; source-family review and packaged item-card inspection. This is not a byte-verbatim source certification."
+    },
+    {
+      "recipe_id": "recipe:make-glaive",
+      "ruleset": "dnd-2024",
+      "output_ids": [
+        "srd:glaive"
+      ],
+      "initial_disposition": "installed dependency/transaction verified; family source review found no additional issue",
+      "findings": [],
+      "evidence": "controls.js all128 positive/negative cases; source-family review and packaged item-card inspection. This is not a byte-verbatim source certification."
+    },
+    {
+      "recipe_id": "recipe:make-greataxe",
+      "ruleset": "dnd-2024",
+      "output_ids": [
+        "srd:greataxe"
+      ],
+      "initial_disposition": "installed dependency/transaction verified; family source review found no additional issue",
+      "findings": [],
+      "evidence": "controls.js all128 positive/negative cases; source-family review and packaged item-card inspection. This is not a byte-verbatim source certification."
+    },
+    {
+      "recipe_id": "recipe:make-greatclub",
+      "ruleset": "dnd-2024",
+      "output_ids": [
+        "srd:greatclub"
+      ],
+      "initial_disposition": "installed dependency/transaction verified; family source review found no additional issue",
+      "findings": [],
+      "evidence": "controls.js all128 positive/negative cases; source-family review and packaged item-card inspection. This is not a byte-verbatim source certification."
+    },
+    {
+      "recipe_id": "recipe:make-greatsword",
+      "ruleset": "dnd-2024",
+      "output_ids": [
+        "srd:greatsword"
+      ],
+      "initial_disposition": "installed dependency/transaction verified; family source review found no additional issue",
+      "findings": [],
+      "evidence": "controls.js all128 positive/negative cases; source-family review and packaged item-card inspection. This is not a byte-verbatim source certification."
+    },
+    {
+      "recipe_id": "recipe:make-halberd",
+      "ruleset": "dnd-2024",
+      "output_ids": [
+        "srd:halberd"
+      ],
+      "initial_disposition": "installed dependency/transaction verified; family source review found no additional issue",
+      "findings": [],
+      "evidence": "controls.js all128 positive/negative cases; source-family review and packaged item-card inspection. This is not a byte-verbatim source certification."
+    },
+    {
+      "recipe_id": "recipe:make-half-plate-armor",
+      "ruleset": "dnd-2024",
+      "output_ids": [
+        "srd:half-plate-armor"
+      ],
+      "initial_disposition": "installed dependency/transaction verified; family source review found no additional issue",
+      "findings": [],
+      "evidence": "controls.js all128 positive/negative cases; source-family review and packaged item-card inspection. This is not a byte-verbatim source certification."
+    },
+    {
+      "recipe_id": "recipe:make-hand-crossbow",
+      "ruleset": "dnd-2024",
+      "output_ids": [
+        "srd:hand-crossbow"
+      ],
+      "initial_disposition": "installed dependency/transaction verified; family source review found no additional issue",
+      "findings": [],
+      "evidence": "controls.js all128 positive/negative cases; source-family review and packaged item-card inspection. This is not a byte-verbatim source certification."
+    },
+    {
+      "recipe_id": "recipe:make-handaxe",
+      "ruleset": "dnd-2024",
+      "output_ids": [
+        "srd:handaxe"
+      ],
+      "initial_disposition": "installed dependency/transaction verified; family source review found no additional issue",
+      "findings": [],
+      "evidence": "controls.js all128 positive/negative cases; source-family review and packaged item-card inspection. This is not a byte-verbatim source certification."
+    },
+    {
+      "recipe_id": "recipe:make-heavy-crossbow",
+      "ruleset": "dnd-2024",
+      "output_ids": [
+        "srd:heavy-crossbow"
+      ],
+      "initial_disposition": "installed dependency/transaction verified; family source review found no additional issue",
+      "findings": [],
+      "evidence": "controls.js all128 positive/negative cases; source-family review and packaged item-card inspection. This is not a byte-verbatim source certification."
+    },
+    {
+      "recipe_id": "recipe:make-hide-armor",
+      "ruleset": "dnd-2024",
+      "output_ids": [
+        "srd:hide-armor"
+      ],
+      "initial_disposition": "installed dependency/transaction verified; family source review found no additional issue",
+      "findings": [],
+      "evidence": "controls.js all128 positive/negative cases; source-family review and packaged item-card inspection. This is not a byte-verbatim source certification."
+    },
+    {
+      "recipe_id": "recipe:make-javelin",
+      "ruleset": "dnd-2024",
+      "output_ids": [
+        "srd:javelin"
+      ],
+      "initial_disposition": "installed dependency/transaction verified; family source review found no additional issue",
+      "findings": [],
+      "evidence": "controls.js all128 positive/negative cases; source-family review and packaged item-card inspection. This is not a byte-verbatim source certification."
+    },
+    {
+      "recipe_id": "recipe:make-lance",
+      "ruleset": "dnd-2024",
+      "output_ids": [
+        "srd:lance"
+      ],
+      "initial_disposition": "installed dependency/transaction verified; family source review found no additional issue",
+      "findings": [],
+      "evidence": "controls.js all128 positive/negative cases; source-family review and packaged item-card inspection. This is not a byte-verbatim source certification."
+    },
+    {
+      "recipe_id": "recipe:make-leather-armor",
+      "ruleset": "dnd-2024",
+      "output_ids": [
+        "srd:leather-armor"
+      ],
+      "initial_disposition": "installed dependency/transaction verified; family source review found no additional issue",
+      "findings": [],
+      "evidence": "controls.js all128 positive/negative cases; source-family review and packaged item-card inspection. This is not a byte-verbatim source certification."
+    },
+    {
+      "recipe_id": "recipe:make-light-crossbow",
+      "ruleset": "dnd-2024",
+      "output_ids": [
+        "srd:light-crossbow"
+      ],
+      "initial_disposition": "installed dependency/transaction verified; family source review found no additional issue",
+      "findings": [],
+      "evidence": "controls.js all128 positive/negative cases; source-family review and packaged item-card inspection. This is not a byte-verbatim source certification."
+    },
+    {
+      "recipe_id": "recipe:make-light-hammer",
+      "ruleset": "dnd-2024",
+      "output_ids": [
+        "srd:light-hammer"
+      ],
+      "initial_disposition": "installed dependency/transaction verified; family source review found no additional issue",
+      "findings": [],
+      "evidence": "controls.js all128 positive/negative cases; source-family review and packaged item-card inspection. This is not a byte-verbatim source certification."
+    },
+    {
+      "recipe_id": "recipe:make-longbow",
+      "ruleset": "dnd-2024",
+      "output_ids": [
+        "srd:longbow"
+      ],
+      "initial_disposition": "installed dependency/transaction verified; family source review found no additional issue",
+      "findings": [],
+      "evidence": "controls.js all128 positive/negative cases; source-family review and packaged item-card inspection. This is not a byte-verbatim source certification."
+    },
+    {
+      "recipe_id": "recipe:make-mace",
+      "ruleset": "dnd-2024",
+      "output_ids": [
+        "srd:mace"
+      ],
+      "initial_disposition": "installed dependency/transaction verified; family source review found no additional issue",
+      "findings": [],
+      "evidence": "controls.js all128 positive/negative cases; source-family review and packaged item-card inspection. This is not a byte-verbatim source certification."
+    },
+    {
+      "recipe_id": "recipe:make-maul",
+      "ruleset": "dnd-2024",
+      "output_ids": [
+        "srd:maul"
+      ],
+      "initial_disposition": "installed dependency/transaction verified; family source review found no additional issue",
+      "findings": [],
+      "evidence": "controls.js all128 positive/negative cases; source-family review and packaged item-card inspection. This is not a byte-verbatim source certification."
+    },
+    {
+      "recipe_id": "recipe:make-morningstar",
+      "ruleset": "dnd-2024",
+      "output_ids": [
+        "srd:morningstar"
+      ],
+      "initial_disposition": "installed dependency/transaction verified; family source review found no additional issue",
+      "findings": [],
+      "evidence": "controls.js all128 positive/negative cases; source-family review and packaged item-card inspection. This is not a byte-verbatim source certification."
+    },
+    {
+      "recipe_id": "recipe:make-musket",
+      "ruleset": "dnd-2024",
+      "output_ids": [
+        "srd:musket"
+      ],
+      "initial_disposition": "installed dependency/transaction verified; family source review found no additional issue",
+      "findings": [],
+      "evidence": "controls.js all128 positive/negative cases; source-family review and packaged item-card inspection. This is not a byte-verbatim source certification."
+    },
+    {
+      "recipe_id": "recipe:make-padded-armor",
+      "ruleset": "dnd-2024",
+      "output_ids": [
+        "srd:padded-armor"
+      ],
+      "initial_disposition": "installed dependency/transaction verified; family source review found no additional issue",
+      "findings": [],
+      "evidence": "controls.js all128 positive/negative cases; source-family review and packaged item-card inspection. This is not a byte-verbatim source certification."
+    },
+    {
+      "recipe_id": "recipe:make-pike",
+      "ruleset": "dnd-2024",
+      "output_ids": [
+        "srd:pike"
+      ],
+      "initial_disposition": "installed dependency/transaction verified; family source review found no additional issue",
+      "findings": [],
+      "evidence": "controls.js all128 positive/negative cases; source-family review and packaged item-card inspection. This is not a byte-verbatim source certification."
+    },
+    {
+      "recipe_id": "recipe:make-pistol",
+      "ruleset": "dnd-2024",
+      "output_ids": [
+        "srd:pistol"
+      ],
+      "initial_disposition": "installed dependency/transaction verified; family source review found no additional issue",
+      "findings": [],
+      "evidence": "controls.js all128 positive/negative cases; source-family review and packaged item-card inspection. This is not a byte-verbatim source certification."
+    },
+    {
+      "recipe_id": "recipe:make-quarterstaff",
+      "ruleset": "dnd-2024",
+      "output_ids": [
+        "srd:quarterstaff"
+      ],
+      "initial_disposition": "installed dependency/transaction verified; family source review found no additional issue",
+      "findings": [],
+      "evidence": "controls.js all128 positive/negative cases; source-family review and packaged item-card inspection. This is not a byte-verbatim source certification."
+    },
+    {
+      "recipe_id": "recipe:make-rapier",
+      "ruleset": "dnd-2024",
+      "output_ids": [
+        "srd:rapier"
+      ],
+      "initial_disposition": "installed dependency/transaction verified; family source review found no additional issue",
+      "findings": [],
+      "evidence": "controls.js all128 positive/negative cases; source-family review and packaged item-card inspection. This is not a byte-verbatim source certification."
+    },
+    {
+      "recipe_id": "recipe:make-ring-mail",
+      "ruleset": "dnd-2024",
+      "output_ids": [
+        "srd:ring-mail"
+      ],
+      "initial_disposition": "installed dependency/transaction verified; family source review found no additional issue",
+      "findings": [],
+      "evidence": "controls.js all128 positive/negative cases; source-family review and packaged item-card inspection. This is not a byte-verbatim source certification."
+    },
+    {
+      "recipe_id": "recipe:make-scale-mail",
+      "ruleset": "dnd-2024",
+      "output_ids": [
+        "srd:scale-mail"
+      ],
+      "initial_disposition": "installed dependency/transaction verified; family source review found no additional issue",
+      "findings": [],
+      "evidence": "controls.js all128 positive/negative cases; source-family review and packaged item-card inspection. This is not a byte-verbatim source certification."
+    },
+    {
+      "recipe_id": "recipe:make-scimitar",
+      "ruleset": "dnd-2024",
+      "output_ids": [
+        "srd:scimitar"
+      ],
+      "initial_disposition": "installed dependency/transaction verified; family source review found no additional issue",
+      "findings": [],
+      "evidence": "controls.js all128 positive/negative cases; source-family review and packaged item-card inspection. This is not a byte-verbatim source certification."
+    },
+    {
+      "recipe_id": "recipe:make-shortbow",
+      "ruleset": "dnd-2024",
+      "output_ids": [
+        "srd:shortbow"
+      ],
+      "initial_disposition": "installed dependency/transaction verified; family source review found no additional issue",
+      "findings": [],
+      "evidence": "controls.js all128 positive/negative cases; source-family review and packaged item-card inspection. This is not a byte-verbatim source certification."
+    },
+    {
+      "recipe_id": "recipe:make-shortsword",
+      "ruleset": "dnd-2024",
+      "output_ids": [
+        "srd:shortsword"
+      ],
+      "initial_disposition": "installed dependency/transaction verified; family source review found no additional issue",
+      "findings": [],
+      "evidence": "controls.js all128 positive/negative cases; source-family review and packaged item-card inspection. This is not a byte-verbatim source certification."
+    },
+    {
+      "recipe_id": "recipe:make-sickle",
+      "ruleset": "dnd-2024",
+      "output_ids": [
+        "srd:sickle"
+      ],
+      "initial_disposition": "installed dependency/transaction verified; family source review found no additional issue",
+      "findings": [],
+      "evidence": "controls.js all128 positive/negative cases; source-family review and packaged item-card inspection. This is not a byte-verbatim source certification."
+    },
+    {
+      "recipe_id": "recipe:make-sling",
+      "ruleset": "dnd-2024",
+      "output_ids": [
+        "srd:sling"
+      ],
+      "initial_disposition": "installed dependency/transaction verified; family source review found no additional issue",
+      "findings": [],
+      "evidence": "controls.js all128 positive/negative cases; source-family review and packaged item-card inspection. This is not a byte-verbatim source certification."
+    },
+    {
+      "recipe_id": "recipe:make-splint-armor",
+      "ruleset": "dnd-2024",
+      "output_ids": [
+        "srd:splint-armor"
+      ],
+      "initial_disposition": "installed dependency/transaction verified; family source review found no additional issue",
+      "findings": [],
+      "evidence": "controls.js all128 positive/negative cases; source-family review and packaged item-card inspection. This is not a byte-verbatim source certification."
+    },
+    {
+      "recipe_id": "recipe:make-studded-leather-armor",
+      "ruleset": "dnd-2024",
+      "output_ids": [
+        "srd:studded-leather-armor"
+      ],
+      "initial_disposition": "installed dependency/transaction verified; family source review found no additional issue",
+      "findings": [],
+      "evidence": "controls.js all128 positive/negative cases; source-family review and packaged item-card inspection. This is not a byte-verbatim source certification."
+    },
+    {
+      "recipe_id": "recipe:make-trident",
+      "ruleset": "dnd-2024",
+      "output_ids": [
+        "srd:trident"
+      ],
+      "initial_disposition": "installed dependency/transaction verified; family source review found no additional issue",
+      "findings": [],
+      "evidence": "controls.js all128 positive/negative cases; source-family review and packaged item-card inspection. This is not a byte-verbatim source certification."
+    },
+    {
+      "recipe_id": "recipe:make-war-pick",
+      "ruleset": "dnd-2024",
+      "output_ids": [
+        "srd:war-pick"
+      ],
+      "initial_disposition": "installed dependency/transaction verified; family source review found no additional issue",
+      "findings": [],
+      "evidence": "controls.js all128 positive/negative cases; source-family review and packaged item-card inspection. This is not a byte-verbatim source certification."
+    },
+    {
+      "recipe_id": "recipe:make-warhammer",
+      "ruleset": "dnd-2024",
+      "output_ids": [
+        "srd:warhammer"
+      ],
+      "initial_disposition": "installed dependency/transaction verified; family source review found no additional issue",
+      "findings": [],
+      "evidence": "controls.js all128 positive/negative cases; source-family review and packaged item-card inspection. This is not a byte-verbatim source certification."
+    },
+    {
+      "recipe_id": "recipe:make-whip",
+      "ruleset": "dnd-2024",
+      "output_ids": [
+        "srd:whip"
+      ],
+      "initial_disposition": "installed dependency/transaction verified; family source review found no additional issue",
+      "findings": [],
+      "evidence": "controls.js all128 positive/negative cases; source-family review and packaged item-card inspection. This is not a byte-verbatim source certification."
+    },
+    {
+      "recipe_id": "recipe:extract-hyena-ear",
+      "ruleset": "bg3",
+      "output_ids": [
+        "bg3:hyena-ashes"
+      ],
+      "initial_disposition": "installed dependency/transaction verified; family source review found no additional issue",
+      "findings": [],
+      "evidence": "controls.js all128 positive/negative cases; source-family review and packaged item-card inspection. This is not a byte-verbatim source certification."
+    },
+    {
+      "recipe_id": "recipe:extract-imp-patagium",
+      "ruleset": "bg3",
+      "output_ids": [
+        "bg3:imp-ashes"
+      ],
+      "initial_disposition": "installed dependency/transaction verified; family source review found no additional issue",
+      "findings": [],
+      "evidence": "controls.js all128 positive/negative cases; source-family review and packaged item-card inspection. This is not a byte-verbatim source certification."
+    },
+    {
+      "recipe_id": "recipe:extract-acorn-truffle",
+      "ruleset": "bg3",
+      "output_ids": [
+        "bg3:acorn-essence"
+      ],
+      "initial_disposition": "installed dependency/transaction verified; family source review found no additional issue",
+      "findings": [],
+      "evidence": "controls.js all128 positive/negative cases; source-family review and packaged item-card inspection. This is not a byte-verbatim source certification."
+    },
+    {
+      "recipe_id": "recipe:extract-autumncrocus",
+      "ruleset": "bg3",
+      "output_ids": [
+        "bg3:autumn-sublimate"
+      ],
+      "initial_disposition": "installed dependency/transaction verified; family source review found no additional issue",
+      "findings": [],
+      "evidence": "controls.js all128 positive/negative cases; source-family review and packaged item-card inspection. This is not a byte-verbatim source certification."
+    },
+    {
+      "recipe_id": "recipe:extract-daggerroot",
+      "ruleset": "bg3",
+      "output_ids": [
+        "bg3:daggerroot-ashes"
+      ],
+      "initial_disposition": "installed dependency/transaction verified; family source review found no additional issue",
+      "findings": [],
+      "evidence": "controls.js all128 positive/negative cases; source-family review and packaged item-card inspection. This is not a byte-verbatim source certification."
+    },
+    {
+      "recipe_id": "recipe:extract-putrefied-tumour",
+      "ruleset": "bg3",
+      "output_ids": [
+        "bg3:tumour-vitriol"
+      ],
+      "initial_disposition": "installed dependency/transaction verified; family source review found no additional issue",
+      "findings": [],
+      "evidence": "controls.js all128 positive/negative cases; source-family review and packaged item-card inspection. This is not a byte-verbatim source certification."
+    },
+    {
+      "recipe_id": "recipe:extract-bonecap",
+      "ruleset": "bg3",
+      "output_ids": [
+        "bg3:bonecap-vitriol"
+      ],
+      "initial_disposition": "installed dependency/transaction verified; family source review found no additional issue",
+      "findings": [],
+      "evidence": "controls.js all128 positive/negative cases; source-family review and packaged item-card inspection. This is not a byte-verbatim source certification."
+    },
+    {
+      "recipe_id": "recipe:brew-speed",
+      "ruleset": "bg3",
+      "output_ids": [
+        "bg3:potion-speed"
+      ],
+      "initial_disposition": "installed dependency/transaction verified; family source review found no additional issue",
+      "findings": [],
+      "evidence": "controls.js all128 positive/negative cases; source-family review and packaged item-card inspection. This is not a byte-verbatim source certification."
+    },
+    {
+      "recipe_id": "recipe:brew-invisibility",
+      "ruleset": "bg3",
+      "output_ids": [
+        "bg3:potion-invisibility"
+      ],
+      "initial_disposition": "installed dependency/transaction verified; family source review found no additional issue",
+      "findings": [],
+      "evidence": "controls.js all128 positive/negative cases; source-family review and packaged item-card inspection. This is not a byte-verbatim source certification."
+    },
+    {
+      "recipe_id": "recipe:brew-animal-speaking",
+      "ruleset": "bg3",
+      "output_ids": [
+        "bg3:potion-animal-speaking"
+      ],
+      "initial_disposition": "installed dependency/transaction verified; family source review found no additional issue",
+      "findings": [],
+      "evidence": "controls.js all128 positive/negative cases; source-family review and packaged item-card inspection. This is not a byte-verbatim source certification."
+    },
+    {
+      "recipe_id": "recipe:brew-mind-reading",
+      "ruleset": "bg3",
+      "output_ids": [
+        "bg3:potion-mind-reading"
+      ],
+      "initial_disposition": "installed dependency/transaction verified; family source review found no additional issue",
+      "findings": [],
+      "evidence": "controls.js all128 positive/negative cases; source-family review and packaged item-card inspection. This is not a byte-verbatim source certification."
+    },
+    {
+      "recipe_id": "recipe:brew-feather-fall",
+      "ruleset": "bg3",
+      "output_ids": [
+        "bg3:potion-feather-fall"
+      ],
+      "initial_disposition": "installed dependency/transaction verified; family source review found no additional issue",
+      "findings": [],
+      "evidence": "controls.js all128 positive/negative cases; source-family review and packaged item-card inspection. This is not a byte-verbatim source certification."
+    },
+    {
+      "recipe_id": "recipe:brew-oil-accuracy",
+      "ruleset": "bg3",
+      "output_ids": [
+        "bg3:oil-accuracy"
+      ],
+      "initial_disposition": "installed dependency/transaction verified; family source review found no additional issue",
+      "findings": [],
+      "evidence": "controls.js all128 positive/negative cases; source-family review and packaged item-card inspection. This is not a byte-verbatim source certification."
+    },
+    {
+      "recipe_id": "recipe:brew-oil-bane",
+      "ruleset": "bg3",
+      "output_ids": [
+        "bg3:oil-bane"
+      ],
+      "initial_disposition": "installed dependency/transaction verified; family source review found no additional issue",
+      "findings": [],
+      "evidence": "controls.js all128 positive/negative cases; source-family review and packaged item-card inspection. This is not a byte-verbatim source certification."
+    },
+    {
+      "recipe_id": "recipe:brew-basic-poison",
+      "ruleset": "bg3",
+      "output_ids": [
+        "bg3:basic-poison"
+      ],
+      "initial_disposition": "installed dependency/transaction verified; family source review found no additional issue",
+      "findings": [],
+      "evidence": "controls.js all128 positive/negative cases; source-family review and packaged item-card inspection. This is not a byte-verbatim source certification."
+    },
+    {
+      "recipe_id": "recipe:brew-simple-toxin",
+      "ruleset": "bg3",
+      "output_ids": [
+        "bg3:simple-toxin"
+      ],
+      "initial_disposition": "installed dependency/transaction verified; family source review found no additional issue",
+      "findings": [],
+      "evidence": "controls.js all128 positive/negative cases; source-family review and packaged item-card inspection. This is not a byte-verbatim source certification."
+    },
+    {
+      "recipe_id": "recipe:extract-yellow-musk-creeper",
+      "ruleset": "bg3",
+      "output_ids": [
+        "bg3:musk-creeper-salts"
+      ],
+      "initial_disposition": "installed dependency/transaction verified; family source review found no additional issue",
+      "findings": [],
+      "evidence": "controls.js all128 positive/negative cases; source-family review and packaged item-card inspection. This is not a byte-verbatim source certification."
+    },
+    {
+      "recipe_id": "recipe:brew-superior-healing",
+      "ruleset": "bg3",
+      "output_ids": [
+        "bg3:potion-superior-healing"
+      ],
+      "initial_disposition": "installed dependency/transaction verified; family source review found no additional issue",
+      "findings": [],
+      "evidence": "controls.js all128 positive/negative cases; source-family review and packaged item-card inspection. This is not a byte-verbatim source certification."
+    },
+    {
+      "recipe_id": "recipe:enchant-blowgun",
+      "ruleset": "dnd-2024",
+      "output_ids": [
+        "srd:blowgun-plus-1"
+      ],
+      "initial_disposition": "installed dependency/transaction verified; family source review found no additional issue",
+      "findings": [],
+      "evidence": "controls.js all128 positive/negative cases; source-family review and packaged item-card inspection. This is not a byte-verbatim source certification."
+    },
+    {
+      "recipe_id": "recipe:enchant-breastplate",
+      "ruleset": "dnd-2024",
+      "output_ids": [
+        "srd:breastplate-plus-1"
+      ],
+      "initial_disposition": "installed dependency/transaction verified; family source review found no additional issue",
+      "findings": [],
+      "evidence": "controls.js all128 positive/negative cases; source-family review and packaged item-card inspection. This is not a byte-verbatim source certification."
+    },
+    {
+      "recipe_id": "recipe:enchant-chain-mail",
+      "ruleset": "dnd-2024",
+      "output_ids": [
+        "srd:chain-mail-plus-1"
+      ],
+      "initial_disposition": "installed dependency/transaction verified; family source review found no additional issue",
+      "findings": [],
+      "evidence": "controls.js all128 positive/negative cases; source-family review and packaged item-card inspection. This is not a byte-verbatim source certification."
+    },
+    {
+      "recipe_id": "recipe:enchant-chain-shirt",
+      "ruleset": "dnd-2024",
+      "output_ids": [
+        "srd:chain-shirt-plus-1"
+      ],
+      "initial_disposition": "installed dependency/transaction verified; family source review found no additional issue",
+      "findings": [],
+      "evidence": "controls.js all128 positive/negative cases; source-family review and packaged item-card inspection. This is not a byte-verbatim source certification."
+    },
+    {
+      "recipe_id": "recipe:enchant-club",
+      "ruleset": "dnd-2024",
+      "output_ids": [
+        "srd:club-plus-1"
+      ],
+      "initial_disposition": "installed dependency/transaction verified; family source review found no additional issue",
+      "findings": [],
+      "evidence": "controls.js all128 positive/negative cases; source-family review and packaged item-card inspection. This is not a byte-verbatim source certification."
+    },
+    {
+      "recipe_id": "recipe:enchant-dagger",
+      "ruleset": "dnd-2024",
+      "output_ids": [
+        "srd:dagger-plus-1"
+      ],
+      "initial_disposition": "installed dependency/transaction verified; family source review found no additional issue",
+      "findings": [],
+      "evidence": "controls.js all128 positive/negative cases; source-family review and packaged item-card inspection. This is not a byte-verbatim source certification."
+    },
+    {
+      "recipe_id": "recipe:enchant-dart",
+      "ruleset": "dnd-2024",
+      "output_ids": [
+        "srd:dart-plus-1"
+      ],
+      "initial_disposition": "installed dependency/transaction verified; family source review found no additional issue",
+      "findings": [],
+      "evidence": "controls.js all128 positive/negative cases; source-family review and packaged item-card inspection. This is not a byte-verbatim source certification."
+    },
+    {
+      "recipe_id": "recipe:enchant-flail",
+      "ruleset": "dnd-2024",
+      "output_ids": [
+        "srd:flail-plus-1"
+      ],
+      "initial_disposition": "installed dependency/transaction verified; family source review found no additional issue",
+      "findings": [],
+      "evidence": "controls.js all128 positive/negative cases; source-family review and packaged item-card inspection. This is not a byte-verbatim source certification."
+    },
+    {
+      "recipe_id": "recipe:enchant-glaive",
+      "ruleset": "dnd-2024",
+      "output_ids": [
+        "srd:glaive-plus-1"
+      ],
+      "initial_disposition": "installed dependency/transaction verified; family source review found no additional issue",
+      "findings": [],
+      "evidence": "controls.js all128 positive/negative cases; source-family review and packaged item-card inspection. This is not a byte-verbatim source certification."
+    },
+    {
+      "recipe_id": "recipe:enchant-greataxe",
+      "ruleset": "dnd-2024",
+      "output_ids": [
+        "srd:greataxe-plus-1"
+      ],
+      "initial_disposition": "installed dependency/transaction verified; family source review found no additional issue",
+      "findings": [],
+      "evidence": "controls.js all128 positive/negative cases; source-family review and packaged item-card inspection. This is not a byte-verbatim source certification."
+    },
+    {
+      "recipe_id": "recipe:enchant-greatclub",
+      "ruleset": "dnd-2024",
+      "output_ids": [
+        "srd:greatclub-plus-1"
+      ],
+      "initial_disposition": "installed dependency/transaction verified; family source review found no additional issue",
+      "findings": [],
+      "evidence": "controls.js all128 positive/negative cases; source-family review and packaged item-card inspection. This is not a byte-verbatim source certification."
+    },
+    {
+      "recipe_id": "recipe:enchant-greatsword",
+      "ruleset": "dnd-2024",
+      "output_ids": [
+        "srd:greatsword-plus-1"
+      ],
+      "initial_disposition": "installed dependency/transaction verified; family source review found no additional issue",
+      "findings": [],
+      "evidence": "controls.js all128 positive/negative cases; source-family review and packaged item-card inspection. This is not a byte-verbatim source certification."
+    },
+    {
+      "recipe_id": "recipe:enchant-halberd",
+      "ruleset": "dnd-2024",
+      "output_ids": [
+        "srd:halberd-plus-1"
+      ],
+      "initial_disposition": "installed dependency/transaction verified; family source review found no additional issue",
+      "findings": [],
+      "evidence": "controls.js all128 positive/negative cases; source-family review and packaged item-card inspection. This is not a byte-verbatim source certification."
+    },
+    {
+      "recipe_id": "recipe:enchant-half-plate-armor",
+      "ruleset": "dnd-2024",
+      "output_ids": [
+        "srd:half-plate-armor-plus-1"
+      ],
+      "initial_disposition": "installed dependency/transaction verified; family source review found no additional issue",
+      "findings": [],
+      "evidence": "controls.js all128 positive/negative cases; source-family review and packaged item-card inspection. This is not a byte-verbatim source certification."
+    },
+    {
+      "recipe_id": "recipe:enchant-hand-crossbow",
+      "ruleset": "dnd-2024",
+      "output_ids": [
+        "srd:hand-crossbow-plus-1"
+      ],
+      "initial_disposition": "installed dependency/transaction verified; family source review found no additional issue",
+      "findings": [],
+      "evidence": "controls.js all128 positive/negative cases; source-family review and packaged item-card inspection. This is not a byte-verbatim source certification."
+    },
+    {
+      "recipe_id": "recipe:enchant-handaxe",
+      "ruleset": "dnd-2024",
+      "output_ids": [
+        "srd:handaxe-plus-1"
+      ],
+      "initial_disposition": "installed dependency/transaction verified; family source review found no additional issue",
+      "findings": [],
+      "evidence": "controls.js all128 positive/negative cases; source-family review and packaged item-card inspection. This is not a byte-verbatim source certification."
+    },
+    {
+      "recipe_id": "recipe:enchant-heavy-crossbow",
+      "ruleset": "dnd-2024",
+      "output_ids": [
+        "srd:heavy-crossbow-plus-1"
+      ],
+      "initial_disposition": "installed dependency/transaction verified; family source review found no additional issue",
+      "findings": [],
+      "evidence": "controls.js all128 positive/negative cases; source-family review and packaged item-card inspection. This is not a byte-verbatim source certification."
+    },
+    {
+      "recipe_id": "recipe:enchant-hide-armor",
+      "ruleset": "dnd-2024",
+      "output_ids": [
+        "srd:hide-armor-plus-1"
+      ],
+      "initial_disposition": "installed dependency/transaction verified; family source review found no additional issue",
+      "findings": [],
+      "evidence": "controls.js all128 positive/negative cases; source-family review and packaged item-card inspection. This is not a byte-verbatim source certification."
+    },
+    {
+      "recipe_id": "recipe:enchant-javelin",
+      "ruleset": "dnd-2024",
+      "output_ids": [
+        "srd:javelin-plus-1"
+      ],
+      "initial_disposition": "installed dependency/transaction verified; family source review found no additional issue",
+      "findings": [],
+      "evidence": "controls.js all128 positive/negative cases; source-family review and packaged item-card inspection. This is not a byte-verbatim source certification."
+    },
+    {
+      "recipe_id": "recipe:enchant-lance",
+      "ruleset": "dnd-2024",
+      "output_ids": [
+        "srd:lance-plus-1"
+      ],
+      "initial_disposition": "installed dependency/transaction verified; family source review found no additional issue",
+      "findings": [],
+      "evidence": "controls.js all128 positive/negative cases; source-family review and packaged item-card inspection. This is not a byte-verbatim source certification."
+    },
+    {
+      "recipe_id": "recipe:enchant-leather-armor",
+      "ruleset": "dnd-2024",
+      "output_ids": [
+        "srd:leather-armor-plus-1"
+      ],
+      "initial_disposition": "installed dependency/transaction verified; family source review found no additional issue",
+      "findings": [],
+      "evidence": "controls.js all128 positive/negative cases; source-family review and packaged item-card inspection. This is not a byte-verbatim source certification."
+    },
+    {
+      "recipe_id": "recipe:enchant-light-crossbow",
+      "ruleset": "dnd-2024",
+      "output_ids": [
+        "srd:light-crossbow-plus-1"
+      ],
+      "initial_disposition": "installed dependency/transaction verified; family source review found no additional issue",
+      "findings": [],
+      "evidence": "controls.js all128 positive/negative cases; source-family review and packaged item-card inspection. This is not a byte-verbatim source certification."
+    },
+    {
+      "recipe_id": "recipe:enchant-light-hammer",
+      "ruleset": "dnd-2024",
+      "output_ids": [
+        "srd:light-hammer-plus-1"
+      ],
+      "initial_disposition": "installed dependency/transaction verified; family source review found no additional issue",
+      "findings": [],
+      "evidence": "controls.js all128 positive/negative cases; source-family review and packaged item-card inspection. This is not a byte-verbatim source certification."
+    },
+    {
+      "recipe_id": "recipe:enchant-longbow",
+      "ruleset": "dnd-2024",
+      "output_ids": [
+        "srd:longbow-plus-1"
+      ],
+      "initial_disposition": "installed dependency/transaction verified; family source review found no additional issue",
+      "findings": [],
+      "evidence": "controls.js all128 positive/negative cases; source-family review and packaged item-card inspection. This is not a byte-verbatim source certification."
+    },
+    {
+      "recipe_id": "recipe:enchant-longsword",
+      "ruleset": "dnd-2024",
+      "output_ids": [
+        "srd:longsword-plus-1"
+      ],
+      "initial_disposition": "installed dependency/transaction verified; family source review found no additional issue",
+      "findings": [],
+      "evidence": "controls.js all128 positive/negative cases; source-family review and packaged item-card inspection. This is not a byte-verbatim source certification."
+    },
+    {
+      "recipe_id": "recipe:enchant-mace",
+      "ruleset": "dnd-2024",
+      "output_ids": [
+        "srd:mace-plus-1"
+      ],
+      "initial_disposition": "installed dependency/transaction verified; family source review found no additional issue",
+      "findings": [],
+      "evidence": "controls.js all128 positive/negative cases; source-family review and packaged item-card inspection. This is not a byte-verbatim source certification."
+    },
+    {
+      "recipe_id": "recipe:enchant-maul",
+      "ruleset": "dnd-2024",
+      "output_ids": [
+        "srd:maul-plus-1"
+      ],
+      "initial_disposition": "installed dependency/transaction verified; family source review found no additional issue",
+      "findings": [],
+      "evidence": "controls.js all128 positive/negative cases; source-family review and packaged item-card inspection. This is not a byte-verbatim source certification."
+    },
+    {
+      "recipe_id": "recipe:enchant-morningstar",
+      "ruleset": "dnd-2024",
+      "output_ids": [
+        "srd:morningstar-plus-1"
+      ],
+      "initial_disposition": "installed dependency/transaction verified; family source review found no additional issue",
+      "findings": [],
+      "evidence": "controls.js all128 positive/negative cases; source-family review and packaged item-card inspection. This is not a byte-verbatim source certification."
+    },
+    {
+      "recipe_id": "recipe:enchant-musket",
+      "ruleset": "dnd-2024",
+      "output_ids": [
+        "srd:musket-plus-1"
+      ],
+      "initial_disposition": "needs correction",
+      "findings": [
+        "RULES-FIREARM-TOOL"
+      ],
+      "evidence": "controls.js all128 positive/negative cases; source-family review and packaged item-card inspection. This is not a byte-verbatim source certification."
+    },
+    {
+      "recipe_id": "recipe:enchant-padded-armor",
+      "ruleset": "dnd-2024",
+      "output_ids": [
+        "srd:padded-armor-plus-1"
+      ],
+      "initial_disposition": "installed dependency/transaction verified; family source review found no additional issue",
+      "findings": [],
+      "evidence": "controls.js all128 positive/negative cases; source-family review and packaged item-card inspection. This is not a byte-verbatim source certification."
+    },
+    {
+      "recipe_id": "recipe:enchant-pike",
+      "ruleset": "dnd-2024",
+      "output_ids": [
+        "srd:pike-plus-1"
+      ],
+      "initial_disposition": "installed dependency/transaction verified; family source review found no additional issue",
+      "findings": [],
+      "evidence": "controls.js all128 positive/negative cases; source-family review and packaged item-card inspection. This is not a byte-verbatim source certification."
+    },
+    {
+      "recipe_id": "recipe:enchant-pistol",
+      "ruleset": "dnd-2024",
+      "output_ids": [
+        "srd:pistol-plus-1"
+      ],
+      "initial_disposition": "needs correction",
+      "findings": [
+        "RULES-FIREARM-TOOL"
+      ],
+      "evidence": "controls.js all128 positive/negative cases; source-family review and packaged item-card inspection. This is not a byte-verbatim source certification."
+    },
+    {
+      "recipe_id": "recipe:enchant-plate-armor",
+      "ruleset": "dnd-2024",
+      "output_ids": [
+        "srd:plate-armor-plus-1"
+      ],
+      "initial_disposition": "installed dependency/transaction verified; family source review found no additional issue",
+      "findings": [],
+      "evidence": "controls.js all128 positive/negative cases; source-family review and packaged item-card inspection. This is not a byte-verbatim source certification."
+    },
+    {
+      "recipe_id": "recipe:enchant-quarterstaff",
+      "ruleset": "dnd-2024",
+      "output_ids": [
+        "srd:quarterstaff-plus-1"
+      ],
+      "initial_disposition": "installed dependency/transaction verified; family source review found no additional issue",
+      "findings": [],
+      "evidence": "controls.js all128 positive/negative cases; source-family review and packaged item-card inspection. This is not a byte-verbatim source certification."
+    },
+    {
+      "recipe_id": "recipe:enchant-rapier",
+      "ruleset": "dnd-2024",
+      "output_ids": [
+        "srd:rapier-plus-1"
+      ],
+      "initial_disposition": "installed dependency/transaction verified; family source review found no additional issue",
+      "findings": [],
+      "evidence": "controls.js all128 positive/negative cases; source-family review and packaged item-card inspection. This is not a byte-verbatim source certification."
+    },
+    {
+      "recipe_id": "recipe:enchant-ring-mail",
+      "ruleset": "dnd-2024",
+      "output_ids": [
+        "srd:ring-mail-plus-1"
+      ],
+      "initial_disposition": "installed dependency/transaction verified; family source review found no additional issue",
+      "findings": [],
+      "evidence": "controls.js all128 positive/negative cases; source-family review and packaged item-card inspection. This is not a byte-verbatim source certification."
+    },
+    {
+      "recipe_id": "recipe:enchant-scale-mail",
+      "ruleset": "dnd-2024",
+      "output_ids": [
+        "srd:scale-mail-plus-1"
+      ],
+      "initial_disposition": "installed dependency/transaction verified; family source review found no additional issue",
+      "findings": [],
+      "evidence": "controls.js all128 positive/negative cases; source-family review and packaged item-card inspection. This is not a byte-verbatim source certification."
+    },
+    {
+      "recipe_id": "recipe:enchant-scimitar",
+      "ruleset": "dnd-2024",
+      "output_ids": [
+        "srd:scimitar-plus-1"
+      ],
+      "initial_disposition": "installed dependency/transaction verified; family source review found no additional issue",
+      "findings": [],
+      "evidence": "controls.js all128 positive/negative cases; source-family review and packaged item-card inspection. This is not a byte-verbatim source certification."
+    },
+    {
+      "recipe_id": "recipe:enchant-shield",
+      "ruleset": "dnd-2024",
+      "output_ids": [
+        "srd:shield-plus-1"
+      ],
+      "initial_disposition": "needs correction",
+      "findings": [
+        "RULES-SHIELD-TRAINING"
+      ],
+      "evidence": "controls.js all128 positive/negative cases; source-family review and packaged item-card inspection. This is not a byte-verbatim source certification."
+    },
+    {
+      "recipe_id": "recipe:enchant-shortbow",
+      "ruleset": "dnd-2024",
+      "output_ids": [
+        "srd:shortbow-plus-1"
+      ],
+      "initial_disposition": "installed dependency/transaction verified; family source review found no additional issue",
+      "findings": [],
+      "evidence": "controls.js all128 positive/negative cases; source-family review and packaged item-card inspection. This is not a byte-verbatim source certification."
+    },
+    {
+      "recipe_id": "recipe:enchant-shortsword",
+      "ruleset": "dnd-2024",
+      "output_ids": [
+        "srd:shortsword-plus-1"
+      ],
+      "initial_disposition": "installed dependency/transaction verified; family source review found no additional issue",
+      "findings": [],
+      "evidence": "controls.js all128 positive/negative cases; source-family review and packaged item-card inspection. This is not a byte-verbatim source certification."
+    },
+    {
+      "recipe_id": "recipe:enchant-sickle",
+      "ruleset": "dnd-2024",
+      "output_ids": [
+        "srd:sickle-plus-1"
+      ],
+      "initial_disposition": "installed dependency/transaction verified; family source review found no additional issue",
+      "findings": [],
+      "evidence": "controls.js all128 positive/negative cases; source-family review and packaged item-card inspection. This is not a byte-verbatim source certification."
+    },
+    {
+      "recipe_id": "recipe:enchant-sling",
+      "ruleset": "dnd-2024",
+      "output_ids": [
+        "srd:sling-plus-1"
+      ],
+      "initial_disposition": "installed dependency/transaction verified; family source review found no additional issue",
+      "findings": [],
+      "evidence": "controls.js all128 positive/negative cases; source-family review and packaged item-card inspection. This is not a byte-verbatim source certification."
+    },
+    {
+      "recipe_id": "recipe:enchant-spear",
+      "ruleset": "dnd-2024",
+      "output_ids": [
+        "srd:spear-plus-1"
+      ],
+      "initial_disposition": "installed dependency/transaction verified; family source review found no additional issue",
+      "findings": [],
+      "evidence": "controls.js all128 positive/negative cases; source-family review and packaged item-card inspection. This is not a byte-verbatim source certification."
+    },
+    {
+      "recipe_id": "recipe:enchant-splint-armor",
+      "ruleset": "dnd-2024",
+      "output_ids": [
+        "srd:splint-armor-plus-1"
+      ],
+      "initial_disposition": "installed dependency/transaction verified; family source review found no additional issue",
+      "findings": [],
+      "evidence": "controls.js all128 positive/negative cases; source-family review and packaged item-card inspection. This is not a byte-verbatim source certification."
+    },
+    {
+      "recipe_id": "recipe:enchant-studded-leather-armor",
+      "ruleset": "dnd-2024",
+      "output_ids": [
+        "srd:studded-leather-armor-plus-1"
+      ],
+      "initial_disposition": "installed dependency/transaction verified; family source review found no additional issue",
+      "findings": [],
+      "evidence": "controls.js all128 positive/negative cases; source-family review and packaged item-card inspection. This is not a byte-verbatim source certification."
+    },
+    {
+      "recipe_id": "recipe:enchant-trident",
+      "ruleset": "dnd-2024",
+      "output_ids": [
+        "srd:trident-plus-1"
+      ],
+      "initial_disposition": "installed dependency/transaction verified; family source review found no additional issue",
+      "findings": [],
+      "evidence": "controls.js all128 positive/negative cases; source-family review and packaged item-card inspection. This is not a byte-verbatim source certification."
+    },
+    {
+      "recipe_id": "recipe:enchant-war-pick",
+      "ruleset": "dnd-2024",
+      "output_ids": [
+        "srd:war-pick-plus-1"
+      ],
+      "initial_disposition": "installed dependency/transaction verified; family source review found no additional issue",
+      "findings": [],
+      "evidence": "controls.js all128 positive/negative cases; source-family review and packaged item-card inspection. This is not a byte-verbatim source certification."
+    },
+    {
+      "recipe_id": "recipe:enchant-warhammer",
+      "ruleset": "dnd-2024",
+      "output_ids": [
+        "srd:warhammer-plus-1"
+      ],
+      "initial_disposition": "installed dependency/transaction verified; family source review found no additional issue",
+      "findings": [],
+      "evidence": "controls.js all128 positive/negative cases; source-family review and packaged item-card inspection. This is not a byte-verbatim source certification."
+    },
+    {
+      "recipe_id": "recipe:enchant-whip",
+      "ruleset": "dnd-2024",
+      "output_ids": [
+        "srd:whip-plus-1"
+      ],
+      "initial_disposition": "installed dependency/transaction verified; family source review found no additional issue",
+      "findings": [],
+      "evidence": "controls.js all128 positive/negative cases; source-family review and packaged item-card inspection. This is not a byte-verbatim source certification."
+    }
+  ],
+  "controls": {
+    "positive": "All128 recipes craft one correct output from installed raw supplies with required tool/skill/physical-material confirmations; outputs appear after required work.",
+    "negative": "All128 empty recipe starts reject and preserve input state; BG3 stock cannot fulfill tabletop healing, tabletop stock cannot fulfill BG3 healing, and protected mundane chassis cannot be consumed.",
+    "additional": "31 existing engine regressions,9 content tests,11 BG3 expansion tests,51 enhancement-specific engine routes passed during this review."
+  },
+  "source_evidence": [
+    {
+      "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+      "sections": [
+        "Armor Training",
+        "Tools",
+        "Crafting Equipment"
+      ]
+    },
+    {
+      "url": "https://www.dndbeyond.com/sources/dnd/br-2024/magic-items",
+      "sections": [
+        "Magic Item Rarities and Values",
+        "Crafting Magic Items"
+      ]
+    },
+    {
+      "local": "catalog/crafting/bg3-expansion-2026-11-18.json",
+      "checks": "All pinned source revision/page identities and SHA256 verified by BG3 tests; manually inspected Alchemy,13 finished card texts and relevant condition/source notes."
+    }
+  ],
+  "limitations": [
+    "No new live Android interaction assigned to this reviewer. Root Android checks are separate evidence.",
+    "Not every generic PHB rule is repeated on each card; source links and complete inherited family profiles remain relevant.",
+    "Rules Lawyer: no publisher PDF-bytes MD5 certification performed in this Crafttable review; cached-source hashes establish pinned identity, not publisher completeness.",
+    "Solo recipes only; assistant scaling, ammunition/wand enhancement families and every other possible tabletop craftable are outside this release."
+  ],
+  "recheck": null
+}

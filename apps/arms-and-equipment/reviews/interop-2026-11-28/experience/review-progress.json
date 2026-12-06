@@ -1,0 +1,25 @@
+{
+  "reviewers": [
+    "Visual Presentation",
+    "Device & Platform Reviewer",
+    "Apprentice Crafter"
+  ],
+  "scope": "Focused1000iteminteroperability, not fullCrafttable16core acceptance",
+  "state": "complete_all_three_reviewed_scopes_passed_with_limits",
+  "initial_findings": [
+    "UX-UNSUPPORTED-BAG-001",
+    "UX-EVENTSTORM-002"
+  ],
+  "source_fixed": true,
+  "android_initial_own_operation": "One unsupported selecteditem nativeUIcontrol/rejection; QA5584 only; bagbyte-stable",
+  "isolated_controls": [
+    "1000icon/title/price/referencepreflight",
+    "1000bagaffordancecases original144pass/856fail vsfixed1000pass",
+    "1000eventnotifications bounded1refresh with144receiptrows, secondburst145, latestselectedhandoff"
+  ],
+  "limits": [
+    "No finalAndroidapproval until finalAPKrenders/nativeburst rerun",
+    "No physicalSM-T290/API23/TalkBack/iOS measurement",
+    "No source-rule accuracy verdict from visualscreening"
+  ]
+}

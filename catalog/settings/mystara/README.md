@@ -1,6 +1,14 @@
 # Mystara research and 2024 adaptation pack
 
-Mystara / the Known World is the first setting priority. Research is internet-only for now, per the user. Curse of Strahd / Ravenloft and Planescape are the next setting requests.
+Mystara / the Known World is the first setting priority. Research uses the supplied original scans, available publisher previews, and online reference sources. Curse of Strahd / Ravenloft and Planescape are the next setting requests.
+
+## Android Gazetteer catalog
+
+Each `gazN-source-index.json` tracks page evidence and item dispositions. Each `gazN-2024.json` supplies the playable cards for that book. The Android release includes cards from all 14 books. Source records queued for review stay in the indexes.
+
+Build a new shared catalog from a verified release with `python3 scripts/package_gaz1_catalog.py BASELINE.zip --all-books --version RELEASE`. This replaces earlier copies of the selected Gazetteer packs and preserves their item IDs. Then build the APK with `apps/arms-and-equipment/build.sh CATALOG.zip`.
+
+Keep physical scan page numbers, printed folios, and publisher preview positions distinct. A preview can substantiate the specific appearance or facts shown on its page. Use original scan or other verified evidence for mechanics beyond the excerpt, and record new campaign mechanics and appraisal choices explicitly.
 
 ## Current material
 
@@ -41,3 +49,8 @@ Next steps: resolve directory leads, verify each item against accessible source 
 `additional-research-sources.json`, `additional-reskins.json`, `additional-drafts.json`, and `additional-complex-references.json` retain subsequent evidence and draft work. `five-shires-item-mentions.json` records 26 distinctive GAZ8 mentions, with reported page references but no claim that the original pages were checked. `item-associations.json` records supported Rakasta weapon relationships. `people-research-index.json` holds the fan index headings and Hollow World culture names, not automatically playable 2024 races.
 
 The new Karameikos sword and Glantrian staff/robes are independent homebrew drafts inspired by credited fan articles. The Minrothad and Atruaghin mappings omit legacy ancestry/guild bonuses rather than granting universal cultural proficiency. See [the research queue](../../research/queue.json) and [search design](../../../docs/SEARCH-AND-RESEARCH.md).
+## Mark of Amber
+
+The [room-by-room reference file](../../raw/setting-reference-indexes/mark-of-amber-reference.json) records the earlier château research. The [reviewed source index](mark-of-amber-source-index.json) checks selected items against the 1995 adventure text and tracks standard armory equipment as appearances. The [playable 2024 fixture](mark-of-amber-2024.json) packages ten cards. The transcript reaches the opening of room 89. Later rooms, NPC inventories, and the complete handout and audio set still need direct review.
+
+Package the fixture with `python3 scripts/package_gaz1_catalog.py BASELINE --book mark-of-amber --version VERSION`. Use the source links and room headings to distinguish the original room facts from new mechanics and pricing estimates.

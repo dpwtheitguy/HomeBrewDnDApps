@@ -1,0 +1,193 @@
+{
+  "personality": "BG3 Tabletop Enthusiast",
+  "reviewer_execution": "One assigned agent explicitly applied six separate named lenses sequentially; not six independent humans or device sessions.",
+  "release": "Crafttable0.5.0/code8; companion0.4.386/code392",
+  "content_version": "2026-11-19.3",
+  "verdict": "failed",
+  "features": {
+    "discovery-filters": {
+      "status": "reviewed",
+      "reason": "Read renderRecipes/ingredientNames/matchesRules and item names; all7new recipes are indexed by native tabletop ruleset and Special Gear category. Five requested ordinary names are distinct local identities. Lens: Satisfying linked crafting loop with no BG3magicKatana or instantcrafting leaking into tabletop additions.",
+      "method": "code inspection and packaged data"
+    },
+    "ingredient-item-cards": {
+      "status": "reviewed",
+      "reason": "Inspected all5new local cards and2canonicalcomponentcards. Katana retainsLongsword stats and mastery qualifier; lamellar retainsScaleMail training/Dexcap/don/doff. Rope length source attribution needs correction. Lens: Satisfying linked crafting loop with no BG3magicKatana or instantcrafting leaking into tabletop additions.",
+      "method": "actual packaged cards and primary-source comparison"
+    },
+    "workshop-setup": {
+      "status": "reviewed",
+      "reason": "All7newdirect recipes reject without tool proficiency; three material-gated recipes reject without confirmation. DM-assigned leather/tinker routes are disclosed, not silently published. Lens: Satisfying linked crafting loop with no BG3magicKatana or instantcrafting leaking into tabletop additions.",
+      "method": "isolated packaged-engine controls and source inspection"
+    },
+    "inventory-protection": {
+      "status": "reviewed",
+      "reason": "Protected ordinarycrossbow cannot supply launcher recipe. Local designs do not borrow BG3Katana/MolEyepatch IDs. Recipe starts and failed transfers preserve original input fixture. Lens: Satisfying linked crafting loop with no BG3magicKatana or instantcrafting leaking into tabletop additions.",
+      "method": "isolated packaged-engine controls"
+    },
+    "recursive-crafting-rules": {
+      "status": "reviewed",
+      "reason": "All135recipes completed from installed dependencyclosure; all135empty starts rejected unchanged. Launcher consumes ordinarycrossbow/hook/rope+10gptinker and its custom component cost is explicitly exempt from the publishedhalfprice claim. Lens: Satisfying linked crafting loop with no BG3magicKatana or instantcrafting leaking into tabletop additions.",
+      "method": "isolated packaged-engine controls and source rules comparison"
+    },
+    "plans-gathering": {
+      "status": "reviewed",
+      "reason": "Read planAll, reservations and gathering lists; new concreteingredient IDs share established consumption accounting. All7newtwo-batch outputs awardexactly2; launcherintermediates have installedrecipes rather than unexplained missingdefinitions. Lens: Satisfying linked crafting loop with no BG3magicKatana or instantcrafting leaking into tabletop additions.",
+      "method": "code inspection and isolated packaged-engine controls"
+    },
+    "timed-projects": {
+      "status": "reviewed",
+      "reason": "All7newdirect work times matchstoredprocesses; all7two-batch projects finishonce and rejectanotheraward. Source solo8hworkday framework is applied; zero monetary inputs do not imply instantcraft. Lens: Satisfying linked crafting loop with no BG3magicKatana or instantcrafting leaking into tabletop additions.",
+      "method": "isolated packaged-engine controls"
+    },
+    "regional-daily-shops": {
+      "status": "reviewed",
+      "reason": "All5newlocaldesigns appear in originalcampaignWayfarerworkshop stock; itsregion/provenance are defined. Read date-seededstock and locationANDfilter; authoredshopavailability is not a publishedcanon merchant claim. Lens: Satisfying linked crafting loop with no BG3magicKatana or instantcrafting leaking into tabletop additions.",
+      "method": "isolated stock controls and code inspection"
+    },
+    "basket-pricing": {
+      "status": "reviewed",
+      "reason": "Every newlocaldesign quotes its exactguideprice at newshop even withpersuasion30. Samurai/katana inherit50/15gp basevalues; boomerang/eyepatch/launcher prices are explicitlycampaign estimates. Read basketatomiccheckout and sourcevalueprecedence. Lens: Satisfying linked crafting loop with no BG3magicKatana or instantcrafting leaking into tabletop additions.",
+      "method": "isolated price controls and code inspection"
+    },
+    "history-undo": {
+      "status": "reviewed",
+      "reason": "Read finish/craft/work/canUndo and originalworkflowregressions. Newstarts use established ledgertransactions; components are consumed once and timedawards are pinned. Thislens didnotinjectnativehistory interruptions. Lens: Satisfying linked crafting loop with no BG3magicKatana or instantcrafting leaking into tabletop additions.",
+      "method": "code inspection with isolated immutable-state controls"
+    },
+    "save-restore-lifecycle": {
+      "status": "reviewed",
+      "reason": "All135finishedfixtures validate after JSONroundtrip. NewlocalIDs are part of installedpack; savevalidation stillrequiresknownIDs. Read migration/projectSnapshot and native compare-and-save, not a device lifecycle claim. Lens: Satisfying linked crafting loop with no BG3magicKatana or instantcrafting leaking into tabletop additions.",
+      "method": "isolated serialization and code inspection"
+    },
+    "exchange-deep-links": {
+      "status": "reviewed",
+      "reason": "All5localdesigns explicitly lackArmorycatalogmapping; transfers reject before inventorydebit and localcard explainsunavailability. Canonicalhook/rope retainordinarySRDIDs. Read inspect/backnavigation and transfergate; no unsupported mapping is invented. Lens: Satisfying linked crafting loop with no BG3magicKatana or instantcrafting leaking into tabletop additions.",
+      "method": "isolated negative transfers plus source inspection"
+    },
+    "about-sources-credits": {
+      "status": "reviewed",
+      "reason": "Read sharedcredits/source links and newlocalProvenance sections. Publishedbase names, authoredmechanics andestimatedprices are explicit. New source-material copy is paraphrase; no newartassets are added. Ropeunit provenance needs correction. Lens: Satisfying linked crafting loop with no BG3magicKatana or instantcrafting leaking into tabletop additions.",
+      "method": "packaged data and code inspection"
+    }
+  },
+  "findings": [
+    {
+      "id": "RULES-SG-ROPE-LENGTH",
+      "severity": "P2",
+      "classification": "observed source attribution error in packaged new Rope recipe and summary",
+      "repro": "Read srd:rope summary and recipe:make-rope changes/process in actual0.5.0 initialAPK. Compare2024BasicRules Rope entry and linked officialequipment/415-rope.",
+      "expected": "1gp,5lb and knot/binding rules can be sourced to2024. A50ft supply-unit convention must be identified as campaign-defined because the verified2024entries do not specify length.",
+      "actual": "Packaged summary says Ordinary2024Rope(50ft), and changes/process describe one50ftRope as published2024gear without disclosing the unit convention.",
+      "source": "https://www.dndbeyond.com/equipment/415-rope",
+      "lesson": {
+        "onboarding": "Source-check unit length independently from price/weight and avoid carrying a conventional legacy length forward as an explicit modern source fact.",
+        "reviewer": "Compare unit/name fields as well as quoted description; identify campaign unit policy next to the source claim.",
+        "regression": "Require a visible supply-unit note separating the50ft campaign convention from2024price/weight; retain canonical Rope ID and gameplay text."
+      }
+    }
+  ],
+  "limitations": [
+    "No Android interaction by this reviewer; device/native lifecycle/visual evidence belongs to other panel members.",
+    "All135recipes executed mechanically; freshprimary-source comparison focused on7newrecipes/5newlocalcards, while128historicalrecords were checked append-only and retainprior source review.",
+    "Arbitrary gameplayuse is descriptive rules text rather than an automatedcombat simulator."
+  ],
+  "apk_sha256": "880333872a9528cbb4407316cfcddd1bdd1aa0a3aa071d02157bc0629a6ccc85",
+  "content_sha256": "392e0426a0757c33f74673879c446726a0b3dc5a11f361241ea602dd824b5abe",
+  "evidence": [
+    "controls-results.json",
+    "packaged-crafting.json",
+    "actualAPKassets/web/item-details.json",
+    "../../special-gear/research.json"
+  ],
+  "primary_sources": [
+    {
+      "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+      "locators": [
+        "Longsword",
+        "ScaleMail",
+        "SmithTools",
+        "WoodcarverTools",
+        "GrapplingHook",
+        "Rope",
+        "CraftingNonmagicalItems"
+      ]
+    },
+    {
+      "url": "https://www.dndbeyond.com/equipment/415-rope",
+      "locator": "Cost1GP,weight5lbs,DC10knot,DC20burst,restrictedbinding; no publishedlength"
+    },
+    {
+      "url": "https://www.dndbeyond.com/magic-items/5401-weapon-2",
+      "locator": "LegacyBoomerangapplicableweaponrow; magic+2removed"
+    },
+    {
+      "url": "https://www.dndbeyond.com/sources/dnd/br-2024/rules-glossary#Climbing",
+      "locator": "ExtrafootmovementwithoutClimbSpeed; DMcanrequireAthletics"
+    }
+  ],
+  "controls": {
+    "completed": 135,
+    "rejected": 135,
+    "direct": 7,
+    "batch": 7,
+    "toolNegatives": 7,
+    "materialNegatives": 3,
+    "localTransferRejectedUnchanged": 5,
+    "crossRulesetNegatives": 2,
+    "protectedChassis": true,
+    "newShopLocalDesigns": 5
+  },
+  "per_recipe_dispositions": [
+    {
+      "id": "recipe:make-eyepatch",
+      "disposition": "passed within source/isolated scope",
+      "evidence": "controls-results.json verifiesdirect/batch/tool/material behavior; detailedcardandrecipeinspected",
+      "rule_basis": "Campaign design: 1 gp guide price and tool route are estimates. Whole-gp half-price rounding yields zero monetary expense, not free physical materials. This is an ordinary eyepatch, without a danger enchantment."
+    },
+    {
+      "id": "recipe:make-samurai-armor",
+      "disposition": "passed within source/isolated scope",
+      "evidence": "controls-results.json verifiesdirect/batch/tool/material behavior; detailedcardandrecipeinspected",
+      "rule_basis": "Declared 2024 Scale Mail reskin: 50 gp base list price, 25 gp materials, five workdays. Appearance changes; combat stats and crafting tool remain Scale Mail."
+    },
+    {
+      "id": "recipe:make-katana",
+      "disposition": "passed within source/isolated scope",
+      "evidence": "controls-results.json verifiesdirect/batch/tool/material behavior; detailedcardandrecipeinspected",
+      "rule_basis": "Declared 2024 Longsword reskin: 15 gp base list price; whole-gp half-price rounding gives 7 gp suitable materials and two workdays. No Finesse, free magic bonus or new mastery."
+    },
+    {
+      "id": "recipe:make-boomerang",
+      "disposition": "passed within source/isolated scope",
+      "evidence": "controls-results.json verifiesdirect/batch/tool/material behavior; detailedcardandrecipeinspected",
+      "rule_basis": "Disclosed 2024 adaptation of the legacy boomerang profile. Estimated 2 gp price gives 1 gp suitable materials and one workday. No automatic return or mastery."
+    },
+    {
+      "id": "recipe:make-grappling-hook",
+      "disposition": "passed within source/isolated scope",
+      "evidence": "controls-results.json verifiesdirect/batch/tool/material behavior; detailedcardandrecipeinspected",
+      "rule_basis": "Published 2024 gear and source-listed Smith’s Tools route: 2 gp list price, 1 gp materials, one workday. The ordinary hook is thrown by hand; launcher rules belong to the separate adapted kit."
+    },
+    {
+      "id": "recipe:make-rope",
+      "disposition": "source-precision correction required",
+      "evidence": "controls-results.json verifiesdirect/batch/tool/material behavior; detailedcardandrecipeinspected",
+      "rule_basis": "Published 2024 gear and source-listed Weaver’s Tools route. One 50-ft Rope costs 1 gp; whole-gp half-price rounding yields zero monetary expense but suitable fibers are still required. One workday."
+    },
+    {
+      "id": "recipe:make-crossbow-grappling-launcher",
+      "disposition": "passed within source/isolated scope",
+      "evidence": "controls-results.json verifiesdirect/batch/tool/material behavior; detailedcardandrecipeinspected",
+      "rule_basis": "Homebrew component assembly requiring DM approval. Consumes one Light Crossbow, hook, 50-ft Rope and 10 gp of mechanical materials. The 75 gp finished appraisal and 64-hour process are campaign estimates; components are not duplicated and the rig cannot fire ordinary bolts while assembled."
+    }
+  ],
+  "new_design_dispositions": {
+    "eyepatch": "OrdinarynoAC/detection/visionrestoration/attunement; DMmaterialgate and8hwork.",
+    "samurai": "ScaleMail reskin completeAC/training/Stealth/don/doff45lb50gp;historicalvariationdisclosed.",
+    "katana": "Longsword reskin complete1d8/1d10StrengthSapmasteryqualifier; noFinesse/Light/+1.",
+    "boomerang": "Legacybase1d4/60-120 convertedexplicitly toDexteritysimpleRanged; noautomaticreturn/noassignedmastery;2gp1lbestimates.",
+    "launcher": "17lb250lbstaticrating/75gp/10gpmechanical/64h areacceptablelabeledcampaignchoices;2Utilizeactions,DC13DexAcrobatics,noattack/automaticpull/duplicatecomponents."
+  },
+  "recheck": "Root acknowledged Rope-unit sourceprecision fix; finalpackaged recheck pending."
+}

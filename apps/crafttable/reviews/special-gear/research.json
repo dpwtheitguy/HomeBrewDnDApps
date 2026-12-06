@@ -1,0 +1,234 @@
+{
+  "reviewer": "Legacy Converter",
+  "method": "Read-only source research and conversion proposal; not an approval of any APK or final implemented card.",
+  "date": "2026-11-19",
+  "status": "ready for implementation review with explicit adaptation provenance",
+  "frozen_catalog_matches": [
+    {
+      "id": "open5e-srd-2024:srd-2024_grappling-hook",
+      "use": "Exact ordinary hook and its published use."
+    },
+    {
+      "id": "bg3-wiki:15174",
+      "name": "Katana",
+      "use": "Do not reuse this identity for an ordinary tabletop katana: this is BG3 magic+1 with BG3 actions."
+    },
+    {
+      "id": "bg3-wiki:31809",
+      "name": "Mol's Eyepatch",
+      "use": "Do not substitute a quest-object identity for a generic wearable eyepatch."
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+      "locators": [
+        "Weapons: Longsword; Armor: Scale Mail; Smith's Tools; Leatherworker's Tools; Woodcarver's Tools; Grappling Hook; Rope; Crafting Nonmagical Items"
+      ],
+      "verified": "2026-11-19",
+      "use": "Published 2024 base profiles and crafting framework; DM assigns tools for unlisted ordinary items."
+    },
+    {
+      "url": "https://www.dndbeyond.com/sources/dnd/br-2024/rules-glossary#Climbing",
+      "verified": "2026-11-19",
+      "use": "Climbing extra movement and optional Athletics checks."
+    },
+    {
+      "url": "https://www.dndbeyond.com/magic-items/5401-weapon-2",
+      "verified": "2026-11-19",
+      "use": "Legacy applicable-weapon table confirms Boomerang simple ranged, base1d4 bludgeoning, Thrown60/120. The+2 magic bonus is not part of the ordinary adaptation."
+    },
+    {
+      "url": "https://www.dndbeyond.com/equipment/40-boomerang",
+      "verified": "2026-11-19",
+      "limitation": "Currently redirects to Princes of the Apocalypse marketplace; not proof of a complete ordinary item with price/weight or 2024 mastery."
+    },
+    {
+      "url": "https://www.dndbeyond.com/sources/dmg/a-world-of-your-own#WuxiaWeaponNames",
+      "verified": "2026-11-19",
+      "limitation": "Redirects to marketplace. Do not claim direct access to original Wuxia table. The new katana can independently be labeled a campaign cosmetic variant of the verified2024Longsword."
+    }
+  ],
+  "pricing_policy": "Universal purchase/reference values, no shop markup or Charisma adjustment. Proposed nonmagical sell value is half standard purchase price where a sell estimate is needed. The existing app whole-GP crafting-rounding interpretation is retained and disclosed; any zero numerical expense still needs suitable physical materials and explicit batch confirmation.",
+  "items": [
+    {
+      "name": "Eyepatch (leather)",
+      "classification": "Original mundane campaign item, not official SRD equipment",
+      "base_buy_gp": 1,
+      "base_cost_gp": 1,
+      "base_sell_gp": 0.5,
+      "price_basis": "Campaign estimate; simpler wearable leather accessory compared with a0.5gp pouch,1gp robe and2gp traveler's clothes. No claim of a published eyepatch price.",
+      "weight_lb": 0.05,
+      "weight_basis": "Campaign estimate",
+      "tool": "Leatherworker's Tools, DM-assigned because eyepatch is not in the printed tool Craft list",
+      "materials_gp_under_current_rounding_policy": 0,
+      "physical_materials_required": true,
+      "duration_hours": 8,
+      "mechanics": "Nonmagical wearable covering one eye; no AC bonus, damage, charges, attunement or danger detection. Covering one eye does not automatically impose the Blinded condition. Actual vision restrictions are adjudicated by the DM. A glowing warning version would be a distinct custom enchanted item, not an unstated ability of this base.",
+      "positive_control": "With suitable leather and strap physically confirmed and Leatherworker proficiency/access, complete one patch after8h.",
+      "negative_control": "No suitable-material confirmation must block the zero-rounded-cost recipe; no free magic warning power.",
+      "changes": "Authored name, price, weight and tool assignment; uses2024nonmagical crafting framework."
+    },
+    {
+      "name": "Samurai Lamellar Armor (Scale Mail profile)",
+      "classification": "Campaign cultural/visual variant of SRD2024Scale Mail, not a claim that all historical samurai armor is identical",
+      "base_buy_gp": 50,
+      "base_cost_gp": 50,
+      "base_sell_gp": 25,
+      "weight_lb": 45,
+      "tool": "Smith's Tools, source-backed for Medium armor except Hide",
+      "materials_gp": 25,
+      "duration_hours": 40,
+      "armor": {
+        "category": "medium",
+        "ac_base": 14,
+        "add_dexterity_modifier": true,
+        "dexterity_modifier_cap": 2,
+        "strength_requirement": null,
+        "stealth_disadvantage": true,
+        "don_minutes": 5,
+        "doff_minutes": 1,
+        "training": "Medium armor"
+      },
+      "mechanics": "Apply normal medium-armor training penalties if untrained: Disadvantage on Strength/Dexterity D20 Tests and inability to cast spells. One suit at a time. No inherent magic bonus or special damage reduction. No extra decorative premium is assigned without a separate decorative variant.",
+      "positive_control": "Dex16 givesAC16; trained wearer can cast spells subject to normal rules.",
+      "negative_control": "Dex20 still givesAC16, not19; untrained wearer retains normal suit penalties.",
+      "changes": "Campaign name, cultural tags and visual flavor only; inherit all Scale Mail rules, cost, weight and crafting requirements.",
+      "optional_second_variant": "If desired, Samurai Full Harness can be a separate Plate profile:1500gp65lbAC18Str15StealthDisadvantageHeavytraining10minDon5minDoff750gprawmaterials1200workhours. Do not mix these stats into the Scale Mail variant."
+    },
+    {
+      "name": "Katana (Longsword profile)",
+      "classification": "Campaign cultural/visual variant of SRD2024Longsword",
+      "base_buy_gp": 15,
+      "base_cost_gp": 15,
+      "base_sell_gp": 7.5,
+      "weight_lb": 3,
+      "tool": "Smith's Tools, source-backed Melee weapon route",
+      "materials_gp_under_current_rounding_policy": 7,
+      "duration_hours": 16,
+      "weapon": {
+        "category": "martial melee",
+        "damage_dice": "1d8",
+        "damage_type": "slashing",
+        "attack_ability": "Strength",
+        "reach_ft": 5,
+        "properties": [
+          "Versatile (1d10)"
+        ],
+        "mastery": "Sap",
+        "mastery_requires_unlocking_feature": true,
+        "finesse": false,
+        "magic_bonus": 0
+      },
+      "mechanics": "Add proficiency to attack rolls only with the applicable martial/longsword proficiency. Sap: on a hit, target has Disadvantage on its next attack roll before the start of your next turn, provided your feature unlocks this weapon's mastery. It is not inherently Finesse, +1, armor-piercing or a BG3 weapon-action source.",
+      "positive_control": "Two-handed melee attack uses1d10 and Strength; unlocked Sap applies after a hit.",
+      "negative_control": "Do not grant Dexterity attacks, innate+1 or mastery without the required feature.",
+      "changes": "Campaign name and flavor only; inherit complete2024Longsword profile."
+    },
+    {
+      "name": "Boomerang (2024 adaptation)",
+      "classification": "Legacy-profile adaptation, not an SRD2024 weapon-table entry",
+      "base_buy_gp": 2,
+      "base_cost_gp": 2,
+      "base_sell_gp": 1,
+      "price_basis": "Campaign estimate compared with2gpLight Hammer; no verified published mundane boomerang price",
+      "weight_lb": 1,
+      "weight_basis": "Campaign estimate",
+      "tool": "Woodcarver's Tools;2024table assigns Ranged weapons other than firearm/sling exceptions; this item/adaptation still needs DM approval",
+      "materials_gp": 1,
+      "duration_hours": 8,
+      "weapon": {
+        "category": "simple ranged",
+        "damage_dice": "1d4",
+        "damage_type": "bludgeoning",
+        "attack_ability": "Dexterity",
+        "range_ft": 60,
+        "long_range_ft": 120,
+        "properties": [
+          "Thrown (60/120)"
+        ],
+        "mastery": null,
+        "magic_bonus": 0
+      },
+      "mechanics": "Use Dexterity for this Ranged weapon's attack and damage, adding proficiency to the attack only with applicable proficiency. Long-range attacks have Disadvantage; beyond120ft cannot attack. No automatic return on hit or miss. The thrown object is no longer in your hand and must be recovered; it is not assumed destroyed or magically renewed. No2024mastery is assigned because none is verified for this legacy profile. Generic ranged close-threat Disadvantage remains applicable.",
+      "positive_control": "A proficient user withDex16 attacks withDex+proficiency at60ft and deals1d4+3 on a hit.",
+      "negative_control": "At61ft applyDisadvantage; beyond120ft reject; miss does not create a returned copy or grant free rethrow.",
+      "changes": "Carry forward verified legacy base damage/range/category. Authored mundane cost/weight, explicit2024ability/proficiency/range handling and no mastery; remove magic+2 from the source example."
+    },
+    {
+      "name": "Grappling Crossbow Kit",
+      "classification": "Original homebrew utility adaptation with explicit DM approval",
+      "base_buy_gp": 75,
+      "base_cost_gp": 75,
+      "base_sell_gp": 37.5,
+      "price_basis": "Campaign estimate:25gpLight Crossbow+2gpHook+1gpRope plus47gpmodification/workmanship. Not a published gadget price.",
+      "weight_lb": 15,
+      "weight_basis": "5lbCrossbow+4lbHook+5lbRope+1lbmodification;50ft line length is an authored kit specification, not inferred from the2024Rope prose",
+      "recipe_proposal": {
+        "inputs": [
+          {
+            "item": "ordinary Light Crossbow",
+            "quantity": 1
+          },
+          {
+            "item": "ordinary Grappling Hook",
+            "quantity": 1
+          },
+          {
+            "item": "Rope suitable for the50ft kit line",
+            "quantity": 1
+          },
+          {
+            "item": "gp of suitable mechanical modification materials",
+            "quantity": 9
+          }
+        ],
+        "inputs_reference_value_gp": 37,
+        "tool": "Tinker's Tools, DM-assigned to this unlisted mechanical assembly",
+        "duration_hours": 64,
+        "output": "One complete Grappling Crossbow Kit including crossbow, hook and line",
+        "interpretation": "37gp supplied-value matches the app's floor(75/2) whole-GP policy using bought component values; crafting dependencies separately adds their own hours/materials. All supplied components become part of one kit; do not also retain them loose in inventory."
+      },
+      "mechanics_proposal": {
+        "load": "Use a Utilize action and both hands to load the dedicated hook and lay out the attached line. Only one hook/projectile can be loaded at a time.",
+        "fire": "Use a separate Utilize action with both hands to launch toward a visible fixed railing, ledge or comparable catch within50ft along an unobstructed path. The range is capped by available line and includes slack/knot allowance adjudicated by the DM. This utility use is not an Attack action.",
+        "anchor_check": "DC13Dexterity(Acrobatics), preserving the ordinary published hook's catch check. Success seats the hook only if the DM determines the catch physically suitable and strong enough; failure leaves it unanchored. Weapon proficiency is not added on top of skill proficiency to this check.",
+        "damage_and_targets": "Utility-only hook mode: no weapon damage, automaticGrappled, remote creature movement or attack mastery. Do not apply normal crossbow bolt80/320 range,1d8damage or Slow to the hook launch.",
+        "climb": "The user must secure and test the line/anchor before placing body weight on it. Climbing costs normal movement:1extrafoot perfoot climbed unless usingClimbSpeed; difficultterrain can increase cost. DM may requireDC15Athletics on slippery/sparse-handhold climbs. No automatic reeling, zipline movement, fall arrest or safe swing is granted.",
+        "load_limit": "Authored conservative rating: one climber plus carried gear up to300lb at a time; weaker catch can reduce this. This rating is a campaign rule, not an officialRope tensile-load fact.",
+        "recovery": "After any shot the hook is away from the launcher. It can be used again only after physically retrieving it and all required line, then taking another load action. Recovery can fail due to height, obstacles or loss. Damaged/lost components need replacement; do not create duplicate hooks/rope through ammunition recovery rules.",
+        "rope_rules": "Existing2024Rope knotDC10Dexterity(SleightofHand) and burstDC20Strength(Athletics) remain relevant. Merely shooting rope at an unwilling creature does not bind it.",
+        "ordinary_bolt_mode": "If implemented as a modified crossbow retaining normal bolt fire, display a separate explicit ordinary mode with the inherited Light Crossbow rules and require unloading/retrieving the hook before loading a bolt. Simpler first release can make the kit utility-only; do not imply attack stats that are absent."
+      },
+      "positive_control": "Loaded kit, clear catch at30ft, adequate line, successfulDC13 check, strong anchor: one permitted climber may use normal climbing movement.",
+      "negative_control": "No suitablecatch, over50ft, blocked flight path, missing/unrecoveredhook, or rope beyond its length: no anchored climbing line. No pulling enemy or repeating launch without recovery.",
+      "changes": "All launcher, adapter, price, weight, line-length, load/fire actions and load-rating mechanics are authored. Published hook/rope/climbing mechanics are explicit source comparators."
+    }
+  ],
+  "legacy_converter_verdicts": {
+    "mechanics": "Ready for implementation review if all authored exceptions remain labeled; not yet a shipped-card pass.",
+    "pricing": "Ready for implementation review with explicit campaign-estimate provenance, values and recipe arithmetic; sell values are proposed reference metadata, not a requirement to build a selling feature."
+  },
+  "onboarding_improvements": [
+    {
+      "skill_check": "Do not reuse BG3 magical or quest-object identity for mundane tabletop cultural gear.",
+      "reviewer_instruction": "Compare the chosen stable ID and ruleset to the requested ordinary item.",
+      "regression": "Eyepatch and mundaneKatana must not map to Mol'sEyepatch or BG3magicKatana IDs."
+    },
+    {
+      "skill_check": "A cultural reskin inherits the complete supported base profile without automatic excellence or extra combat bonuses.",
+      "reviewer_instruction": "Check every AC/damage/property/mastery/training/price/weight/don/doff field against exact2024base.",
+      "regression": "Katana lacksFinesse/+1; SamuraiLamellar retainsDexcap2 andStealthDisadvantage."
+    },
+    {
+      "skill_check": "Separate a thrown reusable object from automatic magical return and ammunition regeneration.",
+      "reviewer_instruction": "Trace item location on both hit and miss, then attempt a second use.",
+      "regression": "Boomerang and launchedhook descriptions require physical recovery and never promise returned inventory copies."
+    },
+    {
+      "skill_check": "Separate source comparator, authored mechanics and estimated prices at field level.",
+      "reviewer_instruction": "Do not call a primary-page redirect a complete verified source; retain access limitation.",
+      "regression": "Boomerangprice/weight and everylauncher policy must be taggedauthored/estimated, notpublishedSRD2024."
+    }
+  ]
+}

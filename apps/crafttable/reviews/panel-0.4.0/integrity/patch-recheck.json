@@ -1,0 +1,181 @@
+{
+  "target": "Crafttable0.4.1/code7 companion0.4.385/code391",
+  "content_version": "2026-11-19.2",
+  "apks": {
+    "kahns-crafttable-debug.apk": {
+      "sha256": "1f19ac2de4891ed5928ef7d84b63d125f8823e5d5a6950085d5d9a01b52c2feb",
+      "version": "0.4.1",
+      "version_code": 7,
+      "version_evidence": "package: name='org.kahns.crafttable' versionCode='7' versionName='0.4.1' platformBuildVersionName='15' platformBuildVersionCode='35' compileSdkVersion='35' compileSdkVersionCodename='15'",
+      "content_sha256": "4014bdc990d58431c19c8dd0ae6b388d53ce08fd1e316951a34e86966030962e",
+      "content_version": "2026-11-19.2",
+      "source_pack_byte_equivalent": true,
+      "native_companion_floors": {
+        "armory": 390,
+        "crafttable": 6,
+        "method": "disassembled ExchangeStore.available; branches and comparison inspected"
+      },
+      "packaged_engine_matches_source": true
+    },
+    "arms-and-equipment-guide-debug.apk": {
+      "sha256": "97390c79a40d3472eff149212ce8d59cffdb887cfe6085b0222ebfe88907b5a7",
+      "version": "0.4.385",
+      "version_code": 391,
+      "version_evidence": "package: name='org.completeguide.armory' versionCode='391' versionName='0.4.385' platformBuildVersionName='15' platformBuildVersionCode='35' compileSdkVersion='35' compileSdkVersionCodename='15'",
+      "content_sha256": "4014bdc990d58431c19c8dd0ae6b388d53ce08fd1e316951a34e86966030962e",
+      "content_version": "2026-11-19.2",
+      "source_pack_byte_equivalent": true,
+      "native_companion_floors": {
+        "armory": 390,
+        "crafttable": 6,
+        "method": "disassembled ExchangeStore.available; branches and comparison inspected"
+      },
+      "correct_minimum_guidance_js_and_native_dex": true
+    }
+  },
+  "methods": [
+    "aapt package version inspection",
+    "SHA256 exactAPK/content fingerprinting",
+    "Byte comparison of packaged data/engine to reviewed source",
+    "Disassembled ExchangeStore.available branches enforce390/6 in both APKs",
+    "Disassembled native Java guidance and inspected packaged JS guidance",
+    "Ran integrity probe and targeted regressions on extracted packaged engine/pack"
+  ],
+  "checks": {
+    "all_128_recipes_allowed_and_unready_negative_controls": {
+      "status": "passed",
+      "evidence": "128 recipes: exact inputs, output quantity, negative rejection preserves original fixture."
+    },
+    "all_51_upgrades_cannot_double_claim_or_consume_reserved_chassis": {
+      "status": "passed",
+      "evidence": "51 exact output identities and owned chassis consumed after saved-plan allocation."
+    },
+    "universal_prices_checkout_conservation_and_stock_rollback": {
+      "status": "passed",
+      "evidence": "200 current-date offers reconciled, exhausted and reversed without partial change."
+    },
+    "date_stock_stable_across_intervening_dates": {
+      "status": "passed",
+      "evidence": "All ten shops use stateless local-date fixtures; rollback does not clear date-keyed purchases."
+    },
+    "malformed_save_types_and_unknown_ids_rejected": {
+      "status": "passed",
+      "evidence": "9 rejected malformed fixture types/IDs."
+    },
+    "active_project_terms_survive_changed_recipe_requirements_duration_and_output": {
+      "status": "passed",
+      "evidence": "The old 80-hour one-longsword agreement survives a version2 nine-output one-hour content fixture."
+    },
+    "transfer_roundtrip_all142_mapped_identities_and_duplicates": {
+      "status": "passed",
+      "evidence": "142 mappings preserve one owner per quantity and reject duplicate receipt/wrong ruleset."
+    },
+    "physical_material_flag_nonempty_recipe_contract": {
+      "status": "passed",
+      "evidence": {
+        "declared": true,
+        "actualGate": true,
+        "readyWithoutConfirmation": false,
+        "expectedReady": false
+      }
+    }
+  },
+  "finding_rechecks": {
+    "INT-01": {
+      "status": "closed",
+      "evidence": "Canonical physical_materials_required is true and readiness false before confirmation; direct and recursive positive/negative controls and unchanged rejected-state assertions pass."
+    },
+    "INT-02": {
+      "status": "closed",
+      "evidence": "Packaged engine stable vocabulary retains DM-approved shield/firearm tool policies. Removed-shield, pistol and musket recipe fixtures migrate and award original outputs; invented unknown requirement rejected."
+    },
+    "INT-03": {
+      "status": "closed",
+      "evidence": "Packaged JS and native DEX both say0.4.0 or newer, consistent with code6 native floor; exact native available branches inspected."
+    }
+  },
+  "reviewers": [
+    {
+      "reviewer": "Database Admin",
+      "verdict": "passed-for-stated-reviewed-scope",
+      "initial_report": "database-admin.json",
+      "rechecked_findings": [
+        "INT-01",
+        "INT-02"
+      ],
+      "open_actionable_findings": [],
+      "evidence": [
+        "packaged-patch-probe.json",
+        "packaged-patch-regressions.txt"
+      ],
+      "scope": "Original full feature-family review plus all changed integrity contracts in this patch. Runtime/source/device limits above continue to apply.",
+      "future_integration_verdict": null
+    },
+    {
+      "reviewer": "Exploit Hunter",
+      "verdict": "passed-for-stated-reviewed-scope",
+      "initial_report": "exploit-hunter.json",
+      "rechecked_findings": [
+        "INT-01"
+      ],
+      "open_actionable_findings": [],
+      "evidence": [
+        "packaged-patch-probe.json",
+        "packaged-patch-regressions.txt"
+      ],
+      "scope": "Original full feature-family review plus all changed integrity contracts in this patch. Runtime/source/device limits above continue to apply.",
+      "future_integration_verdict": null
+    },
+    {
+      "reviewer": "Quartermaster",
+      "verdict": "passed-for-stated-reviewed-scope",
+      "initial_report": "quartermaster.json",
+      "rechecked_findings": [],
+      "open_actionable_findings": [],
+      "evidence": [
+        "packaged-patch-probe.json",
+        "packaged-patch-regressions.txt"
+      ],
+      "scope": "Original full feature-family review plus all changed integrity contracts in this patch. Runtime/source/device limits above continue to apply.",
+      "future_integration_verdict": null
+    },
+    {
+      "reviewer": "Campaign Tinkerer",
+      "verdict": "passed-for-stated-reviewed-scope",
+      "initial_report": "campaign-tinkerer.json",
+      "rechecked_findings": [
+        "INT-01",
+        "INT-02"
+      ],
+      "open_actionable_findings": [],
+      "evidence": [
+        "packaged-patch-probe.json",
+        "packaged-patch-regressions.txt"
+      ],
+      "scope": "Original full feature-family review plus all changed integrity contracts in this patch. Runtime/source/device limits above continue to apply.",
+      "future_integration_verdict": null
+    },
+    {
+      "reviewer": "Kahn’s Suite Architect",
+      "verdict": "passed-for-stated-reviewed-scope",
+      "initial_report": "suite-architect.json",
+      "rechecked_findings": [
+        "INT-02",
+        "INT-03"
+      ],
+      "open_actionable_findings": [],
+      "evidence": [
+        "packaged-patch-probe.json",
+        "packaged-patch-regressions.txt"
+      ],
+      "scope": "Original full feature-family review plus all changed integrity contracts in this patch. Runtime/source/device limits above continue to apply.",
+      "future_integration_verdict": "Current release ready in reviewed scope; explicit owner migration and future host work remain deferred."
+    }
+  ],
+  "limitations": [
+    "One reviewer reapplied five explicitly separate profile lenses.",
+    "Original full13-feature matrices remain in the individual role reports; this patch recheck addresses all cited integrity findings and shared-engine affected paths.",
+    "No live emulator, OS lifecycle injection, physical tablet, future iOS, user-save edit or source-rules adjudication performed by this reviewer.",
+    "Native version-floor rejection was verified through DEX branch inspection, not installation of an obsolete companion."
+  ]
+}

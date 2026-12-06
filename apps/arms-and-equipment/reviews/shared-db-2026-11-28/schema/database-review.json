@@ -1,0 +1,104 @@
+{
+  "personality": "D&D Schema Expert",
+  "phase": "Final generated database, prior to native consumer/APK acceptance",
+  "verdict": "passed_database_semantics_with_runtime_limits",
+  "content_version": "1.3dff61c0f762858d56a83296",
+  "database_sha256": "000af351b9c9e3e9980b8e95aae5d3cd4b8b7378a134401e80d4a97c7f26f742",
+  "counts": {
+    "items": 3352,
+    "crafting": 156,
+    "maps": 144,
+    "recipes": 135,
+    "processes": 135,
+    "shops": 11,
+    "variants": 6
+  },
+  "offline_cards": 149,
+  "checks": {
+    "personality": "D&D Schema Expert",
+    "verdict": "passed_database_semantics_runtime_pending",
+    "method": "Independent directSQLite/sourcearchive/approvedcard checks; did not call builder validation to derive expected answers.",
+    "content_version": "1.3dff61c0f762858d56a83296",
+    "database_sha256": "000af351b9c9e3e9980b8e95aae5d3cd4b8b7378a134401e80d4a97c7f26f742",
+    "counts": {
+      "items": 3352,
+      "crafting": 156,
+      "maps": 144,
+      "recipes": 135,
+      "processes": 135,
+      "shops": 11,
+      "variants": 6
+    },
+    "offline_cards": 149,
+    "source_rows_exact": 3352,
+    "source_documents_exact": true,
+    "universal_index_parity": true,
+    "family_quote_null_and_magical": true,
+    "six_variants_source_semantics": true,
+    "known_world_closed_without_rawmutation": true,
+    "limitations": [
+      "FinaltwoAPKbytes/nativeconsumer/renderedUI/update-savecompatibility stillpending."
+    ]
+  },
+  "findings": [
+    {
+      "id": "SCHEMA-001",
+      "status": "verified_fixed_in_database",
+      "resolution": "Sixexplicitvariantrows andtypedrange; familyrequireschoice, scalarnull andbothpriceindicesNULL."
+    },
+    {
+      "id": "SCHEMA-002",
+      "status": "verified_fixed_in_database",
+      "resolution": "Effective magical/variesstatus andeffective_tags whileall3352rawdata_json/sourcebytes remainunchanged."
+    },
+    {
+      "id": "SCHEMA-003",
+      "status": "verified_fixed_in_database",
+      "resolution": "KnownWorld resolvedfromexistingcanonicalregistry with0undefinedrefs, originalsourcetaxonomyretained."
+    },
+    {
+      "id": "SCHEMA-004",
+      "status": "verified_fixed_in_source_and_database_tests",
+      "resolution": "Canonical/normalizedsemanticvalidation and18 independentpositive/mutation tests rejectvariantcrossruleset andprojection drift."
+    },
+    {
+      "id": "SCHEMA-005",
+      "status": "verified_fixed_in_database",
+      "resolution": "Everyprice_copper/buy_copper index uses shared effectiveguidevalue; rawbuy/selleconomymetadata preserved."
+    }
+  ],
+  "tests": {
+    "semantic": 18,
+    "builder": 9,
+    "operations": 5,
+    "combined_passed": 32,
+    "combined_failed": 0
+  },
+  "evidence": [
+    {
+      "path": "outputs/shared-db-2026-11-28/schema/final-database-results.json",
+      "sha256": "34d4358838336bc85aadfbf39990c202ab0a438f9f2c734a9b60a9ce5b1b9073"
+    },
+    {
+      "path": "outputs/shared-db-2026-11-28/schema/all-content-tests-final.log",
+      "sha256": "ffe8de5f65743e3662e5a9d1059e5b4b0d3559b243c5efa6517525f34d828414"
+    },
+    {
+      "path": "shared/content/item-variants.json",
+      "sha256": "4470f1d41e47c82755b65cf7c3795a7d4a622db60c81f16b8f31360fee3c1edb"
+    },
+    {
+      "path": "tests/test_shared_content_semantics.py",
+      "sha256": "15561b44383fd22fd7abe81525f06aed7954b48271421f41f74bf3c33ad23c68"
+    },
+    {
+      "path": "docs/shared-content/dnd-schema-review.md",
+      "sha256": "fcb5a1689d12057690620752c3508e84e4bcb9506e84b81c4a80973ee838a886"
+    }
+  ],
+  "limits": [
+    "BothfinalAPKembeddedDBbytes andnativeconsumer/familyUI/shop/upgrade/save/transport tests must still be reviewed.",
+    "Thischecks currentimplementedentities andexplicitextensionseams,not populated mechanics for everyclass/edition/media.",
+    "Rawsourcefidelitychecks preservethecatalogsnapshot; not freshmanualsourcebookreconciliationforall3352items."
+  ]
+}

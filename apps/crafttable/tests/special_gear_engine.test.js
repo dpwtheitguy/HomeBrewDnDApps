@@ -1,0 +1,11 @@
+const assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path');
+const root=path.resolve(__dirname,'../../..'),p=JSON.parse(fs.readFileSync(path.join(root,'catalog/crafting/crafting.json'))),e=require(path.join(root,'shared/crafting/engine.js')).create(p),ledger=JSON.parse(fs.readFileSync(path.join(root,'catalog/crafting/batches/special-gear-2026-11-19.json')));
+for(const id of ledger.new_ids.recipes){
+ const r=p.recipes.find(r=>r.id===id);let s=e.fresh();s.requirements=r.requirements.slice();s.inventory=Object.fromEntries(r.inputs.map(i=>[i.item_id,i.quantity]));const options={physical_materials:true},before=JSON.stringify(s);
+ if(r.physical_materials_required){assert.equal(e.plan(id,s).ready,false);assert.throws(()=>e.craft(s,id));assert.equal(JSON.stringify(s),before)}
+ assert.equal(e.plan(id,s,1,options).ready,true,id);let n=e.craft(s,id,1,options);const project=n.projects[0],out=r.outputs[0].item_id;assert.equal(n.inventory[out]||0,0);n=e.work(n,project.id,project.total_hours);assert.equal(n.inventory[out],1);assert.throws(()=>e.work(n,project.id,1));
+ if(out.startsWith('kahns:')){const snapshot=JSON.stringify(n);assert.throws(()=>e.prepareTransfer(n,out,1,'armory'));assert.equal(JSON.stringify(n),snapshot)}
+}
+let s=e.fresh();s.requirements=['Woodcarver’s Tools','Smith’s Tools','Weaver’s Tools','Tinker’s Tools'];s.inventory={'supplies:wood':12,'supplies:smith':1,'supplies:tinker':10};let r=e.plan('recipe:make-crossbow-grappling-launcher',s,1,{physical_materials:true});assert.equal(r.ready,true);assert.equal(r.hours,104);let n=e.craft(s,'recipe:make-crossbow-grappling-launcher',1,{physical_materials:true});n=e.work(n,n.projects[0].id,104);assert.equal(n.inventory['kahns:crossbow-grappling-launcher'],1);for(const id of ['srd:light-crossbow','srd:grappling-hook','srd:rope'])assert.equal(n.inventory[id]||0,0);
+s=e.fresh();s.requirements=['Tinker’s Tools'];s.inventory={'srd:light-crossbow':1,'srd:grappling-hook':1,'srd:rope':1,'supplies:tinker':10};s.protected_items=['srd:light-crossbow'];assert.equal(e.plan('recipe:make-crossbow-grappling-launcher',s,1,{physical_materials:true}).ready,false);
+console.log('PASS all7 special gear recipes, physical material gates, exact output, protected real components, raw104h launcher chain, and no unmapped transfer/debit');

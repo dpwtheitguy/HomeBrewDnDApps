@@ -1,0 +1,87 @@
+{
+  "personality": "DBA Admin",
+  "verdict": "implementation_review_complete_waiting_final_native_update_evidence",
+  "scope": "Independent operational/database review of shared read-only content, preserved private state and guarded content activation",
+  "own_execution": [
+    "Actual published baseline APK extraction and complete SQLite/mapping audit.",
+    "Adapted scripts/audit_armory_release_db.py for new DB-backed documents while preserving historical APK support and original source checks.",
+    "Actual current-candidate audits of all3352records in each APK:zero global/record findings. Historical3352baseline also passes.",
+    "Compared actual shared DB, outer manifest and installable ZIP bytes across both candidate APKs:identical.",
+    "Five independent isolated operations tests passed, with a valid baseline prerequisite and specific rejection messages.",
+    "Generated45explicit disposable ZIPfixtures:43rejections and2accepted-content updates. All hashes verified. Both accepted candidates and the intentionally incompatible but internally coherent Ropeunit candidate pass full Python database semantics."
+  ],
+  "evidence": {
+    "baseline": "outputs/shared-db-2026-11-28/admin/baseline-audit.json",
+    "armory_audit": "outputs/shared-db-2026-11-28/admin/armory-shared-audit.json",
+    "crafttable_audit": "outputs/shared-db-2026-11-28/admin/crafttable-shared-audit.json",
+    "legacy_audit": "outputs/shared-db-2026-11-28/admin/legacy-audit.json",
+    "initial_candidate_parity": "outputs/shared-db-2026-11-28/admin/packaged-parity-initial.json",
+    "operations_tests": "outputs/shared-db-2026-11-28/admin/operations-tests-final.log",
+    "fixture_index": "outputs/shared-db-2026-11-28/admin/fixtures/fixture-index.json",
+    "fixture_readiness": "outputs/shared-db-2026-11-28/admin/fixture-readiness.json"
+  },
+  "findings_and_followups": [
+    {
+      "id": "DBA-PROJECTION-001",
+      "initial_method": "Independent source inspection of evolving native installer; generated concrete candidate mutations",
+      "finding": "Hash-valid runtime crafting JSON could diverge from normalized units/mappings/recipe requirements while old contract compared only normalized tables.",
+      "source_resolution": "Native ContentValidator now structurally compares documents/definitions/scalars/components/requirements/merchants/taxonomy and validates all document digests/index declarations.",
+      "status": "source_fix_present_native_fixture_recheck_pending"
+    },
+    {
+      "id": "DBA-MANIFEST-001",
+      "initial_method": "Independent source inspection and malformed ZIPfixture generation",
+      "finding": "getInt coercion accepted fractional/string schema versions; emptyversions, mismatched outercounts/documentindices and internalmetadata required fail-closed validation.",
+      "source_resolution": "Strict numeric and metadata/document/count validation is now implemented; fixtures exercise each condition.",
+      "status": "source_fix_present_native_fixture_recheck_pending"
+    },
+    {
+      "id": "DBA-LEASE-001",
+      "initial_method": "Independent code review",
+      "finding": "Returning an unleased SQLite handle allowed content activation to close a database while a search worker still used it.",
+      "source_resolution": "ReadLease retains old read-only generation until readers drain.",
+      "status": "source_fix_present_concurrent_runtime_recheck_pending"
+    },
+    {
+      "id": "DBA-LEGACY-RETRY-001",
+      "initial_method": "Independent code review",
+      "finding": "Transport-copy hash enrichment on historical journals could make a legitimate pending resend fail full-JSON identity comparison.",
+      "source_resolution": "Latest queue compares immutable receipt fields while ignoring content_hash enrichment and retains original pending bytes; protocol version/IDs now strictly typed.",
+      "status": "source_fix_present_root_legacy_recheck_pending"
+    },
+    {
+      "id": "DBA-PREPARED-001",
+      "initial_method": "General panel identified issue; DBA independently produced missing/orphan/duplicate fixtures for all three prepared projections",
+      "finding": "Inner joins can hide missing/orphan/duplicate price/card/search identities while canonical itemcount remains3352.",
+      "source_resolution": "Final native coverage guard must reject every prepared-projection mutation before activation.",
+      "status": "native_fixture_recheck_pending"
+    },
+    {
+      "id": "DBA-VARIANTS-001",
+      "initial_method": "General panel identified issue; DBA generated six typed variant/classification/scalarquote mutations",
+      "finding": "Variant rowcount alone does not prove parent/ruleset/profile/value/source/classification and NULL familyquote coherence.",
+      "source_resolution": "Latest native validator compares authored overlay and typed variants/family contracts. Source audit verifies all six Giant Strength variants and correctclassification/NULL indices.",
+      "status": "source_fix_present_native_fixture_recheck_pending"
+    }
+  ],
+  "root_evidence_reviewed": {
+    "actual_upgrade_report": "outputs/shared-db-2026-11-28/upgrade-result.json",
+    "method": "Read root-executed Android evidence; no device operation by DBA reviewer",
+    "same_library_hash": "000af351b9c9e3e9980b8e95aae5d3cd4b8b7378a134401e80d4a97c7f26f742",
+    "preserved_fields": ["crafttable","cf_inbox","armory_bag","armory_inbox","notes","defaults","custom_items"],
+    "preserved_named_field_count": 7,
+    "note": "This evidence is candidate-build scoped; reconcile final package fingerprints and final instrumentation before approval."
+  },
+  "lessons": {
+    "onboarding": "Require semantic projections and family/variant contracts, not only rowcounts/FKs; keep raw source fields distinct from effective typed values and live price indices.",
+    "testing": "Validate a good baseline before any negative mutation, assert the intended rejection, and distinguish internally valid-but-incompatible updates from malformed candidates.",
+    "operations": "Content-address immutable generations, preserve player stores, validate every document, use atomic pointers/read leases, and test both historical pending and resent journals.",
+    "evidence": "Actual native installer tests and user-save migration evidence are separate from Python validators, source inspection and synthetic testpack construction."
+  },
+  "limitations": [
+    "No physical or emulator operation by this reviewer.",
+    "Current APK parity/audits refer to the candidate fingerprints saved in packaged-parity-initial.json; final exact APK reconciliation is pending.",
+    "No claim that SHA256 proves pack authorship or game-source correctness. Disposable QApriceoverride is not a production price recommendation.",
+    "Physical SM-T290/API23/TalkBack/iOS remain unverified."
+  ]
+}

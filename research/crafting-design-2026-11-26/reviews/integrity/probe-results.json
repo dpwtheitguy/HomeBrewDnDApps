@@ -1,0 +1,124 @@
+{
+  "valid_example": {
+    "accepted": true,
+    "total_cost_cp": 232505,
+    "hours": 424
+  },
+  "negative_chassis_cost_and_hours": {
+    "accepted": true,
+    "total_cost_cp": -67500,
+    "hours": 408
+  },
+  "string_chassis_cost": {
+    "accepted": false,
+    "error": "unsupported operand type(s) for +: 'int' and 'str'"
+  },
+  "boolean_chassis_hours": {
+    "accepted": true,
+    "total_cost_cp": 232505,
+    "hours": 417
+  },
+  "truthy_string_approval": {
+    "accepted": true,
+    "total_cost_cp": 232505,
+    "hours": 424
+  },
+  "truthy_string_complete_rules": {
+    "accepted": true,
+    "total_cost_cp": 232505,
+    "hours": 424
+  },
+  "source_urls_string": {
+    "accepted": true,
+    "total_cost_cp": 232505,
+    "hours": 424
+  },
+  "negative_cosmetic": {
+    "accepted": false,
+    "error": "Invalid cosmetic accounting"
+  },
+  "gameplay_cosmetic": {
+    "accepted": false,
+    "error": "Gameplay changes are powers/material modifications, not cosmetics"
+  },
+  "false_approval": {
+    "accepted": false,
+    "error": "Whole-item DM approval required; source rarity is not automatic combined-item approval"
+  },
+  "duplicate_module": {
+    "accepted": false,
+    "error": "Duplicate power package; resolve stacking and whole-item balance explicitly"
+  },
+  "spell_review_required": {
+    "accepted": false,
+    "error": "Resolve crafting spell preparation before construction"
+  },
+  "renamed_identical_module": {
+    "accepted": true,
+    "total_cost_cp": 232505,
+    "hours": 424
+  },
+  "cycle": {
+    "accepted": false,
+    "error": "Cyclic construction plan"
+  },
+  "unresolved": {
+    "accepted": false,
+    "error": "Unresolved construction dependency"
+  },
+  "duplicate": {
+    "accepted": false,
+    "error": "Duplicate construction step"
+  },
+  "empty_graph": {
+    "accepted": true
+  },
+  "disconnected_graph": {
+    "accepted": true
+  },
+  "artifact": {
+    "accepted": false,
+    "error": "No automatic crafting price for artifact, varying or unapproved rarity"
+  },
+  "scroll": {
+    "accepted": false,
+    "error": "Spell Scrolls need their own level-specific schedule"
+  },
+  "common_consumable": {
+    "accepted": true,
+    "budget": {
+      "magic_material_cp": 2500,
+      "solo_hours": 20,
+      "basis": "https://www.dndbeyond.com/sources/dnd/br-2024/magic-items"
+    }
+  },
+  "corpus": {
+    "count": 1000,
+    "unique_family_keys": 1000,
+    "source_hashes_checked": 975,
+    "bad_hashes": [],
+    "unresolved_mundane_base_refs": [],
+    "approved_recipes": 0,
+    "all_routes_contain_blocking_review": true,
+    "native_schedule_count": 361,
+    "null_schedule_count": 639,
+    "source_counts": {
+      "Mythology-and-legend": 25,
+      "D&D2024SRD": 366,
+      "Published-setting-adaptation": 29,
+      "BG3": 580
+    }
+  },
+  "example_arithmetic": {
+    "cost_lines_cp": [
+      5,
+      200000,
+      500,
+      32000
+    ],
+    "sum_matches": true,
+    "work_sum_matches": true,
+    "actual_total_gp": 2325.05,
+    "actual_hours": 424
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "version": "0.4.1",
+  "version_code": 7,
+  "companion": "0.4.385/code391",
+  "content_version": "2026-11-19.2",
+  "full_personality_panel": "14 named lenses,13 feature families,182 explicit dispositions",
+  "panel_manifest": "apps/crafttable/reviews/panel-0.4.0/summary.json",
+  "verdict": "approved for reviewed scope",
+  "fixed_findings": [
+    "RULES-SHIELD-TRAINING",
+    "RULES-FIREARM-TOOL",
+    "RULES-BG3-PROCESS-LIMITS",
+    "INT-01",
+    "INT-02",
+    "INT-03",
+    "UX1",
+    "UX2",
+    "UX3"
+  ],
+  "validation": {
+    "python_content_tests": 33,
+    "engine_regressions": 31,
+    "enhancement_routes": 51,
+    "new_policy_and_upgrade_controls": "nonempty/recursive material confirmation; removed shield/firearm recipes; unknown requirement rejection",
+    "release_gate_tests": 6,
+    "final_android_patch_checks": 11
+  },
+  "limitations": [
+    "Measured Android10/API29 with WebView74; physicalSM-T290, API23 runtime, TalkBack and iOS remain unverified.",
+    "Source review, code inspection, isolated engine execution and actual Android interaction are distinguished in role reports.",
+    "Every feature family was reviewed; this is not proof of every possible interaction or adversarial save edit."
+  ],
+  "artifacts": {
+    "builds/kahns-crafttable-latest-debug.apk": "1f19ac2de4891ed5928ef7d84b63d125f8823e5d5a6950085d5d9a01b52c2feb",
+    "builds/crafttable-companion-arms-and-equipment-debug.apk": "97390c79a40d3472eff149212ce8d59cffdb887cfe6085b0222ebfe88907b5a7"
+  },
+  "deployment": "Final reviewed APKs published to builds. Disposable emulator5584 ran patch. Visible emulator5582 was no longer connected at deployment attempt; no user save was changed."
+}

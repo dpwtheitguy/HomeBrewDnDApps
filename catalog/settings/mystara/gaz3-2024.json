@@ -1,0 +1,270 @@
+{
+  "source": "https://www.drivethrurpg.com/en/product/16975/gaz3-the-principalities-of-glantri-basic",
+  "records": {
+    "gaz3-glantri-local:f18a4930e3af3e06": {
+      "name": "Glantrian Dagger +1",
+      "page": 66,
+      "legacy": "The crafting table lists a +1 weapon example at 1,050 ducats and 9 days.",
+      "summary": "+1 to attack and damage rolls with this dagger.",
+      "counterpart": "open5e-srd-2024:srd-2024_dagger-plus-1",
+      "base_item_id": "open5e-srd-2024:srd-2024_dagger",
+      "rules_source": "https://media.dndbeyond.com/compendium-images/srd/5.2/SRD_CC_v5.2.1.pdf#page=253",
+      "rarity": "uncommon",
+      "culture_ids": [
+        "glantrian"
+      ],
+      "changes": "Uses the 2024 weapon and enhancement rules. Treats the historical crafting table as source evidence.",
+      "price_basis": "400 gp Uncommon benchmark plus the 2024 Dagger chassis price.",
+      "fields": {
+        "Activation": "Make a normal Dagger attack.",
+        "Damage": "1d4 Piercing plus your Strength or Dexterity modifier and +1.",
+        "Attack bonus": "Strength or Dexterity modifier plus Proficiency Bonus if proficient, plus 1.",
+        "Range": "5 ft melee and 20/60 ft thrown.",
+        "Category": "Simple melee weapon.",
+        "Properties": "Finesse, Light, Thrown (Range 20/60)",
+        "Mastery": "Nick if you can use this weapon’s mastery.",
+        "Attunement": "None.",
+        "Legacy crafting": "1,050 ducats and 9 days in the Glantrian example.",
+        "Creative use": "Keep it as a backup for close fights."
+      }
+    },
+    "gaz3-glantri-local:6d572b58bbcde451": {
+      "name": "Glantrian Sword +1",
+      "page": 66,
+      "legacy": "The crafting table lists a +1 weapon example at 3,000 ducats and 11 days.",
+      "summary": "+1 to attack and damage rolls with this longsword.",
+      "counterpart": "open5e-srd-2024:srd-2024_longsword-plus-1",
+      "base_item_id": "open5e-srd-2024:srd-2024_longsword",
+      "rules_source": "https://media.dndbeyond.com/compendium-images/srd/5.2/SRD_CC_v5.2.1.pdf#page=253",
+      "rarity": "uncommon",
+      "culture_ids": [
+        "glantrian"
+      ],
+      "changes": "Uses the 2024 weapon and enhancement rules. Treats the historical crafting table as source evidence.",
+      "price_basis": "400 gp Uncommon benchmark plus the 2024 Longsword chassis price.",
+      "fields": {
+        "Activation": "Make a normal Longsword attack.",
+        "Damage": "1d8 Slashing (1d10 when used two-handed in melee) plus your Strength modifier and +1.",
+        "Attack bonus": "Strength modifier plus Proficiency Bonus if proficient, plus 1.",
+        "Range": "5 ft melee.",
+        "Category": "Martial melee weapon.",
+        "Properties": "Versatile (1d10)",
+        "Mastery": "Sap if you can use this weapon’s mastery.",
+        "Attunement": "None.",
+        "Legacy crafting": "3,000 ducats and 11 days in the Glantrian example.",
+        "Creative use": "Keep a hand free to climb until you need the two-handed grip."
+      }
+    },
+    "gaz3-glantri-local:bad12c9215dd61ff": {
+      "name": "Glantrian Longbow +1",
+      "page": 66,
+      "legacy": "The crafting table lists a +1 weapon example at 4,500 ducats and 12 days.",
+      "summary": "+1 to attack and damage rolls with this longbow.",
+      "counterpart": "open5e-srd-2024:srd-2024_longbow-plus-1",
+      "base_item_id": "open5e-srd-2024:srd-2024_longbow",
+      "rules_source": "https://media.dndbeyond.com/compendium-images/srd/5.2/SRD_CC_v5.2.1.pdf#page=253",
+      "rarity": "uncommon",
+      "culture_ids": [
+        "glantrian"
+      ],
+      "changes": "Uses the 2024 weapon and enhancement rules. Treats the historical crafting table as source evidence.",
+      "price_basis": "400 gp Uncommon benchmark plus the 2024 Longbow chassis price.",
+      "fields": {
+        "Activation": "Make a normal Longbow attack. Expend one arrow.",
+        "Damage": "1d8 Piercing plus your Dexterity modifier and +1.",
+        "Attack bonus": "Dexterity modifier plus Proficiency Bonus if proficient, plus 1.",
+        "Range": "150/600 ft.",
+        "Category": "Martial ranged weapon.",
+        "Properties": "Ammunition (Range 150/600; Arrow), Heavy, Two-Handed",
+        "Mastery": "Slow if you can use this weapon’s mastery.",
+        "Attunement": "None.",
+        "Legacy crafting": "4,500 ducats and 12 days in the Glantrian example.",
+        "Creative use": "Cover an approach while the party crosses a canal."
+      }
+    },
+    "gaz3-glantri-local:56eeec0f786c7c40": {
+      "name": "Averoigne Brandy",
+      "summary": "Fine brandy served in Glantri.",
+      "legacy": "Louie serves Averoigne brandy in his gondola. The account gives neither a vintage nor a market price.",
+      "rules_source": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+      "changes": "Uses ordinary 2024 equipment rules. The local description and appraisal are recorded independently of game bonuses.",
+      "price_basis": "Half the 10 GP fine-wine bottle benchmark as a campaign appraisal for a fine local spirit.",
+      "price_scope": "One bottle",
+      "rarity": null,
+      "requires_attunement": false,
+      "fields": {
+        "Use": "Use it as a specialty ingredient or serve it as part of a meal.",
+        "Sale unit": "One bottle",
+        "Creative use": "Bring a bottle as a formal host gift."
+      },
+      "pdf_page": 10,
+      "page": 9,
+      "type": "food",
+      "value_gp": "5"
+    },
+    "gaz3-glantri-local:32ba59065c497abd": {
+      "name": "Belcadiz Fine Black Lace",
+      "summary": "Fine black lace made in Belcadiz.",
+      "legacy": "The principality’s fine black lace is singled out as a local specialty. Keep it as an artisan textile and trade good.",
+      "rules_source": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+      "changes": "Uses ordinary 2024 equipment rules. The local description and appraisal are recorded independently of game bonuses.",
+      "price_basis": "One third of the 15 GP Fine Clothes benchmark for specialty trim.",
+      "price_scope": "One yard",
+      "rarity": null,
+      "requires_attunement": false,
+      "fields": {
+        "Use": "Use it as trim or trade it as a specialty textile.",
+        "Sale unit": "One yard",
+        "Creative use": "Bring a sample to a tailor commissioning Glantrian dress."
+      },
+      "pdf_page": 11,
+      "page": 10,
+      "type": "material",
+      "value_gp": "5"
+    },
+    "gaz3-glantri-local:3eab9f795d6500c7": {
+      "name": "Boldavian Salmon Roe",
+      "summary": "Salt-preserved Boldavian salmon roe.",
+      "legacy": "The roe is a Boldavian delicacy exported to the capital and south. Salt and mountain ice preserve it in transit.",
+      "rules_source": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+      "changes": "Uses ordinary 2024 equipment rules. The local description and appraisal are recorded independently of game bonuses.",
+      "price_basis": "Two 5 SP daily ration benchmarks for a small preserved delicacy.",
+      "price_scope": "One half-pound jar",
+      "rarity": null,
+      "requires_attunement": false,
+      "fields": {
+        "Use": "Use it as a specialty ingredient or serve it as part of a meal.",
+        "Sale unit": "One half-pound jar",
+        "Creative use": "Trade a jar at an inland inn."
+      },
+      "pdf_page": 12,
+      "page": 11,
+      "type": "food",
+      "value_gp": "1"
+    },
+    "gaz3-glantri-local:f45ac384fdc8010d": {
+      "name": "Boldavian Potato Brew",
+      "summary": "A strong local potato drink from Boldavia.",
+      "legacy": "The book describes a strong local drink brewed from potatoes. The catalog label is descriptive and the source gives no recipe or strength.",
+      "rules_source": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+      "changes": "Uses ordinary 2024 equipment rules. The local description and appraisal are recorded independently of game bonuses.",
+      "price_basis": "Five times the 2 SP common-wine bottle benchmark for a local strong drink.",
+      "price_scope": "One bottle",
+      "rarity": null,
+      "requires_attunement": false,
+      "fields": {
+        "Use": "Use it as a specialty ingredient or serve it as part of a meal.",
+        "Sale unit": "One bottle",
+        "Creative use": "Offer a bottle to a visitor looking for a regional drink."
+      },
+      "pdf_page": 12,
+      "page": 11,
+      "type": "food",
+      "value_gp": "1"
+    },
+    "gaz3-glantri-local:4602742c4db36afa": {
+      "name": "Krondahar Yoghurt",
+      "summary": "A local dairy specialty from Krondahar.",
+      "legacy": "The principality profile singles out yoghurt as a local dairy specialty.",
+      "rules_source": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+      "changes": "Uses ordinary 2024 equipment rules. The local description and appraisal are recorded independently of game bonuses.",
+      "price_basis": "One standard 1 SP piece of cheese as a dairy price comparator.",
+      "price_scope": "One serving",
+      "rarity": null,
+      "requires_attunement": false,
+      "fields": {
+        "Use": "Use it as a specialty ingredient or serve it as part of a meal.",
+        "Sale unit": "One serving",
+        "Creative use": "Bring it to a communal meal."
+      },
+      "pdf_page": 12,
+      "page": 11,
+      "type": "food",
+      "value_gp": "0.1"
+    },
+    "gaz3-glantri-local:3f4d4001bd128765": {
+      "name": "New Averoigne Wine",
+      "summary": "A fine wine traded throughout Glantri.",
+      "legacy": "The region is renowned for fine wines sold across Glantri. It also exports sparkling beverages.",
+      "rules_source": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+      "changes": "Uses ordinary 2024 equipment rules. The local description and appraisal are recorded independently of game bonuses.",
+      "price_basis": "Half the 10 GP fine-wine price as the regional producer appraisal.",
+      "price_scope": "One bottle",
+      "rarity": null,
+      "requires_attunement": false,
+      "fields": {
+        "Use": "Use it as a specialty ingredient or serve it as part of a meal.",
+        "Sale unit": "One bottle",
+        "Creative use": "Serve it when entertaining a visiting courtier."
+      },
+      "pdf_page": 12,
+      "page": 11,
+      "type": "food",
+      "value_gp": "5"
+    },
+    "gaz3-glantri-local:eb4d17f7aff48d4e": {
+      "name": "New Averoigne Wolf-Fur Coat",
+      "summary": "Fine wolf-fur clothing associated with Glantrian nobles.",
+      "legacy": "Wolf furs are a regional export and fine fur coats command high prices in the capital as a mark of noble status.",
+      "rules_source": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+      "changes": "Uses ordinary 2024 equipment rules. The local description and appraisal are recorded independently of game bonuses.",
+      "price_basis": "Twice the 15 GP Fine Clothes benchmark for the regional fur and tailoring.",
+      "price_scope": "One coat",
+      "rarity": null,
+      "requires_attunement": false,
+      "fields": {
+        "Use": "Wear it as everyday or formal clothing.",
+        "Sale unit": "One coat",
+        "Creative use": "Wear it when visiting a cold-weather court."
+      },
+      "pdf_page": 12,
+      "page": 11,
+      "type": "clothing",
+      "value_gp": "30"
+    },
+    "gaz3-glantri-local:53092a04f9641124": {
+      "name": "Potion of Mirror Image",
+      "summary": "Drink to surround yourself with illusory duplicates.",
+      "legacy": "The dungeon supplies Mirror Image in potion form.",
+      "rules_source": "https://www.dndbeyond.com/sources/dnd/br-2024/spell-descriptions#MirrorImage",
+      "changes": "Uses the 2024 Mirror Image rules and potion timing. The potion confers the spell effect on the drinker.",
+      "price_basis": "Half the 400 GP Uncommon appraisal for one consumable dose.",
+      "price_scope": "One dose",
+      "rarity": "uncommon",
+      "requires_attunement": false,
+      "fields": {
+        "Activation": "Drink or administer one dose as a Bonus Action. The dose is consumed.",
+        "Effect": "The drinker gains the effect of the 2024 Mirror Image spell, with three duplicates. When a creature hits with an attack roll, roll one d6 per surviving duplicate. If any roll is 3 or higher, one duplicate is hit and destroyed in your place.",
+        "Duration": "1 minute or until all three duplicates are destroyed. No Concentration.",
+        "Limits": "A creature is unaffected if it has the Blinded condition, has Blindsight, or has Truesight. Duplicates ignore all other damage and effects.",
+        "Creative use": "Drink the potion before crossing an exposed room under attack."
+      },
+      "pdf_page": 85,
+      "page": 92,
+      "type": "potion",
+      "value_gp": "200"
+    },
+    "gaz3-glantri-local:91f7a4b047f4b810": {
+      "name": "Wand of Secret Door Detection",
+      "summary": "Spend one of ten charges to locate a nearby secret door.",
+      "legacy": "The adventure supplies a wand of secret door detection with 10 charges.",
+      "rules_source": "https://www.dndbeyond.com/magic-items/9229193-wand-of-secrets",
+      "changes": "Uses the 2024 Wand of Secrets 60-foot range and nearest-target mechanic for secret doors. The adventure copy has a finite reserve of ten charges.",
+      "price_basis": "400 GP Uncommon appraisal balances the ten available uses against the absence of recharge or trap detection.",
+      "price_scope": "One item",
+      "rarity": "uncommon",
+      "requires_attunement": false,
+      "fields": {
+        "Activation": "While holding the wand, use a Magic action to expend 1 charge.",
+        "Effect": "If a secret door is within 60 ft of you, the wand pulses and points to the nearest one. It gives no indication when none is in range.",
+        "Charges": "10 total. This adventure copy does not regain charges.",
+        "Limit": "This adapts the secret-door function. It does not locate traps.",
+        "Creative use": "Check the dead end of a mapped passage before spending time on a room-by-room search."
+      },
+      "pdf_page": 84,
+      "page": 91,
+      "type": "wand",
+      "value_gp": "400"
+    }
+  }
+}

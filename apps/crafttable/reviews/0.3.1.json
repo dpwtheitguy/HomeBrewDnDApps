@@ -1,0 +1,122 @@
+{
+  "release": "Kahn’s Crafttable0.3.1",
+  "companion": "Arms and Equipment0.4.383",
+  "date": "2026-11-18",
+  "changes": [
+    "Added Device & Platform Reviewer as14thcorepersona.",
+    "All is the initial rules view, migrated once for existing users; later explicit choices are retained.",
+    "Item rulesets remain separate despite the combined display.",
+    "Ingredient, missing-supply and consumption names open item cards; wildcard families are browsable; return retains recipe batches/preferences.",
+    "Generic value-based supplies have explanatory cards without false missing-rule placeholders.",
+    "One standard source/guide price per item across every shop; automatic merchant and Persuasion adjustments disabled.",
+    "Exchange-enabled Armory merchants use the same mapped standard values; original frozen beta untouched.",
+    "Compact phone header and wrapping44px ingredient links."
+  ],
+  "validation": {
+    "engine_tests": 31,
+    "core_content_tests": 9,
+    "bg3_batch_tests": 11,
+    "merchant_tests": 9,
+    "targeted_android": {
+      "passed": 7,
+      "checks": [
+        "All defaults to both libraries, with all78recipes and98supplies and distinct rule labels.",
+        "Ashes of Balsam opens its card and returns to Greater Healing with three batches and All still selected.",
+        "Wildcard families, missing raw supplies and generic materials all have usable linked drilldowns.",
+        "Every herbal-material shop quotes1gp; a four-unit two-merchant basket debits exactly4gp with no markup.",
+        "All is a display filter; BG3 outputs remain invalid substitutes for tabletop materials.",
+        "Workbench, ingredients, shops, supplies and setup fit320px and360px phone widths without horizontal overflow.",
+        "All six Armory companion merchants use the same2gp Dagger price, including formerly marked-up stores."
+      ],
+      "platform": "Android10/API29",
+      "viewports": [
+        "320x740@160dpi",
+        "360x740@160dpi",
+        "1280x800"
+      ]
+    },
+    "packaged_source_agreement": true,
+    "device_reviewer": {
+      "reviewer": "Device & Platform Reviewer",
+      "version": "Crafttable 0.3.1 / versionCode 5",
+      "scope": [
+        "All rules view migration",
+        "ingredient card navigation and recipe return context",
+        "uniform per-item pricing",
+        "compact responsive layout",
+        "older WebView and future iOS host seams"
+      ],
+      "evidence": [
+        "Read-only MainActivity.java, crafttable.js, crafttable.css, index.html and shared crafting engine inspection",
+        "Visually inspected all-phone-320.png, all-phone-360.png, ingredient-links-phone-320.png, ingredient-links-phone-360.png and ashes-of-balsam-tablet.png.",
+        "Read supplied results.json with seven Android regression checks passing."
+      ],
+      "matrix": [
+        {
+          "surface": "Android 10 / API29 emulator",
+          "observed_screenshots": [
+            "320x740@160dpi workbench and ingredient modal",
+            "360x740@160dpi workbench and ingredient modal",
+            "1280x800 Ashes of Balsam item modal"
+          ],
+          "webview_version": "not recorded in supplied results",
+          "font_scale": "not recorded",
+          "input_method": "not exercised",
+          "build": "0.3.1",
+          "status": "observed supplied screenshots"
+        },
+        {
+          "surface": "Physical SM-T290 / older Android API23",
+          "status": "unverified"
+        },
+        {
+          "surface": "Older unupdated WebView",
+          "status": "unverified; API23 OS declaration does not establish WebView feature support"
+        },
+        {
+          "surface": "iOS/WKWebView",
+          "status": "unverified future host"
+        }
+      ],
+      "positive": [
+        "replaceChildren polyfill exists; no optional chaining, nullish coalescing or replaceAll found in checked UI/engine.",
+        "46px buttons and 44px wrapping ingredient links; 480px masthead stack and 700px location stack use content breakpoints.",
+        "Dialog has accessible role, modal name, focus placement/return, Tab trap, Escape and Android Back closing.",
+        "Offline HTTPS interception and emulator-specific software rendering are explicit.",
+        "Catalog and pure rules engine are platform-independent; Workshop is the narrow native host boundary."
+      ],
+      "negative": [
+        "No claim of physical old-hardware speed, Android minimum-version runtime coverage, enlarged font, keyboard occlusion, screen reader or iOS support."
+      ],
+      "blockers": [],
+      "risks": [
+        {
+          "classification": "compatibility limit",
+          "detail": "Unupdated old WebViews may lack Array.includes, fetch, Element.append and NodeList.forEach. Update-required runtime floor remains unmeasured."
+        }
+      ],
+      "deferred_ios": [
+        "Implement Workshop storage/dialog/file/share/transfer adapters in WKWebView host.",
+        "Verify safe-area insets, keyboard lifecycle and platform Back/return behavior on iOS."
+      ],
+      "current_android_verdict": "passed for targeted patch source review and supplied API29 screenshot scope; physical older devices, enlarged text, keyboard and screen-reader behavior remain unverified",
+      "future_ios_verdict": "portable data/engine seam present; platform implementation and testing pending",
+      "regressions": [
+        "Keep compact 320/360px long ingredient modal and recipe-return screenshots.",
+        "Keep updated/old WebView capability matrix distinct from OS minimum."
+      ],
+      "visual_observations": [
+        "Both phone headers retain title, Rules selector and purse within width.",
+        "Recipe modal wraps long headings and ingredient totals and keeps Close visible at both widths. Ingredient links are readable and separated.",
+        "Landscape tablet item modal shows readable rules, published value and standard guide price with visible Close. Content continues below fold in a scrollable modal.",
+        "Phone navigation strip intentionally extends beyond the first viewport; source provides horizontal navigation scrolling."
+      ],
+      "rendered_limits": "Seven functional results are supplied root UAT evidence. This reviewer inspected five screenshots and did not operate a device. No tablet portrait screenshot was included in the supplied matrix."
+    },
+    "scope": "Targeted patch checks, not a repeated14-person full-catalog review. API29 emulator; iOS and physical old hardware remain unverified."
+  },
+  "artifacts": {
+    "kahns-crafttable-latest-debug.apk": "bfda8b5be6ad7c749e3775ec4e11c8c1f85f383088593f0a5342ed8ba163085d",
+    "crafttable-companion-arms-and-equipment-debug.apk": "51f99e5e52fb1261abf5e9067843acea610226d43696884bb8027d5e2bb95b27"
+  }
+}

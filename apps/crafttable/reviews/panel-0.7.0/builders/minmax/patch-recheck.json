@@ -1,0 +1,72 @@
+{
+  "reviewer": "Builder_minmax",
+  "verdict": "passed for all15 reviewed feature families on final source-Varies metadata package; no open findings",
+  "per_lens_verdicts": {
+    "Builder_minmax": {
+      "verdict": "passed for all15 reviewed feature families on final source-Varies metadata package; no open findings",
+      "features_reviewed": 15
+    }
+  },
+  "apk_sha256": "25fcd0354a45319ff62dc75ce455feb2af80df2bed581909f030a2fa0749f0e7",
+  "companion_apk_sha256": "4449cedfee47adfdb452a92a30a692db17d32944c456b9b11862b53cb156d89e",
+  "content_sha256": "a3fd26ced895e9f955cc70663e4ee89d8b4e9509af61dd8bb114cdcc10c13de7",
+  "packaged_engine_sha256": "afe5dd0f8fdfcecedc3bbb10ad1abe3ca58a29ef5a0095a01d93653e74befba0",
+  "issue_rechecks": [
+    {
+      "id": "MM07-ENGINE-CONTRACT",
+      "status": "verified_fixed",
+      "evidence": {
+        "python": "tests/test_shared_content_engine_contract.py; prior targeted4tests plus unchanged packaged engine/crafting content verified on release",
+        "native": [
+          "outputs/shared-db-2026-11-28/native-import-release-cf-results.json",
+          "outputs/shared-db-2026-11-28/native-import-armory-final-results.json"
+        ],
+        "native_cases": [
+          "fractional-process",
+          "empty-recipe-output",
+          "empty-modification-rules"
+        ],
+        "native_result": "Both actual native54/54matrices use exact releaseDB a3fd26ce\u2026 and reject all3cases while preserving pointer and personal state. Root executed; this lens verified outcomes."
+      }
+    }
+  ],
+  "checks": {
+    "novel_engine_groups": 37,
+    "recipe_executions": 810,
+    "shared_sql_groups": 7,
+    "upgrade_groups": 4,
+    "timed_agreements_preserved": 109,
+    "armor_agreements_preserved": 25,
+    "mapped_transfer_routes": 144,
+    "coherent_negative_imports": 3,
+    "targeted_python_tests": 4,
+    "root_actual_native_matrix": "Crafttable54/54 and Armory54/54; exact finalDB verified",
+    "derived_source_varies_labels_corrected": 4
+  },
+  "evidence": [
+    "outputs/shared-db-2026-11-28/builder-minmax/release/novel-results.json",
+    "outputs/shared-db-2026-11-28/builder-minmax/release/upgrade-results.json",
+    "outputs/shared-db-2026-11-28/builder-minmax/release/shared-db-results.json",
+    "outputs/shared-db-2026-11-28/builder-minmax/release/rarity-label-check.json"
+  ],
+  "limitations": [
+    "No physical tablet or emulator interaction; root owns upgrade/nativeimport evidence. No user state touched.",
+    "Final Crafttable0.7.0code11/Armory0.5.0code396 independently extracted and retested. Native execution performed by root; this lens verified results against exact finalDBhash.",
+    "Liveupgraderounds are pureengine simulated additive definitionchanges; they do not claim nativeinstalleraccepted those hypotheticalpacks.",
+    "Combat constraints remain writtenhomebrew/source rules; app does not execute characterattacks,attunement or potion effect stacking.",
+    "Research prototype is separate from shipped crafting and no composable power balance proof is claimed."
+  ],
+  "shared_content_zip_sha256": "9088570394280fb90d34012ee9a4f881d0b839f81c9b55c6a5739bf0c7f3dc3c",
+  "release_recheck": {
+    "exact_engine_and_crafting_json_unchanged": true,
+    "quote_and_recipe_and_variant_mechanics_unchanged": true,
+    "source_varies_labels": [
+      "Horn of Valhalla",
+      "Ioun Stone",
+      "Potions of Healing",
+      "Spell Scroll"
+    ],
+    "targeted_probes": "37engine groups+7SQLgroups+4upgradegroups repeated on release assets",
+    "method": "No emulator access. Root native execution evidence independently inspected; new APK/DB/ZIP hashes independently computed."
+  }
+}

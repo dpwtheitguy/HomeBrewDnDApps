@@ -1,0 +1,145 @@
+{
+  "apk_sha256": "25fcd0354a45319ff62dc75ce455feb2af80df2bed581909f030a2fa0749f0e7",
+  "companion_apk_sha256": "4449cedfee47adfdb452a92a30a692db17d32944c456b9b11862b53cb156d89e",
+  "content_sha256": "577d28e99c8fded5aa6514489ee13a97c576c8497d3c321f855f0e62c7c7967c",
+  "shared_database_sha256": "a3fd26ced895e9f955cc70663e4ee89d8b4e9509af61dd8bb114cdcc10c13de7",
+  "shared_content_version": "1.2e5c08851c276dd162dea004",
+  "final_approval_date": "2026-12-05",
+  "per_lens_verdicts": {
+    "Campaign Tinkerer": {
+      "verdict": "passed_with_limits",
+      "initial_report": "campaign-tinkerer.json",
+      "scope": "Final exact4449/25fc/a3fd26 pair; all15feature families reviewed with source/engine/native/UI/visual distinctions and stated limits. Original findings closed by cited final rechecks.",
+      "open_actionable_findings": []
+    },
+    "Database Admin": {
+      "verdict": "passed_with_limits",
+      "initial_report": "database-admin.json",
+      "scope": "Final exact4449/25fc/a3fd26 pair; all15feature families reviewed with source/engine/native/UI/visual distinctions and stated limits. Original findings closed by cited final rechecks.",
+      "open_actionable_findings": []
+    },
+    "Exploit Hunter": {
+      "verdict": "passed_with_limits",
+      "initial_report": "exploit-hunter.json",
+      "scope": "Final exact4449/25fc/a3fd26 pair; all15feature families reviewed with source/engine/native/UI/visual distinctions and stated limits. Original findings closed by cited final rechecks.",
+      "open_actionable_findings": []
+    },
+    "Quartermaster": {
+      "verdict": "passed_with_limits",
+      "initial_report": "quartermaster.json",
+      "scope": "Final exact4449/25fc/a3fd26 pair; all15feature families reviewed with source/engine/native/UI/visual distinctions and stated limits. Original findings closed by cited final rechecks.",
+      "open_actionable_findings": []
+    },
+    "Kahn’s Suite Architect": {
+      "verdict": "passed_with_limits",
+      "initial_report": "suite-architect.json",
+      "scope": "Final exact4449/25fc/a3fd26 pair; all15feature families reviewed with source/engine/native/UI/visual distinctions and stated limits. Original findings closed by cited final rechecks.",
+      "open_actionable_findings": []
+    }
+  },
+  "issue_rechecks": [
+    {
+      "id": "SHARED-FAMILY-RARITY-MODE",
+      "status": "verified_fixed",
+      "evidence": "Own final all3,352-row comparison finds zero raw-rarity-to-mode mismatches: Horn of Valhalla, Ioun Stone, Potion of Giant Strength, Potions of Healing and Spell Scroll all classify as varies. Source records and old pricing metadata remain byte-identical. Final311actual filters and native baseline admission pass."
+    },
+    {
+      "id": "SHARED-NATIVE-VARIANT-PROJECTION",
+      "status": "verified_fixed",
+      "evidence": "Final actual54-case native matrices pass in both apps on a3fd26, including variant value/profile/ruleset/parent, prepared-row coverage and typed price-index rejection with unchanged selector/private state. Own final packaged audit reconciles all6variants and all3,352source/price records. Original finding was source-path analysis; no original Android acceptance is invented."
+    }
+  ],
+  "method": "Actual final artifact/evidence reconciliation after interrupted Nov28 review. Root completed18unit,11Android,54nativecases in EACHapp,3352-ID interop,2UIjourneys,311filters,6704DOMcards and realSAF/libraryUI/Copy/PDF. This reviewer independently audited finalSQL/source/engine and manually inspected all32freshboundPNGs plusPDFpage in the original review, then rechecked hashes/indices Dec5.",
+  "evidence": [
+    {
+      "path": "outputs/shared-db-2026-11-28/unit-release/summary.json",
+      "sha256": "dcdfaf36d1cd12d51b5adb705c392dc836a2ac7e298cf69b3fa480dc3bf4c26f"
+    },
+    {
+      "path": "outputs/shared-db-2026-11-28/android-release/summary.json",
+      "sha256": "ca40c3a588d0609cfe42085a43db79066929d8b73393b788189ca44b41a7ff64"
+    },
+    {
+      "path": "outputs/shared-db-2026-11-28/native-import-release-cf-results.json",
+      "sha256": "189bef3f0d18353db21bcf93141b9cb7ea3f6fa976096a1404bfe94ea885b39a"
+    },
+    {
+      "path": "outputs/shared-db-2026-11-28/native-import-armory-final-results.json",
+      "sha256": "189bef3f0d18353db21bcf93141b9cb7ea3f6fa976096a1404bfe94ea885b39a"
+    },
+    {
+      "path": "outputs/shared-db-2026-11-28/interop-release/results.json",
+      "sha256": "27d0c5f7fe5268173c1c21725020cb3fe18592ca1cfb177fd51b9c93228d3466"
+    },
+    {
+      "path": "outputs/shared-db-2026-11-28/journeys-release/results.json",
+      "sha256": "2757a2d27cf7cb9f64735a51d9b757c65af18dbd24b37e447bc92e7c3ddaa9df"
+    },
+    {
+      "path": "outputs/shared-db-2026-11-28/filters-release/results.json",
+      "sha256": "5f4723a41cdb81579acb316adf0cf545252a853da8e2819b9eb23695775238d6"
+    },
+    {
+      "path": "outputs/shared-db-2026-11-28/library-ui-transactions/results.json",
+      "sha256": "27eb38bd7df51574d85d3a849f581de35263d73c49d45b5fc28d241b7df19310"
+    },
+    {
+      "path": "outputs/shared-db-2026-11-28/builder-custom/saf-success/results.json",
+      "sha256": "db24e5537acd19cfa05f21157cb75ccaea06dadd506c52eaa02ace971d3b7581"
+    },
+    {
+      "path": "outputs/shared-db-2026-11-28/export-card/results.json",
+      "sha256": "d38a4256e35e207eda83380e11004a4b956a2b639db6bce3752232c3a0428695"
+    },
+    {
+      "path": "outputs/shared-db-2026-11-28/upgrade-result.json",
+      "sha256": "63db999616120115354e85fde457c418073b3af50ce77cf38195ea615b98595a"
+    },
+    {
+      "path": "outputs/shared-db-2026-11-28/legacy-receipt-upgrade.json",
+      "sha256": "2ab019817a370a2b7b7bd47168a05d9518601c4389293f1eeab5405eb05cf628"
+    },
+    {
+      "path": "outputs/shared-db-2026-11-28/cards-release-wide/screenshot-index.json",
+      "sha256": "49de23aa9f5684c5222c5ca0c8beee251b85b340fe970b41e6b7ad5cd1341705"
+    },
+    {
+      "path": "outputs/shared-db-2026-11-28/cards-release-compact/screenshot-index.json",
+      "sha256": "49de23aa9f5684c5222c5ca0c8beee251b85b340fe970b41e6b7ad5cd1341705"
+    },
+    {
+      "path": "outputs/shared-db-2026-11-28/panel-general/master-2e5c0885-pack-audit.json",
+      "sha256": "d681197423286ba7998070086e8525502f9f3133a0ccd945a87b12e8dbe180d2"
+    },
+    {
+      "path": "outputs/shared-db-2026-11-28/panel-general/resumed-dec5-visual-evidence-index.json",
+      "sha256": "70461862a6a58a05a70197e1fb30c1396d9d5808ed73ee235362e09cd2c2448a"
+    },
+    {
+      "path": "outputs/shared-db-2026-11-28/export-card/giant-strength-native-export.pdf",
+      "sha256": "1d4f105deba9342e914dbb6744e8fbfda4f09c748b6f6e9147c00762f5219785"
+    },
+    {
+      "path": "outputs/shared-db-2026-11-28/export-card/page-1.png",
+      "sha256": "f34bb5213261c65bcd3e6ff0a5b5340858280f87aec5ef390895ba872f02b056"
+    },
+    {
+      "path": "outputs/shared-db-2026-11-28/export-card/copied-entry.txt",
+      "sha256": "4b3cfe31614a4891b0c2eefe70cc73fa931bbba315264cba7d12ccc6c0d2961f"
+    },
+    {
+      "path": "outputs/shared-db-2026-11-28/export-card/pdf-text.txt",
+      "sha256": "8c9b4f26acb511b8ad8a983309b700436475b3b06a6b1f8dca8c8efd9cf289b1"
+    }
+  ],
+  "limitations": [
+    "One delegated agent applied these fifteen named lenses sequentially; this is not fifteen independent agents. Root/dedicated Builder_Custom operated Android; this reviewer independently inspected their evidence plus own packaged/source/SQL/engine fixtures.",
+    "Physical Galaxy Tab A SM-T290/LineageOS, minimumAPI23 runtime, TalkBack, low-memory hardware performance and iOS remain unverified.",
+    "All3,352frozen source records and price metadata were compared byte-for-byte; this was not a fresh audit of3,352source webpages. The crafting library remains156items/135recipes with144canonical mappings, not3,352supportedcraftables.",
+    "All6,704rendered-record captures were checked automatically;32representative bound PNGs and the single PDF page were manually inspected. Other scroll positions and every accessibility configuration were not manually inspected.",
+    "Native PDF remains plain-text export: the original source table uses literal pipes and a technical Source transcription unverified line remains. Readability/variant quotes/notes passed; polished tabular layout and source-status copy are existing future presentation work.",
+    "Arbitrary custom campaign requirement retirement is unsupported: a custom proficiency string saved from an imported generation must not disappear without an explicit future compatibility/save-migration policy. Current shipped vocabulary is retained; add a two-generation import/select/retire negative test before supporting that operation.",
+    "Owned customized instances cannot flatten into ordinary canonical transfers; removal/salvage and a general custom recipe composer remain outside this release. Save-budget tests are bounded, not proof of unlimited storage."
+  ],
+  "lesson_closure": "Native validation must enforce semantic projections and real engine/old-owner constraints, not only hashes/counts. Varies is semantic metadata across all families. Native screenshots need presented-frame identity binding; DOM readiness alone is insufficient."
+}

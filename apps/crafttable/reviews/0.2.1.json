@@ -1,0 +1,13 @@
+{
+  "release": "Kahn\u2019s Crafttable0.2.1",
+  "scope": "Launcher icon patch only; adaptive and round launcher icons with dark backing, monochrome layer and legacy fallback.",
+  "prior_feature_acceptance": "apps/crafttable/reviews/0.2.0.json",
+  "verification": [
+    "Android resource compile and APK signature verification passed.",
+    "API29 launcher screenshot inspected; dark icon appears without white backing."
+  ],
+  "screenshot": "outputs/crafttable-0.2.0-qa/launcher-icon-0.2.1.png",
+  "sha256": "c172ec22550069d74dd1c8657958a017bad050d7026dd49ffde39b1beff6842b",
+  "prior_apk": "builds/releases/kahns-crafttable-0.2.0/kahns-crafttable-debug.apk",
+  "full_panel_repeated": false
+}

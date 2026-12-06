@@ -1,0 +1,152 @@
+{
+  "personality": "Visual Presentation",
+  "verdict": "passed_with_limits",
+  "reviewer_execution": "One assigned review agent applied four distinct documented lenses; this does not claim four independent humans.",
+  "release": "Crafttable0.5.0/code8; companion0.4.386/code392 baseline beforeRopeunit/creditpatch",
+  "content_version": "2026-11-19.3",
+  "apk_sha256": "880333872a9528cbb4407316cfcddd1bdd1aa0a3aa071d02157bc0629a6ccc85",
+  "content_sha256": "392e0426a0757c33f74673879c446726a0b3dc5a11f361241ea602dd824b5abe",
+  "focus": "Inspected rendered hierarchy, wrapping, dice/units, source and provenance readability; screened compact/wide full newcards and expanded credits.",
+  "features": {
+    "discovery-filters": {
+      "status": "reviewed",
+      "reason": "All 135 recipes and 149 cards load. Tool/rules filters and recursive herb search passed full UAT. Exact-name search finds all seven new recipes.",
+      "method": "Actual Android interaction"
+    },
+    "ingredient-item-cards": {
+      "status": "reviewed",
+      "reason": "Inspected all seven finished cards from recipes and My supplies. Five inline cards show full rules and provenance, without false Armory handoff. Viewed all five at 320/360/800/1280 px.",
+      "method": "Actual Android interaction+settled screenshots"
+    },
+    "workshop-setup": {
+      "status": "reviewed",
+      "reason": "A failed native save retains the 100 gp draft for retry. Tool saves cannot recreate spent gold. LatinIME enters 77.75 gp; Back preserves the draft and Save records it.",
+      "method": "Actual Android interaction"
+    },
+    "inventory-protection": {
+      "status": "reviewed",
+      "reason": "New outputs appear once. The actual Protect checkbox excludes a raw herb from recursive crafting. Unprotect restores Ready; a negative quantity is rejected without changing stock.",
+      "method": "Actual Android interaction"
+    },
+    "recursive-crafting-rules": {
+      "status": "reviewed",
+      "reason": "All seven new routes use real cancel/start/log controls. The launcher raw-material plan shows three prerequisites and 104 hours. Eyepatch, Rope and Launcher require physical-material confirmation. Source fidelity belongs to the rules panel.",
+      "method": "Actual Android interaction+UI preview"
+    },
+    "plans-gathering": {
+      "status": "reviewed",
+      "reason": "Full UAT saves ordered healing/antidote plans, shows shared shortages, fills a basket and consumes resources once. An empty gathering list cannot erase an existing basket.",
+      "method": "Actual Android interaction"
+    },
+    "timed-projects": {
+      "status": "reviewed",
+      "reason": "All seven new routes start timed projects. Logging their required work awards exactly one output and removes the repeat-award controls. Launcher prerequisite work is visible.",
+      "method": "Actual Android interaction"
+    },
+    "regional-daily-shops": {
+      "status": "reviewed",
+      "reason": "Actual setting, region and town selectors find Wayfarer’s Workshop in Thyatis. Its new equipment offers and device-date label render. Alternate-date engine invariants belong to the integrity panel.",
+      "method": "Actual Android interaction+code inspection"
+    },
+    "basket-pricing": {
+      "status": "reviewed",
+      "reason": "Native checkout cancellation preserves state. Acceptance debits the quoted total and clears the basket. A new Katana purchase debits exactly 15 gp.",
+      "method": "Actual Android interaction"
+    },
+    "history-undo": {
+      "status": "reviewed",
+      "reason": "Full UAT corrects the latest eligible crafting transaction once, restores resources and removes its correction button. History includes manual adjustments and receipts.",
+      "method": "Actual Android interaction"
+    },
+    "save-restore-lifecycle": {
+      "status": "reviewed",
+      "reason": "Real restore cancel/accept passed. Exact saves survive APK reinstall/process restart; new custom gear and purse survive Home/resume and force-stop. Failed-storage retry and keyboard Back were exercised.",
+      "method": "Actual Android interaction"
+    },
+    "exchange-deep-links": {
+      "status": "reviewed",
+      "reason": "Bidirectional potion exchange conserves quantity; duplicate retry grants nothing extra. Stable-ID item handoff and two warm recipe links work. The five unmapped designs expose no Send/Open in Armory action and explain the limitation.",
+      "method": "Actual Android interaction+packaged UI inspection"
+    },
+    "about-sources-credits": {
+      "status": "reviewed",
+      "reason": "New cards contain source anchors. Expanded About wraps attribution URLs at all four widths, including font scale 1.3. The final patch recheck covers Carl Olsen authorship.",
+      "method": "Actual Android interaction+settled screenshots"
+    }
+  },
+  "findings": [],
+  "positive_controls": [
+    "Real native acceptance and complete work on all seven new recipes.",
+    "New-shop Katana checkout debited exactly 15 gp.",
+    "Inline cards visible from recipes and owned supplies."
+  ],
+  "negative_controls": [
+    "Native crafting cancellation leaves the complete JSON state unchanged on all seven routes.",
+    "Missing physical-material confirmation disables Eyepatch, Rope and Launcher.",
+    "Protection excludes raw herbs; invalid negative quantities preserve stock.",
+    "Five unmapped designs expose no Armory send action and never masquerade as BG3 magic items."
+  ],
+  "evidence": [
+    "outputs/crafttable-panel-0.5.0/full-uat/results.json",
+    "outputs/crafttable-panel-0.5.0/experience/results.json",
+    "outputs/crafttable-panel-0.5.0/experience/gear-run.txt",
+    "outputs/crafttable-panel-0.5.0/experience/guard-keyboard.json"
+  ],
+  "limitations": [
+    "Source interpretation and balance belong to the separate Rules Lawyer, DM, Purist and Legacy Converter reviews.",
+    "Observed Android 10/API29/WebView 74.0.3729.185 on disposable emulator 5584. Physical SM-T290, API23 runtime, TalkBack and future iOS remain unverified.",
+    "Every feature family was reviewed, not every possible action sequence.",
+    "Original baseline evidence is retained; the subsequent Rope-unit/Carl Olsen credit patch receives a separate final recheck."
+  ],
+  "onboarding_lessons": [
+    "Retain full cards and inspection for unmapped items without inventing transfer identities.",
+    "Test real component chains and physical-material confirmation; presentation alone does not prove crafting works.",
+    "Wait for launched WebView navigation to settle before attaching CDP. Execution-context teardown is not by itself app-data loss."
+  ],
+  "device_matrix": [
+    {
+      "physical": "320x740",
+      "density": 160,
+      "font_scale": "1.0",
+      "viewport": {
+        "width": 320,
+        "height": 716,
+        "dpr": 1
+      }
+    },
+    {
+      "physical": "360x740",
+      "density": 160,
+      "font_scale": "1.3",
+      "viewport": {
+        "width": 360,
+        "height": 716,
+        "dpr": 1
+      }
+    },
+    {
+      "physical": "800x1280",
+      "density": 160,
+      "font_scale": "1.0",
+      "viewport": {
+        "width": 800,
+        "height": 1256,
+        "dpr": 1
+      }
+    },
+    {
+      "physical": "1280x800",
+      "density": 160,
+      "font_scale": "1.0",
+      "viewport": {
+        "width": 1280,
+        "height": 776,
+        "dpr": 1
+      }
+    }
+  ],
+  "android": "10",
+  "api": "29",
+  "webview": "74.0.3729.185",
+  "input_method": "com.android.inputmethod.latin/.LatinIME"
+}

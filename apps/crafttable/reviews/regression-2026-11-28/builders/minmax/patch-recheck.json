@@ -1,0 +1,60 @@
+{
+  "verdict": "passed for reviewed scope",
+  "version": "0.6.1",
+  "version_code": 10,
+  "apk_sha256": "c35b96088dee48bc24348eec058eeb703c41a2db78efb92629a31a60915351e8",
+  "content_sha256": "577d28e99c8fded5aa6514489ee13a97c576c8497d3c321f855f0e62c7c7967c",
+  "companion_apk_sha256": "e7dc6518fd5f532b017bfb6023d315cfc42da0fa3cae0997240fad9222a39e56",
+  "methods": [
+    "Extracted engine.js and crafting.json from exact final APK.",
+    "Repeated all37novel probes:25armorprofiles;810recipe-route executions; conservation/undo/work/reservation/shops.",
+    "Compared156old/finalitem records after excluding appraisal_note: all unchanged;98notes fixed.",
+    "Reran12researchprototype tests separately; no research features claimed shipped."
+  ],
+  "issue_closures": [
+    "MM-PRICE-NOTES: closed;98stale notes absent from finalpack, numerical/gameplay data unchanged.",
+    "MM-RESEARCH-DUPLICATE: closed in research-only prototype; independent duplicate annotations rejected; valid single annotations retained."
+  ],
+  "open_findings": [],
+  "limitations": [
+    "No device/Android UI manipulation; QA emulator ownership remains root. Physical tablet/save untouched.",
+    "App does not execute combat rules;28family combat dispositions assess text, source interactions and explicit homebrew policy, not enforcement in combat.",
+    "Research composer cannot prove power balance, semantic rule paraphrase equivalence or legitimate whole-item DM approval.7000charges accepted with simulated approval is not represented as balanced or shipped.",
+    "Final post-fix APK0.6.1code10 rechecked; exact initial hashes retained under initial_artifacts."
+  ],
+  "source_sha256": {
+    "shared/crafting/engine.js": "afe5dd0f8fdfcecedc3bbb10ad1abe3ca58a29ef5a0095a01d93653e74befba0",
+    "scripts/crafting_blueprint_prototype.py": "de6d1c9f5082617c3fb86b5ec5624bdc264107929ae3a221560a21349c9bffd2"
+  },
+  "final_packaged_engine_sha256": "afe5dd0f8fdfcecedc3bbb10ad1abe3ca58a29ef5a0095a01d93653e74befba0",
+  "reviewer": "Builder_minmax",
+  "per_lens_verdicts": {
+    "Builder_minmax": {
+      "verdict": "passed for reviewed scope; all14feature dispositions reviewed and both findings verified fixed",
+      "evidence": [
+        "outputs/regression-2026-11-28/minmax/final/novel-results.json",
+        "outputs/regression-2026-11-28/minmax/prototype-regression.log"
+      ]
+    }
+  },
+  "issue_rechecks": [
+    {
+      "id": "MM-PRICE-NOTES",
+      "status": "verified_fixed",
+      "evidence": {
+        "final_package": "outputs/regression-2026-11-28/minmax/final/crafting.json",
+        "migration": "outputs/regression-2026-11-28/minmax/pricing-note-migration.json",
+        "method": "Final APK no longer contains98stale bargaining notes; unchanged numeric and gameplay item fields;37novel probes passed."
+      }
+    },
+    {
+      "id": "MM-RESEARCH-DUPLICATE",
+      "status": "verified_fixed",
+      "evidence": {
+        "initial_failure": "outputs/regression-2026-11-28/minmax/prototype-probes.json",
+        "targeted_regression": "outputs/regression-2026-11-28/minmax/prototype-regression.log",
+        "method": "Research-only recognized-field fingerprint rejects renamed duplicates with inert metadata;12tests passed including positive annotated module."
+      }
+    }
+  ]
+}

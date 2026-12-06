@@ -1,0 +1,63 @@
+name          : 'available'
+      type          : '(Ljava/lang/String;)Z'
+      access        : 0x0001 (PUBLIC)
+      code          -
+      registers     : 5
+      ins           : 2
+      outs          : 3
+      insns size    : 36 16-bit code units
+000f08:                                        |[000f08] org.kahns.crafting.ExchangeStore.available:(Ljava/lang/String;)Z
+000f18: 1200                                   |0000: const/4 v0, #int 0 // #0
+000f1a: 5431 0500                              |0001: iget-object v1, v3, Lorg/kahns/crafting/ExchangeStore;.activity:Landroid/app/Activity; // field@0005
+000f1e: 6e10 0100 0100                         |0003: invoke-virtual {v1}, Landroid/app/Activity;.getPackageManager:()Landroid/content/pm/PackageManager; // method@0001
+000f24: 0c01                                   |0006: move-result-object v1
+000f26: 7110 5d00 0400                         |0007: invoke-static {v4}, Lorg/kahns/crafting/ExchangeStore;.packageName:(Ljava/lang/String;)Ljava/lang/String; // method@005d
+000f2c: 0c02                                   |000a: move-result-object v2
+000f2e: 6e30 1800 2100                         |000b: invoke-virtual {v1, v2, v0}, Landroid/content/pm/PackageManager;.getPackageInfo:(Ljava/lang/String;I)Landroid/content/pm/PackageInfo; // method@0018
+000f34: 0c01                                   |000e: move-result-object v1
+000f36: 5211 0100                              |000f: iget v1, v1, Landroid/content/pm/PackageInfo;.versionCode:I // field@0001
+000f3a: 1a02 8e00                              |0011: const-string v2, "armory" // string@008e
+000f3e: 6e20 3c00 4200                         |0013: invoke-virtual {v2, v4}, Ljava/lang/String;.equals:(Ljava/lang/Object;)Z // method@003c
+000f44: 0a04                                   |0016: move-result v4
+000f46: 3804 0500                              |0017: if-eqz v4, 001c // +0005
+000f4a: 1304 8801                              |0019: const/16 v4, #int 392 // #188
+000f4e: 2803                                   |001b: goto 001e // +0003
+000f50: 1304 0800                              |001c: const/16 v4, #int 8 // #8
+000f54: 3441 0300                              |001e: if-lt v1, v4, 0021 // +0003
+000f58: 1210                                   |0020: const/4 v0, #int 1 // #1
+000f5a: 0f00                                   |0021: return v0
+000f5c: 0d04                                   |0022: move-exception v4
+000f5e: 0f00                                   |0023: return v0
+      catches       : 1
+        0x0001 - 0x0017
+          Ljava/lang/Exception; -> 0x0022
+      positions     :
+        0x0000 line=24
+        0x0011 line=25
+        0x0022 line=26
+      locals        :
+        0x0000 - 0x0024 reg=3 this Lorg/kahns/crafting/ExchangeStore;
+        0x0000 - 0x0024 reg=4 (null) Ljava/lang/String;
+
+    #2              : (in Lorg/kahns/crafting/ExchangeStore;)
+      name          : 'dispatch'
+      type          : '(Ljava/lang/String;)Ljava/lang/String;'
+      access        : 0x0001 (PUBLIC)
+      code          -
+      registers     : 6
+      ins           : 2
+      outs          : 3
+      insns size    : 104 16-bit code units
+001090:                                        |[001090] org.kahns.crafting.ExchangeStore.dispatch:(Ljava/lang/String;)Ljava/lang/String;
+0010a0: 1200                                   |0000: const/4 v0, #int 0 // #0
+0010a2: 6e30 6000 5400                         |0001: invoke-virtual {v4, v5, v0}, Lorg/kahns/crafting/ExchangeStore;.validate:(Ljava/lang/String;Z)Lorg/json/JSONObject; // method@0060
+0010a8: 0c05                                   |0004: move-result-object v5
+0010aa: 1a00 9800                              |0005: const-string v0, "destination" // string@0098
+0010ae: 6e20 5300 0500                         |0007: invoke-virtual {v5, v0}, Lorg/json/JSONObject;.getString:(Ljava/lang/String;)Ljava/lang/String; // method@0053
+0010b4: 0c00                                   |000a: move-result-object v0
+0010b6: 6e20 5b00 0400                         |000b: invoke-virtual {v4, v0}, Lorg/kahns/crafting/ExchangeStore;.available:(Ljava/lang/String;)Z // method@005b
+0010bc: 0a01                                   |000e: move-result v1
+0010be: 3901 0500                              |000f: if-nez v1, 0014 // +0005
+0010c2: 1a05 1800                              |0011: const-string v5, "Install the updated companion app first." // string@0018
+0010c6: 1105                                   |0013: return-object v5
+0010c8: 2201 0500

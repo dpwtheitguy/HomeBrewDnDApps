@@ -1,0 +1,1839 @@
+{
+  "schema_version": 1,
+  "version": "0.6.1",
+  "content_version": "2026-11-28.1",
+  "verdict": "approved",
+  "execution": "Three delegated reviewers performed actual review turns: one carried fourteen core lenses plus Legacy Converter with separate reports; two dedicated reviewers carried Builder_Custom and Builder_minmax. Root ran the standard disposable Android matrix; Builder_Custom also ran six novel Android cases. Source review, isolated execution, screenshot inspection and device operation are identified separately.",
+  "scope": {
+    "items": 156,
+    "recipes": 135,
+    "processes": 135,
+    "shops": 11,
+    "modifications": 1,
+    "save_schema_version": 3
+  },
+  "artifacts": [
+    {
+      "path": "outputs/kahns-crafttable-debug.apk",
+      "sha256": "c35b96088dee48bc24348eec058eeb703c41a2db78efb92629a31a60915351e8"
+    },
+    {
+      "path": "outputs/arms-and-equipment-guide-debug.apk",
+      "sha256": "e7dc6518fd5f532b017bfb6023d315cfc42da0fa3cae0997240fad9222a39e56"
+    },
+    {
+      "path": "catalog/crafting/crafting.json",
+      "sha256": "577d28e99c8fded5aa6514489ee13a97c576c8497d3c321f855f0e62c7c7967c"
+    }
+  ],
+  "reviews": [
+    {
+      "personality": "Builder_Custom",
+      "verdict": "passed_with_limits",
+      "reports": [
+        {
+          "path": "apps/crafttable/reviews/regression-2026-11-28/builders/custom/initial-review.json",
+          "sha256": "5a7fd059cc663994fef00b0f36ea3c95835a0b923dce1a51f12d72be83b98fb0"
+        },
+        {
+          "path": "apps/crafttable/reviews/regression-2026-11-28/builders/custom/patch-recheck.json",
+          "sha256": "180eadfecca94098814ce30849734897924c28669347dae161e0843911dd0ff7"
+        }
+      ],
+      "acceptance": {
+        "path": "apps/crafttable/reviews/regression-2026-11-28/builders/custom/patch-recheck.json",
+        "sha256": "180eadfecca94098814ce30849734897924c28669347dae161e0843911dd0ff7",
+        "pointer": "/per_lens_verdicts/Builder_Custom/verdict",
+        "value": "passed_with_limits"
+      },
+      "features": {
+        "discovery-filters": {
+          "status": "reviewed",
+          "reason": "Owned-armor search uses current label, notes and base name; creative terms are text, not gameplay filters.",
+          "method": "Packaged UI renderEquipmentInstances inspection; current label/notes execution"
+        },
+        "ingredient-item-cards": {
+          "status": "reviewed",
+          "reason": "Literal custom labels and multiline HTML-like notes remain text; base +1 card identity is retained.",
+          "method": "Packaged handler minimal-DOM probe; engine identity assertions; actual Android literal-text rendering and screenshot inspection at200%font"
+        },
+        "workshop-setup": {
+          "status": "reviewed",
+          "reason": "Real Smith’s Tools requirement and DM approval stay separate from names and notes.",
+          "method": "startModification source inspection and equipment regression controls"
+        },
+        "inventory-protection": {
+          "status": "reviewed",
+          "reason": "Protected/reserved armor cannot be individualized; changing a name consumes no extra suit.",
+          "method": "Isolated protected/reserved controls and two-suit ownership tests"
+        },
+        "recursive-crafting-rules": {
+          "status": "reviewed",
+          "reason": "Renaming an instance does not enter recursive recipe inputs or invent mechanical powers.",
+          "method": "Packaged engine plan before/after creative edit; installed rules remain snapshotted"
+        },
+        "plans-gathering": {
+          "status": "reviewed",
+          "reason": "Cosmetic edits do not modify plan results or reserved supplies.",
+          "method": "Packaged engine plan/planAll before/after assertions"
+        },
+        "timed-projects": {
+          "status": "reviewed",
+          "reason": "Two same-base +1 suits install in reverse completion order, rename during work, restore at 7 hours and retain correct target.",
+          "method": "Stateful round3 execution and project-title UI source inspection"
+        },
+        "regional-daily-shops": {
+          "status": "reviewed",
+          "reason": "Evocative Diamond/Fireproof/+99 labels do not change store stock or create shop inventory.",
+          "method": "Packaged stock date/shop before/after assertion; not a full shop-date acceptance"
+        },
+        "basket-pricing": {
+          "status": "reviewed",
+          "reason": "Decorative text cannot alter published aggregate price or basket quote.",
+          "method": "Packaged price and quoteBasket before/after assertions"
+        },
+        "history-undo": {
+          "status": "reviewed",
+          "reason": "Latest label edit undo preserves active work, costs and installed rules; repeated undo is denied.",
+          "method": "Isolated stateful execution; 30 edit/restore loop"
+        },
+        "save-restore-lifecycle": {
+          "status": "reviewed",
+          "reason": "Pure-engine JSON/migrate roundtrips preserve stable suit IDs, Unicode and project state; actual Android canceled edit/reopen keeps committed notes.",
+          "method": "Packaged engine round3; source regression after fix; no native persistence claim"
+        },
+        "exchange-deep-links": {
+          "status": "reviewed",
+          "reason": "Individualized armor is deliberately excluded from flattened catalog transfers; names do not replace base identity.",
+          "method": "prepareTransfer code review and equipment regression negative control"
+        },
+        "about-sources-credits": {
+          "status": "reviewed",
+          "reason": "Custom text does not mutate catalog source links or installed agreement sources; source links remain separate from literal notes.",
+          "method": "Source pack immutability assertion; modification snapshot rules/code review"
+        },
+        "armor-customization": {
+          "status": "reviewed",
+          "reason": "Three rounds and32 final packaged-engine scenarios pass; six actual Android creative-edit/cancel/Unicode/font controls pass. CUSTOM-001 closed.",
+          "method": "Three-round packaged-engine probes; minimal-DOM cancellation and literal text; 12 source regressions; actual Android emulator5584 exploration on0.6.1"
+        }
+      },
+      "limitations": [
+        "Actual Android review used disposable emulator5584 only; physical tablet, native clipboard selection, TalkBack, other Android/WebView versions and iOS remain untested by this reviewer.",
+        "Armor customization in the installed APK is armor name/notes plus armor-spikes installation. Research form/color/gem/power composition is not an installed feature.",
+        "No uninstall/salvage feature exists. Cosmetic notes cannot uninstall a real modification.",
+        "Prototype requires whole-item DM approval and authored accounting; arbitrary free-text power descriptions are not semantically validated.",
+        "Cross-family dispositions are Builder_Custom-focused interaction/invariant checks; they do not replace other personalities’ full subsystem acceptance."
+      ]
+    },
+    {
+      "personality": "Builder_minmax",
+      "verdict": "passed_with_limits",
+      "reports": [
+        {
+          "path": "apps/crafttable/reviews/regression-2026-11-28/builders/minmax/report.json",
+          "sha256": "9124c800750717db2b27b57b79619741940f294ff6a51db9908f605a0c1fa877"
+        },
+        {
+          "path": "apps/crafttable/reviews/regression-2026-11-28/builders/minmax/patch-recheck.json",
+          "sha256": "d45995383f333d915240be0931a4d6fce7ee9bb017c8fb35736a68df15eecc80"
+        }
+      ],
+      "acceptance": {
+        "path": "apps/crafttable/reviews/regression-2026-11-28/builders/minmax/patch-recheck.json",
+        "sha256": "d45995383f333d915240be0931a4d6fce7ee9bb017c8fb35736a68df15eecc80",
+        "pointer": "/per_lens_verdicts/Builder_minmax/verdict",
+        "value": "passed for reviewed scope; all14feature dispositions reviewed and both findings verified fixed"
+      },
+      "features": {
+        "discovery-filters": {
+          "status": "reviewed",
+          "reason": "Inspected ruleset filter boundaries; recipe engine executed all135 routes at1/3batches in all3views; mode is library view rather than permission to convert ingredients.",
+          "method": "isolated packaged JS/data execution, current source inspection and rule-source comparison; Android interaction not performed by this lens"
+        },
+        "ingredient-item-cards": {
+          "status": "reviewed",
+          "reason": "Inspected local card and item-link routes; armor/Samurai profiles distinguish attack and grapple modes. Offline renderer149cards exercised by content regression.",
+          "method": "isolated packaged JS/data execution, current source inspection and rule-source comparison; Android interaction not performed by this lens"
+        },
+        "workshop-setup": {
+          "status": "reviewed",
+          "reason": "Confirmed Smith and Arcana requirements, strictDM bool, and training distinct from installation proficiency.",
+          "method": "isolated packaged JS/data execution, current source inspection and rule-source comparison; Android interaction not performed by this lens"
+        },
+        "inventory-protection": {
+          "status": "reviewed",
+          "reason": "Exercised protected suit/material baseline; unreserved exact quantities and competing49material two-suit denial in novel probe.",
+          "method": "isolated packaged JS/data execution, current source inspection and rule-source comparison; Android interaction not performed by this lens"
+        },
+        "recursive-crafting-rules": {
+          "status": "reviewed",
+          "reason": "810 route executions, expected final outputs and no negative stock; source rules never promoted by mode setting.",
+          "method": "isolated packaged JS/data execution, current source inspection and rule-source comparison; Android interaction not performed by this lens"
+        },
+        "plans-gathering": {
+          "status": "reviewed",
+          "reason": "Saved750smith plan blocks installation; releasing it permits exactly25consumption. Named armor cannot feed aggregate plans.",
+          "method": "isolated packaged JS/data execution, current source inspection and rule-source comparison; Android interaction not performed by this lens"
+        },
+        "timed-projects": {
+          "status": "reviewed",
+          "reason": "All25profiles finish16hours; concurrent two-suit partialwork/undo/restore; early output absent.",
+          "method": "isolated packaged JS/data execution, current source inspection and rule-source comparison; Android interaction not performed by this lens"
+        },
+        "regional-daily-shops": {
+          "status": "reviewed",
+          "reason": "Deterministic same-date stock and exact daily depletion at all11shops; no automatic regional price advantage.",
+          "method": "isolated packaged JS/data execution, current source inspection and rule-source comparison; Android interaction not performed by this lens"
+        },
+        "basket-pricing": {
+          "status": "reviewed",
+          "reason": "156items×11shops prices ignore Persuasion differences; identified and fixed98stale bargaining descriptions.",
+          "method": "isolated packaged JS/data execution, current source inspection and rule-source comparison; Android interaction not performed by this lens"
+        },
+        "history-undo": {
+          "status": "reviewed",
+          "reason": "Exact purchase undo, mixed-suit completion undo then recompletion without duplicated armor or materials.",
+          "method": "isolated packaged JS/data execution, current source inspection and rule-source comparison; Android interaction not performed by this lens"
+        },
+        "save-restore-lifecycle": {
+          "status": "reviewed",
+          "reason": "All25suits/all810recipe states migrated JSON roundtrip; old-v2 and removeddefinition suites pass.",
+          "method": "isolated packaged JS/data execution, current source inspection and rule-source comparison; Android interaction not performed by this lens"
+        },
+        "exchange-deep-links": {
+          "status": "reviewed",
+          "reason": "Named armor cannot transfer as stack after individualization; baseline receipt/transfer tests run. No native intent interaction in this lens.",
+          "method": "isolated packaged JS/data execution, current source inspection and rule-source comparison; Android interaction not performed by this lens"
+        },
+        "about-sources-credits": {
+          "status": "reviewed",
+          "reason": "Inspected HTTPS source links, About source entries and explicit homebrew approval/source declarations; checked official current2024rules.",
+          "method": "isolated packaged JS/data execution, current source inspection and rule-source comparison; Android interaction not performed by this lens"
+        },
+        "armor-customization": {
+          "status": "reviewed",
+          "reason": "All25 profiles plus28 adversarial/combo families, including training/Rage/crit/action economy/AC inheritance; installation/accounting engine independently tested.",
+          "method": "isolated packaged JS/data execution, current source inspection and rule-source comparison; Android interaction not performed by this lens"
+        }
+      },
+      "limitations": [
+        "No device/Android UI manipulation; QA emulator ownership remains root. Physical tablet/save untouched.",
+        "App does not execute combat rules;28family combat dispositions assess text, source interactions and explicit homebrew policy, not enforcement in combat.",
+        "Research composer cannot prove power balance, semantic rule paraphrase equivalence or legitimate whole-item DM approval.7000charges accepted with simulated approval is not represented as balanced or shipped.",
+        "Final post-fix APK0.6.1code10 rechecked; exact initial hashes retained under initial_artifacts."
+      ]
+    },
+    {
+      "personality": "Apprentice Crafter",
+      "verdict": "passed_with_limits",
+      "reports": [
+        {
+          "path": "apps/crafttable/reviews/regression-2026-11-28/general/experience/apprentice-crafter.json",
+          "sha256": "993de7ca83e4cae92ae5a70e276ec27654953a52712a4941c62e82f6f9e9f0c3"
+        },
+        {
+          "path": "apps/crafttable/reviews/regression-2026-11-28/general/experience/patch-recheck.json",
+          "sha256": "dfa4142f2b3eea0f74e954a3201752e23cd9c0e0f2391a5380e3c6fad4cc7f5f"
+        }
+      ],
+      "acceptance": {
+        "path": "apps/crafttable/reviews/regression-2026-11-28/general/experience/patch-recheck.json",
+        "sha256": "dfa4142f2b3eea0f74e954a3201752e23cd9c0e0f2391a5380e3c6fad4cc7f5f",
+        "pointer": "/per_lens_verdicts/Apprentice Crafter/verdict",
+        "value": "passed_with_limits"
+      },
+      "features": {
+        "discovery-filters": {
+          "status": "reviewed",
+          "method": "Root-executed current Android results/screenshots independently reviewed, plus own packaged-code/engine review; this reviewer did not operate Android.",
+          "reason": "Root Android base and usability suites exercised135current recipes, All default, source separation, tool/ingredient discovery and cleared filters. Read UI filter predicates separately."
+        },
+        "ingredient-item-cards": {
+          "status": "reviewed",
+          "method": "Root-executed current Android results/screenshots independently reviewed, plus own packaged-code/engine review; this reviewer did not operate Android.",
+          "reason": "Root Android current7special-gear paths and Balsam/family/supply drilldowns retain batch context; actual captured Plate and named+1cards read without leakedmarkup. Builder_Custom literalHTMLnotes render as text."
+        },
+        "workshop-setup": {
+          "status": "reviewed",
+          "method": "Root-executed current Android results/screenshots independently reviewed, plus own packaged-code/engine review; this reviewer did not operate Android.",
+          "reason": "Root Android injected-native-save-failure task retains gold/tool drafts across navigation and retry; tool-only save cannot resurrect spent gold. Missing tool/approval explanations are visible."
+        },
+        "inventory-protection": {
+          "status": "reviewed",
+          "method": "Root-executed current Android results/screenshots independently reviewed, plus own packaged-code/engine review; this reviewer did not operate Android.",
+          "reason": "Root Android inventory/protectedstock and namedarmor ownership tasks agree with own isolated25profile fixtures. Normal manual adjustments remain labeled; protectedmaterials are not spent."
+        },
+        "recursive-crafting-rules": {
+          "status": "reviewed",
+          "method": "Root-executed current Android results/screenshots independently reviewed, plus own packaged-code/engine review; this reviewer did not operate Android.",
+          "reason": "Root Android raw→extract→potion and104hourlauncher chain show intermediate work; all26BG3dialogs disclose recipe-known/out-of-combat/DMapproval. Own engine controls cover135routes."
+        },
+        "plans-gathering": {
+          "status": "reviewed",
+          "method": "Root-executed current Android results/screenshots independently reviewed, plus own packaged-code/engine review; this reviewer did not operate Android.",
+          "reason": "Root Android two competing goals, combined shortages and real StartPlan/History controls conserve allocation. Empty plans explain the next step; shopping from shortage keeps relevant context."
+        },
+        "timed-projects": {
+          "status": "reviewed",
+          "method": "Root-executed current Android results/screenshots independently reviewed, plus own packaged-code/engine review; this reviewer did not operate Android.",
+          "reason": "Root Android real8+8installation logging, cancel/start, processrestart and no repeatedaward agree with own16h/25profile controls. Threebatch51upgrade ledger tested separately in own engine."
+        },
+        "regional-daily-shops": {
+          "status": "reviewed",
+          "method": "Root-executed current Android results/screenshots independently reviewed, plus own packaged-code/engine review; this reviewer did not operate Android.",
+          "reason": "Root Android regional directory/location defaults/date-pinnedoffers and Wayfarer shop exercised. Own explicitNov28date fixture verifies221offers and1–3rotatingfinds; no clock changed."
+        },
+        "basket-pricing": {
+          "status": "reviewed",
+          "method": "Root-executed current Android results/screenshots independently reviewed, plus own packaged-code/engine review; this reviewer did not operate Android.",
+          "reason": "Root Android realconfirm/cancel baskets and universalfourunit price example reconcile; groupedline rejection separately isolated.98stale bargainingnotes now match actual universalquotes."
+        },
+        "history-undo": {
+          "status": "reviewed",
+          "method": "Root-executed current Android results/screenshots independently reviewed, plus own packaged-code/engine review; this reviewer did not operate Android.",
+          "reason": "Root Android latest-safe-correction realcontrol restores resources and reopensinstallation; own completion→undo→completion preserves exact instance without doublebilling. Root exchange retry stays once-only."
+        },
+        "save-restore-lifecycle": {
+          "status": "reviewed",
+          "method": "Root-executed current Android results/screenshots independently reviewed, plus own packaged-code/engine review; this reviewer did not operate Android.",
+          "reason": "Root Android pending+completedbackup confirmations, invalidcollectionrejection, Home/resume, processrestart and signedreinstall preserve ownership. Legacyv1nativemigration is separate from own actual-published-v2engine fixture."
+        },
+        "exchange-deep-links": {
+          "status": "reviewed",
+          "method": "Root-executed current Android results/screenshots independently reviewed, plus own packaged-code/engine review; this reviewer did not operate Android.",
+          "reason": "Root Android bidirectionalreceipt handoff, duplicateretry, exactitemopening, warmtworecipelinks and recovery passed; own144mappings test ledger separately. Modified/localunsupporteditems never show falseplaintransferpromise."
+        },
+        "about-sources-credits": {
+          "status": "reviewed",
+          "method": "Root-executed current Android results/screenshots independently reviewed, plus own packaged-code/engine review; this reviewer did not operate Android.",
+          "reason": "Independently viewed root final320pxexpandedcredits screenshot:fullURLwrap and attributionlegible. Root measuredlayout320/scroll320 and everyparagraphwithinbounds; sources stayclickable."
+        },
+        "armor-customization": {
+          "status": "reviewed",
+          "method": "Root-executed current Android results/screenshots independently reviewed, plus own packaged-code/engine review; this reviewer did not operate Android.",
+          "reason": "Independently viewed root final320pxspikerules and360pxownedlayout, plus builder200%fontnotes. Realpersonalize/edit/cancel/nativeconfirm/keyboardBack flows preserve committedinstance and rules."
+        }
+      },
+      "limitations": [
+        "Android actions were performed by root or the dedicated Builder_Custom agent; this reviewer independently inspected their current results/screenshots and source, not the controls.",
+        "PhysicalSamsungSM-T290/LineageOS, minimumAPI23 runtime, TalkBack/screenreaderorder, low-memory performance and iOS remain unverified.",
+        "No claim of complete manual inspection of every screen or every permutation; full14families combine current Android workflows with isolated engine and source checks.",
+        "50installedarmor budget is bounded under2Mcharacters; unbounded long-note workloads and future composer/instance-awareexchange remain outside currentrelease."
+      ]
+    },
+    {
+      "personality": "Device & Platform Reviewer",
+      "verdict": "passed_with_limits",
+      "reports": [
+        {
+          "path": "apps/crafttable/reviews/regression-2026-11-28/general/experience/device-platform.json",
+          "sha256": "458c08447444ef2c3d8e6889515771db0596ca316f949bed012ff0f1fc0f5f46"
+        },
+        {
+          "path": "apps/crafttable/reviews/regression-2026-11-28/general/experience/patch-recheck.json",
+          "sha256": "dfa4142f2b3eea0f74e954a3201752e23cd9c0e0f2391a5380e3c6fad4cc7f5f"
+        }
+      ],
+      "acceptance": {
+        "path": "apps/crafttable/reviews/regression-2026-11-28/general/experience/patch-recheck.json",
+        "sha256": "dfa4142f2b3eea0f74e954a3201752e23cd9c0e0f2391a5380e3c6fad4cc7f5f",
+        "pointer": "/per_lens_verdicts/Device & Platform Reviewer/verdict",
+        "value": "passed_with_limits"
+      },
+      "features": {
+        "discovery-filters": {
+          "status": "reviewed",
+          "method": "Root-executed current Android results/screenshots independently reviewed, plus own packaged-code/engine review; this reviewer did not operate Android.",
+          "reason": "Root Android base and usability suites exercised135current recipes, All default, source separation, tool/ingredient discovery and cleared filters. Read UI filter predicates separately."
+        },
+        "ingredient-item-cards": {
+          "status": "reviewed",
+          "method": "Root-executed current Android results/screenshots independently reviewed, plus own packaged-code/engine review; this reviewer did not operate Android.",
+          "reason": "Root Android current7special-gear paths and Balsam/family/supply drilldowns retain batch context; actual captured Plate and named+1cards read without leakedmarkup. Builder_Custom literalHTMLnotes render as text."
+        },
+        "workshop-setup": {
+          "status": "reviewed",
+          "method": "Root-executed current Android results/screenshots independently reviewed, plus own packaged-code/engine review; this reviewer did not operate Android.",
+          "reason": "Root Android injected-native-save-failure task retains gold/tool drafts across navigation and retry; tool-only save cannot resurrect spent gold. Missing tool/approval explanations are visible."
+        },
+        "inventory-protection": {
+          "status": "reviewed",
+          "method": "Root-executed current Android results/screenshots independently reviewed, plus own packaged-code/engine review; this reviewer did not operate Android.",
+          "reason": "Root Android inventory/protectedstock and namedarmor ownership tasks agree with own isolated25profile fixtures. Normal manual adjustments remain labeled; protectedmaterials are not spent."
+        },
+        "recursive-crafting-rules": {
+          "status": "reviewed",
+          "method": "Root-executed current Android results/screenshots independently reviewed, plus own packaged-code/engine review; this reviewer did not operate Android.",
+          "reason": "Root Android raw→extract→potion and104hourlauncher chain show intermediate work; all26BG3dialogs disclose recipe-known/out-of-combat/DMapproval. Own engine controls cover135routes."
+        },
+        "plans-gathering": {
+          "status": "reviewed",
+          "method": "Root-executed current Android results/screenshots independently reviewed, plus own packaged-code/engine review; this reviewer did not operate Android.",
+          "reason": "Root Android two competing goals, combined shortages and real StartPlan/History controls conserve allocation. Empty plans explain the next step; shopping from shortage keeps relevant context."
+        },
+        "timed-projects": {
+          "status": "reviewed",
+          "method": "Root-executed current Android results/screenshots independently reviewed, plus own packaged-code/engine review; this reviewer did not operate Android.",
+          "reason": "Root Android real8+8installation logging, cancel/start, processrestart and no repeatedaward agree with own16h/25profile controls. Threebatch51upgrade ledger tested separately in own engine."
+        },
+        "regional-daily-shops": {
+          "status": "reviewed",
+          "method": "Root-executed current Android results/screenshots independently reviewed, plus own packaged-code/engine review; this reviewer did not operate Android.",
+          "reason": "Root Android regional directory/location defaults/date-pinnedoffers and Wayfarer shop exercised. Own explicitNov28date fixture verifies221offers and1–3rotatingfinds; no clock changed."
+        },
+        "basket-pricing": {
+          "status": "reviewed",
+          "method": "Root-executed current Android results/screenshots independently reviewed, plus own packaged-code/engine review; this reviewer did not operate Android.",
+          "reason": "Root Android realconfirm/cancel baskets and universalfourunit price example reconcile; groupedline rejection separately isolated.98stale bargainingnotes now match actual universalquotes."
+        },
+        "history-undo": {
+          "status": "reviewed",
+          "method": "Root-executed current Android results/screenshots independently reviewed, plus own packaged-code/engine review; this reviewer did not operate Android.",
+          "reason": "Root Android latest-safe-correction realcontrol restores resources and reopensinstallation; own completion→undo→completion preserves exact instance without doublebilling. Root exchange retry stays once-only."
+        },
+        "save-restore-lifecycle": {
+          "status": "reviewed",
+          "method": "Root-executed current Android results/screenshots independently reviewed, plus own packaged-code/engine review; this reviewer did not operate Android.",
+          "reason": "Root Android pending+completedbackup confirmations, invalidcollectionrejection, Home/resume, processrestart and signedreinstall preserve ownership. Legacyv1nativemigration is separate from own actual-published-v2engine fixture."
+        },
+        "exchange-deep-links": {
+          "status": "reviewed",
+          "method": "Root-executed current Android results/screenshots independently reviewed, plus own packaged-code/engine review; this reviewer did not operate Android.",
+          "reason": "Root Android bidirectionalreceipt handoff, duplicateretry, exactitemopening, warmtworecipelinks and recovery passed; own144mappings test ledger separately. Modified/localunsupporteditems never show falseplaintransferpromise."
+        },
+        "about-sources-credits": {
+          "status": "reviewed",
+          "method": "Root-executed current Android results/screenshots independently reviewed, plus own packaged-code/engine review; this reviewer did not operate Android.",
+          "reason": "Independently viewed root final320pxexpandedcredits screenshot:fullURLwrap and attributionlegible. Root measuredlayout320/scroll320 and everyparagraphwithinbounds; sources stayclickable."
+        },
+        "armor-customization": {
+          "status": "reviewed",
+          "method": "Root-executed current Android results/screenshots independently reviewed, plus own packaged-code/engine review; this reviewer did not operate Android.",
+          "reason": "Independently viewed root final320pxspikerules and360pxownedlayout, plus builder200%fontnotes. Realpersonalize/edit/cancel/nativeconfirm/keyboardBack flows preserve committedinstance and rules."
+        }
+      },
+      "limitations": [
+        "Android actions were performed by root or the dedicated Builder_Custom agent; this reviewer independently inspected their current results/screenshots and source, not the controls.",
+        "PhysicalSamsungSM-T290/LineageOS, minimumAPI23 runtime, TalkBack/screenreaderorder, low-memory performance and iOS remain unverified.",
+        "No claim of complete manual inspection of every screen or every permutation; full14families combine current Android workflows with isolated engine and source checks.",
+        "50installedarmor budget is bounded under2Mcharacters; unbounded long-note workloads and future composer/instance-awareexchange remain outside currentrelease."
+      ]
+    },
+    {
+      "personality": "Distracted Player",
+      "verdict": "passed_with_limits",
+      "reports": [
+        {
+          "path": "apps/crafttable/reviews/regression-2026-11-28/general/experience/distracted-player.json",
+          "sha256": "80921c35800e390d09b6775d872767355d2c10276d7fd071b1ead13495351f9c"
+        },
+        {
+          "path": "apps/crafttable/reviews/regression-2026-11-28/general/experience/patch-recheck.json",
+          "sha256": "dfa4142f2b3eea0f74e954a3201752e23cd9c0e0f2391a5380e3c6fad4cc7f5f"
+        }
+      ],
+      "acceptance": {
+        "path": "apps/crafttable/reviews/regression-2026-11-28/general/experience/patch-recheck.json",
+        "sha256": "dfa4142f2b3eea0f74e954a3201752e23cd9c0e0f2391a5380e3c6fad4cc7f5f",
+        "pointer": "/per_lens_verdicts/Distracted Player/verdict",
+        "value": "passed_with_limits"
+      },
+      "features": {
+        "discovery-filters": {
+          "status": "reviewed",
+          "method": "Root-executed current Android results/screenshots independently reviewed, plus own packaged-code/engine review; this reviewer did not operate Android.",
+          "reason": "Root Android base and usability suites exercised135current recipes, All default, source separation, tool/ingredient discovery and cleared filters. Read UI filter predicates separately."
+        },
+        "ingredient-item-cards": {
+          "status": "reviewed",
+          "method": "Root-executed current Android results/screenshots independently reviewed, plus own packaged-code/engine review; this reviewer did not operate Android.",
+          "reason": "Root Android current7special-gear paths and Balsam/family/supply drilldowns retain batch context; actual captured Plate and named+1cards read without leakedmarkup. Builder_Custom literalHTMLnotes render as text."
+        },
+        "workshop-setup": {
+          "status": "reviewed",
+          "method": "Root-executed current Android results/screenshots independently reviewed, plus own packaged-code/engine review; this reviewer did not operate Android.",
+          "reason": "Root Android injected-native-save-failure task retains gold/tool drafts across navigation and retry; tool-only save cannot resurrect spent gold. Missing tool/approval explanations are visible."
+        },
+        "inventory-protection": {
+          "status": "reviewed",
+          "method": "Root-executed current Android results/screenshots independently reviewed, plus own packaged-code/engine review; this reviewer did not operate Android.",
+          "reason": "Root Android inventory/protectedstock and namedarmor ownership tasks agree with own isolated25profile fixtures. Normal manual adjustments remain labeled; protectedmaterials are not spent."
+        },
+        "recursive-crafting-rules": {
+          "status": "reviewed",
+          "method": "Root-executed current Android results/screenshots independently reviewed, plus own packaged-code/engine review; this reviewer did not operate Android.",
+          "reason": "Root Android raw→extract→potion and104hourlauncher chain show intermediate work; all26BG3dialogs disclose recipe-known/out-of-combat/DMapproval. Own engine controls cover135routes."
+        },
+        "plans-gathering": {
+          "status": "reviewed",
+          "method": "Root-executed current Android results/screenshots independently reviewed, plus own packaged-code/engine review; this reviewer did not operate Android.",
+          "reason": "Root Android two competing goals, combined shortages and real StartPlan/History controls conserve allocation. Empty plans explain the next step; shopping from shortage keeps relevant context."
+        },
+        "timed-projects": {
+          "status": "reviewed",
+          "method": "Root-executed current Android results/screenshots independently reviewed, plus own packaged-code/engine review; this reviewer did not operate Android.",
+          "reason": "Root Android real8+8installation logging, cancel/start, processrestart and no repeatedaward agree with own16h/25profile controls. Threebatch51upgrade ledger tested separately in own engine."
+        },
+        "regional-daily-shops": {
+          "status": "reviewed",
+          "method": "Root-executed current Android results/screenshots independently reviewed, plus own packaged-code/engine review; this reviewer did not operate Android.",
+          "reason": "Root Android regional directory/location defaults/date-pinnedoffers and Wayfarer shop exercised. Own explicitNov28date fixture verifies221offers and1–3rotatingfinds; no clock changed."
+        },
+        "basket-pricing": {
+          "status": "reviewed",
+          "method": "Root-executed current Android results/screenshots independently reviewed, plus own packaged-code/engine review; this reviewer did not operate Android.",
+          "reason": "Root Android realconfirm/cancel baskets and universalfourunit price example reconcile; groupedline rejection separately isolated.98stale bargainingnotes now match actual universalquotes."
+        },
+        "history-undo": {
+          "status": "reviewed",
+          "method": "Root-executed current Android results/screenshots independently reviewed, plus own packaged-code/engine review; this reviewer did not operate Android.",
+          "reason": "Root Android latest-safe-correction realcontrol restores resources and reopensinstallation; own completion→undo→completion preserves exact instance without doublebilling. Root exchange retry stays once-only."
+        },
+        "save-restore-lifecycle": {
+          "status": "reviewed",
+          "method": "Root-executed current Android results/screenshots independently reviewed, plus own packaged-code/engine review; this reviewer did not operate Android.",
+          "reason": "Root Android pending+completedbackup confirmations, invalidcollectionrejection, Home/resume, processrestart and signedreinstall preserve ownership. Legacyv1nativemigration is separate from own actual-published-v2engine fixture."
+        },
+        "exchange-deep-links": {
+          "status": "reviewed",
+          "method": "Root-executed current Android results/screenshots independently reviewed, plus own packaged-code/engine review; this reviewer did not operate Android.",
+          "reason": "Root Android bidirectionalreceipt handoff, duplicateretry, exactitemopening, warmtworecipelinks and recovery passed; own144mappings test ledger separately. Modified/localunsupporteditems never show falseplaintransferpromise."
+        },
+        "about-sources-credits": {
+          "status": "reviewed",
+          "method": "Root-executed current Android results/screenshots independently reviewed, plus own packaged-code/engine review; this reviewer did not operate Android.",
+          "reason": "Independently viewed root final320pxexpandedcredits screenshot:fullURLwrap and attributionlegible. Root measuredlayout320/scroll320 and everyparagraphwithinbounds; sources stayclickable."
+        },
+        "armor-customization": {
+          "status": "reviewed",
+          "method": "Root-executed current Android results/screenshots independently reviewed, plus own packaged-code/engine review; this reviewer did not operate Android.",
+          "reason": "Independently viewed root final320pxspikerules and360pxownedlayout, plus builder200%fontnotes. Realpersonalize/edit/cancel/nativeconfirm/keyboardBack flows preserve committedinstance and rules."
+        }
+      },
+      "limitations": [
+        "Android actions were performed by root or the dedicated Builder_Custom agent; this reviewer independently inspected their current results/screenshots and source, not the controls.",
+        "PhysicalSamsungSM-T290/LineageOS, minimumAPI23 runtime, TalkBack/screenreaderorder, low-memory performance and iOS remain unverified.",
+        "No claim of complete manual inspection of every screen or every permutation; full14families combine current Android workflows with isolated engine and source checks.",
+        "50installedarmor budget is bounded under2Mcharacters; unbounded long-note workloads and future composer/instance-awareexchange remain outside currentrelease."
+      ]
+    },
+    {
+      "personality": "Visual Presentation",
+      "verdict": "passed_with_limits",
+      "reports": [
+        {
+          "path": "apps/crafttable/reviews/regression-2026-11-28/general/experience/visual-presentation.json",
+          "sha256": "f9cf943eec1787c80f2f90feef8ea12ae85532a20137c132707cc7efd0cc73eb"
+        },
+        {
+          "path": "apps/crafttable/reviews/regression-2026-11-28/general/experience/patch-recheck.json",
+          "sha256": "dfa4142f2b3eea0f74e954a3201752e23cd9c0e0f2391a5380e3c6fad4cc7f5f"
+        }
+      ],
+      "acceptance": {
+        "path": "apps/crafttable/reviews/regression-2026-11-28/general/experience/patch-recheck.json",
+        "sha256": "dfa4142f2b3eea0f74e954a3201752e23cd9c0e0f2391a5380e3c6fad4cc7f5f",
+        "pointer": "/per_lens_verdicts/Visual Presentation/verdict",
+        "value": "passed_with_limits"
+      },
+      "features": {
+        "discovery-filters": {
+          "status": "reviewed",
+          "method": "Root-executed current Android results/screenshots independently reviewed, plus own packaged-code/engine review; this reviewer did not operate Android.",
+          "reason": "Root Android base and usability suites exercised135current recipes, All default, source separation, tool/ingredient discovery and cleared filters. Read UI filter predicates separately."
+        },
+        "ingredient-item-cards": {
+          "status": "reviewed",
+          "method": "Root-executed current Android results/screenshots independently reviewed, plus own packaged-code/engine review; this reviewer did not operate Android.",
+          "reason": "Root Android current7special-gear paths and Balsam/family/supply drilldowns retain batch context; actual captured Plate and named+1cards read without leakedmarkup. Builder_Custom literalHTMLnotes render as text."
+        },
+        "workshop-setup": {
+          "status": "reviewed",
+          "method": "Root-executed current Android results/screenshots independently reviewed, plus own packaged-code/engine review; this reviewer did not operate Android.",
+          "reason": "Root Android injected-native-save-failure task retains gold/tool drafts across navigation and retry; tool-only save cannot resurrect spent gold. Missing tool/approval explanations are visible."
+        },
+        "inventory-protection": {
+          "status": "reviewed",
+          "method": "Root-executed current Android results/screenshots independently reviewed, plus own packaged-code/engine review; this reviewer did not operate Android.",
+          "reason": "Root Android inventory/protectedstock and namedarmor ownership tasks agree with own isolated25profile fixtures. Normal manual adjustments remain labeled; protectedmaterials are not spent."
+        },
+        "recursive-crafting-rules": {
+          "status": "reviewed",
+          "method": "Root-executed current Android results/screenshots independently reviewed, plus own packaged-code/engine review; this reviewer did not operate Android.",
+          "reason": "Root Android raw→extract→potion and104hourlauncher chain show intermediate work; all26BG3dialogs disclose recipe-known/out-of-combat/DMapproval. Own engine controls cover135routes."
+        },
+        "plans-gathering": {
+          "status": "reviewed",
+          "method": "Root-executed current Android results/screenshots independently reviewed, plus own packaged-code/engine review; this reviewer did not operate Android.",
+          "reason": "Root Android two competing goals, combined shortages and real StartPlan/History controls conserve allocation. Empty plans explain the next step; shopping from shortage keeps relevant context."
+        },
+        "timed-projects": {
+          "status": "reviewed",
+          "method": "Root-executed current Android results/screenshots independently reviewed, plus own packaged-code/engine review; this reviewer did not operate Android.",
+          "reason": "Root Android real8+8installation logging, cancel/start, processrestart and no repeatedaward agree with own16h/25profile controls. Threebatch51upgrade ledger tested separately in own engine."
+        },
+        "regional-daily-shops": {
+          "status": "reviewed",
+          "method": "Root-executed current Android results/screenshots independently reviewed, plus own packaged-code/engine review; this reviewer did not operate Android.",
+          "reason": "Root Android regional directory/location defaults/date-pinnedoffers and Wayfarer shop exercised. Own explicitNov28date fixture verifies221offers and1–3rotatingfinds; no clock changed."
+        },
+        "basket-pricing": {
+          "status": "reviewed",
+          "method": "Root-executed current Android results/screenshots independently reviewed, plus own packaged-code/engine review; this reviewer did not operate Android.",
+          "reason": "Root Android realconfirm/cancel baskets and universalfourunit price example reconcile; groupedline rejection separately isolated.98stale bargainingnotes now match actual universalquotes."
+        },
+        "history-undo": {
+          "status": "reviewed",
+          "method": "Root-executed current Android results/screenshots independently reviewed, plus own packaged-code/engine review; this reviewer did not operate Android.",
+          "reason": "Root Android latest-safe-correction realcontrol restores resources and reopensinstallation; own completion→undo→completion preserves exact instance without doublebilling. Root exchange retry stays once-only."
+        },
+        "save-restore-lifecycle": {
+          "status": "reviewed",
+          "method": "Root-executed current Android results/screenshots independently reviewed, plus own packaged-code/engine review; this reviewer did not operate Android.",
+          "reason": "Root Android pending+completedbackup confirmations, invalidcollectionrejection, Home/resume, processrestart and signedreinstall preserve ownership. Legacyv1nativemigration is separate from own actual-published-v2engine fixture."
+        },
+        "exchange-deep-links": {
+          "status": "reviewed",
+          "method": "Root-executed current Android results/screenshots independently reviewed, plus own packaged-code/engine review; this reviewer did not operate Android.",
+          "reason": "Root Android bidirectionalreceipt handoff, duplicateretry, exactitemopening, warmtworecipelinks and recovery passed; own144mappings test ledger separately. Modified/localunsupporteditems never show falseplaintransferpromise."
+        },
+        "about-sources-credits": {
+          "status": "reviewed",
+          "method": "Root-executed current Android results/screenshots independently reviewed, plus own packaged-code/engine review; this reviewer did not operate Android.",
+          "reason": "Independently viewed root final320pxexpandedcredits screenshot:fullURLwrap and attributionlegible. Root measuredlayout320/scroll320 and everyparagraphwithinbounds; sources stayclickable."
+        },
+        "armor-customization": {
+          "status": "reviewed",
+          "method": "Root-executed current Android results/screenshots independently reviewed, plus own packaged-code/engine review; this reviewer did not operate Android.",
+          "reason": "Independently viewed root final320pxspikerules and360pxownedlayout, plus builder200%fontnotes. Realpersonalize/edit/cancel/nativeconfirm/keyboardBack flows preserve committedinstance and rules."
+        }
+      },
+      "limitations": [
+        "Android actions were performed by root or the dedicated Builder_Custom agent; this reviewer independently inspected their current results/screenshots and source, not the controls.",
+        "PhysicalSamsungSM-T290/LineageOS, minimumAPI23 runtime, TalkBack/screenreaderorder, low-memory performance and iOS remain unverified.",
+        "No claim of complete manual inspection of every screen or every permutation; full14families combine current Android workflows with isolated engine and source checks.",
+        "50installedarmor budget is bounded under2Mcharacters; unbounded long-note workloads and future composer/instance-awareexchange remain outside currentrelease."
+      ]
+    },
+    {
+      "personality": "Campaign Tinkerer",
+      "verdict": "passed_with_limits",
+      "reports": [
+        {
+          "path": "apps/crafttable/reviews/regression-2026-11-28/general/integrity/campaign-tinkerer.json",
+          "sha256": "fe08974765dc5e743c0b6ce9e2f47dfc7ca7feeff9ff28e0400b7b841bf9d424"
+        },
+        {
+          "path": "apps/crafttable/reviews/regression-2026-11-28/general/integrity/patch-recheck.json",
+          "sha256": "6b91b9c3a2b729f73d5ace05f5d79e947b561a29c97d6b4d5b0301a675ff6f06"
+        }
+      ],
+      "acceptance": {
+        "path": "apps/crafttable/reviews/regression-2026-11-28/general/integrity/patch-recheck.json",
+        "sha256": "6b91b9c3a2b729f73d5ace05f5d79e947b561a29c97d6b4d5b0301a675ff6f06",
+        "pointer": "/per_lens_verdicts/Campaign Tinkerer/verdict",
+        "value": "passed_with_limits"
+      },
+      "features": {
+        "discovery-filters": {
+          "status": "reviewed",
+          "method": "packaged UI-code inspection and engine fixtures",
+          "reason": "Inspected search/category/tool/time/ready/rules-mode predicates. All135 installed recipes have allowed and empty-input rejection controls; individual readiness is separate from collective saved-goal allocation."
+        },
+        "ingredient-item-cards": {
+          "status": "reviewed",
+          "method": "packaged offline-card/UI inspection",
+          "reason": "149 offline definitions ship with inspection entry points from recipes and owned supplies. Five local gear cards use local IDs; canonical counterparts remain distinct. No invention of an Armory mapping."
+        },
+        "workshop-setup": {
+          "status": "reviewed",
+          "method": "packaged UI and engine rejection controls",
+          "reason": "Tools/access and proficiency are explicit confirmations. Missing requirements block crafting; nonempty and recursive physical-material requirements also block without approval. Smithing proficiency does not imply armor training."
+        },
+        "inventory-protection": {
+          "status": "reviewed",
+          "method": "isolated packaged engine controls",
+          "reason": "Protected and goal-reserved armor/materials are excluded before mutation. Personalization moves one stack suit into one stable owned instance; the remaining stack stays independent."
+        },
+        "recursive-crafting-rules": {
+          "status": "reviewed",
+          "method": "packaged engine execution and rule/source inspection",
+          "reason": "135 recipe routes completed with exact outputs and rejected empty ledgers. Launcher requires64h prepared or104h recursively; cross-ruleset wildcard choice is rejected. The library is a supported subset, not every possible craft."
+        },
+        "plans-gathering": {
+          "status": "reviewed",
+          "method": "code inspection and engine reservation fixtures",
+          "reason": "Saved goals allocate stock in priority order. Two launcher goals cannot reserve one crossbow twice;51 upgrade goal routes consume one chassis once. Missing lists and required workshop confirmations remain separate."
+        },
+        "timed-projects": {
+          "status": "reviewed",
+          "method": "isolated packaged engine execution",
+          "reason": "Started agreements retain original outputs, hours and sources under altered/removed definitions. All25 installations finish at16h only. New3-batch controls across51 upgrades yield153 outputs once."
+        },
+        "regional-daily-shops": {
+          "status": "reviewed",
+          "method": "isolated date fixture and directory/UI-code inspection",
+          "reason": "All11shops have deterministic2026-11-28 offers;221offers were bought, exhausted and undone in isolation.1–3 rotating finds per shop; returning to a date retains its ledger. No host clock changed."
+        },
+        "basket-pricing": {
+          "status": "reviewed",
+          "method": "isolated quote/checkout reconciliation",
+          "reason": "Universal per-item prices do not depend on shop/Persuasion. All221offer debits match quoted totals. Grouped overstock and malformed quantities reject atomically; material value and installed appraisal remain separate."
+        },
+        "history-undo": {
+          "status": "reviewed",
+          "method": "isolated economic ledger fixtures",
+          "reason": "Completion→undo→completion on named+1armor awards exactly one installed modification without rebilling. Transfers are final; receipt survives50 later events/history compaction. Archived entries are not reusable awards."
+        },
+        "save-restore-lifecycle": {
+          "status": "reviewed",
+          "method": "published-v2 engine fixture and current schema inspection",
+          "reason": "Actual published-v2 engine generated pending ordinary project/history/plans for v3 migration; economic fields survive and second migration is stable. Pending named+1installation round-trips and completes. Native lifecycle operated separately by root."
+        },
+        "exchange-deep-links": {
+          "status": "reviewed",
+          "method": "144mapping engine roundtrips and native/UI-code inspection",
+          "reason": "All144 mapped identities retain quantity/ruleset and duplicate receipt protection.5local unmapped entries reject unchanged. Owned modified armor cannot flatten into a plain stack transfer. Version gates are explicit."
+        },
+        "about-sources-credits": {
+          "status": "reviewed",
+          "method": "packaged source/credit inspection",
+          "reason": "Read attribution and dependency source links. Legacy comparator, governing2024grapple rule and changes are separately retained. Primary official equipment and Battlerager references were reopened; BG3 pinned source library remains the item authority."
+        },
+        "armor-customization": {
+          "status": "reviewed",
+          "method": "all25profile packaged-engine fixtures and authored-rule review",
+          "reason": "Reviewed personal labels/notes and base+1identity; approval/tools/material gate;16h installation;5ft Simple melee1d4+STR attack versus flat1d4 new-grapple rider; no free attack, magicalAC attack bonus or repeated-contact damage."
+        }
+      },
+      "limitations": [
+        "No Android interaction by this reviewer; this report covers packaged source/cards and isolated engine fixtures. Root Android results are separate evidence.",
+        "No independent BG3 game-runtime reproduction or physical table balance playtest.",
+        "Not a new exhaustive byte-level transcription of every copyrighted source page; scoped source rules and installed provenance reviewed.",
+        "PhysicalSM-T290/API23/TalkBack/iOS unverified; long-session save size is bounded, not unlimited."
+      ]
+    },
+    {
+      "personality": "Database Admin",
+      "verdict": "passed_with_limits",
+      "reports": [
+        {
+          "path": "apps/crafttable/reviews/regression-2026-11-28/general/integrity/database-admin.json",
+          "sha256": "3453bdfd8a5907e32438dcc6435afbc3e82b1e35b693291deb7e01fc17a3c096"
+        },
+        {
+          "path": "apps/crafttable/reviews/regression-2026-11-28/general/integrity/patch-recheck.json",
+          "sha256": "6b91b9c3a2b729f73d5ace05f5d79e947b561a29c97d6b4d5b0301a675ff6f06"
+        }
+      ],
+      "acceptance": {
+        "path": "apps/crafttable/reviews/regression-2026-11-28/general/integrity/patch-recheck.json",
+        "sha256": "6b91b9c3a2b729f73d5ace05f5d79e947b561a29c97d6b4d5b0301a675ff6f06",
+        "pointer": "/per_lens_verdicts/Database Admin/verdict",
+        "value": "passed_with_limits"
+      },
+      "features": {
+        "discovery-filters": {
+          "status": "reviewed",
+          "method": "packaged UI-code inspection and engine fixtures",
+          "reason": "Inspected search/category/tool/time/ready/rules-mode predicates. All135 installed recipes have allowed and empty-input rejection controls; individual readiness is separate from collective saved-goal allocation."
+        },
+        "ingredient-item-cards": {
+          "status": "reviewed",
+          "method": "packaged offline-card/UI inspection",
+          "reason": "149 offline definitions ship with inspection entry points from recipes and owned supplies. Five local gear cards use local IDs; canonical counterparts remain distinct. No invention of an Armory mapping."
+        },
+        "workshop-setup": {
+          "status": "reviewed",
+          "method": "packaged UI and engine rejection controls",
+          "reason": "Tools/access and proficiency are explicit confirmations. Missing requirements block crafting; nonempty and recursive physical-material requirements also block without approval. Smithing proficiency does not imply armor training."
+        },
+        "inventory-protection": {
+          "status": "reviewed",
+          "method": "isolated packaged engine controls",
+          "reason": "Protected and goal-reserved armor/materials are excluded before mutation. Personalization moves one stack suit into one stable owned instance; the remaining stack stays independent."
+        },
+        "recursive-crafting-rules": {
+          "status": "reviewed",
+          "method": "packaged engine execution and rule/source inspection",
+          "reason": "135 recipe routes completed with exact outputs and rejected empty ledgers. Launcher requires64h prepared or104h recursively; cross-ruleset wildcard choice is rejected. The library is a supported subset, not every possible craft."
+        },
+        "plans-gathering": {
+          "status": "reviewed",
+          "method": "code inspection and engine reservation fixtures",
+          "reason": "Saved goals allocate stock in priority order. Two launcher goals cannot reserve one crossbow twice;51 upgrade goal routes consume one chassis once. Missing lists and required workshop confirmations remain separate."
+        },
+        "timed-projects": {
+          "status": "reviewed",
+          "method": "isolated packaged engine execution",
+          "reason": "Started agreements retain original outputs, hours and sources under altered/removed definitions. All25 installations finish at16h only. New3-batch controls across51 upgrades yield153 outputs once."
+        },
+        "regional-daily-shops": {
+          "status": "reviewed",
+          "method": "isolated date fixture and directory/UI-code inspection",
+          "reason": "All11shops have deterministic2026-11-28 offers;221offers were bought, exhausted and undone in isolation.1–3 rotating finds per shop; returning to a date retains its ledger. No host clock changed."
+        },
+        "basket-pricing": {
+          "status": "reviewed",
+          "method": "isolated quote/checkout reconciliation",
+          "reason": "Universal per-item prices do not depend on shop/Persuasion. All221offer debits match quoted totals. Grouped overstock and malformed quantities reject atomically; material value and installed appraisal remain separate."
+        },
+        "history-undo": {
+          "status": "reviewed",
+          "method": "isolated economic ledger fixtures",
+          "reason": "Completion→undo→completion on named+1armor awards exactly one installed modification without rebilling. Transfers are final; receipt survives50 later events/history compaction. Archived entries are not reusable awards."
+        },
+        "save-restore-lifecycle": {
+          "status": "reviewed",
+          "method": "published-v2 engine fixture and current schema inspection",
+          "reason": "Actual published-v2 engine generated pending ordinary project/history/plans for v3 migration; economic fields survive and second migration is stable. Pending named+1installation round-trips and completes. Native lifecycle operated separately by root."
+        },
+        "exchange-deep-links": {
+          "status": "reviewed",
+          "method": "144mapping engine roundtrips and native/UI-code inspection",
+          "reason": "All144 mapped identities retain quantity/ruleset and duplicate receipt protection.5local unmapped entries reject unchanged. Owned modified armor cannot flatten into a plain stack transfer. Version gates are explicit."
+        },
+        "about-sources-credits": {
+          "status": "reviewed",
+          "method": "packaged source/credit inspection",
+          "reason": "Read attribution and dependency source links. Legacy comparator, governing2024grapple rule and changes are separately retained. Primary official equipment and Battlerager references were reopened; BG3 pinned source library remains the item authority."
+        },
+        "armor-customization": {
+          "status": "reviewed",
+          "method": "all25profile packaged-engine fixtures and authored-rule review",
+          "reason": "Reviewed personal labels/notes and base+1identity; approval/tools/material gate;16h installation;5ft Simple melee1d4+STR attack versus flat1d4 new-grapple rider; no free attack, magicalAC attack bonus or repeated-contact damage."
+        }
+      },
+      "limitations": [
+        "No Android interaction by this reviewer; this report covers packaged source/cards and isolated engine fixtures. Root Android results are separate evidence.",
+        "No independent BG3 game-runtime reproduction or physical table balance playtest.",
+        "Not a new exhaustive byte-level transcription of every copyrighted source page; scoped source rules and installed provenance reviewed.",
+        "PhysicalSM-T290/API23/TalkBack/iOS unverified; long-session save size is bounded, not unlimited."
+      ]
+    },
+    {
+      "personality": "Exploit Hunter",
+      "verdict": "passed_with_limits",
+      "reports": [
+        {
+          "path": "apps/crafttable/reviews/regression-2026-11-28/general/integrity/exploit-hunter.json",
+          "sha256": "045a235d72d2981811fe54a71b8da32113babe6c59105a1b3253cecd2552a36b"
+        },
+        {
+          "path": "apps/crafttable/reviews/regression-2026-11-28/general/integrity/patch-recheck.json",
+          "sha256": "6b91b9c3a2b729f73d5ace05f5d79e947b561a29c97d6b4d5b0301a675ff6f06"
+        }
+      ],
+      "acceptance": {
+        "path": "apps/crafttable/reviews/regression-2026-11-28/general/integrity/patch-recheck.json",
+        "sha256": "6b91b9c3a2b729f73d5ace05f5d79e947b561a29c97d6b4d5b0301a675ff6f06",
+        "pointer": "/per_lens_verdicts/Exploit Hunter/verdict",
+        "value": "passed_with_limits"
+      },
+      "features": {
+        "discovery-filters": {
+          "status": "reviewed",
+          "method": "packaged UI-code inspection and engine fixtures",
+          "reason": "Inspected search/category/tool/time/ready/rules-mode predicates. All135 installed recipes have allowed and empty-input rejection controls; individual readiness is separate from collective saved-goal allocation."
+        },
+        "ingredient-item-cards": {
+          "status": "reviewed",
+          "method": "packaged offline-card/UI inspection",
+          "reason": "149 offline definitions ship with inspection entry points from recipes and owned supplies. Five local gear cards use local IDs; canonical counterparts remain distinct. No invention of an Armory mapping."
+        },
+        "workshop-setup": {
+          "status": "reviewed",
+          "method": "packaged UI and engine rejection controls",
+          "reason": "Tools/access and proficiency are explicit confirmations. Missing requirements block crafting; nonempty and recursive physical-material requirements also block without approval. Smithing proficiency does not imply armor training."
+        },
+        "inventory-protection": {
+          "status": "reviewed",
+          "method": "isolated packaged engine controls",
+          "reason": "Protected and goal-reserved armor/materials are excluded before mutation. Personalization moves one stack suit into one stable owned instance; the remaining stack stays independent."
+        },
+        "recursive-crafting-rules": {
+          "status": "reviewed",
+          "method": "packaged engine execution and rule/source inspection",
+          "reason": "135 recipe routes completed with exact outputs and rejected empty ledgers. Launcher requires64h prepared or104h recursively; cross-ruleset wildcard choice is rejected. The library is a supported subset, not every possible craft."
+        },
+        "plans-gathering": {
+          "status": "reviewed",
+          "method": "code inspection and engine reservation fixtures",
+          "reason": "Saved goals allocate stock in priority order. Two launcher goals cannot reserve one crossbow twice;51 upgrade goal routes consume one chassis once. Missing lists and required workshop confirmations remain separate."
+        },
+        "timed-projects": {
+          "status": "reviewed",
+          "method": "isolated packaged engine execution",
+          "reason": "Started agreements retain original outputs, hours and sources under altered/removed definitions. All25 installations finish at16h only. New3-batch controls across51 upgrades yield153 outputs once."
+        },
+        "regional-daily-shops": {
+          "status": "reviewed",
+          "method": "isolated date fixture and directory/UI-code inspection",
+          "reason": "All11shops have deterministic2026-11-28 offers;221offers were bought, exhausted and undone in isolation.1–3 rotating finds per shop; returning to a date retains its ledger. No host clock changed."
+        },
+        "basket-pricing": {
+          "status": "reviewed",
+          "method": "isolated quote/checkout reconciliation",
+          "reason": "Universal per-item prices do not depend on shop/Persuasion. All221offer debits match quoted totals. Grouped overstock and malformed quantities reject atomically; material value and installed appraisal remain separate."
+        },
+        "history-undo": {
+          "status": "reviewed",
+          "method": "isolated economic ledger fixtures",
+          "reason": "Completion→undo→completion on named+1armor awards exactly one installed modification without rebilling. Transfers are final; receipt survives50 later events/history compaction. Archived entries are not reusable awards."
+        },
+        "save-restore-lifecycle": {
+          "status": "reviewed",
+          "method": "published-v2 engine fixture and current schema inspection",
+          "reason": "Actual published-v2 engine generated pending ordinary project/history/plans for v3 migration; economic fields survive and second migration is stable. Pending named+1installation round-trips and completes. Native lifecycle operated separately by root."
+        },
+        "exchange-deep-links": {
+          "status": "reviewed",
+          "method": "144mapping engine roundtrips and native/UI-code inspection",
+          "reason": "All144 mapped identities retain quantity/ruleset and duplicate receipt protection.5local unmapped entries reject unchanged. Owned modified armor cannot flatten into a plain stack transfer. Version gates are explicit."
+        },
+        "about-sources-credits": {
+          "status": "reviewed",
+          "method": "packaged source/credit inspection",
+          "reason": "Read attribution and dependency source links. Legacy comparator, governing2024grapple rule and changes are separately retained. Primary official equipment and Battlerager references were reopened; BG3 pinned source library remains the item authority."
+        },
+        "armor-customization": {
+          "status": "reviewed",
+          "method": "all25profile packaged-engine fixtures and authored-rule review",
+          "reason": "Reviewed personal labels/notes and base+1identity; approval/tools/material gate;16h installation;5ft Simple melee1d4+STR attack versus flat1d4 new-grapple rider; no free attack, magicalAC attack bonus or repeated-contact damage."
+        }
+      },
+      "limitations": [
+        "No Android interaction by this reviewer; this report covers packaged source/cards and isolated engine fixtures. Root Android results are separate evidence.",
+        "No independent BG3 game-runtime reproduction or physical table balance playtest.",
+        "Not a new exhaustive byte-level transcription of every copyrighted source page; scoped source rules and installed provenance reviewed.",
+        "PhysicalSM-T290/API23/TalkBack/iOS unverified; long-session save size is bounded, not unlimited."
+      ]
+    },
+    {
+      "personality": "Quartermaster",
+      "verdict": "passed_with_limits",
+      "reports": [
+        {
+          "path": "apps/crafttable/reviews/regression-2026-11-28/general/integrity/quartermaster.json",
+          "sha256": "4755642176d388b0b8b5d77cadb84719004450897df2d08efdedee885c6b7c58"
+        },
+        {
+          "path": "apps/crafttable/reviews/regression-2026-11-28/general/integrity/patch-recheck.json",
+          "sha256": "6b91b9c3a2b729f73d5ace05f5d79e947b561a29c97d6b4d5b0301a675ff6f06"
+        }
+      ],
+      "acceptance": {
+        "path": "apps/crafttable/reviews/regression-2026-11-28/general/integrity/patch-recheck.json",
+        "sha256": "6b91b9c3a2b729f73d5ace05f5d79e947b561a29c97d6b4d5b0301a675ff6f06",
+        "pointer": "/per_lens_verdicts/Quartermaster/verdict",
+        "value": "passed_with_limits"
+      },
+      "features": {
+        "discovery-filters": {
+          "status": "reviewed",
+          "method": "packaged UI-code inspection and engine fixtures",
+          "reason": "Inspected search/category/tool/time/ready/rules-mode predicates. All135 installed recipes have allowed and empty-input rejection controls; individual readiness is separate from collective saved-goal allocation."
+        },
+        "ingredient-item-cards": {
+          "status": "reviewed",
+          "method": "packaged offline-card/UI inspection",
+          "reason": "149 offline definitions ship with inspection entry points from recipes and owned supplies. Five local gear cards use local IDs; canonical counterparts remain distinct. No invention of an Armory mapping."
+        },
+        "workshop-setup": {
+          "status": "reviewed",
+          "method": "packaged UI and engine rejection controls",
+          "reason": "Tools/access and proficiency are explicit confirmations. Missing requirements block crafting; nonempty and recursive physical-material requirements also block without approval. Smithing proficiency does not imply armor training."
+        },
+        "inventory-protection": {
+          "status": "reviewed",
+          "method": "isolated packaged engine controls",
+          "reason": "Protected and goal-reserved armor/materials are excluded before mutation. Personalization moves one stack suit into one stable owned instance; the remaining stack stays independent."
+        },
+        "recursive-crafting-rules": {
+          "status": "reviewed",
+          "method": "packaged engine execution and rule/source inspection",
+          "reason": "135 recipe routes completed with exact outputs and rejected empty ledgers. Launcher requires64h prepared or104h recursively; cross-ruleset wildcard choice is rejected. The library is a supported subset, not every possible craft."
+        },
+        "plans-gathering": {
+          "status": "reviewed",
+          "method": "code inspection and engine reservation fixtures",
+          "reason": "Saved goals allocate stock in priority order. Two launcher goals cannot reserve one crossbow twice;51 upgrade goal routes consume one chassis once. Missing lists and required workshop confirmations remain separate."
+        },
+        "timed-projects": {
+          "status": "reviewed",
+          "method": "isolated packaged engine execution",
+          "reason": "Started agreements retain original outputs, hours and sources under altered/removed definitions. All25 installations finish at16h only. New3-batch controls across51 upgrades yield153 outputs once."
+        },
+        "regional-daily-shops": {
+          "status": "reviewed",
+          "method": "isolated date fixture and directory/UI-code inspection",
+          "reason": "All11shops have deterministic2026-11-28 offers;221offers were bought, exhausted and undone in isolation.1–3 rotating finds per shop; returning to a date retains its ledger. No host clock changed."
+        },
+        "basket-pricing": {
+          "status": "reviewed",
+          "method": "isolated quote/checkout reconciliation",
+          "reason": "Universal per-item prices do not depend on shop/Persuasion. All221offer debits match quoted totals. Grouped overstock and malformed quantities reject atomically; material value and installed appraisal remain separate."
+        },
+        "history-undo": {
+          "status": "reviewed",
+          "method": "isolated economic ledger fixtures",
+          "reason": "Completion→undo→completion on named+1armor awards exactly one installed modification without rebilling. Transfers are final; receipt survives50 later events/history compaction. Archived entries are not reusable awards."
+        },
+        "save-restore-lifecycle": {
+          "status": "reviewed",
+          "method": "published-v2 engine fixture and current schema inspection",
+          "reason": "Actual published-v2 engine generated pending ordinary project/history/plans for v3 migration; economic fields survive and second migration is stable. Pending named+1installation round-trips and completes. Native lifecycle operated separately by root."
+        },
+        "exchange-deep-links": {
+          "status": "reviewed",
+          "method": "144mapping engine roundtrips and native/UI-code inspection",
+          "reason": "All144 mapped identities retain quantity/ruleset and duplicate receipt protection.5local unmapped entries reject unchanged. Owned modified armor cannot flatten into a plain stack transfer. Version gates are explicit."
+        },
+        "about-sources-credits": {
+          "status": "reviewed",
+          "method": "packaged source/credit inspection",
+          "reason": "Read attribution and dependency source links. Legacy comparator, governing2024grapple rule and changes are separately retained. Primary official equipment and Battlerager references were reopened; BG3 pinned source library remains the item authority."
+        },
+        "armor-customization": {
+          "status": "reviewed",
+          "method": "all25profile packaged-engine fixtures and authored-rule review",
+          "reason": "Reviewed personal labels/notes and base+1identity; approval/tools/material gate;16h installation;5ft Simple melee1d4+STR attack versus flat1d4 new-grapple rider; no free attack, magicalAC attack bonus or repeated-contact damage."
+        }
+      },
+      "limitations": [
+        "No Android interaction by this reviewer; this report covers packaged source/cards and isolated engine fixtures. Root Android results are separate evidence.",
+        "No independent BG3 game-runtime reproduction or physical table balance playtest.",
+        "Not a new exhaustive byte-level transcription of every copyrighted source page; scoped source rules and installed provenance reviewed.",
+        "PhysicalSM-T290/API23/TalkBack/iOS unverified; long-session save size is bounded, not unlimited."
+      ]
+    },
+    {
+      "personality": "Kahn’s Suite Architect",
+      "verdict": "passed_with_limits",
+      "reports": [
+        {
+          "path": "apps/crafttable/reviews/regression-2026-11-28/general/integrity/suite-architect.json",
+          "sha256": "c05abc88965b88ae14a1b592dbb374f1671dfd3ee926de6f8957d79d4d853365"
+        },
+        {
+          "path": "apps/crafttable/reviews/regression-2026-11-28/general/integrity/patch-recheck.json",
+          "sha256": "6b91b9c3a2b729f73d5ace05f5d79e947b561a29c97d6b4d5b0301a675ff6f06"
+        }
+      ],
+      "acceptance": {
+        "path": "apps/crafttable/reviews/regression-2026-11-28/general/integrity/patch-recheck.json",
+        "sha256": "6b91b9c3a2b729f73d5ace05f5d79e947b561a29c97d6b4d5b0301a675ff6f06",
+        "pointer": "/per_lens_verdicts/Kahn’s Suite Architect/verdict",
+        "value": "passed_with_limits"
+      },
+      "features": {
+        "discovery-filters": {
+          "status": "reviewed",
+          "method": "packaged UI-code inspection and engine fixtures",
+          "reason": "Inspected search/category/tool/time/ready/rules-mode predicates. All135 installed recipes have allowed and empty-input rejection controls; individual readiness is separate from collective saved-goal allocation."
+        },
+        "ingredient-item-cards": {
+          "status": "reviewed",
+          "method": "packaged offline-card/UI inspection",
+          "reason": "149 offline definitions ship with inspection entry points from recipes and owned supplies. Five local gear cards use local IDs; canonical counterparts remain distinct. No invention of an Armory mapping."
+        },
+        "workshop-setup": {
+          "status": "reviewed",
+          "method": "packaged UI and engine rejection controls",
+          "reason": "Tools/access and proficiency are explicit confirmations. Missing requirements block crafting; nonempty and recursive physical-material requirements also block without approval. Smithing proficiency does not imply armor training."
+        },
+        "inventory-protection": {
+          "status": "reviewed",
+          "method": "isolated packaged engine controls",
+          "reason": "Protected and goal-reserved armor/materials are excluded before mutation. Personalization moves one stack suit into one stable owned instance; the remaining stack stays independent."
+        },
+        "recursive-crafting-rules": {
+          "status": "reviewed",
+          "method": "packaged engine execution and rule/source inspection",
+          "reason": "135 recipe routes completed with exact outputs and rejected empty ledgers. Launcher requires64h prepared or104h recursively; cross-ruleset wildcard choice is rejected. The library is a supported subset, not every possible craft."
+        },
+        "plans-gathering": {
+          "status": "reviewed",
+          "method": "code inspection and engine reservation fixtures",
+          "reason": "Saved goals allocate stock in priority order. Two launcher goals cannot reserve one crossbow twice;51 upgrade goal routes consume one chassis once. Missing lists and required workshop confirmations remain separate."
+        },
+        "timed-projects": {
+          "status": "reviewed",
+          "method": "isolated packaged engine execution",
+          "reason": "Started agreements retain original outputs, hours and sources under altered/removed definitions. All25 installations finish at16h only. New3-batch controls across51 upgrades yield153 outputs once."
+        },
+        "regional-daily-shops": {
+          "status": "reviewed",
+          "method": "isolated date fixture and directory/UI-code inspection",
+          "reason": "All11shops have deterministic2026-11-28 offers;221offers were bought, exhausted and undone in isolation.1–3 rotating finds per shop; returning to a date retains its ledger. No host clock changed."
+        },
+        "basket-pricing": {
+          "status": "reviewed",
+          "method": "isolated quote/checkout reconciliation",
+          "reason": "Universal per-item prices do not depend on shop/Persuasion. All221offer debits match quoted totals. Grouped overstock and malformed quantities reject atomically; material value and installed appraisal remain separate."
+        },
+        "history-undo": {
+          "status": "reviewed",
+          "method": "isolated economic ledger fixtures",
+          "reason": "Completion→undo→completion on named+1armor awards exactly one installed modification without rebilling. Transfers are final; receipt survives50 later events/history compaction. Archived entries are not reusable awards."
+        },
+        "save-restore-lifecycle": {
+          "status": "reviewed",
+          "method": "published-v2 engine fixture and current schema inspection",
+          "reason": "Actual published-v2 engine generated pending ordinary project/history/plans for v3 migration; economic fields survive and second migration is stable. Pending named+1installation round-trips and completes. Native lifecycle operated separately by root."
+        },
+        "exchange-deep-links": {
+          "status": "reviewed",
+          "method": "144mapping engine roundtrips and native/UI-code inspection",
+          "reason": "All144 mapped identities retain quantity/ruleset and duplicate receipt protection.5local unmapped entries reject unchanged. Owned modified armor cannot flatten into a plain stack transfer. Version gates are explicit."
+        },
+        "about-sources-credits": {
+          "status": "reviewed",
+          "method": "packaged source/credit inspection",
+          "reason": "Read attribution and dependency source links. Legacy comparator, governing2024grapple rule and changes are separately retained. Primary official equipment and Battlerager references were reopened; BG3 pinned source library remains the item authority."
+        },
+        "armor-customization": {
+          "status": "reviewed",
+          "method": "all25profile packaged-engine fixtures and authored-rule review",
+          "reason": "Reviewed personal labels/notes and base+1identity; approval/tools/material gate;16h installation;5ft Simple melee1d4+STR attack versus flat1d4 new-grapple rider; no free attack, magicalAC attack bonus or repeated-contact damage."
+        }
+      },
+      "limitations": [
+        "No Android interaction by this reviewer; this report covers packaged source/cards and isolated engine fixtures. Root Android results are separate evidence.",
+        "No independent BG3 game-runtime reproduction or physical table balance playtest.",
+        "Not a new exhaustive byte-level transcription of every copyrighted source page; scoped source rules and installed provenance reviewed.",
+        "PhysicalSM-T290/API23/TalkBack/iOS unverified; long-session save size is bounded, not unlimited."
+      ]
+    },
+    {
+      "personality": "BG3 Tabletop Enthusiast",
+      "verdict": "passed_with_limits",
+      "reports": [
+        {
+          "path": "apps/crafttable/reviews/regression-2026-11-28/general/rules/bg3-tabletop-enthusiast.json",
+          "sha256": "40141619b0e593015376b107cf03b432108b1a09cbe105002e5ff97a1303a8f5"
+        },
+        {
+          "path": "apps/crafttable/reviews/regression-2026-11-28/general/rules/patch-recheck.json",
+          "sha256": "b5f0aa8d34d84ffcf18228aaa3a01224313a3d17fc4fa670dd539b6e9459d71a"
+        }
+      ],
+      "acceptance": {
+        "path": "apps/crafttable/reviews/regression-2026-11-28/general/rules/patch-recheck.json",
+        "sha256": "b5f0aa8d34d84ffcf18228aaa3a01224313a3d17fc4fa670dd539b6e9459d71a",
+        "pointer": "/per_lens_verdicts/BG3 Tabletop Enthusiast/verdict",
+        "value": "passed_with_limits"
+      },
+      "features": {
+        "discovery-filters": {
+          "status": "reviewed",
+          "method": "packaged UI-code inspection and engine fixtures",
+          "reason": "Inspected search/category/tool/time/ready/rules-mode predicates. All135 installed recipes have allowed and empty-input rejection controls; individual readiness is separate from collective saved-goal allocation."
+        },
+        "ingredient-item-cards": {
+          "status": "reviewed",
+          "method": "packaged offline-card/UI inspection",
+          "reason": "149 offline definitions ship with inspection entry points from recipes and owned supplies. Five local gear cards use local IDs; canonical counterparts remain distinct. No invention of an Armory mapping."
+        },
+        "workshop-setup": {
+          "status": "reviewed",
+          "method": "packaged UI and engine rejection controls",
+          "reason": "Tools/access and proficiency are explicit confirmations. Missing requirements block crafting; nonempty and recursive physical-material requirements also block without approval. Smithing proficiency does not imply armor training."
+        },
+        "inventory-protection": {
+          "status": "reviewed",
+          "method": "isolated packaged engine controls",
+          "reason": "Protected and goal-reserved armor/materials are excluded before mutation. Personalization moves one stack suit into one stable owned instance; the remaining stack stays independent."
+        },
+        "recursive-crafting-rules": {
+          "status": "reviewed",
+          "method": "packaged engine execution and rule/source inspection",
+          "reason": "135 recipe routes completed with exact outputs and rejected empty ledgers. Launcher requires64h prepared or104h recursively; cross-ruleset wildcard choice is rejected. The library is a supported subset, not every possible craft."
+        },
+        "plans-gathering": {
+          "status": "reviewed",
+          "method": "code inspection and engine reservation fixtures",
+          "reason": "Saved goals allocate stock in priority order. Two launcher goals cannot reserve one crossbow twice;51 upgrade goal routes consume one chassis once. Missing lists and required workshop confirmations remain separate."
+        },
+        "timed-projects": {
+          "status": "reviewed",
+          "method": "isolated packaged engine execution",
+          "reason": "Started agreements retain original outputs, hours and sources under altered/removed definitions. All25 installations finish at16h only. New3-batch controls across51 upgrades yield153 outputs once."
+        },
+        "regional-daily-shops": {
+          "status": "reviewed",
+          "method": "isolated date fixture and directory/UI-code inspection",
+          "reason": "All11shops have deterministic2026-11-28 offers;221offers were bought, exhausted and undone in isolation.1–3 rotating finds per shop; returning to a date retains its ledger. No host clock changed."
+        },
+        "basket-pricing": {
+          "status": "reviewed",
+          "method": "isolated quote/checkout reconciliation",
+          "reason": "Universal per-item prices do not depend on shop/Persuasion. All221offer debits match quoted totals. Grouped overstock and malformed quantities reject atomically; material value and installed appraisal remain separate."
+        },
+        "history-undo": {
+          "status": "reviewed",
+          "method": "isolated economic ledger fixtures",
+          "reason": "Completion→undo→completion on named+1armor awards exactly one installed modification without rebilling. Transfers are final; receipt survives50 later events/history compaction. Archived entries are not reusable awards."
+        },
+        "save-restore-lifecycle": {
+          "status": "reviewed",
+          "method": "published-v2 engine fixture and current schema inspection",
+          "reason": "Actual published-v2 engine generated pending ordinary project/history/plans for v3 migration; economic fields survive and second migration is stable. Pending named+1installation round-trips and completes. Native lifecycle operated separately by root."
+        },
+        "exchange-deep-links": {
+          "status": "reviewed",
+          "method": "144mapping engine roundtrips and native/UI-code inspection",
+          "reason": "All144 mapped identities retain quantity/ruleset and duplicate receipt protection.5local unmapped entries reject unchanged. Owned modified armor cannot flatten into a plain stack transfer. Version gates are explicit."
+        },
+        "about-sources-credits": {
+          "status": "reviewed",
+          "method": "packaged source/credit inspection",
+          "reason": "Read attribution and dependency source links. Legacy comparator, governing2024grapple rule and changes are separately retained. Primary official equipment and Battlerager references were reopened; BG3 pinned source library remains the item authority."
+        },
+        "armor-customization": {
+          "status": "reviewed",
+          "method": "all25profile packaged-engine fixtures and authored-rule review",
+          "reason": "Reviewed personal labels/notes and base+1identity; approval/tools/material gate;16h installation;5ft Simple melee1d4+STR attack versus flat1d4 new-grapple rider; no free attack, magicalAC attack bonus or repeated-contact damage."
+        }
+      },
+      "limitations": [
+        "No Android interaction by this reviewer; this report covers packaged source/cards and isolated engine fixtures. Root Android results are separate evidence.",
+        "No independent BG3 game-runtime reproduction or physical table balance playtest.",
+        "Not a new exhaustive byte-level transcription of every copyrighted source page; scoped source rules and installed provenance reviewed.",
+        "PhysicalSM-T290/API23/TalkBack/iOS unverified; long-session save size is bounded, not unlimited."
+      ]
+    },
+    {
+      "personality": "DM",
+      "verdict": "passed_with_limits",
+      "reports": [
+        {
+          "path": "apps/crafttable/reviews/regression-2026-11-28/general/rules/dm.json",
+          "sha256": "a2ecd65239be8527c5dc3514d94afc80bddde36440ceb96e7a218ec49608b205"
+        },
+        {
+          "path": "apps/crafttable/reviews/regression-2026-11-28/general/rules/patch-recheck.json",
+          "sha256": "b5f0aa8d34d84ffcf18228aaa3a01224313a3d17fc4fa670dd539b6e9459d71a"
+        }
+      ],
+      "acceptance": {
+        "path": "apps/crafttable/reviews/regression-2026-11-28/general/rules/patch-recheck.json",
+        "sha256": "b5f0aa8d34d84ffcf18228aaa3a01224313a3d17fc4fa670dd539b6e9459d71a",
+        "pointer": "/per_lens_verdicts/DM/verdict",
+        "value": "passed_with_limits"
+      },
+      "features": {
+        "discovery-filters": {
+          "status": "reviewed",
+          "method": "packaged UI-code inspection and engine fixtures",
+          "reason": "Inspected search/category/tool/time/ready/rules-mode predicates. All135 installed recipes have allowed and empty-input rejection controls; individual readiness is separate from collective saved-goal allocation."
+        },
+        "ingredient-item-cards": {
+          "status": "reviewed",
+          "method": "packaged offline-card/UI inspection",
+          "reason": "149 offline definitions ship with inspection entry points from recipes and owned supplies. Five local gear cards use local IDs; canonical counterparts remain distinct. No invention of an Armory mapping."
+        },
+        "workshop-setup": {
+          "status": "reviewed",
+          "method": "packaged UI and engine rejection controls",
+          "reason": "Tools/access and proficiency are explicit confirmations. Missing requirements block crafting; nonempty and recursive physical-material requirements also block without approval. Smithing proficiency does not imply armor training."
+        },
+        "inventory-protection": {
+          "status": "reviewed",
+          "method": "isolated packaged engine controls",
+          "reason": "Protected and goal-reserved armor/materials are excluded before mutation. Personalization moves one stack suit into one stable owned instance; the remaining stack stays independent."
+        },
+        "recursive-crafting-rules": {
+          "status": "reviewed",
+          "method": "packaged engine execution and rule/source inspection",
+          "reason": "135 recipe routes completed with exact outputs and rejected empty ledgers. Launcher requires64h prepared or104h recursively; cross-ruleset wildcard choice is rejected. The library is a supported subset, not every possible craft."
+        },
+        "plans-gathering": {
+          "status": "reviewed",
+          "method": "code inspection and engine reservation fixtures",
+          "reason": "Saved goals allocate stock in priority order. Two launcher goals cannot reserve one crossbow twice;51 upgrade goal routes consume one chassis once. Missing lists and required workshop confirmations remain separate."
+        },
+        "timed-projects": {
+          "status": "reviewed",
+          "method": "isolated packaged engine execution",
+          "reason": "Started agreements retain original outputs, hours and sources under altered/removed definitions. All25 installations finish at16h only. New3-batch controls across51 upgrades yield153 outputs once."
+        },
+        "regional-daily-shops": {
+          "status": "reviewed",
+          "method": "isolated date fixture and directory/UI-code inspection",
+          "reason": "All11shops have deterministic2026-11-28 offers;221offers were bought, exhausted and undone in isolation.1–3 rotating finds per shop; returning to a date retains its ledger. No host clock changed."
+        },
+        "basket-pricing": {
+          "status": "reviewed",
+          "method": "isolated quote/checkout reconciliation",
+          "reason": "Universal per-item prices do not depend on shop/Persuasion. All221offer debits match quoted totals. Grouped overstock and malformed quantities reject atomically; material value and installed appraisal remain separate."
+        },
+        "history-undo": {
+          "status": "reviewed",
+          "method": "isolated economic ledger fixtures",
+          "reason": "Completion→undo→completion on named+1armor awards exactly one installed modification without rebilling. Transfers are final; receipt survives50 later events/history compaction. Archived entries are not reusable awards."
+        },
+        "save-restore-lifecycle": {
+          "status": "reviewed",
+          "method": "published-v2 engine fixture and current schema inspection",
+          "reason": "Actual published-v2 engine generated pending ordinary project/history/plans for v3 migration; economic fields survive and second migration is stable. Pending named+1installation round-trips and completes. Native lifecycle operated separately by root."
+        },
+        "exchange-deep-links": {
+          "status": "reviewed",
+          "method": "144mapping engine roundtrips and native/UI-code inspection",
+          "reason": "All144 mapped identities retain quantity/ruleset and duplicate receipt protection.5local unmapped entries reject unchanged. Owned modified armor cannot flatten into a plain stack transfer. Version gates are explicit."
+        },
+        "about-sources-credits": {
+          "status": "reviewed",
+          "method": "packaged source/credit inspection",
+          "reason": "Read attribution and dependency source links. Legacy comparator, governing2024grapple rule and changes are separately retained. Primary official equipment and Battlerager references were reopened; BG3 pinned source library remains the item authority."
+        },
+        "armor-customization": {
+          "status": "reviewed",
+          "method": "all25profile packaged-engine fixtures and authored-rule review",
+          "reason": "Reviewed personal labels/notes and base+1identity; approval/tools/material gate;16h installation;5ft Simple melee1d4+STR attack versus flat1d4 new-grapple rider; no free attack, magicalAC attack bonus or repeated-contact damage."
+        }
+      },
+      "limitations": [
+        "No Android interaction by this reviewer; this report covers packaged source/cards and isolated engine fixtures. Root Android results are separate evidence.",
+        "No independent BG3 game-runtime reproduction or physical table balance playtest.",
+        "Not a new exhaustive byte-level transcription of every copyrighted source page; scoped source rules and installed provenance reviewed.",
+        "PhysicalSM-T290/API23/TalkBack/iOS unverified; long-session save size is bounded, not unlimited."
+      ]
+    },
+    {
+      "personality": "D&D 2024 Purist",
+      "verdict": "passed_with_limits",
+      "reports": [
+        {
+          "path": "apps/crafttable/reviews/regression-2026-11-28/general/rules/dnd2024-purist.json",
+          "sha256": "71ad2e56dfd4b5e5a1158184a4a31d35eddcfa06e9d399af8cd1bbbcac330213"
+        },
+        {
+          "path": "apps/crafttable/reviews/regression-2026-11-28/general/rules/patch-recheck.json",
+          "sha256": "b5f0aa8d34d84ffcf18228aaa3a01224313a3d17fc4fa670dd539b6e9459d71a"
+        }
+      ],
+      "acceptance": {
+        "path": "apps/crafttable/reviews/regression-2026-11-28/general/rules/patch-recheck.json",
+        "sha256": "b5f0aa8d34d84ffcf18228aaa3a01224313a3d17fc4fa670dd539b6e9459d71a",
+        "pointer": "/per_lens_verdicts/D&D 2024 Purist/verdict",
+        "value": "passed_with_limits"
+      },
+      "features": {
+        "discovery-filters": {
+          "status": "reviewed",
+          "method": "packaged UI-code inspection and engine fixtures",
+          "reason": "Inspected search/category/tool/time/ready/rules-mode predicates. All135 installed recipes have allowed and empty-input rejection controls; individual readiness is separate from collective saved-goal allocation."
+        },
+        "ingredient-item-cards": {
+          "status": "reviewed",
+          "method": "packaged offline-card/UI inspection",
+          "reason": "149 offline definitions ship with inspection entry points from recipes and owned supplies. Five local gear cards use local IDs; canonical counterparts remain distinct. No invention of an Armory mapping."
+        },
+        "workshop-setup": {
+          "status": "reviewed",
+          "method": "packaged UI and engine rejection controls",
+          "reason": "Tools/access and proficiency are explicit confirmations. Missing requirements block crafting; nonempty and recursive physical-material requirements also block without approval. Smithing proficiency does not imply armor training."
+        },
+        "inventory-protection": {
+          "status": "reviewed",
+          "method": "isolated packaged engine controls",
+          "reason": "Protected and goal-reserved armor/materials are excluded before mutation. Personalization moves one stack suit into one stable owned instance; the remaining stack stays independent."
+        },
+        "recursive-crafting-rules": {
+          "status": "reviewed",
+          "method": "packaged engine execution and rule/source inspection",
+          "reason": "135 recipe routes completed with exact outputs and rejected empty ledgers. Launcher requires64h prepared or104h recursively; cross-ruleset wildcard choice is rejected. The library is a supported subset, not every possible craft."
+        },
+        "plans-gathering": {
+          "status": "reviewed",
+          "method": "code inspection and engine reservation fixtures",
+          "reason": "Saved goals allocate stock in priority order. Two launcher goals cannot reserve one crossbow twice;51 upgrade goal routes consume one chassis once. Missing lists and required workshop confirmations remain separate."
+        },
+        "timed-projects": {
+          "status": "reviewed",
+          "method": "isolated packaged engine execution",
+          "reason": "Started agreements retain original outputs, hours and sources under altered/removed definitions. All25 installations finish at16h only. New3-batch controls across51 upgrades yield153 outputs once."
+        },
+        "regional-daily-shops": {
+          "status": "reviewed",
+          "method": "isolated date fixture and directory/UI-code inspection",
+          "reason": "All11shops have deterministic2026-11-28 offers;221offers were bought, exhausted and undone in isolation.1–3 rotating finds per shop; returning to a date retains its ledger. No host clock changed."
+        },
+        "basket-pricing": {
+          "status": "reviewed",
+          "method": "isolated quote/checkout reconciliation",
+          "reason": "Universal per-item prices do not depend on shop/Persuasion. All221offer debits match quoted totals. Grouped overstock and malformed quantities reject atomically; material value and installed appraisal remain separate."
+        },
+        "history-undo": {
+          "status": "reviewed",
+          "method": "isolated economic ledger fixtures",
+          "reason": "Completion→undo→completion on named+1armor awards exactly one installed modification without rebilling. Transfers are final; receipt survives50 later events/history compaction. Archived entries are not reusable awards."
+        },
+        "save-restore-lifecycle": {
+          "status": "reviewed",
+          "method": "published-v2 engine fixture and current schema inspection",
+          "reason": "Actual published-v2 engine generated pending ordinary project/history/plans for v3 migration; economic fields survive and second migration is stable. Pending named+1installation round-trips and completes. Native lifecycle operated separately by root."
+        },
+        "exchange-deep-links": {
+          "status": "reviewed",
+          "method": "144mapping engine roundtrips and native/UI-code inspection",
+          "reason": "All144 mapped identities retain quantity/ruleset and duplicate receipt protection.5local unmapped entries reject unchanged. Owned modified armor cannot flatten into a plain stack transfer. Version gates are explicit."
+        },
+        "about-sources-credits": {
+          "status": "reviewed",
+          "method": "packaged source/credit inspection",
+          "reason": "Read attribution and dependency source links. Legacy comparator, governing2024grapple rule and changes are separately retained. Primary official equipment and Battlerager references were reopened; BG3 pinned source library remains the item authority."
+        },
+        "armor-customization": {
+          "status": "reviewed",
+          "method": "all25profile packaged-engine fixtures and authored-rule review",
+          "reason": "Reviewed personal labels/notes and base+1identity; approval/tools/material gate;16h installation;5ft Simple melee1d4+STR attack versus flat1d4 new-grapple rider; no free attack, magicalAC attack bonus or repeated-contact damage."
+        }
+      },
+      "limitations": [
+        "No Android interaction by this reviewer; this report covers packaged source/cards and isolated engine fixtures. Root Android results are separate evidence.",
+        "No independent BG3 game-runtime reproduction or physical table balance playtest.",
+        "Not a new exhaustive byte-level transcription of every copyrighted source page; scoped source rules and installed provenance reviewed.",
+        "PhysicalSM-T290/API23/TalkBack/iOS unverified; long-session save size is bounded, not unlimited."
+      ]
+    },
+    {
+      "personality": "Player",
+      "verdict": "passed_with_limits",
+      "reports": [
+        {
+          "path": "apps/crafttable/reviews/regression-2026-11-28/general/rules/player.json",
+          "sha256": "d6f2988f4c920d29790544b38a8b9e3174ac720b289c9432aad347909c59da0c"
+        },
+        {
+          "path": "apps/crafttable/reviews/regression-2026-11-28/general/rules/patch-recheck.json",
+          "sha256": "b5f0aa8d34d84ffcf18228aaa3a01224313a3d17fc4fa670dd539b6e9459d71a"
+        }
+      ],
+      "acceptance": {
+        "path": "apps/crafttable/reviews/regression-2026-11-28/general/rules/patch-recheck.json",
+        "sha256": "b5f0aa8d34d84ffcf18228aaa3a01224313a3d17fc4fa670dd539b6e9459d71a",
+        "pointer": "/per_lens_verdicts/Player/verdict",
+        "value": "passed_with_limits"
+      },
+      "features": {
+        "discovery-filters": {
+          "status": "reviewed",
+          "method": "packaged UI-code inspection and engine fixtures",
+          "reason": "Inspected search/category/tool/time/ready/rules-mode predicates. All135 installed recipes have allowed and empty-input rejection controls; individual readiness is separate from collective saved-goal allocation."
+        },
+        "ingredient-item-cards": {
+          "status": "reviewed",
+          "method": "packaged offline-card/UI inspection",
+          "reason": "149 offline definitions ship with inspection entry points from recipes and owned supplies. Five local gear cards use local IDs; canonical counterparts remain distinct. No invention of an Armory mapping."
+        },
+        "workshop-setup": {
+          "status": "reviewed",
+          "method": "packaged UI and engine rejection controls",
+          "reason": "Tools/access and proficiency are explicit confirmations. Missing requirements block crafting; nonempty and recursive physical-material requirements also block without approval. Smithing proficiency does not imply armor training."
+        },
+        "inventory-protection": {
+          "status": "reviewed",
+          "method": "isolated packaged engine controls",
+          "reason": "Protected and goal-reserved armor/materials are excluded before mutation. Personalization moves one stack suit into one stable owned instance; the remaining stack stays independent."
+        },
+        "recursive-crafting-rules": {
+          "status": "reviewed",
+          "method": "packaged engine execution and rule/source inspection",
+          "reason": "135 recipe routes completed with exact outputs and rejected empty ledgers. Launcher requires64h prepared or104h recursively; cross-ruleset wildcard choice is rejected. The library is a supported subset, not every possible craft."
+        },
+        "plans-gathering": {
+          "status": "reviewed",
+          "method": "code inspection and engine reservation fixtures",
+          "reason": "Saved goals allocate stock in priority order. Two launcher goals cannot reserve one crossbow twice;51 upgrade goal routes consume one chassis once. Missing lists and required workshop confirmations remain separate."
+        },
+        "timed-projects": {
+          "status": "reviewed",
+          "method": "isolated packaged engine execution",
+          "reason": "Started agreements retain original outputs, hours and sources under altered/removed definitions. All25 installations finish at16h only. New3-batch controls across51 upgrades yield153 outputs once."
+        },
+        "regional-daily-shops": {
+          "status": "reviewed",
+          "method": "isolated date fixture and directory/UI-code inspection",
+          "reason": "All11shops have deterministic2026-11-28 offers;221offers were bought, exhausted and undone in isolation.1–3 rotating finds per shop; returning to a date retains its ledger. No host clock changed."
+        },
+        "basket-pricing": {
+          "status": "reviewed",
+          "method": "isolated quote/checkout reconciliation",
+          "reason": "Universal per-item prices do not depend on shop/Persuasion. All221offer debits match quoted totals. Grouped overstock and malformed quantities reject atomically; material value and installed appraisal remain separate."
+        },
+        "history-undo": {
+          "status": "reviewed",
+          "method": "isolated economic ledger fixtures",
+          "reason": "Completion→undo→completion on named+1armor awards exactly one installed modification without rebilling. Transfers are final; receipt survives50 later events/history compaction. Archived entries are not reusable awards."
+        },
+        "save-restore-lifecycle": {
+          "status": "reviewed",
+          "method": "published-v2 engine fixture and current schema inspection",
+          "reason": "Actual published-v2 engine generated pending ordinary project/history/plans for v3 migration; economic fields survive and second migration is stable. Pending named+1installation round-trips and completes. Native lifecycle operated separately by root."
+        },
+        "exchange-deep-links": {
+          "status": "reviewed",
+          "method": "144mapping engine roundtrips and native/UI-code inspection",
+          "reason": "All144 mapped identities retain quantity/ruleset and duplicate receipt protection.5local unmapped entries reject unchanged. Owned modified armor cannot flatten into a plain stack transfer. Version gates are explicit."
+        },
+        "about-sources-credits": {
+          "status": "reviewed",
+          "method": "packaged source/credit inspection",
+          "reason": "Read attribution and dependency source links. Legacy comparator, governing2024grapple rule and changes are separately retained. Primary official equipment and Battlerager references were reopened; BG3 pinned source library remains the item authority."
+        },
+        "armor-customization": {
+          "status": "reviewed",
+          "method": "all25profile packaged-engine fixtures and authored-rule review",
+          "reason": "Reviewed personal labels/notes and base+1identity; approval/tools/material gate;16h installation;5ft Simple melee1d4+STR attack versus flat1d4 new-grapple rider; no free attack, magicalAC attack bonus or repeated-contact damage."
+        }
+      },
+      "limitations": [
+        "No Android interaction by this reviewer; this report covers packaged source/cards and isolated engine fixtures. Root Android results are separate evidence.",
+        "No independent BG3 game-runtime reproduction or physical table balance playtest.",
+        "Not a new exhaustive byte-level transcription of every copyrighted source page; scoped source rules and installed provenance reviewed.",
+        "PhysicalSM-T290/API23/TalkBack/iOS unverified; long-session save size is bounded, not unlimited."
+      ]
+    },
+    {
+      "personality": "Rules Lawyer",
+      "verdict": "passed_with_limits",
+      "reports": [
+        {
+          "path": "apps/crafttable/reviews/regression-2026-11-28/general/rules/rules-lawyer.json",
+          "sha256": "ded93024e0480708178a0e5ee407a3cd4a0c83e20bd70b4622b706a6d3842a07"
+        },
+        {
+          "path": "apps/crafttable/reviews/regression-2026-11-28/general/rules/patch-recheck.json",
+          "sha256": "b5f0aa8d34d84ffcf18228aaa3a01224313a3d17fc4fa670dd539b6e9459d71a"
+        }
+      ],
+      "acceptance": {
+        "path": "apps/crafttable/reviews/regression-2026-11-28/general/rules/patch-recheck.json",
+        "sha256": "b5f0aa8d34d84ffcf18228aaa3a01224313a3d17fc4fa670dd539b6e9459d71a",
+        "pointer": "/per_lens_verdicts/Rules Lawyer/verdict",
+        "value": "passed_with_limits"
+      },
+      "features": {
+        "discovery-filters": {
+          "status": "reviewed",
+          "method": "packaged UI-code inspection and engine fixtures",
+          "reason": "Inspected search/category/tool/time/ready/rules-mode predicates. All135 installed recipes have allowed and empty-input rejection controls; individual readiness is separate from collective saved-goal allocation."
+        },
+        "ingredient-item-cards": {
+          "status": "reviewed",
+          "method": "packaged offline-card/UI inspection",
+          "reason": "149 offline definitions ship with inspection entry points from recipes and owned supplies. Five local gear cards use local IDs; canonical counterparts remain distinct. No invention of an Armory mapping."
+        },
+        "workshop-setup": {
+          "status": "reviewed",
+          "method": "packaged UI and engine rejection controls",
+          "reason": "Tools/access and proficiency are explicit confirmations. Missing requirements block crafting; nonempty and recursive physical-material requirements also block without approval. Smithing proficiency does not imply armor training."
+        },
+        "inventory-protection": {
+          "status": "reviewed",
+          "method": "isolated packaged engine controls",
+          "reason": "Protected and goal-reserved armor/materials are excluded before mutation. Personalization moves one stack suit into one stable owned instance; the remaining stack stays independent."
+        },
+        "recursive-crafting-rules": {
+          "status": "reviewed",
+          "method": "packaged engine execution and rule/source inspection",
+          "reason": "135 recipe routes completed with exact outputs and rejected empty ledgers. Launcher requires64h prepared or104h recursively; cross-ruleset wildcard choice is rejected. The library is a supported subset, not every possible craft."
+        },
+        "plans-gathering": {
+          "status": "reviewed",
+          "method": "code inspection and engine reservation fixtures",
+          "reason": "Saved goals allocate stock in priority order. Two launcher goals cannot reserve one crossbow twice;51 upgrade goal routes consume one chassis once. Missing lists and required workshop confirmations remain separate."
+        },
+        "timed-projects": {
+          "status": "reviewed",
+          "method": "isolated packaged engine execution",
+          "reason": "Started agreements retain original outputs, hours and sources under altered/removed definitions. All25 installations finish at16h only. New3-batch controls across51 upgrades yield153 outputs once."
+        },
+        "regional-daily-shops": {
+          "status": "reviewed",
+          "method": "isolated date fixture and directory/UI-code inspection",
+          "reason": "All11shops have deterministic2026-11-28 offers;221offers were bought, exhausted and undone in isolation.1–3 rotating finds per shop; returning to a date retains its ledger. No host clock changed."
+        },
+        "basket-pricing": {
+          "status": "reviewed",
+          "method": "isolated quote/checkout reconciliation",
+          "reason": "Universal per-item prices do not depend on shop/Persuasion. All221offer debits match quoted totals. Grouped overstock and malformed quantities reject atomically; material value and installed appraisal remain separate."
+        },
+        "history-undo": {
+          "status": "reviewed",
+          "method": "isolated economic ledger fixtures",
+          "reason": "Completion→undo→completion on named+1armor awards exactly one installed modification without rebilling. Transfers are final; receipt survives50 later events/history compaction. Archived entries are not reusable awards."
+        },
+        "save-restore-lifecycle": {
+          "status": "reviewed",
+          "method": "published-v2 engine fixture and current schema inspection",
+          "reason": "Actual published-v2 engine generated pending ordinary project/history/plans for v3 migration; economic fields survive and second migration is stable. Pending named+1installation round-trips and completes. Native lifecycle operated separately by root."
+        },
+        "exchange-deep-links": {
+          "status": "reviewed",
+          "method": "144mapping engine roundtrips and native/UI-code inspection",
+          "reason": "All144 mapped identities retain quantity/ruleset and duplicate receipt protection.5local unmapped entries reject unchanged. Owned modified armor cannot flatten into a plain stack transfer. Version gates are explicit."
+        },
+        "about-sources-credits": {
+          "status": "reviewed",
+          "method": "packaged source/credit inspection",
+          "reason": "Read attribution and dependency source links. Legacy comparator, governing2024grapple rule and changes are separately retained. Primary official equipment and Battlerager references were reopened; BG3 pinned source library remains the item authority."
+        },
+        "armor-customization": {
+          "status": "reviewed",
+          "method": "all25profile packaged-engine fixtures and authored-rule review",
+          "reason": "Reviewed personal labels/notes and base+1identity; approval/tools/material gate;16h installation;5ft Simple melee1d4+STR attack versus flat1d4 new-grapple rider; no free attack, magicalAC attack bonus or repeated-contact damage."
+        }
+      },
+      "limitations": [
+        "No Android interaction by this reviewer; this report covers packaged source/cards and isolated engine fixtures. Root Android results are separate evidence.",
+        "No independent BG3 game-runtime reproduction or physical table balance playtest.",
+        "Not a new exhaustive byte-level transcription of every copyrighted source page; scoped source rules and installed provenance reviewed.",
+        "PhysicalSM-T290/API23/TalkBack/iOS unverified; long-session save size is bounded, not unlimited."
+      ]
+    }
+  ],
+  "legacy_conversion_required": true,
+  "additional_reviews": [
+    {
+      "personality": "Legacy Converter",
+      "verdict": "passed_with_limits",
+      "reports": [
+        {
+          "path": "apps/crafttable/reviews/regression-2026-11-28/general/rules/legacy-converter.json",
+          "sha256": "ba25634e0a5339abaf2e5d84844e8bcd7b748593566577ef0a64ae6b02dc650d"
+        },
+        {
+          "path": "apps/crafttable/reviews/regression-2026-11-28/general/rules/patch-recheck.json",
+          "sha256": "b5f0aa8d34d84ffcf18228aaa3a01224313a3d17fc4fa670dd539b6e9459d71a"
+        }
+      ],
+      "acceptance": {
+        "path": "apps/crafttable/reviews/regression-2026-11-28/general/rules/patch-recheck.json",
+        "sha256": "b5f0aa8d34d84ffcf18228aaa3a01224313a3d17fc4fa670dd539b6e9459d71a",
+        "pointer": "/per_lens_verdicts/Legacy Converter/verdict",
+        "value": "passed_with_limits"
+      },
+      "features": {
+        "discovery-filters": {
+          "status": "reviewed",
+          "method": "packaged UI-code inspection and engine fixtures",
+          "reason": "Inspected search/category/tool/time/ready/rules-mode predicates. All135 installed recipes have allowed and empty-input rejection controls; individual readiness is separate from collective saved-goal allocation."
+        },
+        "ingredient-item-cards": {
+          "status": "reviewed",
+          "method": "packaged offline-card/UI inspection",
+          "reason": "149 offline definitions ship with inspection entry points from recipes and owned supplies. Five local gear cards use local IDs; canonical counterparts remain distinct. No invention of an Armory mapping."
+        },
+        "workshop-setup": {
+          "status": "reviewed",
+          "method": "packaged UI and engine rejection controls",
+          "reason": "Tools/access and proficiency are explicit confirmations. Missing requirements block crafting; nonempty and recursive physical-material requirements also block without approval. Smithing proficiency does not imply armor training."
+        },
+        "inventory-protection": {
+          "status": "reviewed",
+          "method": "isolated packaged engine controls",
+          "reason": "Protected and goal-reserved armor/materials are excluded before mutation. Personalization moves one stack suit into one stable owned instance; the remaining stack stays independent."
+        },
+        "recursive-crafting-rules": {
+          "status": "reviewed",
+          "method": "packaged engine execution and rule/source inspection",
+          "reason": "135 recipe routes completed with exact outputs and rejected empty ledgers. Launcher requires64h prepared or104h recursively; cross-ruleset wildcard choice is rejected. The library is a supported subset, not every possible craft."
+        },
+        "plans-gathering": {
+          "status": "reviewed",
+          "method": "code inspection and engine reservation fixtures",
+          "reason": "Saved goals allocate stock in priority order. Two launcher goals cannot reserve one crossbow twice;51 upgrade goal routes consume one chassis once. Missing lists and required workshop confirmations remain separate."
+        },
+        "timed-projects": {
+          "status": "reviewed",
+          "method": "isolated packaged engine execution",
+          "reason": "Started agreements retain original outputs, hours and sources under altered/removed definitions. All25 installations finish at16h only. New3-batch controls across51 upgrades yield153 outputs once."
+        },
+        "regional-daily-shops": {
+          "status": "reviewed",
+          "method": "isolated date fixture and directory/UI-code inspection",
+          "reason": "All11shops have deterministic2026-11-28 offers;221offers were bought, exhausted and undone in isolation.1–3 rotating finds per shop; returning to a date retains its ledger. No host clock changed."
+        },
+        "basket-pricing": {
+          "status": "reviewed",
+          "method": "isolated quote/checkout reconciliation",
+          "reason": "Universal per-item prices do not depend on shop/Persuasion. All221offer debits match quoted totals. Grouped overstock and malformed quantities reject atomically; material value and installed appraisal remain separate."
+        },
+        "history-undo": {
+          "status": "reviewed",
+          "method": "isolated economic ledger fixtures",
+          "reason": "Completion→undo→completion on named+1armor awards exactly one installed modification without rebilling. Transfers are final; receipt survives50 later events/history compaction. Archived entries are not reusable awards."
+        },
+        "save-restore-lifecycle": {
+          "status": "reviewed",
+          "method": "published-v2 engine fixture and current schema inspection",
+          "reason": "Actual published-v2 engine generated pending ordinary project/history/plans for v3 migration; economic fields survive and second migration is stable. Pending named+1installation round-trips and completes. Native lifecycle operated separately by root."
+        },
+        "exchange-deep-links": {
+          "status": "reviewed",
+          "method": "144mapping engine roundtrips and native/UI-code inspection",
+          "reason": "All144 mapped identities retain quantity/ruleset and duplicate receipt protection.5local unmapped entries reject unchanged. Owned modified armor cannot flatten into a plain stack transfer. Version gates are explicit."
+        },
+        "about-sources-credits": {
+          "status": "reviewed",
+          "method": "packaged source/credit inspection",
+          "reason": "Read attribution and dependency source links. Legacy comparator, governing2024grapple rule and changes are separately retained. Primary official equipment and Battlerager references were reopened; BG3 pinned source library remains the item authority."
+        },
+        "armor-customization": {
+          "status": "reviewed",
+          "method": "all25profile packaged-engine fixtures and authored-rule review",
+          "reason": "Reviewed personal labels/notes and base+1identity; approval/tools/material gate;16h installation;5ft Simple melee1d4+STR attack versus flat1d4 new-grapple rider; no free attack, magicalAC attack bonus or repeated-contact damage."
+        }
+      },
+      "limitations": [
+        "No Android interaction by this reviewer; this report covers packaged source/cards and isolated engine fixtures. Root Android results are separate evidence.",
+        "No independent BG3 game-runtime reproduction or physical table balance playtest.",
+        "Not a new exhaustive byte-level transcription of every copyrighted source page; scoped source rules and installed provenance reviewed.",
+        "PhysicalSM-T290/API23/TalkBack/iOS unverified; long-session save size is bounded, not unlimited."
+      ]
+    }
+  ],
+  "findings": [
+    {
+      "id": "CUSTOM-001",
+      "status": "verified_fixed",
+      "resolution": [
+        "outputs/regression-2026-11-28/custom/final/creative-results.json",
+        "outputs/regression-2026-11-28/custom/android/results.json",
+        "apps/crafttable/tests/equipment_instances.test.js"
+      ],
+      "recheck": {
+        "path": "apps/crafttable/reviews/regression-2026-11-28/builders/custom/patch-recheck.json",
+        "sha256": "180eadfecca94098814ce30849734897924c28669347dae161e0843911dd0ff7"
+      },
+      "initial_finding": {
+        "id": "CUSTOM-001",
+        "severity": "P3",
+        "status": "closed_packaged_engine_and_android_verified",
+        "title": "Invisible-only armor name creates an empty clickable identity",
+        "reproduction": [
+          "Own one supported armor suit",
+          "individualizeEquipment(state,id,\"\\u200b\",\"\") OR edit existing armor to the same string",
+          "Both packaged UI trim and engine accepted the name"
+        ],
+        "expected": "Reject a name containing no visible content while preserving valid joiners inside international names.",
+        "actual": "Initial0.6.0APK accepted invisible-only name. Final0.6.1APK rejects it atomically for new and existing armor, retaining meaningful international text.",
+        "positive_control": "Persian/Indic joiners, family emoji and combining accent names remain exact after source fix.",
+        "negative_control": "Nine invisible-only values reject atomically in both create and edit after fix; ordinary blank whitespace rejected before and after.",
+        "evidence": [
+          "outputs/regression-2026-11-28/custom/creative-results.json round2 invisible-zero-width-label-observation",
+          "apps/crafttable/tests/equipment_instances.test.js invisible-only armor names test",
+          "outputs/regression-2026-11-28/custom/final/creative-results.json",
+          "outputs/regression-2026-11-28/custom/android/results.json"
+        ],
+        "lesson": "Treat visible labels separately from nonempty strings; test actual user-facing names, preserve international joining characters, keep engine validation authoritative."
+      }
+    },
+    {
+      "id": "MM-PRICE-NOTES",
+      "status": "verified_fixed",
+      "resolution": {
+        "final_package": "outputs/regression-2026-11-28/minmax/final/crafting.json",
+        "migration": "outputs/regression-2026-11-28/minmax/pricing-note-migration.json",
+        "method": "Final APK no longer contains98stale bargaining notes; unchanged numeric and gameplay item fields;37novel probes passed."
+      },
+      "recheck": {
+        "path": "apps/crafttable/reviews/regression-2026-11-28/builders/minmax/patch-recheck.json",
+        "sha256": "d45995383f333d915240be0931a4d6fce7ee9bb017c8fb35736a68df15eecc80"
+      },
+      "initial_finding": {
+        "id": "MM-PRICE-NOTES",
+        "severity": "minor",
+        "scope": "shipped content",
+        "status": "closed; final APK packaged text and all37novel probes passed",
+        "reproduction": "Inspect supplies:magic or98other stale bargaining notes while same item remains equal-priced at every shop.",
+        "expected": "Universal reference prices described consistently.",
+        "actual_initial": "98notes claimed bargaining/merchant quote modifiers despite universal engine prices.",
+        "fix": "Canonical notes and active ledger compatibility fingerprints updated; new idempotent normalization and all-item wording regression; no numeric/rule changes.",
+        "evidence": "outputs/regression-2026-11-28/minmax/pricing-note-migration.json"
+      }
+    },
+    {
+      "id": "MM-RESEARCH-DUPLICATE",
+      "status": "verified_fixed",
+      "resolution": {
+        "initial_failure": "outputs/regression-2026-11-28/minmax/prototype-probes.json",
+        "targeted_regression": "outputs/regression-2026-11-28/minmax/prototype-regression.log",
+        "method": "Research-only recognized-field fingerprint rejects renamed duplicates with inert metadata;12tests passed including positive annotated module."
+      },
+      "recheck": {
+        "path": "apps/crafttable/reviews/regression-2026-11-28/builders/minmax/patch-recheck.json",
+        "sha256": "d45995383f333d915240be0931a4d6fce7ee9bb017c8fb35736a68df15eecc80"
+      },
+      "initial_finding": {
+        "id": "MM-RESEARCH-DUPLICATE",
+        "severity": "medium research safeguard",
+        "scope": "research only; never Android executable",
+        "status": "fixed and12research tests passed",
+        "reproduction": "Copy Fireball module; changeID/name; add flavor extra field; call compose with simulated approval.",
+        "expected": "Nonmechanical annotations cannot disguise duplicate mechanics.",
+        "actual_initial": "Duplicate accepted because whole-object fingerprint included arbitrary extra metadata.",
+        "fix": "Recognized mechanical-field fingerprint; independent-object negative fixtures plus positive single-module annotation.",
+        "evidence": "outputs/regression-2026-11-28/minmax/prototype-probes.json"
+      }
+    }
+  ],
+  "lessons": {
+    "onboarding": "Separate cultural reskins, legacy adaptations, campaign supply units and source-listed facts; preserve actual component ownership and show full local item cards.",
+    "agents": "All required personality matrices plus Legacy Converter when conversion is required; record engine/source evidence separately from Android interaction.",
+    "regressions": "Inline-card schema/provenance negatives; exact requested gear mechanics; material gates; reusable components; unmapped transfer rejection; actual icon-author credits; compact item-card inspection.",
+    "owned_equipment": "Preserve one owner per armor instance, original magical base identity and personal notes; migrate real v2 history once; snapshot installation terms and source URLs; test safe undo, reservations, lock/duplicate guards and bounded save growth.",
+    "unicode_names": "Reject invisible-only armor names atomically on create and edit; retain meaningful international joiners, combining accents and emoji. Exercise engine and actual native-confirmation paths.",
+    "universal_pricing": "Audit explanatory appraisal text as well as arithmetic. Logged idempotent migration updated98 stale notes without changing numerical/gameplay item fields.",
+    "research_duplicate_modules": "Research-only duplicate policy uses recognized mechanical fields; annotations/provenance extras cannot disguise a duplicate. Manual whole-item approval and balance limitations remain explicit.",
+    "test_harness": "Count approved mapped and local offline cards, derive changing catalog counts, record actual versions, wait for initialized WebView contexts, isolate receipt-specific recovery and fail unexpected test skips."
+  },
+  "limitations": [
+    "Physical SM-T290, API23 runtime, TalkBack and iOS remain unverified. See individual scope/method limits.",
+    "Five new local item designs can be crafted and inspected here but are not mapped for Armory transfer yet. Hook and Rope retain canonical identities.",
+    "Owned/customized equipment instances remain separate from aggregate quantities and cannot be flattened into ordinary Armory transfers. Installation removal/salvage is not implemented.",
+    "The generic magic-item composer remains research-only. Its approval flag is a simulated DM decision, not a verified balance budget; arbitrary effect paraphrases and power levels are not automatically certified."
+  ],
+  "regression_evidence": [
+    {
+      "path": "outputs/regression-2026-11-28/final-unit/summary.json",
+      "sha256": "0e7fb7fc961946b7da705e0ce31518bdf78cd3eea226c5110f29f44200674e58"
+    },
+    {
+      "path": "outputs/regression-2026-11-28/final-android/summary.json",
+      "sha256": "af89ddccaf973fb09cd85560002f3b6d91d0b572a0f0960a1ac035e26ebdca3b"
+    },
+    {
+      "path": "outputs/regression-2026-11-28/custom/android/results.json",
+      "sha256": "2a6814635ea1a4c95f5a67660c47e2cbfe3e28f3d47afe7ffc025d80ca5d234a"
+    }
+  ],
+  "test_results": {
+    "unit_engine_suites": {
+      "passed": 13,
+      "failed": 0,
+      "unexpected_skips": 0
+    },
+    "android_suites": {
+      "passed": 11,
+      "failed": 0,
+      "unexpected_skips": 0
+    },
+    "builder_custom": {
+      "novel_engine_cases": 32,
+      "actual_android_cases": 6,
+      "research_only_cases": 10
+    },
+    "builder_minmax": {
+      "novel_engine_probes": 37,
+      "recipe_route_executions": 810,
+      "combat_text_scenario_families": 28,
+      "research_regression_tests": 12
+    }
+  }
+}

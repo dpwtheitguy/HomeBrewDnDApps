@@ -1,0 +1,18 @@
+const fs=require('fs'),vm=require('vm');const sourcePath=process.argv[2]||'apps/arms-and-equipment/web/workshop-exchange.js',source=fs.readFileSync(sourcePath,'utf8');
+class Node{constructor(tag){this.tagName=tag;this.children=[];this._text='';this.dataset={};}set textContent(s){this._text=s;this.children=[];}get textContent(){return this._text+this.children.map(n=>n.textContent).join('');}appendChild(n){this.children.push(n);return n;}removeChild(n){this.children.splice(this.children.indexOf(n),1);}get firstChild(){return this.children[0];}setAttribute(){}querySelectorAll(tag){return this.children.flatMap(c=>(c.tagName===tag?[c]:[]).concat(c.querySelectorAll(tag)));}}
+let clock=0,counter=0,pendingReads=0,itemReads=0,requested='',inbox=[],inspected=[];const timers=new Map(),handlers={},body=new Node('body'),open=new Node('button');
+function advance(delta){const to=clock+delta;for(;;){const next=[...timers].filter(([,t])=>t.at<=to).sort((a,b)=>a[1].at-b[1].at)[0];if(!next)break;clock=next[1].at;timers.delete(next[0]);next[1].fn();}clock=to;}
+const Armory={workshopBag:()=>JSON.stringify({inventory:{},sent:{},accepted:{},history:[]}),workshopPending:()=>{pendingReads++;return JSON.stringify(inbox)},item:id=>{itemReads++;return JSON.stringify({name:'Item '+id})},supportsWorkshopItem:()=>true,canSendToCrafttable:()=>true,exchangeItemRequest:()=>requested};
+const ctx={selected:'',Armory,document:{createElement:t=>new Node(t),body,getElementById:()=>open,addEventListener:()=>{}},setTimeout:(fn,delay)=>{const id=++counter;timers.set(id,{fn,at:clock+delay});return id},clearTimeout:id=>timers.delete(id),inspect:id=>inspected.push(id)};ctx.window=ctx;ctx.addEventListener=(name,fn)=>handlers[name]=fn;vm.runInNewContext(source,ctx);
+const assert=(v,m)=>{if(!v)throw Error(m)};
+// Same finite burst shape as native144 transfer regression, plus redundant notifications.
+for(let i=0;i<144;i++){inbox.push({id:'receipt:'+i,catalog_item_id:'item:'+i,quantity:1});handlers['workshop-transfer']({type:'workshop-transfer'});}
+for(let i=0;i<856;i++)handlers['workshop-transfer']({type:'workshop-transfer'});
+assert(pendingReads===0,'Burst should not synchronously render/read a partial inbox');advance(99);assert(pendingReads===0,'Debounce should preserve delay');advance(1);
+assert(pendingReads===2,'One flush should read pending once for decision and once for actual rendering');assert(itemReads===144,'Render each final receipt once, not once per growing event');assert(body.querySelectorAll('article').filter(n=>n.dataset.receiptId).length===144,'All144 durable receipts must remain visible');
+const burst={events:1000,inbox_receipts:144,refreshes:pendingReads/2,item_reads:itemReads,rendered_receipts:144};
+// A later finite burst refreshes to the latest full persisted inbox.
+inbox.push({id:'receipt:144',catalog_item_id:'item:144',quantity:2});handlers['workshop-transfer']({});advance(100);assert(itemReads===289,'Second burst should render full145 once');
+// Latest explicit item-inspection Intent wins without dropping persisted receipts.
+requested='item:chosen-first';handlers['workshop-transfer']({});advance(50);requested='item:chosen-last';handlers['workshop-transfer']({});advance(100);assert(inspected.length===1&&inspected[0]==='item:chosen-last','Coalesced inspection must honor latest item request');assert(inbox.length===145,'Notifications must never remove native inbox entries');
+const report={source:sourcePath,method:'Exact JS executed in isolated minimalDOM with virtual timers/native-state stub; source-level scheduling/affordance proof, not Android timing or native persistence proof.',passed:true,burst,second_burst_receipts:145,latest_handoff:inspected[0],no_inbox_mutation:true};console.log(JSON.stringify(report));

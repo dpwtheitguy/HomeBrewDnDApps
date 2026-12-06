@@ -1,0 +1,66 @@
+{
+  "review_date": "2026-11-28",
+  "apk_sha256": "c35b96088dee48bc24348eec058eeb703c41a2db78efb92629a31a60915351e8",
+  "content_sha256": "577d28e99c8fded5aa6514489ee13a97c576c8497d3c321f855f0e62c7c7967c",
+  "companion_apk_sha256": "e7dc6518fd5f532b017bfb6023d315cfc42da0fa3cae0997240fad9222a39e56",
+  "per_lens_verdicts": {
+    "Player": {
+      "verdict": "passed_with_limits",
+      "initial_report": "player.json",
+      "scope": "Original all14family review plus final0.6.1packaged diff/sourceparity and all engine fixtures rerun. No open actionable findings in this assigned lens; root finalAndroid scope separate.",
+      "open_actionable_findings": []
+    },
+    "DM": {
+      "verdict": "passed_with_limits",
+      "initial_report": "dm.json",
+      "scope": "Original all14family review plus final0.6.1packaged diff/sourceparity and all engine fixtures rerun. No open actionable findings in this assigned lens; root finalAndroid scope separate.",
+      "open_actionable_findings": []
+    },
+    "Rules Lawyer": {
+      "verdict": "passed_with_limits",
+      "initial_report": "rules-lawyer.json",
+      "scope": "Original all14family review plus final0.6.1packaged diff/sourceparity and all engine fixtures rerun. No open actionable findings in this assigned lens; root finalAndroid scope separate.",
+      "open_actionable_findings": []
+    },
+    "D&D 2024 Purist": {
+      "verdict": "passed_with_limits",
+      "initial_report": "dnd2024-purist.json",
+      "scope": "Original all14family review plus final0.6.1packaged diff/sourceparity and all engine fixtures rerun. No open actionable findings in this assigned lens; root finalAndroid scope separate.",
+      "open_actionable_findings": []
+    },
+    "BG3 Tabletop Enthusiast": {
+      "verdict": "passed_with_limits",
+      "initial_report": "bg3-tabletop-enthusiast.json",
+      "scope": "Original all14family review plus final0.6.1packaged diff/sourceparity and all engine fixtures rerun. No open actionable findings in this assigned lens; root finalAndroid scope separate.",
+      "open_actionable_findings": []
+    },
+    "Legacy Converter": {
+      "verdict": "passed_with_limits",
+      "initial_report": "legacy-converter.json",
+      "scope": "Original all14family review plus final0.6.1packaged diff/sourceparity and all engine fixtures rerun. No open actionable findings in this assigned lens; root finalAndroid scope separate.",
+      "open_actionable_findings": []
+    }
+  },
+  "issue_rechecks": [],
+  "method": "Fresh final APK extraction and complete all135recipe/25armor/51upgrade/144mapping/221offer fixture rerun; new adversarial3batch/numeric/undo/receipt tests rerun; actualold-v2 migration rerun; packaged delta inspection. No Android interaction by this reviewer.",
+  "limitations": [
+    "Sources/code/runtime fixtures do not establish physical-device or game-runtime compatibility."
+  ],
+  "release": "Crafttable0.6.1/code10; companion0.4.387/code393",
+  "original_build_preserved": "Individual reports describe original0.6.0 observations. This final recheck approves only the verified targeted/full-engine scope for0.6.1.",
+  "checks": {
+    "current_apk_source_parity": {
+      "engine.js": true,
+      "crafting.json": true,
+      "crafttable.js": true
+    },
+    "pack_companion_parity": true,
+    "98changed_appraisal_fields_only": true,
+    "recipe_definitions_unchanged": true,
+    "offline_card_items_unchanged": true
+  },
+  "external_findings_rechecked": [
+    "Builder_Custom invisible-only equipment label: final packaged engine visibility guard inspected; controls remain valid.",
+    "Builder_minmax98stale bargaining metadata: all98appraisal_note-only changes now match universal prices; numeric prices, recipes and output card items unchanged."
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "personality": "Rules Lawyer",
+  "review_execution": "One assigned reviewer applied six distinct named lenses. These are not six independent humans or six Android sessions.",
+  "release": "Crafttable 0.6.0/code9; companion 0.4.387/code393",
+  "content_version": "2026-11-19.4",
+  "verdict": "passed_with_limits",
+  "features": {
+    "discovery-filters": {
+      "status": "reviewed",
+      "reason": "Read recipe search, rule/category/tool/time filters and own-stock planning. All 135 recipe positive/empty-negative controls passed; customization has a distinct owned-armor entry point. Lens: Separate source rules, authored changes, save formula, conditional benefits and weapon-hit versus grapple damage.",
+      "method": "code inspection and packaged engine execution"
+    },
+    "ingredient-item-cards": {
+      "status": "reviewed",
+      "reason": "Verified 149 offline cards remain installed. Owned armor inspection reads its canonical or local base card plus the installed agreement, rather than replacing base armor mechanics. Lens: Separate source rules, authored changes, save formula, conditional benefits and weapon-hit versus grapple damage.",
+      "method": "packaged asset and UI-code inspection"
+    },
+    "workshop-setup": {
+      "status": "reviewed",
+      "reason": "Installation requires Smith’s Tools access/proficiency and explicit DM approval. Armor training is required for gameplay use in printed rules, not wrongly required for a smith to install spikes. Lens: Separate source rules, authored changes, save formula, conditional benefits and weapon-hit versus grapple damage.",
+      "method": "code inspection and isolated engine execution"
+    },
+    "inventory-protection": {
+      "status": "reviewed",
+      "reason": "Every compatible armor profile moves one unprotected/unreserved suit out of its stack. A second stack suit remains unchanged; protected armor, reserved materials and unsupported bases reject without mutation. Lens: Separate source rules, authored changes, save formula, conditional benefits and weapon-hit versus grapple damage.",
+      "method": "isolated packaged engine execution"
+    },
+    "recursive-crafting-rules": {
+      "status": "reviewed",
+      "reason": "All existing 135 recipes retain source/ruleset boundaries. Spikes are a separate modification, not an ordinary manufactured armor row or a native BG3 rule. Lens: Separate source rules, authored changes, save formula, conditional benefits and weapon-hit versus grapple damage.",
+      "method": "source comparison and packaged engine execution"
+    },
+    "plans-gathering": {
+      "status": "reviewed",
+      "reason": "Installation respects the existing saved-plan reservation map; a plan reserving smithing materials blocks installation. Existing recipe planning paths remain separate. Lens: Separate source rules, authored changes, save formula, conditional benefits and weapon-hit versus grapple damage.",
+      "method": "code inspection and isolated engine execution"
+    },
+    "timed-projects": {
+      "status": "reviewed",
+      "reason": "All 25 compatible profiles install only after 16 hours; 15 hours grants no modification. Repeated completion and duplicate installation reject. Removing the live definition does not change the agreed installation. Lens: Separate source rules, authored changes, save formula, conditional benefits and weapon-hit versus grapple damage.",
+      "method": "isolated packaged engine execution"
+    },
+    "regional-daily-shops": {
+      "status": "reviewed",
+      "reason": "The current 11 regional shops retain their directory and device-date stock policies. Installation uses existing suitable smithing materials; no automatically available official enchantment material is implied. Lens: Separate source rules, authored changes, save formula, conditional benefits and weapon-hit versus grapple damage.",
+      "method": "code inspection and unchanged data review"
+    },
+    "basket-pricing": {
+      "status": "reviewed",
+      "reason": "Existing universal pricing is unchanged. The installation spends 25 gp worth of owned materials; added guide value 50 gp, weight 3 lb and work 16 hours are clearly authored campaign estimates, not a published 2024 recipe. Lens: Separate source rules, authored changes, save formula, conditional benefits and weapon-hit versus grapple damage.",
+      "method": "code inspection and source/adaptation review"
+    },
+    "history-undo": {
+      "status": "reviewed",
+      "reason": "Individualization and installation enter economic history. The new owned-object collections participate in snapshots so ordinary stack inventory is not the sole ownership account. Adversarial undo details belong to the integrity reviewer. Lens: Separate source rules, authored changes, save formula, conditional benefits and weapon-hit versus grapple damage.",
+      "method": "code inspection and isolated transaction observation"
+    },
+    "save-restore-lifecycle": {
+      "status": "reviewed",
+      "reason": "Inspected schema-3 migration and validated serialized pending/completed instances. Base armor identity, label, notes and installed-rule agreement survive round trips. No live Android lifecycle operation by this reviewer. Lens: Separate source rules, authored changes, save formula, conditional benefits and weapon-hit versus grapple damage.",
+      "method": "code inspection and isolated JSON round trips"
+    },
+    "exchange-deep-links": {
+      "status": "reviewed",
+      "reason": "Customized armor is not converted to an ordinary transfer. Remaining aggregate stock may transfer normally, but attempting to send the individualized quantity as an extra stack rejects without mutation. Lens: Separate source rules, authored changes, save formula, conditional benefits and weapon-hit versus grapple damage.",
+      "method": "code inspection and isolated packaged engine rejection"
+    },
+    "about-sources-credits": {
+      "status": "reviewed",
+      "reason": "Rules explicitly identify the Battlerager comparator and governing 2024 Unarmed Strike rules. Homebrew pricing and changed timing are disclosed; old source rules are not claimed as the current equipment property. Lens: Separate source rules, authored changes, save formula, conditional benefits and weapon-hit versus grapple damage.",
+      "method": "packaged asset inspection and primary-source comparison"
+    },
+    "armor-customization": {
+      "status": "reviewed",
+      "reason": "Checked all 25 base profiles, including +1 armor and Samurai Armor. Spike attack: Simple Melee, 5 ft, 1d4 + Strength; grapple rider: optional new grapple through Attack action once on own turn, flat 1d4. No free attack, ongoing contact damage or magical AC-to-attack inheritance. Lens: Separate source rules, authored changes, save formula, conditional benefits and weapon-hit versus grapple damage.",
+      "method": "source comparison, packaged UI inspection and isolated engine execution"
+    }
+  },
+  "findings": [],
+  "limitations": [
+    "No live Android interaction; rendered-device and lifecycle evidence is supplied separately by the experience reviewer.",
+    "This app documents tabletop combat rules; these controls do not simulate combat rolls or certify balance through playtesting.",
+    "Installation pricing, timing, compatibility and weight are campaign estimates; no automatic sale transaction or salvage economy is implemented.",
+    "This baseline predates final authoring clarifications; final APK recheck is required before publication."
+  ],
+  "apk_sha256": "b6b82ba6be74acd66fcda24267404ab98caf7e1e0a8315e3b89e9cdcf7e93a8b",
+  "companion_apk_sha256": "5ebdf3866e3c22850cf1faf48798239641337c0e1ec19683ad67430b2b20c908",
+  "content_sha256": "872221acae3e9b63ec7252489e7a59574dd55353626371ca25d4594f94c3979a",
+  "sources": [
+    {
+      "url": "https://www.dndbeyond.com/posts/860-barbarian-101-path-of-the-battlerager",
+      "locator": "Benefits and Drawbacks: subclass-specific spike attack, successful-grapple damage and AC-versus-attack discussion."
+    },
+    {
+      "url": "https://www.dndbeyond.com/sources/dnd/br-2024/rules-glossary#UnarmedStrike",
+      "locator": "Unarmed Strike > Grapple, and Grappling > Ending a Grapple."
+    }
+  ],
+  "controls": {
+    "recipePositive": 135,
+    "recipeEmptyNegativeUnchanged": 135,
+    "armorProfilesInstalledAndPreserved": 25,
+    "invalidBaseRejections": 4,
+    "DMApprovalRejections": 25,
+    "duplicateOrRepeatedCompletionRejections": 50,
+    "removedDefinitionAgreementPreserved": true,
+    "protectedArmorAndReservedMaterials": true,
+    "ruleQualifiersChecked": 12,
+    "combatAutomation": "Not implemented or claimed; gameplay rules reviewed as printed instructions."
+  },
+  "prebuild_clarifications": "Suggested separate clickable modern-rule source and stronger standalone flat-rider wording; parent adopted them as authoring improvements, not observed release defects.",
+  "lessons": {
+    "onboarding": "Store a versioned modification agreement and preserve conditional use rules separately from installation requirements.",
+    "reviewer": "Check named +1 armor before and after installation, then separately read the weapon attack and flat grapple rider.",
+    "regression": "All compatible base IDs preserve identity, input conservation, delayed completion, duplicate rejection and removed-definition agreements."
+  }
+}

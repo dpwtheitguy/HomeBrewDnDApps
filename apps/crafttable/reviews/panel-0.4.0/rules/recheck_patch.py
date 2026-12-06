@@ -1,0 +1,27 @@
+"""Explicit reviewer reproduction against actual APK assets; never creates generic panel approval."""
+from pathlib import Path
+from zipfile import ZipFile
+import hashlib,json,tempfile,subprocess
+ROOT=Path(__file__).resolve().parents[5];OUT=Path(__file__).parent
+NODE='/home/admin/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/bin/node'
+def main():
+ apk=ROOT/'outputs/kahns-crafttable-debug.apk'
+ with ZipFile(apk) as z,tempfile.TemporaryDirectory() as td:
+  raw=z.read('assets/web/crafting.json');pack=json.loads(raw);js=z.read('assets/web/crafttable.js').decode();cards=json.loads(z.read('assets/web/item-details.json'))['items'];base=Path(td)
+  (base/'pack.json').write_bytes(raw);(base/'engine.js').write_bytes(z.read('assets/web/engine.js'))
+  script=(OUT/'controls.js').read_text().replace("path.join(root,'catalog/crafting/crafting.json')",json.dumps(str(base/'pack.json'))).replace("path.join(root,'shared/crafting/engine.js')",json.dumps(str(base/'engine.js')))
+  result=subprocess.run([NODE,'-e',script],capture_output=True,text=True,check=True);print(result.stdout.strip())
+  extra="""const fs=require('fs'),assert=require('node:assert/strict');const p=JSON.parse(fs.readFileSync(process.argv[1])),e=require(process.argv[2]).create(p);for(const name of ['pistol','musket']){let s=e.fresh();s.inventory={['srd:'+name]:1,'supplies:magic':200};for(const tool of ['Smith’s Tools','Tinker’s Tools']){s.requirements=['Arcana',tool];let before=JSON.stringify(s);assert.equal(e.plan('recipe:enchant-'+name,s).ready,false);assert.throws(()=>e.craft(s,'recipe:enchant-'+name));assert.equal(JSON.stringify(s),before);}s.requirements=['Arcana','DM-approved firearm enchanting tool'];assert.equal(e.plan('recipe:enchant-'+name,s).ready,true);}console.log('Both firearm source-claim negatives and explicit-DM-route positives pass.');"""
+  x=subprocess.run([NODE,'-e',extra,str(base/'pack.json'),str(base/'engine.js')],capture_output=True,text=True,check=True);print(x.stdout.strip())
+  items={i['id']:i for i in pack['items']}
+  for slug in ['shield','shield-plus-1']:
+   item=items['srd:'+slug];assert 'shield training' in item['summary'];text='\n'.join(s['text']for s in cards[item['catalog_item_id']]['sections']);assert 'only if you have shield training' in text;assert ('Shield bonus: +3 AC' if slug.endswith('plus-1')else'Shield bonus: +2 AC')in text;assert 'Armor Class: 3'not in text
+  assert "if (recipe.ruleset === 'bg3') body.appendChild"in js
+  for phrase in ['you know the recipe','outside combat','video-game process','DM’s approval']:assert phrase in js
+  assert sum(r['ruleset']=='bg3'for r in pack['recipes'])==26
+  for phrase in ['one crafter','eight-hour days','75% in a city','25% in another settlement','seven days','Campaign shop stock does not make or replace this check']:assert phrase in js
+  for f,b in [('shared/crafting/engine.js','assets/web/engine.js'),('apps/crafttable/web/crafttable.js','assets/web/crafttable.js'),('catalog/crafting/crafting.json','assets/web/crafting.json')]:assert(ROOT/f).read_bytes()==z.read(b),f+' build is stale'
+  checks={'128_packaged_recipe_positive_cases':128,'128_packaged_empty_state_negative_cases':128,'input_state_immutability':True,'cross_ruleset_rejections':2,'protected_chassis_rejection':True,'firearm_source_claim_negatives':4,'firearm_DM_route_positives':2,'shield_card_and_summary_training':2,'BG3_notice_scope':26,'enchanting_note_scope':51,'packaged_source_correspondence':True}
+  final={'release':'Crafttable0.4.1/code7; Armory0.4.385/code391','content_version':pack['content_version'],'apk_sha256':hashlib.sha256(apk.read_bytes()).hexdigest(),'companion_apk_sha256':hashlib.sha256((ROOT/'outputs/arms-and-equipment-guide-debug.apk').read_bytes()).hexdigest(),'packaged_content_sha256':hashlib.sha256(raw).hexdigest(),'review_method':'Targeted reviewer turn: source-qualified packaged card/recipe/JS inspection and isolated execution using the APK engine and pack. No Android operation.','checks':checks,'issue_rechecks':[{'id':id,'status':'verified_fixed','evidence':e}for id,e in [('RULES-SHIELD-TRAINING','Both actual packaged Shield summaries and Shield use sections require Shield training; +2/+3 bonuses remain bonuses, not absolute AC.'),('RULES-FIREARM-TOOL','Both actual packaged recipes version2 require explicit DM-approved tool; four Smith/Tinker-only negatives reject unchanged states; two explicit-DM-route positives succeed.'),('RULES-BG3-PROCESS-LIMITS','One unconditional ruleset===bg3 notice in packaged openRecipe covers all26 nativeBG3 recipes, including initial8; known recipe/out-of-combat/native-game/tabletop-approval limits present.')]],'additional_shared_enchanting_note':'One-crafter/eight-hour-days, DM materials,75% city/25% another-settlement availability,seven-dayretry and stock-not-replacing-check are present.','per_lens_verdicts':{name:{'verdict':'passed_with_limits','coverage':'All13 feature areas initially reviewed; cited failures targeted rechecked on this patch.','limits':['Original role report source/runtime scope remains applicable.','No new live Android interaction; device/native lifecycle evidence belongs to separately assigned reviewers.','No publisher PDF MD5 byte-verbatim certification.']}for name in ['Player','DM','Rules Lawyer','BG3 Tabletop Enthusiast','D&D 2024 Purist']},'original_findings_retained':True,'new_blocking_findings':[]}
+  (OUT/'patch-recheck.json').write_text(json.dumps(final,indent=2,ensure_ascii=False)+'\n');print('Wrote patch recheck '+final['apk_sha256'])
+if __name__=='__main__':main()

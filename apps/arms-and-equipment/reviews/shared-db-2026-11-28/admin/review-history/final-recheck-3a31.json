@@ -1,0 +1,182 @@
+{
+  "personality": "DBA Admin",
+  "verdict": "passed_with_limits",
+  "scope": "Shared-content database integrity, atomic operations, compatibility, private-state isolation and migration/recovery; not a full game-source or physical-device certification",
+  "armory_version": "0.5.0/code396",
+  "crafttable_version": "0.7.0/code11",
+  "armory_apk_sha256": "8202c6b462baebdd266cb5e7f1cb38b4875d945c382bbf46c56320b22395a1d4",
+  "crafttable_apk_sha256": "a6f4ae72bbc5510f792e082b929937eb00d20709f4b6c7ba60fdb7b388274c9f",
+  "database_sha256": "3a31ffc70da56fbc0697300b68748839740862927d5046ff4685361881532864",
+  "content_version": "1.591b288b330622862f36a55b",
+  "shared_pack_sha256": "bc7c4d2da76c2ac52f440d63f2466032df8b83d4160837147e20f5d68e96db80",
+  "method": [
+    "Own complete extracted-APK SQLite, source, mapping, value and index audits on both current APKs and the historical baseline.",
+    "Own five isolated Python operations tests and construction, hashing and semantic verification of all 51 fixtures.",
+    "Independent reconciliation of root-executed real Android results, exact fixture names and embedded hashes, and DEX class definitions proving instrumentation executes the target implementation.",
+    "Source inspection of current native storage, provider, activation, read lease, compatibility and receipt code. This reviewer did not operate a device.",
+    "Read root-executed older candidate upgrade, legacy receipt and Custom shared-library UI repair evidence, retaining its original generation and method limits."
+  ],
+  "counts": {
+    "catalog_items_per_apk": 3352,
+    "shared_mappings": 144,
+    "offline_cards": 149,
+    "recipes": 135,
+    "shops": 11,
+    "documents": 72,
+    "typed_giant_strength_variants": 6,
+    "packaged_source_audit_findings": 0,
+    "own_operations_tests": 5,
+    "native_fixture_cases": 51,
+    "native_rejections": 49,
+    "native_accepted_updates_then_rollback": 2,
+    "native_advanced_checks": 3,
+    "native_passed": 54,
+    "native_failed": 0
+  },
+  "per_lens_verdicts": {
+    "DBA Admin": {
+      "verdict": "passed_with_limits",
+      "scope": "Exact current two-APK database parity and operational shared native contract. The actual import matrix targets Crafttable; both-app migration is provided separately."
+    }
+  },
+  "artifacts": [
+    {
+      "path": "outputs/arms-and-equipment-guide-debug.apk",
+      "sha256": "8202c6b462baebdd266cb5e7f1cb38b4875d945c382bbf46c56320b22395a1d4"
+    },
+    {
+      "path": "outputs/kahns-crafttable-debug.apk",
+      "sha256": "a6f4ae72bbc5510f792e082b929937eb00d20709f4b6c7ba60fdb7b388274c9f"
+    },
+    {
+      "path": "outputs/shared-content/kahns-content.zip",
+      "sha256": "bc7c4d2da76c2ac52f440d63f2466032df8b83d4160837147e20f5d68e96db80"
+    }
+  ],
+  "evidence": [
+    {
+      "path": "outputs/shared-db-2026-11-28/admin/baseline-audit.json",
+      "sha256": "14b624e75e782d87d1ded9e8186e4ae0110ecae073bdbb13e5cba6b27bc3b094"
+    },
+    {
+      "path": "outputs/shared-db-2026-11-28/admin/legacy-audit.json",
+      "sha256": "7c966ad3d811da0ae8c72ed066a19eb42f4347218a1d27a0640d4d0293daed38"
+    },
+    {
+      "path": "outputs/shared-db-2026-11-28/admin/armory-shared-final-audit.json",
+      "sha256": "688b5a0334fe4f7d53832f89ec323617aa985893a4d6bb479194af0eae4dbe45"
+    },
+    {
+      "path": "outputs/shared-db-2026-11-28/admin/crafttable-shared-final-audit.json",
+      "sha256": "688b5a0334fe4f7d53832f89ec323617aa985893a4d6bb479194af0eae4dbe45"
+    },
+    {
+      "path": "outputs/shared-db-2026-11-28/admin/packaged-parity-final.json",
+      "sha256": "52536523af033823162e636f0ba9c33e9decfdda04ec19835ff329603ede5050"
+    },
+    {
+      "path": "outputs/shared-db-2026-11-28/admin/operations-tests-published.log",
+      "sha256": "87fff806126c62b48157b17660bdb8d45c80f76fea1efab2dcf2ed71b43df5ac"
+    },
+    {
+      "path": "outputs/shared-db-2026-11-28/admin/fixtures/fixture-index.json",
+      "sha256": "b10fddf0f0456e9a64f7f3bc29ddd43a163562477ebb0121c94fa687ddb36fa8"
+    },
+    {
+      "path": "outputs/shared-db-2026-11-28/admin/fixture-readiness-final.json",
+      "sha256": "cb6ed03cfa094f505110b97f7283eb673de2e9301ea1762b80ce078f2db5053a"
+    },
+    {
+      "path": "outputs/shared-db-2026-11-28/admin/final-native-reconciliation.json",
+      "sha256": "2aedbae335baf24abb97b3aeac8a35d5610effe6394bce76b37e2043b1d4d381"
+    },
+    {
+      "path": "outputs/shared-db-2026-11-28/native-import-final-results.json",
+      "sha256": "0a28533b84aabf28320506a9f5268168a14b6f6251fe39a032d2ace93f2f5736"
+    },
+    {
+      "path": "apps/content-tests/src/QaInstrumentation.java",
+      "sha256": "513009429d8e514b021f6ec0193af464ffabe803d50996776190864e444c714b"
+    },
+    {
+      "path": "outputs/shared-db-2026-11-28/upgrade-result.json",
+      "sha256": "c41d36e50554e153adfa699b77680f75d73e02cc91fd1c4d0b4e30c8ec3a5839"
+    },
+    {
+      "path": "outputs/shared-db-2026-11-28/legacy-receipt-upgrade.json",
+      "sha256": "18de8060d0b680fafe9854e0b0aac76bf1206a476ee4717d7549209ff2c671a5"
+    },
+    {
+      "path": "outputs/shared-db-2026-11-28/builder-custom/android/results.json",
+      "sha256": "2e04b6ceb0fb30750fc37c3d576bf1e39e4a7ddf98967c2bcc417eb3424445d7"
+    }
+  ],
+  "issue_rechecks": [
+    {
+      "id": "DBA-INSTALL-001",
+      "status": "verified_fixed",
+      "evidence": "Content-addressed filenames, full DBsize/hash/integrity, every document digest and metadata checks reject bad candidates before active-pointer changes; both packaged bytes independentlyverified."
+    },
+    {
+      "id": "DBA-INSTALL-002",
+      "status": "verified_fixed",
+      "evidence": "Two valid current-baseline updates activate and rollback; real AtomicFile write failure retains priorselector; damaged active DB recovers compatible previous generation; private targetstate preserved."
+    },
+    {
+      "id": "DBA-PROJECTION-001",
+      "status": "verified_fixed",
+      "evidence": "Runtime/normalized unit,ruleset,mapping,component,requirement andmerchant drift fixtures rejected with concrete semantic errors; internallycoherent Ropeunit change is rejected by oldidentity/unit compatibility rather than malformed-data checks."
+    },
+    {
+      "id": "DBA-MANIFEST-001",
+      "status": "verified_fixed",
+      "evidence": "Schema/engine2,fractional/string versions,emptyversion,digest/size,duplicate/traversal/missing files,documentindex/count andinternalmetadata mutations rejected before pointer/state mutation."
+    },
+    {
+      "id": "DBA-LEASE-001",
+      "status": "verified_fixed",
+      "evidence": "Actual ReadLease retains an old query handle across activation; signed peer copy returns exact baseline. Source uses retained handles and retires after leases drain."
+    },
+    {
+      "id": "DBA-LEGACY-RETRY-001",
+      "status": "verified_fixed",
+      "evidence": "Strict version/ID checks and pending semantic comparison ignoring transport-hash enrichment preserve old journal bytes; root legacy-upgrade report shows both historical receipt directions accepted with ordinary/armor project progress retained."
+    },
+    {
+      "id": "DBA-PREPARED-001",
+      "status": "verified_fixed",
+      "evidence": "Nine missing/orphan/duplicate preparedprojection fixtures and typed-text price case rejected. All3352 currentitems and source fields/indices pass independent packaged audits."
+    },
+    {
+      "id": "DBA-VARIANTS-001",
+      "status": "verified_fixed",
+      "evidence": "Six typedvariant/family drift candidates rejected. Authored six Giant Strength variants matchsourceoverlay; magical/Varies/varies classification and NULLfamilyquote/budgetindices independentlyaudited. Prior CONTENT005 familypricing issue is addressed in this library."
+    },
+    {
+      "id": "DBA-CONTENT-001",
+      "status": "verified_fixed",
+      "evidence": "Giant Strength family now has explicit variant values with sourceprovenance, requires_variant instead of scalar50gp, magical classification and usableVaries filterindices; original sourcefields stayunchanged."
+    }
+  ],
+  "open_actionable_findings": [],
+  "private_state_scope": {
+    "native_import_matrix": "The instrumentation targets org.kahns.crafttable. Its personal() method checks actual target-app preferences after every case. Armory-named namespaces in that Crafttable context are empty; they do not prove preservation of the other app’s data. The common repository module is compiled into both apps.",
+    "both_app_upgrade": "Separate root upgrade evidence records seven named fields across the actual two apps: crafttable, cf_inbox, armory_bag, armory_inbox, notes, defaults and custom_items. That run belongs to the earlier 000af candidate and is not relabeled as the final 3a31 build.",
+    "repair_ui": "Custom’s seven actual UI checks on the 157c candidate include picker cancellation, dirty-draft protection and repair of two damaged reference snapshots through real peer copying, preserving Crafttable workshop bytes. The final native 54-check run separately covers recovery and synchronization.",
+    "limits": "This DBA reviewer operated no Android device; root and the other reviewers own device execution."
+  },
+  "lessons": {
+    "onboarding": "Reconcile original facts and normalized projections structurally. Coherent but engine-invalid data needs the actual authoring validator, while changing an existing armor capability needs the prior-state compatibility guard.",
+    "validators": "Check complete prepared-ID coverage, integer price columns, every document digest and declared count, strict JSON numeric versions, typed variants, null family prices and both Varies indices.",
+    "tests": "Validate a good baseline first. Negative tests must hit the intended guard. Coherent unit and armor candidates can pass fresh validation but must fail against the prior contract. Instrumentation must execute the real app classes.",
+    "state": "Keep player stores separate. Preserve agreed project terms and historical receipt identities. Use verified content-addressed generations, atomic activation and read leases.",
+    "reporting": "Distinguish SQL/Python review, root-executed Android evidence, earlier candidate evidence and final package fingerprints. Empty same-named preferences do not represent another app’s actual state."
+  },
+  "limitations": [
+    "Root and the other reviewers still own full UI, filter, crafting and personality-panel regressions. This operational verdict does not assert that they have finished.",
+    "Physical SM-T290, Android API 23 runtime, TalkBack and iOS remain unverified.",
+    "SHA256 detects integrity relative to a manifest. It does not authenticate a publisher or certify gameplay facts; local packs remain explicit trusted-content choices.",
+    "The current master contains 3,352 items and has bounded native pack, database and document limits. No unlimited-storage claim is made.",
+    "Future schema or engine contracts, new proficiency/effect domains and compatibility-profile changes require explicit migration and version handling."
+  ]
+}

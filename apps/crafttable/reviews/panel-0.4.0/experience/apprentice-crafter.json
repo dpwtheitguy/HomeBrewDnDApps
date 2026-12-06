@@ -1,0 +1,126 @@
+{
+  "personality": "Apprentice Crafter",
+  "reviewer_execution": "One assigned review agent applied four distinct documented lenses; not four independent humans.",
+  "baseline_release": "Crafttable0.4.0/code6; companion0.4.384/code390",
+  "content_version": "2026-11-19.1",
+  "apk_sha256": "a8e58439d91b6e9ffe19c9bd3f451119d2ba44eecfa20e913e7082e112e06906",
+  "scope": "All current feature families. Full128recipe source-fidelity verdict delegated to rules/data reviewers; this report covers UX/lifecycle/platform evidence.",
+  "methods": [
+    "actual API29 Android/WebView interaction through CDP and real native confirmations",
+    "actual LatinIME input and Android Home/Back/orientation/process/APK update",
+    "read-only packaged asset and implementation inspection",
+    "settled screenshot inspection"
+  ],
+  "feature_dispositions": {
+    "discovery_filters": {
+      "status": "reviewed within assigned lens",
+      "evidence": "Android: all128 recipes, D&D102/BG326, Enchanting51, category/tool/time/rules filters, clear, raw ingredient recursion, Ready discovery."
+    },
+    "ingredient_item_cards": {
+      "status": "reviewed within assigned lens",
+      "evidence": "Android: Ashes of Balsam card and back to3-batch brew; full healing card; settled narrow Plate Armor(+1) card; longURL/MD5 transient rendering test."
+    },
+    "setup": {
+      "status": "reviewed within assigned lens",
+      "evidence": "Android: purse/tool draft, tab/Home/orientation retention, failed storage/retry, LatinIME entry, Back dismissal, real save."
+    },
+    "inventory_protection": {
+      "status": "passed journey with minor inaccurate sample notice",
+      "evidence": "Android: sample, actual Protect checkbox blocks recursive ingredient use; unprotect restores Ready; negative quantity rejected with inventory unchanged."
+    },
+    "recursive_crafting_rules": {
+      "status": "reviewed within assigned lens",
+      "evidence": "Android: raw herbs extract/brew automatically; real Longsword(+1) start/cancel and timed output. Full128 recipe mechanical source completeness belongs to rules reviewers."
+    },
+    "plans_gathering": {
+      "status": "reviewed within assigned lens",
+      "evidence": "Android: two saved goals, shared-resource shortages/reservations, actual start controls, automatic gathering basket; ordered engine allocation observed through UI."
+    },
+    "projects": {
+      "status": "reviewed within assigned lens",
+      "evidence": "Android: +1project cancel/start; actual work controls at79/80h; one output, finished controls removed, agreed-process inspection."
+    },
+    "regional_date_shops": {
+      "status": "reviewed within assigned lens",
+      "evidence": "Android: all10 shop identities, real setting/region/town controls, persisted/unknown-default recovery, local offers/basket. Current device date2026-11-19 displayed; no device-clock changes or real next-day visit."
+    },
+    "basket_prices": {
+      "status": "reviewed within assigned lens",
+      "evidence": "Android: quoted basket debit, grouped purchase, actual native cancellation preserves entire state, out-of-area checkout blocked without dropping lines. Per-item universal policy inspected; no independent full price-source audit."
+    },
+    "history_undo": {
+      "status": "reviewed within assigned lens",
+      "evidence": "Android: real correction once, exact resource restoration and transfer receipt/history panels; source inspection confirms device-time labels."
+    },
+    "save_restore_lifecycle": {
+      "status": "reviewed within assigned lens",
+      "evidence": "Android: malformed rejection, valid restore cancellation/acceptance, failed-storage draft recovery, install-r and force-stop preserve committed save, Home/rotation retain drafts."
+    },
+    "exchange_deep_links": {
+      "status": "reviewed within assigned lens",
+      "evidence": "Android: both directions through real accept controls, replay no duplicate award, correct stable-ID item handoff, two warm recipe links; future network/iOS handoffs unverified."
+    },
+    "about_source_credits": {
+      "status": "reviewed within assigned lens",
+      "evidence": "Android: About expands, SRD/art credits and source controls present; confirmed licenseURL overflow at320px. External browser invocation inspected in native bridge, not exercised online."
+    }
+  },
+  "evidence": [
+    "outputs/crafttable-panel-0.4.0/full-android/results.json",
+    "outputs/crafttable-panel-0.4.0/experience/results.json",
+    "outputs/crafttable-panel-0.4.0/experience/guard-keyboard.json",
+    "outputs/crafttable-panel-0.4.0/regional/regional-results.json"
+  ],
+  "positive_controls": [
+    "Raw herbs produce one potion via actual confirm control.",
+    "Owned ordinary longsword plus200gp materials and prerequisites produce one +1item after exactly80 work hours.",
+    "Committed state survives APK install-r and force-stop.",
+    "Regional selection/defaults and transfers function through actual UI controls."
+  ],
+  "negative_controls": [
+    "Native craft/purchase/restore cancellation preserves JSON state.",
+    "Protected ingredient cannot satisfy recursion; invalid manual quantity preserves inventory.",
+    "Malformed backup rejects; out-of-region basket cannot purchase.",
+    "79 work hours do not award output; duplicate transfer replay grants nothing."
+  ],
+  "findings": [
+    {
+      "id": "UX2",
+      "severity": "minor",
+      "classification": "observed wording contradiction",
+      "affected": "Try sample ingredients in All",
+      "repro": "Fresh All workshop, My supplies, Try sample ingredients.",
+      "expected": "Notice identifies BG3 samples without claiming active filter changed.",
+      "actual": "All remains selected correctly, but old notice says added herbs in BG3 mode.",
+      "evidence": "APK crafttable.js sample handler plus experience_android.py assertion that All remains selected.",
+      "onboarding_check": "Check result notices against actual resulting rules filter.",
+      "reviewer_instruction": "Read success notice after performing sample action in each ofAll/BG3/D&D, including switch cancellation.",
+      "regression": "Assert All persists and success notice says BG3 sample herbs rather than in BG3 mode."
+    }
+  ],
+  "non_findings": [
+    {
+      "detail": "Initial Plate320 screenshot showed clipping during resized software-render frame; settled reproduction wraps all source text correctly, every rules-text scroll/client262px.",
+      "classification": "transient emulator capture artifact, not confirmed app defect",
+      "evidence": [
+        "outputs/crafttable-panel-0.4.0/experience/plate-clipping-reproduced.png",
+        "outputs/crafttable-panel-0.4.0/experience/clipping.json"
+      ]
+    }
+  ],
+  "verdict": "passed with minor wording finding",
+  "limitations": [
+    "Only disposable emulator5584 used; visible user5582 and physical tablet untouched.",
+    "Physical SM-T290/low-memory performance, API23 minimum runtime, TalkBack and iOS/WKWebView unverified.",
+    "Systemfont1.3 setting exercised; no claim that every assistive text enlargement mechanism is certified.",
+    "No global clock change; daily transition evaluated by code/policy rather than changing device date.",
+    "Some broad matrix captures are generated evidence; visibly inspected representative tablet/phone/keyboard/credits/card/basket/history screenshots.",
+    "Sources changed while root implemented fixes; exact packaged0.4.0 hashes retained separately from working-tree comparisons."
+  ],
+  "lessons": [
+    "Expand every optional panel before viewport assertions.",
+    "Measure child overflow and exact compact viewport, not only outer document against possibly expanded innerWidth.",
+    "Wait for settled Android/WebView frame after resizing or activity changes; transient transition/repaint screenshots are not gameplay failures.",
+    "Retain positive and negative real-native confirmation cases; engine-only tests do not prove these controls."
+  ]
+}

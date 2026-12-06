@@ -1,0 +1,13 @@
+PASS one identified suit leaves the stack and retains distinct notes and +1 base identity
+PASS nonowned, nonarmor and protected or reserved bases reject without mutation
+PASS installation requires DM approval, real unreserved materials and proficiency
+PASS installation consumes materials once, locks same suit and awards one snapshotted modification
+PASS latest correction safely restores base ownership, install materials and completion progress
+PASS instance details survive active work and last edit can be corrected
+PASS instance armor cannot be flattened or sent from aggregate quantity after conversion
+PASS removed or changed definitions cannot rewrite promised effects or install duration
+PASS malformed duplicate identities, incompatible modifications and inconsistent project status reject
+PASS v2 saves and historical snapshots migrate once with original ownership and backup round trips preserved
+Equipment long-session size: 1789441 characters.
+PASS archived equipment history compacts per-ID while current effects and last undo stay complete
+Completed 11 equipment instance regression tests.

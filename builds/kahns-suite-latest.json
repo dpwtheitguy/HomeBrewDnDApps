@@ -1,0 +1,48 @@
+{
+  "published_on": "2026-12-05",
+  "publication": "Local workspace release; GitHub push and physical tablet installation remain pending.",
+  "versions": {
+    "crafttable": "0.7.0",
+    "arms_and_equipment": "0.5.0"
+  },
+  "content_version": "1.2e5c08851c276dd162dea004",
+  "database_sha256": "a3fd26ced895e9f955cc70663e4ee89d8b4e9509af61dd8bb114cdcc10c13de7",
+  "artifacts": [
+    {
+      "path": "builds/kahns-crafttable-latest-debug.apk",
+      "sha256": "25fcd0354a45319ff62dc75ce455feb2af80df2bed581909f030a2fa0749f0e7"
+    },
+    {
+      "path": "builds/crafttable-companion-arms-and-equipment-debug.apk",
+      "sha256": "4449cedfee47adfdb452a92a30a692db17d32944c456b9b11862b53cb156d89e"
+    },
+    {
+      "path": "builds/kahns-content-latest.zip",
+      "sha256": "9088570394280fb90d34012ee9a4f881d0b839f81c9b55c6a5739bf0c7f3dc3c"
+    },
+    {
+      "path": "builds/kahns-content-latest.manifest.json",
+      "sha256": "13b5eeac5284a26a12f259a4caff68bb093abe6c0247b95777032cfb5d1a2a9e"
+    }
+  ],
+  "review": {
+    "path": "apps/arms-and-equipment/reviews/shared-db-2026-11-28/summary.json",
+    "sha256": "f4b58df13d818597e9169f2d1e63e07afaf6b7de69e36365bbc04626f55e7d9a"
+  },
+  "panel": {
+    "path": "apps/crafttable/reviews/panel-0.7.0/summary.json",
+    "sha256": "313ad8a400f9d3ffaaa580c593cc3d6178678a7d220e95c80266bc2eccb0cf6e"
+  },
+  "upgrade_baselines": [
+    {
+      "previous_published_path": "builds/kahns-crafttable-latest-debug.apk",
+      "archived_path": "builds/releases/archived-apk-c35b96088dee48bc/kahns-crafttable-latest-debug.apk",
+      "sha256": "c35b96088dee48bc24348eec058eeb703c41a2db78efb92629a31a60915351e8"
+    },
+    {
+      "previous_published_path": "builds/crafttable-companion-arms-and-equipment-debug.apk",
+      "archived_path": "builds/releases/archived-apk-953460b59fb2320c/crafttable-companion-arms-and-equipment-debug.apk",
+      "sha256": "953460b59fb2320cdb9076bee56397fdfea360387f5776583325167989337faa"
+    }
+  ]
+}

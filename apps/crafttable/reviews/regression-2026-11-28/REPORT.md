@@ -1,0 +1,41 @@
+# Crafttable complete regression — 2026-11-28
+
+Crafttable **0.6.1/code10**, companion **0.4.388/code394**, content **2026-11-28.1** passed the reviewed regression scope. No actionable finding remains open. The evidence gate approved all sixteen core personalities across fourteen feature families (**224 dispositions**), plus the supplemental Legacy Converter.
+
+| Execution | Result |
+|---|---|
+| Unit/content/schema/engine suites | 13 passed, zero failures or unexpected skips |
+| Actual Android regression suites | 11 passed, zero failures or unexpected skips |
+| Builder_Custom | 32 novel engine cases, 6 actual Android cases, 10 research-only cases |
+| Builder_minmax | 37 novel engine probes including 810 recipe-route executions; 28 combat-text scenario families; 12 research regression tests |
+
+These counts describe separate methods and overlap in coverage; they are not additive unique-item counts. The reviewed app contains 156 item definitions, 135 recipes/processes, 149 offline item cards, 11 shops and one armor modification compatible with25 armor profiles.
+
+Three delegated agents carried the reviews. One applied fourteen core perspectives and Legacy Converter separately; the two builders each had a dedicated agent and three exploratory rounds, followed by fixes and targeted final-package rechecks. Root executed the standard Android matrix; Builder_Custom additionally operated the disposable emulator. Individual reports distinguish actual interaction, isolated execution, source reading and screenshot inspection.
+
+## Findings and fixes
+
+1. **CUSTOM-001, shipped app:** invisible-only armor labels were accepted. Creation and editing now reject them without changing ownership, while preserving valid multilingual joiners, accents and emoji. Final packaged engine and real Android create/edit paths passed. The original failed report remains preserved.
+2. **MM-PRICE-NOTES, shipped data:**98 appraisal notes still described bargaining/merchant modifiers despite universal prices. A logged, idempotent migration corrected the prose. Numerical and gameplay fields remained unchanged; all shop-price comparisons passed.
+3. **MM-RESEARCH-DUPLICATE, research only:** an inert annotation could bypass duplicate mechanical-module detection in the prototype. Fingerprinting now uses recognized mechanical fields. Negative bypass and positive annotated-module tests pass. This composer is not shipped in Android, and arbitrary approved powers are not certified balanced.
+
+The standard harness also needed current mapped-plus-inline card counts, current recipe/shop expectations, actual version reporting, initialized-WebView attachment and receipt-specific recovery checks. Initial failures and rechecks remain available; economic actions were not retried to conceal failures.
+
+## Android coverage
+
+The disposable headless API29 emulator exercised discovery/filtering, linked ingredient cards and Back/batch retention; setup drafts and failed native writes; protected inventory and reservations; recursive materials; plans and gathering; timed projects; regional/day-seeded shops; universal basket pricing; history/undo; native confirm/cancel; backup/restore; old-save migration; interrupted receipt recovery; duplicate-transfer protection; warm deep links; companion compatibility and item handoff; signed APK updates/process restarts; About/source presentation; and owned armor customization.
+
+Layout checks covered320,360,800 and1280pixel widths, font scaling1.3 in compact layout and an additional200%font check in a tablet viewport. Screenshots were visually inspected as well as measured. These are emulator observations, not physical-device performance certification.
+
+The physical SM-T290, AndroidAPI23 runtime, TalkBack, iOS and unbounded storage sessions remain unverified. Customized instances cannot be flattened into ordinary transfers. Arbitrary magic-item composition, effect removal/salvage and automated combat resolution remain outside the shipped feature set. Research plans are not approved recipes.
+
+## Evidence and repeatability
+
+- `summary.json`: aggregate gate, hashes, all named reports, three finding closures and lessons.
+- `general/`: Player, DM, Rules Lawyer, Database Admin, Visual Presentation, Exploit Hunter, Distracted Player, Apprentice Crafter, Quartermaster, Campaign Tinkerer, Suite Architect, BG3 Tabletop Enthusiast, D&D2024Purist, Device/Platform and Legacy Converter reports.
+- `builders/`: dedicated custom/minmax initial findings and final rechecks.
+- `outputs/regression-2026-11-28/final-unit/summary.json` and `final-android/summary.json`: individual suite exit codes and logs.
+
+Reviewer guide, both builder profiles, the review skill, deterministic tests and the reusable `scripts/run_crafttable_regression.py` incorporate the lessons. Dependencies are pinned in `apps/crafttable/tests/requirements-qa.txt`. Future runs fail on unexpected skips. Personality approval cannot be generated by passing scripts alone.
+
+Reviewed APKs were published to the local latest-build paths after the gate passed. The previous build was archived. The frozen Armory beta, user-visible emulator, user workshop and physical device were not changed.

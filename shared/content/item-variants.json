@@ -1,0 +1,239 @@
+{
+  "schema_version": 1,
+  "kind": "source-backed-item-variant-overlays",
+  "currency": "cp",
+  "scope": "Reviewed concrete variant definitions and guide valuations. Original source records/transcriptions remain unchanged. No crafting recipe, owned instance or transfer mapping is implied.",
+  "families": {
+    "open5e-srd-2024:srd-2024_potion-of-giant-strength": {
+      "ruleset": "dnd-2024",
+      "magic_status": "magical",
+      "rarity_mode": "varies",
+      "quote_status": "requires_variant",
+      "guide_value_min_cp": 20000,
+      "guide_value_max_cp": 10000000,
+      "preserve_original_source_record": true,
+      "effective_scalar_value_cp": null,
+      "valuation_basis": "2024-rarity-consumable-guide",
+      "price_kind": "guide-estimate",
+      "valuation_note": "Rarity-based consumable guide estimates. Choose a giant type before valuing a potion; these are not guaranteed shop quotes or crafting costs.",
+      "source_refs": [
+        {
+          "url": "https://www.dndbeyond.com/sources/dnd/br-2024/magic-items-a-z#PotionofGiantStrength",
+          "verified_on": "2026-11-28",
+          "scope": "Giant types, Strength values, rarities and duration/use threshold."
+        },
+        {
+          "url": "https://www.dndbeyond.com/sources/dnd/br-2024/magic-items#MagicItemRarity",
+          "verified_on": "2026-11-28",
+          "scope": "Rarity-based value guidelines; consumable half-value exception excludes Spell Scroll."
+        }
+      ],
+      "variants": [
+        {
+          "id": "open5e-srd-2024:srd-2024_potion-of-giant-strength:variant:hill",
+          "parent_item_id": "open5e-srd-2024:srd-2024_potion-of-giant-strength",
+          "name": "Potion of Giant Strength (Hill)",
+          "ruleset": "dnd-2024",
+          "rarity": "uncommon",
+          "magic_status": "magical",
+          "guide_value_cp": 20000,
+          "profile": {
+            "ability": "strength",
+            "mode": "set_minimum_effective_score",
+            "score": 21,
+            "duration": {
+              "value": 1,
+              "unit": "hour"
+            },
+            "exception": "Has no effect when the drinker’s Strength is already at least this score."
+          },
+          "source_variant_group": "hill",
+          "valuation_basis": "2024-rarity-consumable-guide",
+          "price_kind": "guide-estimate",
+          "source_refs": [
+            {
+              "url": "https://www.dndbeyond.com/sources/dnd/br-2024/magic-items-a-z#PotionofGiantStrength",
+              "verified_on": "2026-11-28",
+              "scope": "Giant types, Strength values, rarities and duration/use threshold."
+            },
+            {
+              "url": "https://www.dndbeyond.com/sources/dnd/br-2024/magic-items#MagicItemRarity",
+              "verified_on": "2026-11-28",
+              "scope": "Rarity-based value guidelines; consumable half-value exception excludes Spell Scroll."
+            }
+          ]
+        },
+        {
+          "id": "open5e-srd-2024:srd-2024_potion-of-giant-strength:variant:frost",
+          "parent_item_id": "open5e-srd-2024:srd-2024_potion-of-giant-strength",
+          "name": "Potion of Giant Strength (Frost)",
+          "ruleset": "dnd-2024",
+          "rarity": "rare",
+          "magic_status": "magical",
+          "guide_value_cp": 200000,
+          "profile": {
+            "ability": "strength",
+            "mode": "set_minimum_effective_score",
+            "score": 23,
+            "duration": {
+              "value": 1,
+              "unit": "hour"
+            },
+            "exception": "Has no effect when the drinker’s Strength is already at least this score."
+          },
+          "source_variant_group": "frost-or-stone",
+          "valuation_basis": "2024-rarity-consumable-guide",
+          "price_kind": "guide-estimate",
+          "source_refs": [
+            {
+              "url": "https://www.dndbeyond.com/sources/dnd/br-2024/magic-items-a-z#PotionofGiantStrength",
+              "verified_on": "2026-11-28",
+              "scope": "Giant types, Strength values, rarities and duration/use threshold."
+            },
+            {
+              "url": "https://www.dndbeyond.com/sources/dnd/br-2024/magic-items#MagicItemRarity",
+              "verified_on": "2026-11-28",
+              "scope": "Rarity-based value guidelines; consumable half-value exception excludes Spell Scroll."
+            }
+          ]
+        },
+        {
+          "id": "open5e-srd-2024:srd-2024_potion-of-giant-strength:variant:stone",
+          "parent_item_id": "open5e-srd-2024:srd-2024_potion-of-giant-strength",
+          "name": "Potion of Giant Strength (Stone)",
+          "ruleset": "dnd-2024",
+          "rarity": "rare",
+          "magic_status": "magical",
+          "guide_value_cp": 200000,
+          "profile": {
+            "ability": "strength",
+            "mode": "set_minimum_effective_score",
+            "score": 23,
+            "duration": {
+              "value": 1,
+              "unit": "hour"
+            },
+            "exception": "Has no effect when the drinker’s Strength is already at least this score."
+          },
+          "source_variant_group": "frost-or-stone",
+          "valuation_basis": "2024-rarity-consumable-guide",
+          "price_kind": "guide-estimate",
+          "source_refs": [
+            {
+              "url": "https://www.dndbeyond.com/sources/dnd/br-2024/magic-items-a-z#PotionofGiantStrength",
+              "verified_on": "2026-11-28",
+              "scope": "Giant types, Strength values, rarities and duration/use threshold."
+            },
+            {
+              "url": "https://www.dndbeyond.com/sources/dnd/br-2024/magic-items#MagicItemRarity",
+              "verified_on": "2026-11-28",
+              "scope": "Rarity-based value guidelines; consumable half-value exception excludes Spell Scroll."
+            }
+          ]
+        },
+        {
+          "id": "open5e-srd-2024:srd-2024_potion-of-giant-strength:variant:fire",
+          "parent_item_id": "open5e-srd-2024:srd-2024_potion-of-giant-strength",
+          "name": "Potion of Giant Strength (Fire)",
+          "ruleset": "dnd-2024",
+          "rarity": "rare",
+          "magic_status": "magical",
+          "guide_value_cp": 200000,
+          "profile": {
+            "ability": "strength",
+            "mode": "set_minimum_effective_score",
+            "score": 25,
+            "duration": {
+              "value": 1,
+              "unit": "hour"
+            },
+            "exception": "Has no effect when the drinker’s Strength is already at least this score."
+          },
+          "source_variant_group": "fire",
+          "valuation_basis": "2024-rarity-consumable-guide",
+          "price_kind": "guide-estimate",
+          "source_refs": [
+            {
+              "url": "https://www.dndbeyond.com/sources/dnd/br-2024/magic-items-a-z#PotionofGiantStrength",
+              "verified_on": "2026-11-28",
+              "scope": "Giant types, Strength values, rarities and duration/use threshold."
+            },
+            {
+              "url": "https://www.dndbeyond.com/sources/dnd/br-2024/magic-items#MagicItemRarity",
+              "verified_on": "2026-11-28",
+              "scope": "Rarity-based value guidelines; consumable half-value exception excludes Spell Scroll."
+            }
+          ]
+        },
+        {
+          "id": "open5e-srd-2024:srd-2024_potion-of-giant-strength:variant:cloud",
+          "parent_item_id": "open5e-srd-2024:srd-2024_potion-of-giant-strength",
+          "name": "Potion of Giant Strength (Cloud)",
+          "ruleset": "dnd-2024",
+          "rarity": "very-rare",
+          "magic_status": "magical",
+          "guide_value_cp": 2000000,
+          "profile": {
+            "ability": "strength",
+            "mode": "set_minimum_effective_score",
+            "score": 27,
+            "duration": {
+              "value": 1,
+              "unit": "hour"
+            },
+            "exception": "Has no effect when the drinker’s Strength is already at least this score."
+          },
+          "source_variant_group": "cloud",
+          "valuation_basis": "2024-rarity-consumable-guide",
+          "price_kind": "guide-estimate",
+          "source_refs": [
+            {
+              "url": "https://www.dndbeyond.com/sources/dnd/br-2024/magic-items-a-z#PotionofGiantStrength",
+              "verified_on": "2026-11-28",
+              "scope": "Giant types, Strength values, rarities and duration/use threshold."
+            },
+            {
+              "url": "https://www.dndbeyond.com/sources/dnd/br-2024/magic-items#MagicItemRarity",
+              "verified_on": "2026-11-28",
+              "scope": "Rarity-based value guidelines; consumable half-value exception excludes Spell Scroll."
+            }
+          ]
+        },
+        {
+          "id": "open5e-srd-2024:srd-2024_potion-of-giant-strength:variant:storm",
+          "parent_item_id": "open5e-srd-2024:srd-2024_potion-of-giant-strength",
+          "name": "Potion of Giant Strength (Storm)",
+          "ruleset": "dnd-2024",
+          "rarity": "legendary",
+          "magic_status": "magical",
+          "guide_value_cp": 10000000,
+          "profile": {
+            "ability": "strength",
+            "mode": "set_minimum_effective_score",
+            "score": 29,
+            "duration": {
+              "value": 1,
+              "unit": "hour"
+            },
+            "exception": "Has no effect when the drinker’s Strength is already at least this score."
+          },
+          "source_variant_group": "storm",
+          "valuation_basis": "2024-rarity-consumable-guide",
+          "price_kind": "guide-estimate",
+          "source_refs": [
+            {
+              "url": "https://www.dndbeyond.com/sources/dnd/br-2024/magic-items-a-z#PotionofGiantStrength",
+              "verified_on": "2026-11-28",
+              "scope": "Giant types, Strength values, rarities and duration/use threshold."
+            },
+            {
+              "url": "https://www.dndbeyond.com/sources/dnd/br-2024/magic-items#MagicItemRarity",
+              "verified_on": "2026-11-28",
+              "scope": "Rarity-based value guidelines; consumable half-value exception excludes Spell Scroll."
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

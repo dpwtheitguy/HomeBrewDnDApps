@@ -1,0 +1,1739 @@
+{
+  "schema_version": 1,
+  "version": "Crafttable0.4.1/code7; companion0.4.385/code391",
+  "date": "2026-11-19",
+  "content_version": "2026-11-19.2",
+  "verdict": "approved",
+  "execution": "Three assigned subagents applied14 separately reported personality lenses in groups5+5+4. Fourteen independent humans/agents are not claimed. Original0.4.0 full reviews and final0.4.1 targeted rechecks are retained.",
+  "scope": {
+    "items": 149,
+    "recipes": 128,
+    "enhancement_routes": 51,
+    "offline_cards": 142,
+    "crafttable_shops": 10,
+    "feature_families": 13,
+    "explicit_dispositions": 182
+  },
+  "artifacts": [
+    {
+      "path": "outputs/kahns-crafttable-debug.apk",
+      "sha256": "1f19ac2de4891ed5928ef7d84b63d125f8823e5d5a6950085d5d9a01b52c2feb"
+    },
+    {
+      "path": "outputs/arms-and-equipment-guide-debug.apk",
+      "sha256": "97390c79a40d3472eff149212ce8d59cffdb887cfe6085b0222ebfe88907b5a7"
+    },
+    {
+      "path": "catalog/crafting/crafting.json",
+      "sha256": "4014bdc990d58431c19c8dd0ae6b388d53ce08fd1e316951a34e86966030962e"
+    },
+    {
+      "path": "apps/crafttable/reviews/panel-0.4.0/evidence/credits-320.png",
+      "sha256": "d7ffaf63d32f150d6f185f47d93aadcd3b2edfd2b9975bfd0b25f488ac37721f"
+    },
+    {
+      "path": "apps/crafttable/reviews/panel-0.4.0/evidence/firearm-320.png",
+      "sha256": "c14c3ff151a1677c2d9b94361b99684fcbc456364cd3147e54df6505b344eabf"
+    },
+    {
+      "path": "apps/crafttable/reviews/panel-0.4.0/evidence/results.json",
+      "sha256": "25686b2185ddad5a94d98ab0d79208dbd08575c1326e6076a25aafc394c618b2"
+    }
+  ],
+  "reviews": [
+    {
+      "personality": "Player",
+      "verdict": "passed_with_limits",
+      "reports": [
+        {
+          "path": "apps/crafttable/reviews/panel-0.4.0/rules/player.json",
+          "sha256": "62ade0afdd32428cbda10227e9f83128ff2e653c8c40722e4c00586fcc2c337d"
+        },
+        {
+          "path": "apps/crafttable/reviews/panel-0.4.0/rules/patch-recheck.json",
+          "sha256": "ee1a07ae26071b2ce2aeec337ea7f8df6d530b8e92d9916ab6a676673bc3eab8"
+        }
+      ],
+      "acceptance": {
+        "path": "apps/crafttable/reviews/panel-0.4.0/rules/patch-recheck.json",
+        "sha256": "ee1a07ae26071b2ce2aeec337ea7f8df6d530b8e92d9916ab6a676673bc3eab8",
+        "pointer": "/per_lens_verdicts/Player/verdict",
+        "value": "passed_with_limits"
+      },
+      "features": {
+        "discovery-filters": {
+          "status": "reviewed",
+          "reason": "Read renderRecipes/matchesRules/ingredientNames; recipe/category/tool/time and owned-only filtering. Existing regression tests cover All as view only. No new live Android interaction by this reviewer. Initial findings, where cited, were closed by the named patch recheck.",
+          "method": "One reviewer explicitly adopted this named lens; role reports are distinct perspectives, not a claim of five independent humans or live Android sessions."
+        },
+        "ingredient-item-cards": {
+          "status": "reviewed",
+          "reason": "Inspected142 packaged card keys and all13 finished BG3 card texts, plus +1 weapon/armor/Shield families. Confirmed actual Shield training omission. Initial findings, where cited, were closed by the named patch recheck.",
+          "method": "One reviewer explicitly adopted this named lens; role reports are distinct perspectives, not a claim of five independent humans or live Android sessions."
+        },
+        "workshop-setup": {
+          "status": "reviewed",
+          "reason": "Read renderSettings/settingsPatch and engine requirements. Missing requirements reject every affected source path; API confirmation tested by root, not independently here. Initial findings, where cited, were closed by the named patch recheck.",
+          "method": "One reviewer explicitly adopted this named lens; role reports are distinct perspectives, not a claim of five independent humans or live Android sessions."
+        },
+        "inventory-protection": {
+          "status": "reviewed",
+          "reason": "Isolated controls reject protected Longsword chassis. Read setQuantity/setProtected and reserved transfer checks; manual inventory edits are labeled in history. Initial findings, where cited, were closed by the named patch recheck.",
+          "method": "One reviewer explicitly adopted this named lens; role reports are distinct perspectives, not a claim of five independent humans or live Android sessions."
+        },
+        "recursive-crafting-rules": {
+          "status": "reviewed",
+          "reason": "Isolated controls completed all128 recipes from their installed raw dependency closure; all128 empty cases rejected without input-state mutation. Reviewed official crafting/tool/cost/time tables and pinned BG3 extraction/brew recipes. Initial findings, where cited, were closed by the named patch recheck.",
+          "method": "One reviewer explicitly adopted this named lens; role reports are distinct perspectives, not a claim of five independent humans or live Android sessions."
+        },
+        "plans-gathering": {
+          "status": "reviewed",
+          "reason": "Read planAll/craftSavedPlan and plan UI. Existing engine cases cover ordered reservations, no phantom ingredients, and substitutions; root provides separate Android evidence. Initial findings, where cited, were closed by the named patch recheck.",
+          "method": "One reviewer explicitly adopted this named lens; role reports are distinct perspectives, not a claim of five independent humans or live Android sessions."
+        },
+        "timed-projects": {
+          "status": "reviewed",
+          "reason": "All102 tabletop routes exercised to completion in isolated engine controls.51 enhancement routes also tested missing proficiency, no early award, and award-once. Read snapshot process UI and recipe-version retention. Initial findings, where cited, were closed by the named patch recheck.",
+          "method": "One reviewer explicitly adopted this named lens; role reports are distinct perspectives, not a claim of five independent humans or live Android sessions."
+        },
+        "regional-daily-shops": {
+          "status": "reviewed",
+          "reason": "Read geography AND rules-mode intersection, deterministic local-date stock and purchase keys. Existing regional UAT is historical evidence, not a new live persona action. Initial findings, where cited, were closed by the named patch recheck.",
+          "method": "One reviewer explicitly adopted this named lens; role reports are distinct perspectives, not a claim of five independent humans or live Android sessions."
+        },
+        "basket-pricing": {
+          "status": "reviewed",
+          "reason": "Read offer/quote/checkout price identity and fixed unit price function.31 existing engine tests include universal source-value pricing and all-or-nothing checkout. Initial findings, where cited, were closed by the named patch recheck.",
+          "method": "One reviewer explicitly adopted this named lens; role reports are distinct perspectives, not a claim of five independent humans or live Android sessions."
+        },
+        "history-undo": {
+          "status": "reviewed",
+          "reason": "Read latest-unchanged transaction gate, immutable snapshots and nonundoable transfers. Existing engine cases include correction accounting and archived-history protection. Initial findings, where cited, were closed by the named patch recheck.",
+          "method": "One reviewer explicitly adopted this named lens; role reports are distinct perspectives, not a claim of five independent humans or live Android sessions."
+        },
+        "save-restore-lifecycle": {
+          "status": "reviewed",
+          "reason": "Read migrate/validate, native expected-revision persistence and restore confirmation. No lifecycle device interaction assigned; code/test scope only, OS-lifecycle runtime remains unverified by this reviewer. Initial findings, where cited, were closed by the named patch recheck.",
+          "method": "One reviewer explicitly adopted this named lens; role reports are distinct perspectives, not a claim of five independent humans or live Android sessions."
+        },
+        "exchange-deep-links": {
+          "status": "reviewed",
+          "reason": "Read stable canonical-ID+ruleset transfer matching, supported-companion minimum check, debit/receipt/resend and receiving duplicate guards. No live native exchange performed by this reviewer. Initial findings, where cited, were closed by the named patch recheck.",
+          "method": "One reviewer explicitly adopted this named lens; role reports are distinct perspectives, not a claim of five independent humans or live Android sessions."
+        },
+        "about-sources-credits": {
+          "status": "reviewed",
+          "reason": "Inspected actual APK attribution payload and centralized credit rendering; per-item source links retained and no per-card licensing panel. Initial findings, where cited, were closed by the named patch recheck.",
+          "method": "One reviewer explicitly adopted this named lens; role reports are distinct perspectives, not a claim of five independent humans or live Android sessions."
+        }
+      },
+      "limitations": [
+        "No new live Android interaction assigned to this reviewer. Root Android checks are separate evidence.",
+        "Not every generic PHB rule is repeated on each card; source links and complete inherited family profiles remain relevant.",
+        "Rules Lawyer: no publisher PDF-bytes MD5 certification performed in this Crafttable review; cached-source hashes establish pinned identity, not publisher completeness.",
+        "Solo recipes only; assistant scaling, ammunition/wand enhancement families and every other possible tabletop craftable are outside this release."
+      ]
+    },
+    {
+      "personality": "DM",
+      "verdict": "passed_with_limits",
+      "reports": [
+        {
+          "path": "apps/crafttable/reviews/panel-0.4.0/rules/dm.json",
+          "sha256": "91e8b9b7f765450dfb4c0dbebdb101e326976158d143ea855349bf4946de71af"
+        },
+        {
+          "path": "apps/crafttable/reviews/panel-0.4.0/rules/patch-recheck.json",
+          "sha256": "ee1a07ae26071b2ce2aeec337ea7f8df6d530b8e92d9916ab6a676673bc3eab8"
+        }
+      ],
+      "acceptance": {
+        "path": "apps/crafttable/reviews/panel-0.4.0/rules/patch-recheck.json",
+        "sha256": "ee1a07ae26071b2ce2aeec337ea7f8df6d530b8e92d9916ab6a676673bc3eab8",
+        "pointer": "/per_lens_verdicts/DM/verdict",
+        "value": "passed_with_limits"
+      },
+      "features": {
+        "discovery-filters": {
+          "status": "reviewed",
+          "reason": "Read renderRecipes/matchesRules/ingredientNames; recipe/category/tool/time and owned-only filtering. Existing regression tests cover All as view only. No new live Android interaction by this reviewer. Initial findings, where cited, were closed by the named patch recheck.",
+          "method": "One reviewer explicitly adopted this named lens; role reports are distinct perspectives, not a claim of five independent humans or live Android sessions."
+        },
+        "ingredient-item-cards": {
+          "status": "reviewed",
+          "reason": "Inspected142 packaged card keys and all13 finished BG3 card texts, plus +1 weapon/armor/Shield families. Confirmed actual Shield training omission. Initial findings, where cited, were closed by the named patch recheck.",
+          "method": "One reviewer explicitly adopted this named lens; role reports are distinct perspectives, not a claim of five independent humans or live Android sessions."
+        },
+        "workshop-setup": {
+          "status": "reviewed",
+          "reason": "Read renderSettings/settingsPatch and engine requirements. Missing requirements reject every affected source path; API confirmation tested by root, not independently here. Initial findings, where cited, were closed by the named patch recheck.",
+          "method": "One reviewer explicitly adopted this named lens; role reports are distinct perspectives, not a claim of five independent humans or live Android sessions."
+        },
+        "inventory-protection": {
+          "status": "reviewed",
+          "reason": "Isolated controls reject protected Longsword chassis. Read setQuantity/setProtected and reserved transfer checks; manual inventory edits are labeled in history. Initial findings, where cited, were closed by the named patch recheck.",
+          "method": "One reviewer explicitly adopted this named lens; role reports are distinct perspectives, not a claim of five independent humans or live Android sessions."
+        },
+        "recursive-crafting-rules": {
+          "status": "reviewed",
+          "reason": "Isolated controls completed all128 recipes from their installed raw dependency closure; all128 empty cases rejected without input-state mutation. Reviewed official crafting/tool/cost/time tables and pinned BG3 extraction/brew recipes. Initial findings, where cited, were closed by the named patch recheck.",
+          "method": "One reviewer explicitly adopted this named lens; role reports are distinct perspectives, not a claim of five independent humans or live Android sessions."
+        },
+        "plans-gathering": {
+          "status": "reviewed",
+          "reason": "Read planAll/craftSavedPlan and plan UI. Existing engine cases cover ordered reservations, no phantom ingredients, and substitutions; root provides separate Android evidence. Initial findings, where cited, were closed by the named patch recheck.",
+          "method": "One reviewer explicitly adopted this named lens; role reports are distinct perspectives, not a claim of five independent humans or live Android sessions."
+        },
+        "timed-projects": {
+          "status": "reviewed",
+          "reason": "All102 tabletop routes exercised to completion in isolated engine controls.51 enhancement routes also tested missing proficiency, no early award, and award-once. Read snapshot process UI and recipe-version retention. Initial findings, where cited, were closed by the named patch recheck.",
+          "method": "One reviewer explicitly adopted this named lens; role reports are distinct perspectives, not a claim of five independent humans or live Android sessions."
+        },
+        "regional-daily-shops": {
+          "status": "reviewed",
+          "reason": "Read geography AND rules-mode intersection, deterministic local-date stock and purchase keys. Existing regional UAT is historical evidence, not a new live persona action. Initial findings, where cited, were closed by the named patch recheck.",
+          "method": "One reviewer explicitly adopted this named lens; role reports are distinct perspectives, not a claim of five independent humans or live Android sessions."
+        },
+        "basket-pricing": {
+          "status": "reviewed",
+          "reason": "Read offer/quote/checkout price identity and fixed unit price function.31 existing engine tests include universal source-value pricing and all-or-nothing checkout. Initial findings, where cited, were closed by the named patch recheck.",
+          "method": "One reviewer explicitly adopted this named lens; role reports are distinct perspectives, not a claim of five independent humans or live Android sessions."
+        },
+        "history-undo": {
+          "status": "reviewed",
+          "reason": "Read latest-unchanged transaction gate, immutable snapshots and nonundoable transfers. Existing engine cases include correction accounting and archived-history protection. Initial findings, where cited, were closed by the named patch recheck.",
+          "method": "One reviewer explicitly adopted this named lens; role reports are distinct perspectives, not a claim of five independent humans or live Android sessions."
+        },
+        "save-restore-lifecycle": {
+          "status": "reviewed",
+          "reason": "Read migrate/validate, native expected-revision persistence and restore confirmation. No lifecycle device interaction assigned; code/test scope only, OS-lifecycle runtime remains unverified by this reviewer. Initial findings, where cited, were closed by the named patch recheck.",
+          "method": "One reviewer explicitly adopted this named lens; role reports are distinct perspectives, not a claim of five independent humans or live Android sessions."
+        },
+        "exchange-deep-links": {
+          "status": "reviewed",
+          "reason": "Read stable canonical-ID+ruleset transfer matching, supported-companion minimum check, debit/receipt/resend and receiving duplicate guards. No live native exchange performed by this reviewer. Initial findings, where cited, were closed by the named patch recheck.",
+          "method": "One reviewer explicitly adopted this named lens; role reports are distinct perspectives, not a claim of five independent humans or live Android sessions."
+        },
+        "about-sources-credits": {
+          "status": "reviewed",
+          "reason": "Inspected actual APK attribution payload and centralized credit rendering; per-item source links retained and no per-card licensing panel. Initial findings, where cited, were closed by the named patch recheck.",
+          "method": "One reviewer explicitly adopted this named lens; role reports are distinct perspectives, not a claim of five independent humans or live Android sessions."
+        }
+      },
+      "limitations": [
+        "No new live Android interaction assigned to this reviewer. Root Android checks are separate evidence.",
+        "Not every generic PHB rule is repeated on each card; source links and complete inherited family profiles remain relevant.",
+        "Rules Lawyer: no publisher PDF-bytes MD5 certification performed in this Crafttable review; cached-source hashes establish pinned identity, not publisher completeness.",
+        "Solo recipes only; assistant scaling, ammunition/wand enhancement families and every other possible tabletop craftable are outside this release."
+      ]
+    },
+    {
+      "personality": "Rules Lawyer",
+      "verdict": "passed_with_limits",
+      "reports": [
+        {
+          "path": "apps/crafttable/reviews/panel-0.4.0/rules/rules-lawyer.json",
+          "sha256": "fb7514342094fb47820645e2e4cdd43eb8fc7011622c8aeb20dbfa3baddd51c4"
+        },
+        {
+          "path": "apps/crafttable/reviews/panel-0.4.0/rules/patch-recheck.json",
+          "sha256": "ee1a07ae26071b2ce2aeec337ea7f8df6d530b8e92d9916ab6a676673bc3eab8"
+        }
+      ],
+      "acceptance": {
+        "path": "apps/crafttable/reviews/panel-0.4.0/rules/patch-recheck.json",
+        "sha256": "ee1a07ae26071b2ce2aeec337ea7f8df6d530b8e92d9916ab6a676673bc3eab8",
+        "pointer": "/per_lens_verdicts/Rules Lawyer/verdict",
+        "value": "passed_with_limits"
+      },
+      "features": {
+        "discovery-filters": {
+          "status": "reviewed",
+          "reason": "Read renderRecipes/matchesRules/ingredientNames; recipe/category/tool/time and owned-only filtering. Existing regression tests cover All as view only. No new live Android interaction by this reviewer. Initial findings, where cited, were closed by the named patch recheck.",
+          "method": "One reviewer explicitly adopted this named lens; role reports are distinct perspectives, not a claim of five independent humans or live Android sessions."
+        },
+        "ingredient-item-cards": {
+          "status": "reviewed",
+          "reason": "Inspected142 packaged card keys and all13 finished BG3 card texts, plus +1 weapon/armor/Shield families. Confirmed actual Shield training omission. Initial findings, where cited, were closed by the named patch recheck.",
+          "method": "One reviewer explicitly adopted this named lens; role reports are distinct perspectives, not a claim of five independent humans or live Android sessions."
+        },
+        "workshop-setup": {
+          "status": "reviewed",
+          "reason": "Read renderSettings/settingsPatch and engine requirements. Missing requirements reject every affected source path; API confirmation tested by root, not independently here. Initial findings, where cited, were closed by the named patch recheck.",
+          "method": "One reviewer explicitly adopted this named lens; role reports are distinct perspectives, not a claim of five independent humans or live Android sessions."
+        },
+        "inventory-protection": {
+          "status": "reviewed",
+          "reason": "Isolated controls reject protected Longsword chassis. Read setQuantity/setProtected and reserved transfer checks; manual inventory edits are labeled in history. Initial findings, where cited, were closed by the named patch recheck.",
+          "method": "One reviewer explicitly adopted this named lens; role reports are distinct perspectives, not a claim of five independent humans or live Android sessions."
+        },
+        "recursive-crafting-rules": {
+          "status": "reviewed",
+          "reason": "Isolated controls completed all128 recipes from their installed raw dependency closure; all128 empty cases rejected without input-state mutation. Reviewed official crafting/tool/cost/time tables and pinned BG3 extraction/brew recipes. Initial findings, where cited, were closed by the named patch recheck.",
+          "method": "One reviewer explicitly adopted this named lens; role reports are distinct perspectives, not a claim of five independent humans or live Android sessions."
+        },
+        "plans-gathering": {
+          "status": "reviewed",
+          "reason": "Read planAll/craftSavedPlan and plan UI. Existing engine cases cover ordered reservations, no phantom ingredients, and substitutions; root provides separate Android evidence. Initial findings, where cited, were closed by the named patch recheck.",
+          "method": "One reviewer explicitly adopted this named lens; role reports are distinct perspectives, not a claim of five independent humans or live Android sessions."
+        },
+        "timed-projects": {
+          "status": "reviewed",
+          "reason": "All102 tabletop routes exercised to completion in isolated engine controls.51 enhancement routes also tested missing proficiency, no early award, and award-once. Read snapshot process UI and recipe-version retention. Initial findings, where cited, were closed by the named patch recheck.",
+          "method": "One reviewer explicitly adopted this named lens; role reports are distinct perspectives, not a claim of five independent humans or live Android sessions."
+        },
+        "regional-daily-shops": {
+          "status": "reviewed",
+          "reason": "Read geography AND rules-mode intersection, deterministic local-date stock and purchase keys. Existing regional UAT is historical evidence, not a new live persona action. Initial findings, where cited, were closed by the named patch recheck.",
+          "method": "One reviewer explicitly adopted this named lens; role reports are distinct perspectives, not a claim of five independent humans or live Android sessions."
+        },
+        "basket-pricing": {
+          "status": "reviewed",
+          "reason": "Read offer/quote/checkout price identity and fixed unit price function.31 existing engine tests include universal source-value pricing and all-or-nothing checkout. Initial findings, where cited, were closed by the named patch recheck.",
+          "method": "One reviewer explicitly adopted this named lens; role reports are distinct perspectives, not a claim of five independent humans or live Android sessions."
+        },
+        "history-undo": {
+          "status": "reviewed",
+          "reason": "Read latest-unchanged transaction gate, immutable snapshots and nonundoable transfers. Existing engine cases include correction accounting and archived-history protection. Initial findings, where cited, were closed by the named patch recheck.",
+          "method": "One reviewer explicitly adopted this named lens; role reports are distinct perspectives, not a claim of five independent humans or live Android sessions."
+        },
+        "save-restore-lifecycle": {
+          "status": "reviewed",
+          "reason": "Read migrate/validate, native expected-revision persistence and restore confirmation. No lifecycle device interaction assigned; code/test scope only, OS-lifecycle runtime remains unverified by this reviewer. Initial findings, where cited, were closed by the named patch recheck.",
+          "method": "One reviewer explicitly adopted this named lens; role reports are distinct perspectives, not a claim of five independent humans or live Android sessions."
+        },
+        "exchange-deep-links": {
+          "status": "reviewed",
+          "reason": "Read stable canonical-ID+ruleset transfer matching, supported-companion minimum check, debit/receipt/resend and receiving duplicate guards. No live native exchange performed by this reviewer. Initial findings, where cited, were closed by the named patch recheck.",
+          "method": "One reviewer explicitly adopted this named lens; role reports are distinct perspectives, not a claim of five independent humans or live Android sessions."
+        },
+        "about-sources-credits": {
+          "status": "reviewed",
+          "reason": "Inspected actual APK attribution payload and centralized credit rendering; per-item source links retained and no per-card licensing panel. Initial findings, where cited, were closed by the named patch recheck.",
+          "method": "One reviewer explicitly adopted this named lens; role reports are distinct perspectives, not a claim of five independent humans or live Android sessions."
+        }
+      },
+      "limitations": [
+        "No new live Android interaction assigned to this reviewer. Root Android checks are separate evidence.",
+        "Not every generic PHB rule is repeated on each card; source links and complete inherited family profiles remain relevant.",
+        "Rules Lawyer: no publisher PDF-bytes MD5 certification performed in this Crafttable review; cached-source hashes establish pinned identity, not publisher completeness.",
+        "Solo recipes only; assistant scaling, ammunition/wand enhancement families and every other possible tabletop craftable are outside this release."
+      ]
+    },
+    {
+      "personality": "BG3 Tabletop Enthusiast",
+      "verdict": "passed_with_limits",
+      "reports": [
+        {
+          "path": "apps/crafttable/reviews/panel-0.4.0/rules/bg3-tabletop-enthusiast.json",
+          "sha256": "447b2a6d5459d40ae475a5b1ef2f86b8936db1a1ab715d852744b6c87035d170"
+        },
+        {
+          "path": "apps/crafttable/reviews/panel-0.4.0/rules/patch-recheck.json",
+          "sha256": "ee1a07ae26071b2ce2aeec337ea7f8df6d530b8e92d9916ab6a676673bc3eab8"
+        }
+      ],
+      "acceptance": {
+        "path": "apps/crafttable/reviews/panel-0.4.0/rules/patch-recheck.json",
+        "sha256": "ee1a07ae26071b2ce2aeec337ea7f8df6d530b8e92d9916ab6a676673bc3eab8",
+        "pointer": "/per_lens_verdicts/BG3 Tabletop Enthusiast/verdict",
+        "value": "passed_with_limits"
+      },
+      "features": {
+        "discovery-filters": {
+          "status": "reviewed",
+          "reason": "Read renderRecipes/matchesRules/ingredientNames; recipe/category/tool/time and owned-only filtering. Existing regression tests cover All as view only. No new live Android interaction by this reviewer. Initial findings, where cited, were closed by the named patch recheck.",
+          "method": "One reviewer explicitly adopted this named lens; role reports are distinct perspectives, not a claim of five independent humans or live Android sessions."
+        },
+        "ingredient-item-cards": {
+          "status": "reviewed",
+          "reason": "Inspected142 packaged card keys and all13 finished BG3 card texts, plus +1 weapon/armor/Shield families. Confirmed actual Shield training omission. Initial findings, where cited, were closed by the named patch recheck.",
+          "method": "One reviewer explicitly adopted this named lens; role reports are distinct perspectives, not a claim of five independent humans or live Android sessions."
+        },
+        "workshop-setup": {
+          "status": "reviewed",
+          "reason": "Read renderSettings/settingsPatch and engine requirements. Missing requirements reject every affected source path; API confirmation tested by root, not independently here. Initial findings, where cited, were closed by the named patch recheck.",
+          "method": "One reviewer explicitly adopted this named lens; role reports are distinct perspectives, not a claim of five independent humans or live Android sessions."
+        },
+        "inventory-protection": {
+          "status": "reviewed",
+          "reason": "Isolated controls reject protected Longsword chassis. Read setQuantity/setProtected and reserved transfer checks; manual inventory edits are labeled in history. Initial findings, where cited, were closed by the named patch recheck.",
+          "method": "One reviewer explicitly adopted this named lens; role reports are distinct perspectives, not a claim of five independent humans or live Android sessions."
+        },
+        "recursive-crafting-rules": {
+          "status": "reviewed",
+          "reason": "Isolated controls completed all128 recipes from their installed raw dependency closure; all128 empty cases rejected without input-state mutation. Reviewed official crafting/tool/cost/time tables and pinned BG3 extraction/brew recipes. Initial findings, where cited, were closed by the named patch recheck.",
+          "method": "One reviewer explicitly adopted this named lens; role reports are distinct perspectives, not a claim of five independent humans or live Android sessions."
+        },
+        "plans-gathering": {
+          "status": "reviewed",
+          "reason": "Read planAll/craftSavedPlan and plan UI. Existing engine cases cover ordered reservations, no phantom ingredients, and substitutions; root provides separate Android evidence. Initial findings, where cited, were closed by the named patch recheck.",
+          "method": "One reviewer explicitly adopted this named lens; role reports are distinct perspectives, not a claim of five independent humans or live Android sessions."
+        },
+        "timed-projects": {
+          "status": "reviewed",
+          "reason": "All102 tabletop routes exercised to completion in isolated engine controls.51 enhancement routes also tested missing proficiency, no early award, and award-once. Read snapshot process UI and recipe-version retention. Initial findings, where cited, were closed by the named patch recheck.",
+          "method": "One reviewer explicitly adopted this named lens; role reports are distinct perspectives, not a claim of five independent humans or live Android sessions."
+        },
+        "regional-daily-shops": {
+          "status": "reviewed",
+          "reason": "Read geography AND rules-mode intersection, deterministic local-date stock and purchase keys. Existing regional UAT is historical evidence, not a new live persona action. Initial findings, where cited, were closed by the named patch recheck.",
+          "method": "One reviewer explicitly adopted this named lens; role reports are distinct perspectives, not a claim of five independent humans or live Android sessions."
+        },
+        "basket-pricing": {
+          "status": "reviewed",
+          "reason": "Read offer/quote/checkout price identity and fixed unit price function.31 existing engine tests include universal source-value pricing and all-or-nothing checkout. Initial findings, where cited, were closed by the named patch recheck.",
+          "method": "One reviewer explicitly adopted this named lens; role reports are distinct perspectives, not a claim of five independent humans or live Android sessions."
+        },
+        "history-undo": {
+          "status": "reviewed",
+          "reason": "Read latest-unchanged transaction gate, immutable snapshots and nonundoable transfers. Existing engine cases include correction accounting and archived-history protection. Initial findings, where cited, were closed by the named patch recheck.",
+          "method": "One reviewer explicitly adopted this named lens; role reports are distinct perspectives, not a claim of five independent humans or live Android sessions."
+        },
+        "save-restore-lifecycle": {
+          "status": "reviewed",
+          "reason": "Read migrate/validate, native expected-revision persistence and restore confirmation. No lifecycle device interaction assigned; code/test scope only, OS-lifecycle runtime remains unverified by this reviewer. Initial findings, where cited, were closed by the named patch recheck.",
+          "method": "One reviewer explicitly adopted this named lens; role reports are distinct perspectives, not a claim of five independent humans or live Android sessions."
+        },
+        "exchange-deep-links": {
+          "status": "reviewed",
+          "reason": "Read stable canonical-ID+ruleset transfer matching, supported-companion minimum check, debit/receipt/resend and receiving duplicate guards. No live native exchange performed by this reviewer. Initial findings, where cited, were closed by the named patch recheck.",
+          "method": "One reviewer explicitly adopted this named lens; role reports are distinct perspectives, not a claim of five independent humans or live Android sessions."
+        },
+        "about-sources-credits": {
+          "status": "reviewed",
+          "reason": "Inspected actual APK attribution payload and centralized credit rendering; per-item source links retained and no per-card licensing panel. Initial findings, where cited, were closed by the named patch recheck.",
+          "method": "One reviewer explicitly adopted this named lens; role reports are distinct perspectives, not a claim of five independent humans or live Android sessions."
+        }
+      },
+      "limitations": [
+        "No new live Android interaction assigned to this reviewer. Root Android checks are separate evidence.",
+        "Not every generic PHB rule is repeated on each card; source links and complete inherited family profiles remain relevant.",
+        "Rules Lawyer: no publisher PDF-bytes MD5 certification performed in this Crafttable review; cached-source hashes establish pinned identity, not publisher completeness.",
+        "Solo recipes only; assistant scaling, ammunition/wand enhancement families and every other possible tabletop craftable are outside this release."
+      ]
+    },
+    {
+      "personality": "D&D 2024 Purist",
+      "verdict": "passed_with_limits",
+      "reports": [
+        {
+          "path": "apps/crafttable/reviews/panel-0.4.0/rules/dnd2024-purist.json",
+          "sha256": "39a3fc9559614e8009954dedaa03777d4ed4ba5f2c9e65c283e598e147b1813f"
+        },
+        {
+          "path": "apps/crafttable/reviews/panel-0.4.0/rules/patch-recheck.json",
+          "sha256": "ee1a07ae26071b2ce2aeec337ea7f8df6d530b8e92d9916ab6a676673bc3eab8"
+        }
+      ],
+      "acceptance": {
+        "path": "apps/crafttable/reviews/panel-0.4.0/rules/patch-recheck.json",
+        "sha256": "ee1a07ae26071b2ce2aeec337ea7f8df6d530b8e92d9916ab6a676673bc3eab8",
+        "pointer": "/per_lens_verdicts/D&D 2024 Purist/verdict",
+        "value": "passed_with_limits"
+      },
+      "features": {
+        "discovery-filters": {
+          "status": "reviewed",
+          "reason": "Read renderRecipes/matchesRules/ingredientNames; recipe/category/tool/time and owned-only filtering. Existing regression tests cover All as view only. No new live Android interaction by this reviewer. Initial findings, where cited, were closed by the named patch recheck.",
+          "method": "One reviewer explicitly adopted this named lens; role reports are distinct perspectives, not a claim of five independent humans or live Android sessions."
+        },
+        "ingredient-item-cards": {
+          "status": "reviewed",
+          "reason": "Inspected142 packaged card keys and all13 finished BG3 card texts, plus +1 weapon/armor/Shield families. Confirmed actual Shield training omission. Initial findings, where cited, were closed by the named patch recheck.",
+          "method": "One reviewer explicitly adopted this named lens; role reports are distinct perspectives, not a claim of five independent humans or live Android sessions."
+        },
+        "workshop-setup": {
+          "status": "reviewed",
+          "reason": "Read renderSettings/settingsPatch and engine requirements. Missing requirements reject every affected source path; API confirmation tested by root, not independently here. Initial findings, where cited, were closed by the named patch recheck.",
+          "method": "One reviewer explicitly adopted this named lens; role reports are distinct perspectives, not a claim of five independent humans or live Android sessions."
+        },
+        "inventory-protection": {
+          "status": "reviewed",
+          "reason": "Isolated controls reject protected Longsword chassis. Read setQuantity/setProtected and reserved transfer checks; manual inventory edits are labeled in history. Initial findings, where cited, were closed by the named patch recheck.",
+          "method": "One reviewer explicitly adopted this named lens; role reports are distinct perspectives, not a claim of five independent humans or live Android sessions."
+        },
+        "recursive-crafting-rules": {
+          "status": "reviewed",
+          "reason": "Isolated controls completed all128 recipes from their installed raw dependency closure; all128 empty cases rejected without input-state mutation. Reviewed official crafting/tool/cost/time tables and pinned BG3 extraction/brew recipes. Initial findings, where cited, were closed by the named patch recheck.",
+          "method": "One reviewer explicitly adopted this named lens; role reports are distinct perspectives, not a claim of five independent humans or live Android sessions."
+        },
+        "plans-gathering": {
+          "status": "reviewed",
+          "reason": "Read planAll/craftSavedPlan and plan UI. Existing engine cases cover ordered reservations, no phantom ingredients, and substitutions; root provides separate Android evidence. Initial findings, where cited, were closed by the named patch recheck.",
+          "method": "One reviewer explicitly adopted this named lens; role reports are distinct perspectives, not a claim of five independent humans or live Android sessions."
+        },
+        "timed-projects": {
+          "status": "reviewed",
+          "reason": "All102 tabletop routes exercised to completion in isolated engine controls.51 enhancement routes also tested missing proficiency, no early award, and award-once. Read snapshot process UI and recipe-version retention. Initial findings, where cited, were closed by the named patch recheck.",
+          "method": "One reviewer explicitly adopted this named lens; role reports are distinct perspectives, not a claim of five independent humans or live Android sessions."
+        },
+        "regional-daily-shops": {
+          "status": "reviewed",
+          "reason": "Read geography AND rules-mode intersection, deterministic local-date stock and purchase keys. Existing regional UAT is historical evidence, not a new live persona action. Initial findings, where cited, were closed by the named patch recheck.",
+          "method": "One reviewer explicitly adopted this named lens; role reports are distinct perspectives, not a claim of five independent humans or live Android sessions."
+        },
+        "basket-pricing": {
+          "status": "reviewed",
+          "reason": "Read offer/quote/checkout price identity and fixed unit price function.31 existing engine tests include universal source-value pricing and all-or-nothing checkout. Initial findings, where cited, were closed by the named patch recheck.",
+          "method": "One reviewer explicitly adopted this named lens; role reports are distinct perspectives, not a claim of five independent humans or live Android sessions."
+        },
+        "history-undo": {
+          "status": "reviewed",
+          "reason": "Read latest-unchanged transaction gate, immutable snapshots and nonundoable transfers. Existing engine cases include correction accounting and archived-history protection. Initial findings, where cited, were closed by the named patch recheck.",
+          "method": "One reviewer explicitly adopted this named lens; role reports are distinct perspectives, not a claim of five independent humans or live Android sessions."
+        },
+        "save-restore-lifecycle": {
+          "status": "reviewed",
+          "reason": "Read migrate/validate, native expected-revision persistence and restore confirmation. No lifecycle device interaction assigned; code/test scope only, OS-lifecycle runtime remains unverified by this reviewer. Initial findings, where cited, were closed by the named patch recheck.",
+          "method": "One reviewer explicitly adopted this named lens; role reports are distinct perspectives, not a claim of five independent humans or live Android sessions."
+        },
+        "exchange-deep-links": {
+          "status": "reviewed",
+          "reason": "Read stable canonical-ID+ruleset transfer matching, supported-companion minimum check, debit/receipt/resend and receiving duplicate guards. No live native exchange performed by this reviewer. Initial findings, where cited, were closed by the named patch recheck.",
+          "method": "One reviewer explicitly adopted this named lens; role reports are distinct perspectives, not a claim of five independent humans or live Android sessions."
+        },
+        "about-sources-credits": {
+          "status": "reviewed",
+          "reason": "Inspected actual APK attribution payload and centralized credit rendering; per-item source links retained and no per-card licensing panel. Initial findings, where cited, were closed by the named patch recheck.",
+          "method": "One reviewer explicitly adopted this named lens; role reports are distinct perspectives, not a claim of five independent humans or live Android sessions."
+        }
+      },
+      "limitations": [
+        "No new live Android interaction assigned to this reviewer. Root Android checks are separate evidence.",
+        "Not every generic PHB rule is repeated on each card; source links and complete inherited family profiles remain relevant.",
+        "Rules Lawyer: no publisher PDF-bytes MD5 certification performed in this Crafttable review; cached-source hashes establish pinned identity, not publisher completeness.",
+        "Solo recipes only; assistant scaling, ammunition/wand enhancement families and every other possible tabletop craftable are outside this release."
+      ]
+    },
+    {
+      "personality": "Database Admin",
+      "verdict": "passed_with_limits",
+      "reports": [
+        {
+          "path": "apps/crafttable/reviews/panel-0.4.0/integrity/database-admin.json",
+          "sha256": "c05b5cf77383ccb64ab22ccd09b60eeca4c1f27ccbcc134b1234993b1be9441f"
+        },
+        {
+          "path": "apps/crafttable/reviews/panel-0.4.0/integrity/patch-recheck.json",
+          "sha256": "26a73d63b1f8c60c53d7945fd40f64b73164a157799ead45ccd45de86fc021a0"
+        }
+      ],
+      "acceptance": {
+        "path": "apps/crafttable/reviews/panel-0.4.0/integrity/patch-recheck.json",
+        "sha256": "26a73d63b1f8c60c53d7945fd40f64b73164a157799ead45ccd45de86fc021a0",
+        "pointer": "/reviewers/0/verdict",
+        "value": "passed-for-stated-reviewed-scope"
+      },
+      "features": {
+        "discovery-filters": {
+          "status": "reviewed",
+          "reason": "Rules filter is a view; recipes retain source/ruleset identity. Ready discovery calls the same engine plan used at start. Initial findings, where cited, were closed by the named patch recheck.",
+          "method": "code-inspection"
+        },
+        "ingredient-item-cards": {
+          "status": "reviewed",
+          "reason": "149 item records, 142 mapped offline cards, unique canonical mappings; detailed source fidelity belongs to rules reviewers. Initial findings, where cited, were closed by the named patch recheck.",
+          "method": "packaged-asset-inspection"
+        },
+        "workshop-setup": {
+          "status": "reviewed",
+          "reason": "Proficiency vocabulary and saved settings validated. Native CAS and UI draft conflict/failure handling inspected, not executed on device by this reviewer. Initial findings, where cited, were closed by the named patch recheck.",
+          "method": "code-inspection-and-isolated-fixtures"
+        },
+        "inventory-protection": {
+          "status": "reviewed",
+          "reason": "Existing regression suite proves named/family protection. Positive exact-input crafting and negative unready cases for all128 recipes preserve input fixtures. Initial findings, where cited, were closed by the named patch recheck.",
+          "method": "isolated-engine-runtime"
+        },
+        "recursive-crafting-rules": {
+          "status": "reviewed",
+          "reason": "31 existing regressions plus full128 exact-input routes, all51 enchantment routes, negative controls and no cross-ruleset transfers executed. Initial findings, where cited, were closed by the named patch recheck.",
+          "method": "isolated-engine-runtime"
+        },
+        "plans-gathering": {
+          "status": "reviewed",
+          "reason": "Ordered partial reservations, protected stock and two competing goals covered in existing tests. Every +1 saved plan blocks an unsaved competing craft, then consumes exactly one chassis when started. Initial findings, where cited, were closed by the named patch recheck.",
+          "method": "isolated-engine-runtime-and-code-inspection"
+        },
+        "timed-projects": {
+          "status": "reviewed",
+          "reason": "All51 enhancements award once after full required hours. Isolated version2 longsword change from80hours/1output to1hour/9outputs retains original80hours/1output. Initial findings, where cited, were closed by the named patch recheck.",
+          "method": "isolated-engine-runtime"
+        },
+        "regional-daily-shops": {
+          "status": "reviewed",
+          "reason": "Ten date-stock functions repeat exactly across intervening dates, date-keyed receipts remain stable. Region AND ruleset filtering and location guard inspected; no device interaction here. Initial findings, where cited, were closed by the named patch recheck.",
+          "method": "isolated-engine-runtime-and-code-inspection"
+        },
+        "basket-pricing": {
+          "status": "reviewed",
+          "reason": "All200 offers for2026-11-19: quote equals debit, owned quantity increments, depleted-stock rejection preserves state, undo restores purse and receipts. Universal price matrix checked in existing tests. Initial findings, where cited, were closed by the named patch recheck.",
+          "method": "isolated-engine-runtime"
+        },
+        "history-undo": {
+          "status": "reviewed",
+          "reason": "Existing long120-project fixture402235characters, archived events reject undo, dependent transactions block reversal, receipts survive compaction; all200 dated-offer reversals tested. Initial findings, where cited, were closed by the named patch recheck.",
+          "method": "isolated-engine-runtime"
+        },
+        "save-restore-lifecycle": {
+          "status": "reviewed",
+          "reason": "Malformed maps/unknown IDs rejected; JSON roundtrip and changed active terms tested. Native save CAS, transport durability and error preservation inspected; no physical/process-death test performed by this reviewer. Initial findings, where cited, were closed by the named patch recheck.",
+          "method": "isolated-engine-runtime-and-code-inspection"
+        },
+        "exchange-deep-links": {
+          "status": "reviewed",
+          "reason": "All142 mappings sent and returned through engine with duplicate/wrong-ruleset rejections. Native persisted outbox-before-dispatch and inventory-before-ack read; cold/warm Android intent execution not exercised here. Initial findings, where cited, were closed by the named patch recheck.",
+          "method": "isolated-engine-runtime-and-code-inspection"
+        },
+        "about-sources-credits": {
+          "status": "reviewed",
+          "reason": "Source links and centralized credits inspected as data/host contracts. Artistic attribution completeness and visual presentation deferred to specialist reviewers. Initial findings, where cited, were closed by the named patch recheck.",
+          "method": "code-inspection-and-packaged-asset-inspection"
+        }
+      },
+      "limitations": [
+        "No live emulator, physical tablet, user-save mutation, native process-death injection or UI screenshot operation performed by this reviewer.",
+        "Financial/runtime tests do not prove complete rules-source fidelity or rendered accessibility.",
+        "Concurrent root patch changed content to2026-11-19.2 during review; original packaged assets intentionally retain the0.4.0/.1 baseline. Final patch requires correspondence recheck."
+      ]
+    },
+    {
+      "personality": "Exploit Hunter",
+      "verdict": "passed_with_limits",
+      "reports": [
+        {
+          "path": "apps/crafttable/reviews/panel-0.4.0/integrity/exploit-hunter.json",
+          "sha256": "c53f43407042a30abfd4e646e77a4167fa50f9d2fd57241c235b2ea22bf32fba"
+        },
+        {
+          "path": "apps/crafttable/reviews/panel-0.4.0/integrity/patch-recheck.json",
+          "sha256": "26a73d63b1f8c60c53d7945fd40f64b73164a157799ead45ccd45de86fc021a0"
+        }
+      ],
+      "acceptance": {
+        "path": "apps/crafttable/reviews/panel-0.4.0/integrity/patch-recheck.json",
+        "sha256": "26a73d63b1f8c60c53d7945fd40f64b73164a157799ead45ccd45de86fc021a0",
+        "pointer": "/reviewers/1/verdict",
+        "value": "passed-for-stated-reviewed-scope"
+      },
+      "features": {
+        "discovery-filters": {
+          "status": "reviewed",
+          "reason": "Rules filter is a view; recipes retain source/ruleset identity. Ready discovery calls the same engine plan used at start. Initial findings, where cited, were closed by the named patch recheck.",
+          "method": "code-inspection"
+        },
+        "ingredient-item-cards": {
+          "status": "reviewed",
+          "reason": "149 item records, 142 mapped offline cards, unique canonical mappings; detailed source fidelity belongs to rules reviewers. Initial findings, where cited, were closed by the named patch recheck.",
+          "method": "packaged-asset-inspection"
+        },
+        "workshop-setup": {
+          "status": "reviewed",
+          "reason": "Proficiency vocabulary and saved settings validated. Native CAS and UI draft conflict/failure handling inspected, not executed on device by this reviewer. Initial findings, where cited, were closed by the named patch recheck.",
+          "method": "code-inspection-and-isolated-fixtures"
+        },
+        "inventory-protection": {
+          "status": "reviewed",
+          "reason": "Existing regression suite proves named/family protection. Positive exact-input crafting and negative unready cases for all128 recipes preserve input fixtures. Initial findings, where cited, were closed by the named patch recheck.",
+          "method": "isolated-engine-runtime"
+        },
+        "recursive-crafting-rules": {
+          "status": "reviewed",
+          "reason": "31 existing regressions plus full128 exact-input routes, all51 enchantment routes, negative controls and no cross-ruleset transfers executed. Initial findings, where cited, were closed by the named patch recheck.",
+          "method": "isolated-engine-runtime"
+        },
+        "plans-gathering": {
+          "status": "reviewed",
+          "reason": "Ordered partial reservations, protected stock and two competing goals covered in existing tests. Every +1 saved plan blocks an unsaved competing craft, then consumes exactly one chassis when started. Initial findings, where cited, were closed by the named patch recheck.",
+          "method": "isolated-engine-runtime-and-code-inspection"
+        },
+        "timed-projects": {
+          "status": "reviewed",
+          "reason": "All51 enhancements award once after full required hours. Isolated version2 longsword change from80hours/1output to1hour/9outputs retains original80hours/1output. Initial findings, where cited, were closed by the named patch recheck.",
+          "method": "isolated-engine-runtime"
+        },
+        "regional-daily-shops": {
+          "status": "reviewed",
+          "reason": "Ten date-stock functions repeat exactly across intervening dates, date-keyed receipts remain stable. Region AND ruleset filtering and location guard inspected; no device interaction here. Initial findings, where cited, were closed by the named patch recheck.",
+          "method": "isolated-engine-runtime-and-code-inspection"
+        },
+        "basket-pricing": {
+          "status": "reviewed",
+          "reason": "All200 offers for2026-11-19: quote equals debit, owned quantity increments, depleted-stock rejection preserves state, undo restores purse and receipts. Universal price matrix checked in existing tests. Initial findings, where cited, were closed by the named patch recheck.",
+          "method": "isolated-engine-runtime"
+        },
+        "history-undo": {
+          "status": "reviewed",
+          "reason": "Existing long120-project fixture402235characters, archived events reject undo, dependent transactions block reversal, receipts survive compaction; all200 dated-offer reversals tested. Initial findings, where cited, were closed by the named patch recheck.",
+          "method": "isolated-engine-runtime"
+        },
+        "save-restore-lifecycle": {
+          "status": "reviewed",
+          "reason": "Malformed maps/unknown IDs rejected; JSON roundtrip and changed active terms tested. Native save CAS, transport durability and error preservation inspected; no physical/process-death test performed by this reviewer. Initial findings, where cited, were closed by the named patch recheck.",
+          "method": "isolated-engine-runtime-and-code-inspection"
+        },
+        "exchange-deep-links": {
+          "status": "reviewed",
+          "reason": "All142 mappings sent and returned through engine with duplicate/wrong-ruleset rejections. Native persisted outbox-before-dispatch and inventory-before-ack read; cold/warm Android intent execution not exercised here. Initial findings, where cited, were closed by the named patch recheck.",
+          "method": "isolated-engine-runtime-and-code-inspection"
+        },
+        "about-sources-credits": {
+          "status": "reviewed",
+          "reason": "Source links and centralized credits inspected as data/host contracts. Artistic attribution completeness and visual presentation deferred to specialist reviewers. Initial findings, where cited, were closed by the named patch recheck.",
+          "method": "code-inspection-and-packaged-asset-inspection"
+        }
+      },
+      "limitations": [
+        "No live emulator, physical tablet, user-save mutation, native process-death injection or UI screenshot operation performed by this reviewer.",
+        "Financial/runtime tests do not prove complete rules-source fidelity or rendered accessibility.",
+        "Concurrent root patch changed content to2026-11-19.2 during review; original packaged assets intentionally retain the0.4.0/.1 baseline. Final patch requires correspondence recheck."
+      ]
+    },
+    {
+      "personality": "Quartermaster",
+      "verdict": "passed_with_limits",
+      "reports": [
+        {
+          "path": "apps/crafttable/reviews/panel-0.4.0/integrity/quartermaster.json",
+          "sha256": "f877f26a2de538aeab158657cb476170a80104e1e7c5e4b5ef56371362138eea"
+        },
+        {
+          "path": "apps/crafttable/reviews/panel-0.4.0/integrity/patch-recheck.json",
+          "sha256": "26a73d63b1f8c60c53d7945fd40f64b73164a157799ead45ccd45de86fc021a0"
+        }
+      ],
+      "acceptance": {
+        "path": "apps/crafttable/reviews/panel-0.4.0/integrity/patch-recheck.json",
+        "sha256": "26a73d63b1f8c60c53d7945fd40f64b73164a157799ead45ccd45de86fc021a0",
+        "pointer": "/reviewers/2/verdict",
+        "value": "passed-for-stated-reviewed-scope"
+      },
+      "features": {
+        "discovery-filters": {
+          "status": "reviewed",
+          "reason": "Rules filter is a view; recipes retain source/ruleset identity. Ready discovery calls the same engine plan used at start. Initial findings, where cited, were closed by the named patch recheck.",
+          "method": "code-inspection"
+        },
+        "ingredient-item-cards": {
+          "status": "reviewed",
+          "reason": "149 item records, 142 mapped offline cards, unique canonical mappings; detailed source fidelity belongs to rules reviewers. Initial findings, where cited, were closed by the named patch recheck.",
+          "method": "packaged-asset-inspection"
+        },
+        "workshop-setup": {
+          "status": "reviewed",
+          "reason": "Proficiency vocabulary and saved settings validated. Native CAS and UI draft conflict/failure handling inspected, not executed on device by this reviewer. Initial findings, where cited, were closed by the named patch recheck.",
+          "method": "code-inspection-and-isolated-fixtures"
+        },
+        "inventory-protection": {
+          "status": "reviewed",
+          "reason": "Existing regression suite proves named/family protection. Positive exact-input crafting and negative unready cases for all128 recipes preserve input fixtures. Initial findings, where cited, were closed by the named patch recheck.",
+          "method": "isolated-engine-runtime"
+        },
+        "recursive-crafting-rules": {
+          "status": "reviewed",
+          "reason": "31 existing regressions plus full128 exact-input routes, all51 enchantment routes, negative controls and no cross-ruleset transfers executed. Initial findings, where cited, were closed by the named patch recheck.",
+          "method": "isolated-engine-runtime"
+        },
+        "plans-gathering": {
+          "status": "reviewed",
+          "reason": "Ordered partial reservations, protected stock and two competing goals covered in existing tests. Every +1 saved plan blocks an unsaved competing craft, then consumes exactly one chassis when started. Initial findings, where cited, were closed by the named patch recheck.",
+          "method": "isolated-engine-runtime-and-code-inspection"
+        },
+        "timed-projects": {
+          "status": "reviewed",
+          "reason": "All51 enhancements award once after full required hours. Isolated version2 longsword change from80hours/1output to1hour/9outputs retains original80hours/1output. Initial findings, where cited, were closed by the named patch recheck.",
+          "method": "isolated-engine-runtime"
+        },
+        "regional-daily-shops": {
+          "status": "reviewed",
+          "reason": "Ten date-stock functions repeat exactly across intervening dates, date-keyed receipts remain stable. Region AND ruleset filtering and location guard inspected; no device interaction here. Initial findings, where cited, were closed by the named patch recheck.",
+          "method": "isolated-engine-runtime-and-code-inspection"
+        },
+        "basket-pricing": {
+          "status": "reviewed",
+          "reason": "All200 offers for2026-11-19: quote equals debit, owned quantity increments, depleted-stock rejection preserves state, undo restores purse and receipts. Universal price matrix checked in existing tests. Initial findings, where cited, were closed by the named patch recheck.",
+          "method": "isolated-engine-runtime"
+        },
+        "history-undo": {
+          "status": "reviewed",
+          "reason": "Existing long120-project fixture402235characters, archived events reject undo, dependent transactions block reversal, receipts survive compaction; all200 dated-offer reversals tested. Initial findings, where cited, were closed by the named patch recheck.",
+          "method": "isolated-engine-runtime"
+        },
+        "save-restore-lifecycle": {
+          "status": "reviewed",
+          "reason": "Malformed maps/unknown IDs rejected; JSON roundtrip and changed active terms tested. Native save CAS, transport durability and error preservation inspected; no physical/process-death test performed by this reviewer. Initial findings, where cited, were closed by the named patch recheck.",
+          "method": "isolated-engine-runtime-and-code-inspection"
+        },
+        "exchange-deep-links": {
+          "status": "reviewed",
+          "reason": "All142 mappings sent and returned through engine with duplicate/wrong-ruleset rejections. Native persisted outbox-before-dispatch and inventory-before-ack read; cold/warm Android intent execution not exercised here. Initial findings, where cited, were closed by the named patch recheck.",
+          "method": "isolated-engine-runtime-and-code-inspection"
+        },
+        "about-sources-credits": {
+          "status": "reviewed",
+          "reason": "Source links and centralized credits inspected as data/host contracts. Artistic attribution completeness and visual presentation deferred to specialist reviewers. Initial findings, where cited, were closed by the named patch recheck.",
+          "method": "code-inspection-and-packaged-asset-inspection"
+        }
+      },
+      "limitations": [
+        "No live emulator, physical tablet, user-save mutation, native process-death injection or UI screenshot operation performed by this reviewer.",
+        "Financial/runtime tests do not prove complete rules-source fidelity or rendered accessibility.",
+        "Concurrent root patch changed content to2026-11-19.2 during review; original packaged assets intentionally retain the0.4.0/.1 baseline. Final patch requires correspondence recheck."
+      ]
+    },
+    {
+      "personality": "Campaign Tinkerer",
+      "verdict": "passed_with_limits",
+      "reports": [
+        {
+          "path": "apps/crafttable/reviews/panel-0.4.0/integrity/campaign-tinkerer.json",
+          "sha256": "a6d047a41d2e67d01d64e1cea45063e5f57df06cfcfb06ec494bbf62472f901b"
+        },
+        {
+          "path": "apps/crafttable/reviews/panel-0.4.0/integrity/patch-recheck.json",
+          "sha256": "26a73d63b1f8c60c53d7945fd40f64b73164a157799ead45ccd45de86fc021a0"
+        }
+      ],
+      "acceptance": {
+        "path": "apps/crafttable/reviews/panel-0.4.0/integrity/patch-recheck.json",
+        "sha256": "26a73d63b1f8c60c53d7945fd40f64b73164a157799ead45ccd45de86fc021a0",
+        "pointer": "/reviewers/3/verdict",
+        "value": "passed-for-stated-reviewed-scope"
+      },
+      "features": {
+        "discovery-filters": {
+          "status": "reviewed",
+          "reason": "Rules filter is a view; recipes retain source/ruleset identity. Ready discovery calls the same engine plan used at start. Initial findings, where cited, were closed by the named patch recheck.",
+          "method": "code-inspection"
+        },
+        "ingredient-item-cards": {
+          "status": "reviewed",
+          "reason": "149 item records, 142 mapped offline cards, unique canonical mappings; detailed source fidelity belongs to rules reviewers. Initial findings, where cited, were closed by the named patch recheck.",
+          "method": "packaged-asset-inspection"
+        },
+        "workshop-setup": {
+          "status": "reviewed",
+          "reason": "Proficiency vocabulary and saved settings validated. Native CAS and UI draft conflict/failure handling inspected, not executed on device by this reviewer. Initial findings, where cited, were closed by the named patch recheck.",
+          "method": "code-inspection-and-isolated-fixtures"
+        },
+        "inventory-protection": {
+          "status": "reviewed",
+          "reason": "Existing regression suite proves named/family protection. Positive exact-input crafting and negative unready cases for all128 recipes preserve input fixtures. Initial findings, where cited, were closed by the named patch recheck.",
+          "method": "isolated-engine-runtime"
+        },
+        "recursive-crafting-rules": {
+          "status": "reviewed",
+          "reason": "31 existing regressions plus full128 exact-input routes, all51 enchantment routes, negative controls and no cross-ruleset transfers executed. Initial findings, where cited, were closed by the named patch recheck.",
+          "method": "isolated-engine-runtime"
+        },
+        "plans-gathering": {
+          "status": "reviewed",
+          "reason": "Ordered partial reservations, protected stock and two competing goals covered in existing tests. Every +1 saved plan blocks an unsaved competing craft, then consumes exactly one chassis when started. Initial findings, where cited, were closed by the named patch recheck.",
+          "method": "isolated-engine-runtime-and-code-inspection"
+        },
+        "timed-projects": {
+          "status": "reviewed",
+          "reason": "All51 enhancements award once after full required hours. Isolated version2 longsword change from80hours/1output to1hour/9outputs retains original80hours/1output. Initial findings, where cited, were closed by the named patch recheck.",
+          "method": "isolated-engine-runtime"
+        },
+        "regional-daily-shops": {
+          "status": "reviewed",
+          "reason": "Ten date-stock functions repeat exactly across intervening dates, date-keyed receipts remain stable. Region AND ruleset filtering and location guard inspected; no device interaction here. Initial findings, where cited, were closed by the named patch recheck.",
+          "method": "isolated-engine-runtime-and-code-inspection"
+        },
+        "basket-pricing": {
+          "status": "reviewed",
+          "reason": "All200 offers for2026-11-19: quote equals debit, owned quantity increments, depleted-stock rejection preserves state, undo restores purse and receipts. Universal price matrix checked in existing tests. Initial findings, where cited, were closed by the named patch recheck.",
+          "method": "isolated-engine-runtime"
+        },
+        "history-undo": {
+          "status": "reviewed",
+          "reason": "Existing long120-project fixture402235characters, archived events reject undo, dependent transactions block reversal, receipts survive compaction; all200 dated-offer reversals tested. Initial findings, where cited, were closed by the named patch recheck.",
+          "method": "isolated-engine-runtime"
+        },
+        "save-restore-lifecycle": {
+          "status": "reviewed",
+          "reason": "Malformed maps/unknown IDs rejected; JSON roundtrip and changed active terms tested. Native save CAS, transport durability and error preservation inspected; no physical/process-death test performed by this reviewer. Initial findings, where cited, were closed by the named patch recheck.",
+          "method": "isolated-engine-runtime-and-code-inspection"
+        },
+        "exchange-deep-links": {
+          "status": "reviewed",
+          "reason": "All142 mappings sent and returned through engine with duplicate/wrong-ruleset rejections. Native persisted outbox-before-dispatch and inventory-before-ack read; cold/warm Android intent execution not exercised here. Initial findings, where cited, were closed by the named patch recheck.",
+          "method": "isolated-engine-runtime-and-code-inspection"
+        },
+        "about-sources-credits": {
+          "status": "reviewed",
+          "reason": "Source links and centralized credits inspected as data/host contracts. Artistic attribution completeness and visual presentation deferred to specialist reviewers. Initial findings, where cited, were closed by the named patch recheck.",
+          "method": "code-inspection-and-packaged-asset-inspection"
+        }
+      },
+      "limitations": [
+        "No live emulator, physical tablet, user-save mutation, native process-death injection or UI screenshot operation performed by this reviewer.",
+        "Financial/runtime tests do not prove complete rules-source fidelity or rendered accessibility.",
+        "Concurrent root patch changed content to2026-11-19.2 during review; original packaged assets intentionally retain the0.4.0/.1 baseline. Final patch requires correspondence recheck."
+      ]
+    },
+    {
+      "personality": "Kahn’s Suite Architect",
+      "verdict": "passed_with_limits",
+      "reports": [
+        {
+          "path": "apps/crafttable/reviews/panel-0.4.0/integrity/suite-architect.json",
+          "sha256": "ee035b0957a2ab56df53a29fe004cfaa157896767366d9cad2d96bd9c7281240"
+        },
+        {
+          "path": "apps/crafttable/reviews/panel-0.4.0/integrity/patch-recheck.json",
+          "sha256": "26a73d63b1f8c60c53d7945fd40f64b73164a157799ead45ccd45de86fc021a0"
+        }
+      ],
+      "acceptance": {
+        "path": "apps/crafttable/reviews/panel-0.4.0/integrity/patch-recheck.json",
+        "sha256": "26a73d63b1f8c60c53d7945fd40f64b73164a157799ead45ccd45de86fc021a0",
+        "pointer": "/reviewers/4/verdict",
+        "value": "passed-for-stated-reviewed-scope"
+      },
+      "features": {
+        "discovery-filters": {
+          "status": "reviewed",
+          "reason": "Rules filter is a view; recipes retain source/ruleset identity. Ready discovery calls the same engine plan used at start. Initial findings, where cited, were closed by the named patch recheck.",
+          "method": "code-inspection"
+        },
+        "ingredient-item-cards": {
+          "status": "reviewed",
+          "reason": "149 item records, 142 mapped offline cards, unique canonical mappings; detailed source fidelity belongs to rules reviewers. Initial findings, where cited, were closed by the named patch recheck.",
+          "method": "packaged-asset-inspection"
+        },
+        "workshop-setup": {
+          "status": "reviewed",
+          "reason": "Proficiency vocabulary and saved settings validated. Native CAS and UI draft conflict/failure handling inspected, not executed on device by this reviewer. Initial findings, where cited, were closed by the named patch recheck.",
+          "method": "code-inspection-and-isolated-fixtures"
+        },
+        "inventory-protection": {
+          "status": "reviewed",
+          "reason": "Existing regression suite proves named/family protection. Positive exact-input crafting and negative unready cases for all128 recipes preserve input fixtures. Initial findings, where cited, were closed by the named patch recheck.",
+          "method": "isolated-engine-runtime"
+        },
+        "recursive-crafting-rules": {
+          "status": "reviewed",
+          "reason": "31 existing regressions plus full128 exact-input routes, all51 enchantment routes, negative controls and no cross-ruleset transfers executed. Initial findings, where cited, were closed by the named patch recheck.",
+          "method": "isolated-engine-runtime"
+        },
+        "plans-gathering": {
+          "status": "reviewed",
+          "reason": "Ordered partial reservations, protected stock and two competing goals covered in existing tests. Every +1 saved plan blocks an unsaved competing craft, then consumes exactly one chassis when started. Initial findings, where cited, were closed by the named patch recheck.",
+          "method": "isolated-engine-runtime-and-code-inspection"
+        },
+        "timed-projects": {
+          "status": "reviewed",
+          "reason": "All51 enhancements award once after full required hours. Isolated version2 longsword change from80hours/1output to1hour/9outputs retains original80hours/1output. Initial findings, where cited, were closed by the named patch recheck.",
+          "method": "isolated-engine-runtime"
+        },
+        "regional-daily-shops": {
+          "status": "reviewed",
+          "reason": "Ten date-stock functions repeat exactly across intervening dates, date-keyed receipts remain stable. Region AND ruleset filtering and location guard inspected; no device interaction here. Initial findings, where cited, were closed by the named patch recheck.",
+          "method": "isolated-engine-runtime-and-code-inspection"
+        },
+        "basket-pricing": {
+          "status": "reviewed",
+          "reason": "All200 offers for2026-11-19: quote equals debit, owned quantity increments, depleted-stock rejection preserves state, undo restores purse and receipts. Universal price matrix checked in existing tests. Initial findings, where cited, were closed by the named patch recheck.",
+          "method": "isolated-engine-runtime"
+        },
+        "history-undo": {
+          "status": "reviewed",
+          "reason": "Existing long120-project fixture402235characters, archived events reject undo, dependent transactions block reversal, receipts survive compaction; all200 dated-offer reversals tested. Initial findings, where cited, were closed by the named patch recheck.",
+          "method": "isolated-engine-runtime"
+        },
+        "save-restore-lifecycle": {
+          "status": "reviewed",
+          "reason": "Malformed maps/unknown IDs rejected; JSON roundtrip and changed active terms tested. Native save CAS, transport durability and error preservation inspected; no physical/process-death test performed by this reviewer. Initial findings, where cited, were closed by the named patch recheck.",
+          "method": "isolated-engine-runtime-and-code-inspection"
+        },
+        "exchange-deep-links": {
+          "status": "reviewed",
+          "reason": "All142 mappings sent and returned through engine with duplicate/wrong-ruleset rejections. Native persisted outbox-before-dispatch and inventory-before-ack read; cold/warm Android intent execution not exercised here. Initial findings, where cited, were closed by the named patch recheck.",
+          "method": "isolated-engine-runtime-and-code-inspection"
+        },
+        "about-sources-credits": {
+          "status": "reviewed",
+          "reason": "Source links and centralized credits inspected as data/host contracts. Artistic attribution completeness and visual presentation deferred to specialist reviewers. Initial findings, where cited, were closed by the named patch recheck.",
+          "method": "code-inspection-and-packaged-asset-inspection"
+        }
+      },
+      "limitations": [
+        "No live emulator, physical tablet, user-save mutation, native process-death injection or UI screenshot operation performed by this reviewer.",
+        "Financial/runtime tests do not prove complete rules-source fidelity or rendered accessibility.",
+        "Concurrent root patch changed content to2026-11-19.2 during review; original packaged assets intentionally retain the0.4.0/.1 baseline. Final patch requires correspondence recheck."
+      ]
+    },
+    {
+      "personality": "Visual Presentation",
+      "verdict": "passed_with_limits",
+      "reports": [
+        {
+          "path": "apps/crafttable/reviews/panel-0.4.0/experience/visual-presentation.json",
+          "sha256": "42f0e75f50dfbfbf3ff42b54ffb6b0f6fce4647b3a7595c4327118fec0848861"
+        },
+        {
+          "path": "apps/crafttable/reviews/panel-0.4.0/experience/patch-recheck.json",
+          "sha256": "5c0daa475e028dd095daf7fd340124022e2b1390ca5989d934647efeabe06933"
+        }
+      ],
+      "acceptance": {
+        "path": "apps/crafttable/reviews/panel-0.4.0/experience/patch-recheck.json",
+        "sha256": "5c0daa475e028dd095daf7fd340124022e2b1390ca5989d934647efeabe06933",
+        "pointer": "/per_lens_final_verdicts/Visual Presentation/verdict",
+        "value": "passed for reviewed current-feature scope after targeted patch recheck"
+      },
+      "features": {
+        "discovery-filters": {
+          "status": "reviewed",
+          "reason": "Android: all128 recipes, D&D102/BG326, Enchanting51, category/tool/time/rules filters, clear, raw ingredient recursion, Ready discovery. Initial findings, where cited, were closed by the named patch recheck.",
+          "method": [
+            "actual API29 Android/WebView interaction through CDP and real native confirmations",
+            "actual LatinIME input and Android Home/Back/orientation/process/APK update",
+            "read-only packaged asset and implementation inspection",
+            "settled screenshot inspection"
+          ]
+        },
+        "ingredient-item-cards": {
+          "status": "reviewed",
+          "reason": "Android: Ashes of Balsam card and back to3-batch brew; full healing card; settled narrow Plate Armor(+1) card; longURL/MD5 transient rendering test. Initial findings, where cited, were closed by the named patch recheck.",
+          "method": [
+            "actual API29 Android/WebView interaction through CDP and real native confirmations",
+            "actual LatinIME input and Android Home/Back/orientation/process/APK update",
+            "read-only packaged asset and implementation inspection",
+            "settled screenshot inspection"
+          ]
+        },
+        "workshop-setup": {
+          "status": "reviewed",
+          "reason": "Android: purse/tool draft, tab/Home/orientation retention, failed storage/retry, LatinIME entry, Back dismissal, real save. Initial findings, where cited, were closed by the named patch recheck.",
+          "method": [
+            "actual API29 Android/WebView interaction through CDP and real native confirmations",
+            "actual LatinIME input and Android Home/Back/orientation/process/APK update",
+            "read-only packaged asset and implementation inspection",
+            "settled screenshot inspection"
+          ]
+        },
+        "inventory-protection": {
+          "status": "reviewed",
+          "reason": "Android: sample, actual Protect checkbox blocks recursive ingredient use; unprotect restores Ready; negative quantity rejected with inventory unchanged. Initial findings, where cited, were closed by the named patch recheck.",
+          "method": [
+            "actual API29 Android/WebView interaction through CDP and real native confirmations",
+            "actual LatinIME input and Android Home/Back/orientation/process/APK update",
+            "read-only packaged asset and implementation inspection",
+            "settled screenshot inspection"
+          ]
+        },
+        "recursive-crafting-rules": {
+          "status": "reviewed",
+          "reason": "Android: raw herbs extract/brew automatically; real Longsword(+1) start/cancel and timed output. Full128 recipe mechanical source completeness belongs to rules reviewers. Initial findings, where cited, were closed by the named patch recheck.",
+          "method": [
+            "actual API29 Android/WebView interaction through CDP and real native confirmations",
+            "actual LatinIME input and Android Home/Back/orientation/process/APK update",
+            "read-only packaged asset and implementation inspection",
+            "settled screenshot inspection"
+          ]
+        },
+        "plans-gathering": {
+          "status": "reviewed",
+          "reason": "Android: two saved goals, shared-resource shortages/reservations, actual start controls, automatic gathering basket; ordered engine allocation observed through UI. Initial findings, where cited, were closed by the named patch recheck.",
+          "method": [
+            "actual API29 Android/WebView interaction through CDP and real native confirmations",
+            "actual LatinIME input and Android Home/Back/orientation/process/APK update",
+            "read-only packaged asset and implementation inspection",
+            "settled screenshot inspection"
+          ]
+        },
+        "timed-projects": {
+          "status": "reviewed",
+          "reason": "Android: +1project cancel/start; actual work controls at79/80h; one output, finished controls removed, agreed-process inspection. Initial findings, where cited, were closed by the named patch recheck.",
+          "method": [
+            "actual API29 Android/WebView interaction through CDP and real native confirmations",
+            "actual LatinIME input and Android Home/Back/orientation/process/APK update",
+            "read-only packaged asset and implementation inspection",
+            "settled screenshot inspection"
+          ]
+        },
+        "regional-daily-shops": {
+          "status": "reviewed",
+          "reason": "Android: all10 shop identities, real setting/region/town controls, persisted/unknown-default recovery, local offers/basket. Current device date2026-11-19 displayed; no device-clock changes or real next-day visit. Initial findings, where cited, were closed by the named patch recheck.",
+          "method": [
+            "actual API29 Android/WebView interaction through CDP and real native confirmations",
+            "actual LatinIME input and Android Home/Back/orientation/process/APK update",
+            "read-only packaged asset and implementation inspection",
+            "settled screenshot inspection"
+          ]
+        },
+        "basket-pricing": {
+          "status": "reviewed",
+          "reason": "Android: quoted basket debit, grouped purchase, actual native cancellation preserves entire state, out-of-area checkout blocked without dropping lines. Per-item universal policy inspected; no independent full price-source audit. Initial findings, where cited, were closed by the named patch recheck.",
+          "method": [
+            "actual API29 Android/WebView interaction through CDP and real native confirmations",
+            "actual LatinIME input and Android Home/Back/orientation/process/APK update",
+            "read-only packaged asset and implementation inspection",
+            "settled screenshot inspection"
+          ]
+        },
+        "history-undo": {
+          "status": "reviewed",
+          "reason": "Android: real correction once, exact resource restoration and transfer receipt/history panels; source inspection confirms device-time labels. Initial findings, where cited, were closed by the named patch recheck.",
+          "method": [
+            "actual API29 Android/WebView interaction through CDP and real native confirmations",
+            "actual LatinIME input and Android Home/Back/orientation/process/APK update",
+            "read-only packaged asset and implementation inspection",
+            "settled screenshot inspection"
+          ]
+        },
+        "save-restore-lifecycle": {
+          "status": "reviewed",
+          "reason": "Android: malformed rejection, valid restore cancellation/acceptance, failed-storage draft recovery, install-r and force-stop preserve committed save, Home/rotation retain drafts. Initial findings, where cited, were closed by the named patch recheck.",
+          "method": [
+            "actual API29 Android/WebView interaction through CDP and real native confirmations",
+            "actual LatinIME input and Android Home/Back/orientation/process/APK update",
+            "read-only packaged asset and implementation inspection",
+            "settled screenshot inspection"
+          ]
+        },
+        "exchange-deep-links": {
+          "status": "reviewed",
+          "reason": "Android: both directions through real accept controls, replay no duplicate award, correct stable-ID item handoff, two warm recipe links; future network/iOS handoffs unverified. Initial findings, where cited, were closed by the named patch recheck.",
+          "method": [
+            "actual API29 Android/WebView interaction through CDP and real native confirmations",
+            "actual LatinIME input and Android Home/Back/orientation/process/APK update",
+            "read-only packaged asset and implementation inspection",
+            "settled screenshot inspection"
+          ]
+        },
+        "about-sources-credits": {
+          "status": "reviewed",
+          "reason": "Android: About expands, SRD/art credits and source controls present; confirmed licenseURL overflow at320px. External browser invocation inspected in native bridge, not exercised online. Initial findings, where cited, were closed by the named patch recheck.",
+          "method": [
+            "actual API29 Android/WebView interaction through CDP and real native confirmations",
+            "actual LatinIME input and Android Home/Back/orientation/process/APK update",
+            "read-only packaged asset and implementation inspection",
+            "settled screenshot inspection"
+          ]
+        }
+      },
+      "limitations": [
+        "Only disposable emulator5584 used; visible user5582 and physical tablet untouched.",
+        "Physical SM-T290/low-memory performance, API23 minimum runtime, TalkBack and iOS/WKWebView unverified.",
+        "Systemfont1.3 setting exercised; no claim that every assistive text enlargement mechanism is certified.",
+        "No global clock change; daily transition evaluated by code/policy rather than changing device date.",
+        "Some broad matrix captures are generated evidence; visibly inspected representative tablet/phone/keyboard/credits/card/basket/history screenshots.",
+        "Sources changed while root implemented fixes; exact packaged0.4.0 hashes retained separately from working-tree comparisons."
+      ]
+    },
+    {
+      "personality": "Distracted Player",
+      "verdict": "passed_with_limits",
+      "reports": [
+        {
+          "path": "apps/crafttable/reviews/panel-0.4.0/experience/distracted-player.json",
+          "sha256": "73d0dde45f6cdc6aec44351f2a3b84d88a484625817f45707c5222ed2ba578fe"
+        },
+        {
+          "path": "apps/crafttable/reviews/panel-0.4.0/experience/patch-recheck.json",
+          "sha256": "5c0daa475e028dd095daf7fd340124022e2b1390ca5989d934647efeabe06933"
+        }
+      ],
+      "acceptance": {
+        "path": "apps/crafttable/reviews/panel-0.4.0/experience/patch-recheck.json",
+        "sha256": "5c0daa475e028dd095daf7fd340124022e2b1390ca5989d934647efeabe06933",
+        "pointer": "/per_lens_final_verdicts/Distracted Player/verdict",
+        "value": "passed for reviewed current-feature scope after targeted patch recheck"
+      },
+      "features": {
+        "discovery-filters": {
+          "status": "reviewed",
+          "reason": "Android: all128 recipes, D&D102/BG326, Enchanting51, category/tool/time/rules filters, clear, raw ingredient recursion, Ready discovery. Initial findings, where cited, were closed by the named patch recheck.",
+          "method": [
+            "actual API29 Android/WebView interaction through CDP and real native confirmations",
+            "actual LatinIME input and Android Home/Back/orientation/process/APK update",
+            "read-only packaged asset and implementation inspection",
+            "settled screenshot inspection"
+          ]
+        },
+        "ingredient-item-cards": {
+          "status": "reviewed",
+          "reason": "Android: Ashes of Balsam card and back to3-batch brew; full healing card; settled narrow Plate Armor(+1) card; longURL/MD5 transient rendering test. Initial findings, where cited, were closed by the named patch recheck.",
+          "method": [
+            "actual API29 Android/WebView interaction through CDP and real native confirmations",
+            "actual LatinIME input and Android Home/Back/orientation/process/APK update",
+            "read-only packaged asset and implementation inspection",
+            "settled screenshot inspection"
+          ]
+        },
+        "workshop-setup": {
+          "status": "reviewed",
+          "reason": "Android: purse/tool draft, tab/Home/orientation retention, failed storage/retry, LatinIME entry, Back dismissal, real save. Initial findings, where cited, were closed by the named patch recheck.",
+          "method": [
+            "actual API29 Android/WebView interaction through CDP and real native confirmations",
+            "actual LatinIME input and Android Home/Back/orientation/process/APK update",
+            "read-only packaged asset and implementation inspection",
+            "settled screenshot inspection"
+          ]
+        },
+        "inventory-protection": {
+          "status": "reviewed",
+          "reason": "Android: sample, actual Protect checkbox blocks recursive ingredient use; unprotect restores Ready; negative quantity rejected with inventory unchanged. Initial findings, where cited, were closed by the named patch recheck.",
+          "method": [
+            "actual API29 Android/WebView interaction through CDP and real native confirmations",
+            "actual LatinIME input and Android Home/Back/orientation/process/APK update",
+            "read-only packaged asset and implementation inspection",
+            "settled screenshot inspection"
+          ]
+        },
+        "recursive-crafting-rules": {
+          "status": "reviewed",
+          "reason": "Android: raw herbs extract/brew automatically; real Longsword(+1) start/cancel and timed output. Full128 recipe mechanical source completeness belongs to rules reviewers. Initial findings, where cited, were closed by the named patch recheck.",
+          "method": [
+            "actual API29 Android/WebView interaction through CDP and real native confirmations",
+            "actual LatinIME input and Android Home/Back/orientation/process/APK update",
+            "read-only packaged asset and implementation inspection",
+            "settled screenshot inspection"
+          ]
+        },
+        "plans-gathering": {
+          "status": "reviewed",
+          "reason": "Android: two saved goals, shared-resource shortages/reservations, actual start controls, automatic gathering basket; ordered engine allocation observed through UI. Initial findings, where cited, were closed by the named patch recheck.",
+          "method": [
+            "actual API29 Android/WebView interaction through CDP and real native confirmations",
+            "actual LatinIME input and Android Home/Back/orientation/process/APK update",
+            "read-only packaged asset and implementation inspection",
+            "settled screenshot inspection"
+          ]
+        },
+        "timed-projects": {
+          "status": "reviewed",
+          "reason": "Android: +1project cancel/start; actual work controls at79/80h; one output, finished controls removed, agreed-process inspection. Initial findings, where cited, were closed by the named patch recheck.",
+          "method": [
+            "actual API29 Android/WebView interaction through CDP and real native confirmations",
+            "actual LatinIME input and Android Home/Back/orientation/process/APK update",
+            "read-only packaged asset and implementation inspection",
+            "settled screenshot inspection"
+          ]
+        },
+        "regional-daily-shops": {
+          "status": "reviewed",
+          "reason": "Android: all10 shop identities, real setting/region/town controls, persisted/unknown-default recovery, local offers/basket. Current device date2026-11-19 displayed; no device-clock changes or real next-day visit. Initial findings, where cited, were closed by the named patch recheck.",
+          "method": [
+            "actual API29 Android/WebView interaction through CDP and real native confirmations",
+            "actual LatinIME input and Android Home/Back/orientation/process/APK update",
+            "read-only packaged asset and implementation inspection",
+            "settled screenshot inspection"
+          ]
+        },
+        "basket-pricing": {
+          "status": "reviewed",
+          "reason": "Android: quoted basket debit, grouped purchase, actual native cancellation preserves entire state, out-of-area checkout blocked without dropping lines. Per-item universal policy inspected; no independent full price-source audit. Initial findings, where cited, were closed by the named patch recheck.",
+          "method": [
+            "actual API29 Android/WebView interaction through CDP and real native confirmations",
+            "actual LatinIME input and Android Home/Back/orientation/process/APK update",
+            "read-only packaged asset and implementation inspection",
+            "settled screenshot inspection"
+          ]
+        },
+        "history-undo": {
+          "status": "reviewed",
+          "reason": "Android: real correction once, exact resource restoration and transfer receipt/history panels; source inspection confirms device-time labels. Initial findings, where cited, were closed by the named patch recheck.",
+          "method": [
+            "actual API29 Android/WebView interaction through CDP and real native confirmations",
+            "actual LatinIME input and Android Home/Back/orientation/process/APK update",
+            "read-only packaged asset and implementation inspection",
+            "settled screenshot inspection"
+          ]
+        },
+        "save-restore-lifecycle": {
+          "status": "reviewed",
+          "reason": "Android: malformed rejection, valid restore cancellation/acceptance, failed-storage draft recovery, install-r and force-stop preserve committed save, Home/rotation retain drafts. Initial findings, where cited, were closed by the named patch recheck.",
+          "method": [
+            "actual API29 Android/WebView interaction through CDP and real native confirmations",
+            "actual LatinIME input and Android Home/Back/orientation/process/APK update",
+            "read-only packaged asset and implementation inspection",
+            "settled screenshot inspection"
+          ]
+        },
+        "exchange-deep-links": {
+          "status": "reviewed",
+          "reason": "Android: both directions through real accept controls, replay no duplicate award, correct stable-ID item handoff, two warm recipe links; future network/iOS handoffs unverified. Initial findings, where cited, were closed by the named patch recheck.",
+          "method": [
+            "actual API29 Android/WebView interaction through CDP and real native confirmations",
+            "actual LatinIME input and Android Home/Back/orientation/process/APK update",
+            "read-only packaged asset and implementation inspection",
+            "settled screenshot inspection"
+          ]
+        },
+        "about-sources-credits": {
+          "status": "reviewed",
+          "reason": "Android: About expands, SRD/art credits and source controls present; confirmed licenseURL overflow at320px. External browser invocation inspected in native bridge, not exercised online. Initial findings, where cited, were closed by the named patch recheck.",
+          "method": [
+            "actual API29 Android/WebView interaction through CDP and real native confirmations",
+            "actual LatinIME input and Android Home/Back/orientation/process/APK update",
+            "read-only packaged asset and implementation inspection",
+            "settled screenshot inspection"
+          ]
+        }
+      },
+      "limitations": [
+        "Only disposable emulator5584 used; visible user5582 and physical tablet untouched.",
+        "Physical SM-T290/low-memory performance, API23 minimum runtime, TalkBack and iOS/WKWebView unverified.",
+        "Systemfont1.3 setting exercised; no claim that every assistive text enlargement mechanism is certified.",
+        "No global clock change; daily transition evaluated by code/policy rather than changing device date.",
+        "Some broad matrix captures are generated evidence; visibly inspected representative tablet/phone/keyboard/credits/card/basket/history screenshots.",
+        "Sources changed while root implemented fixes; exact packaged0.4.0 hashes retained separately from working-tree comparisons."
+      ]
+    },
+    {
+      "personality": "Apprentice Crafter",
+      "verdict": "passed_with_limits",
+      "reports": [
+        {
+          "path": "apps/crafttable/reviews/panel-0.4.0/experience/apprentice-crafter.json",
+          "sha256": "ed7bb1dbf9f500ca710b5b4abc0fb0ca6519bc73aeb0c1a43e01f90cedb0d2eb"
+        },
+        {
+          "path": "apps/crafttable/reviews/panel-0.4.0/experience/patch-recheck.json",
+          "sha256": "5c0daa475e028dd095daf7fd340124022e2b1390ca5989d934647efeabe06933"
+        }
+      ],
+      "acceptance": {
+        "path": "apps/crafttable/reviews/panel-0.4.0/experience/patch-recheck.json",
+        "sha256": "5c0daa475e028dd095daf7fd340124022e2b1390ca5989d934647efeabe06933",
+        "pointer": "/per_lens_final_verdicts/Apprentice Crafter/verdict",
+        "value": "passed for reviewed current-feature scope after targeted patch recheck"
+      },
+      "features": {
+        "discovery-filters": {
+          "status": "reviewed",
+          "reason": "Android: all128 recipes, D&D102/BG326, Enchanting51, category/tool/time/rules filters, clear, raw ingredient recursion, Ready discovery. Initial findings, where cited, were closed by the named patch recheck.",
+          "method": [
+            "actual API29 Android/WebView interaction through CDP and real native confirmations",
+            "actual LatinIME input and Android Home/Back/orientation/process/APK update",
+            "read-only packaged asset and implementation inspection",
+            "settled screenshot inspection"
+          ]
+        },
+        "ingredient-item-cards": {
+          "status": "reviewed",
+          "reason": "Android: Ashes of Balsam card and back to3-batch brew; full healing card; settled narrow Plate Armor(+1) card; longURL/MD5 transient rendering test. Initial findings, where cited, were closed by the named patch recheck.",
+          "method": [
+            "actual API29 Android/WebView interaction through CDP and real native confirmations",
+            "actual LatinIME input and Android Home/Back/orientation/process/APK update",
+            "read-only packaged asset and implementation inspection",
+            "settled screenshot inspection"
+          ]
+        },
+        "workshop-setup": {
+          "status": "reviewed",
+          "reason": "Android: purse/tool draft, tab/Home/orientation retention, failed storage/retry, LatinIME entry, Back dismissal, real save. Initial findings, where cited, were closed by the named patch recheck.",
+          "method": [
+            "actual API29 Android/WebView interaction through CDP and real native confirmations",
+            "actual LatinIME input and Android Home/Back/orientation/process/APK update",
+            "read-only packaged asset and implementation inspection",
+            "settled screenshot inspection"
+          ]
+        },
+        "inventory-protection": {
+          "status": "reviewed",
+          "reason": "Android: sample, actual Protect checkbox blocks recursive ingredient use; unprotect restores Ready; negative quantity rejected with inventory unchanged. Initial findings, where cited, were closed by the named patch recheck.",
+          "method": [
+            "actual API29 Android/WebView interaction through CDP and real native confirmations",
+            "actual LatinIME input and Android Home/Back/orientation/process/APK update",
+            "read-only packaged asset and implementation inspection",
+            "settled screenshot inspection"
+          ]
+        },
+        "recursive-crafting-rules": {
+          "status": "reviewed",
+          "reason": "Android: raw herbs extract/brew automatically; real Longsword(+1) start/cancel and timed output. Full128 recipe mechanical source completeness belongs to rules reviewers. Initial findings, where cited, were closed by the named patch recheck.",
+          "method": [
+            "actual API29 Android/WebView interaction through CDP and real native confirmations",
+            "actual LatinIME input and Android Home/Back/orientation/process/APK update",
+            "read-only packaged asset and implementation inspection",
+            "settled screenshot inspection"
+          ]
+        },
+        "plans-gathering": {
+          "status": "reviewed",
+          "reason": "Android: two saved goals, shared-resource shortages/reservations, actual start controls, automatic gathering basket; ordered engine allocation observed through UI. Initial findings, where cited, were closed by the named patch recheck.",
+          "method": [
+            "actual API29 Android/WebView interaction through CDP and real native confirmations",
+            "actual LatinIME input and Android Home/Back/orientation/process/APK update",
+            "read-only packaged asset and implementation inspection",
+            "settled screenshot inspection"
+          ]
+        },
+        "timed-projects": {
+          "status": "reviewed",
+          "reason": "Android: +1project cancel/start; actual work controls at79/80h; one output, finished controls removed, agreed-process inspection. Initial findings, where cited, were closed by the named patch recheck.",
+          "method": [
+            "actual API29 Android/WebView interaction through CDP and real native confirmations",
+            "actual LatinIME input and Android Home/Back/orientation/process/APK update",
+            "read-only packaged asset and implementation inspection",
+            "settled screenshot inspection"
+          ]
+        },
+        "regional-daily-shops": {
+          "status": "reviewed",
+          "reason": "Android: all10 shop identities, real setting/region/town controls, persisted/unknown-default recovery, local offers/basket. Current device date2026-11-19 displayed; no device-clock changes or real next-day visit. Initial findings, where cited, were closed by the named patch recheck.",
+          "method": [
+            "actual API29 Android/WebView interaction through CDP and real native confirmations",
+            "actual LatinIME input and Android Home/Back/orientation/process/APK update",
+            "read-only packaged asset and implementation inspection",
+            "settled screenshot inspection"
+          ]
+        },
+        "basket-pricing": {
+          "status": "reviewed",
+          "reason": "Android: quoted basket debit, grouped purchase, actual native cancellation preserves entire state, out-of-area checkout blocked without dropping lines. Per-item universal policy inspected; no independent full price-source audit. Initial findings, where cited, were closed by the named patch recheck.",
+          "method": [
+            "actual API29 Android/WebView interaction through CDP and real native confirmations",
+            "actual LatinIME input and Android Home/Back/orientation/process/APK update",
+            "read-only packaged asset and implementation inspection",
+            "settled screenshot inspection"
+          ]
+        },
+        "history-undo": {
+          "status": "reviewed",
+          "reason": "Android: real correction once, exact resource restoration and transfer receipt/history panels; source inspection confirms device-time labels. Initial findings, where cited, were closed by the named patch recheck.",
+          "method": [
+            "actual API29 Android/WebView interaction through CDP and real native confirmations",
+            "actual LatinIME input and Android Home/Back/orientation/process/APK update",
+            "read-only packaged asset and implementation inspection",
+            "settled screenshot inspection"
+          ]
+        },
+        "save-restore-lifecycle": {
+          "status": "reviewed",
+          "reason": "Android: malformed rejection, valid restore cancellation/acceptance, failed-storage draft recovery, install-r and force-stop preserve committed save, Home/rotation retain drafts. Initial findings, where cited, were closed by the named patch recheck.",
+          "method": [
+            "actual API29 Android/WebView interaction through CDP and real native confirmations",
+            "actual LatinIME input and Android Home/Back/orientation/process/APK update",
+            "read-only packaged asset and implementation inspection",
+            "settled screenshot inspection"
+          ]
+        },
+        "exchange-deep-links": {
+          "status": "reviewed",
+          "reason": "Android: both directions through real accept controls, replay no duplicate award, correct stable-ID item handoff, two warm recipe links; future network/iOS handoffs unverified. Initial findings, where cited, were closed by the named patch recheck.",
+          "method": [
+            "actual API29 Android/WebView interaction through CDP and real native confirmations",
+            "actual LatinIME input and Android Home/Back/orientation/process/APK update",
+            "read-only packaged asset and implementation inspection",
+            "settled screenshot inspection"
+          ]
+        },
+        "about-sources-credits": {
+          "status": "reviewed",
+          "reason": "Android: About expands, SRD/art credits and source controls present; confirmed licenseURL overflow at320px. External browser invocation inspected in native bridge, not exercised online. Initial findings, where cited, were closed by the named patch recheck.",
+          "method": [
+            "actual API29 Android/WebView interaction through CDP and real native confirmations",
+            "actual LatinIME input and Android Home/Back/orientation/process/APK update",
+            "read-only packaged asset and implementation inspection",
+            "settled screenshot inspection"
+          ]
+        }
+      },
+      "limitations": [
+        "Only disposable emulator5584 used; visible user5582 and physical tablet untouched.",
+        "Physical SM-T290/low-memory performance, API23 minimum runtime, TalkBack and iOS/WKWebView unverified.",
+        "Systemfont1.3 setting exercised; no claim that every assistive text enlargement mechanism is certified.",
+        "No global clock change; daily transition evaluated by code/policy rather than changing device date.",
+        "Some broad matrix captures are generated evidence; visibly inspected representative tablet/phone/keyboard/credits/card/basket/history screenshots.",
+        "Sources changed while root implemented fixes; exact packaged0.4.0 hashes retained separately from working-tree comparisons."
+      ]
+    },
+    {
+      "personality": "Device & Platform Reviewer",
+      "verdict": "passed_with_limits",
+      "reports": [
+        {
+          "path": "apps/crafttable/reviews/panel-0.4.0/experience/device-platform.json",
+          "sha256": "a55640ced5951d97f8d55117ff9a190601a7973575f761dd895a52d387a47ab9"
+        },
+        {
+          "path": "apps/crafttable/reviews/panel-0.4.0/experience/patch-recheck.json",
+          "sha256": "5c0daa475e028dd095daf7fd340124022e2b1390ca5989d934647efeabe06933"
+        }
+      ],
+      "acceptance": {
+        "path": "apps/crafttable/reviews/panel-0.4.0/experience/patch-recheck.json",
+        "sha256": "5c0daa475e028dd095daf7fd340124022e2b1390ca5989d934647efeabe06933",
+        "pointer": "/per_lens_final_verdicts/Device & Platform Reviewer/verdict",
+        "value": "passed for reviewed current-feature scope after targeted patch recheck"
+      },
+      "features": {
+        "discovery-filters": {
+          "status": "reviewed",
+          "reason": "Android: all128 recipes, D&D102/BG326, Enchanting51, category/tool/time/rules filters, clear, raw ingredient recursion, Ready discovery. Initial findings, where cited, were closed by the named patch recheck.",
+          "method": [
+            "actual API29 Android/WebView interaction through CDP and real native confirmations",
+            "actual LatinIME input and Android Home/Back/orientation/process/APK update",
+            "read-only packaged asset and implementation inspection",
+            "settled screenshot inspection"
+          ]
+        },
+        "ingredient-item-cards": {
+          "status": "reviewed",
+          "reason": "Android: Ashes of Balsam card and back to3-batch brew; full healing card; settled narrow Plate Armor(+1) card; longURL/MD5 transient rendering test. Initial findings, where cited, were closed by the named patch recheck.",
+          "method": [
+            "actual API29 Android/WebView interaction through CDP and real native confirmations",
+            "actual LatinIME input and Android Home/Back/orientation/process/APK update",
+            "read-only packaged asset and implementation inspection",
+            "settled screenshot inspection"
+          ]
+        },
+        "workshop-setup": {
+          "status": "reviewed",
+          "reason": "Android: purse/tool draft, tab/Home/orientation retention, failed storage/retry, LatinIME entry, Back dismissal, real save. Initial findings, where cited, were closed by the named patch recheck.",
+          "method": [
+            "actual API29 Android/WebView interaction through CDP and real native confirmations",
+            "actual LatinIME input and Android Home/Back/orientation/process/APK update",
+            "read-only packaged asset and implementation inspection",
+            "settled screenshot inspection"
+          ]
+        },
+        "inventory-protection": {
+          "status": "reviewed",
+          "reason": "Android: sample, actual Protect checkbox blocks recursive ingredient use; unprotect restores Ready; negative quantity rejected with inventory unchanged. Initial findings, where cited, were closed by the named patch recheck.",
+          "method": [
+            "actual API29 Android/WebView interaction through CDP and real native confirmations",
+            "actual LatinIME input and Android Home/Back/orientation/process/APK update",
+            "read-only packaged asset and implementation inspection",
+            "settled screenshot inspection"
+          ]
+        },
+        "recursive-crafting-rules": {
+          "status": "reviewed",
+          "reason": "Android: raw herbs extract/brew automatically; real Longsword(+1) start/cancel and timed output. Full128 recipe mechanical source completeness belongs to rules reviewers. Initial findings, where cited, were closed by the named patch recheck.",
+          "method": [
+            "actual API29 Android/WebView interaction through CDP and real native confirmations",
+            "actual LatinIME input and Android Home/Back/orientation/process/APK update",
+            "read-only packaged asset and implementation inspection",
+            "settled screenshot inspection"
+          ]
+        },
+        "plans-gathering": {
+          "status": "reviewed",
+          "reason": "Android: two saved goals, shared-resource shortages/reservations, actual start controls, automatic gathering basket; ordered engine allocation observed through UI. Initial findings, where cited, were closed by the named patch recheck.",
+          "method": [
+            "actual API29 Android/WebView interaction through CDP and real native confirmations",
+            "actual LatinIME input and Android Home/Back/orientation/process/APK update",
+            "read-only packaged asset and implementation inspection",
+            "settled screenshot inspection"
+          ]
+        },
+        "timed-projects": {
+          "status": "reviewed",
+          "reason": "Android: +1project cancel/start; actual work controls at79/80h; one output, finished controls removed, agreed-process inspection. Initial findings, where cited, were closed by the named patch recheck.",
+          "method": [
+            "actual API29 Android/WebView interaction through CDP and real native confirmations",
+            "actual LatinIME input and Android Home/Back/orientation/process/APK update",
+            "read-only packaged asset and implementation inspection",
+            "settled screenshot inspection"
+          ]
+        },
+        "regional-daily-shops": {
+          "status": "reviewed",
+          "reason": "Android: all10 shop identities, real setting/region/town controls, persisted/unknown-default recovery, local offers/basket. Current device date2026-11-19 displayed; no device-clock changes or real next-day visit. Initial findings, where cited, were closed by the named patch recheck.",
+          "method": [
+            "actual API29 Android/WebView interaction through CDP and real native confirmations",
+            "actual LatinIME input and Android Home/Back/orientation/process/APK update",
+            "read-only packaged asset and implementation inspection",
+            "settled screenshot inspection"
+          ]
+        },
+        "basket-pricing": {
+          "status": "reviewed",
+          "reason": "Android: quoted basket debit, grouped purchase, actual native cancellation preserves entire state, out-of-area checkout blocked without dropping lines. Per-item universal policy inspected; no independent full price-source audit. Initial findings, where cited, were closed by the named patch recheck.",
+          "method": [
+            "actual API29 Android/WebView interaction through CDP and real native confirmations",
+            "actual LatinIME input and Android Home/Back/orientation/process/APK update",
+            "read-only packaged asset and implementation inspection",
+            "settled screenshot inspection"
+          ]
+        },
+        "history-undo": {
+          "status": "reviewed",
+          "reason": "Android: real correction once, exact resource restoration and transfer receipt/history panels; source inspection confirms device-time labels. Initial findings, where cited, were closed by the named patch recheck.",
+          "method": [
+            "actual API29 Android/WebView interaction through CDP and real native confirmations",
+            "actual LatinIME input and Android Home/Back/orientation/process/APK update",
+            "read-only packaged asset and implementation inspection",
+            "settled screenshot inspection"
+          ]
+        },
+        "save-restore-lifecycle": {
+          "status": "reviewed",
+          "reason": "Android: malformed rejection, valid restore cancellation/acceptance, failed-storage draft recovery, install-r and force-stop preserve committed save, Home/rotation retain drafts. Initial findings, where cited, were closed by the named patch recheck.",
+          "method": [
+            "actual API29 Android/WebView interaction through CDP and real native confirmations",
+            "actual LatinIME input and Android Home/Back/orientation/process/APK update",
+            "read-only packaged asset and implementation inspection",
+            "settled screenshot inspection"
+          ]
+        },
+        "exchange-deep-links": {
+          "status": "reviewed",
+          "reason": "Android: both directions through real accept controls, replay no duplicate award, correct stable-ID item handoff, two warm recipe links; future network/iOS handoffs unverified. Initial findings, where cited, were closed by the named patch recheck.",
+          "method": [
+            "actual API29 Android/WebView interaction through CDP and real native confirmations",
+            "actual LatinIME input and Android Home/Back/orientation/process/APK update",
+            "read-only packaged asset and implementation inspection",
+            "settled screenshot inspection"
+          ]
+        },
+        "about-sources-credits": {
+          "status": "reviewed",
+          "reason": "Android: About expands, SRD/art credits and source controls present; confirmed licenseURL overflow at320px. External browser invocation inspected in native bridge, not exercised online. Initial findings, where cited, were closed by the named patch recheck.",
+          "method": [
+            "actual API29 Android/WebView interaction through CDP and real native confirmations",
+            "actual LatinIME input and Android Home/Back/orientation/process/APK update",
+            "read-only packaged asset and implementation inspection",
+            "settled screenshot inspection"
+          ]
+        }
+      },
+      "limitations": [
+        "Only disposable emulator5584 used; visible user5582 and physical tablet untouched.",
+        "Physical SM-T290/low-memory performance, API23 minimum runtime, TalkBack and iOS/WKWebView unverified.",
+        "Systemfont1.3 setting exercised; no claim that every assistive text enlargement mechanism is certified.",
+        "No global clock change; daily transition evaluated by code/policy rather than changing device date.",
+        "Some broad matrix captures are generated evidence; visibly inspected representative tablet/phone/keyboard/credits/card/basket/history screenshots.",
+        "Sources changed while root implemented fixes; exact packaged0.4.0 hashes retained separately from working-tree comparisons."
+      ]
+    }
+  ],
+  "findings": [
+    {
+      "id": "RULES-SHIELD-TRAINING",
+      "severity": "P1",
+      "status": "verified_fixed",
+      "resolution": "Both actual packaged Shield summaries and Shield use sections require Shield training; +2/+3 bonuses remain bonuses, not absolute AC.",
+      "recheck": {
+        "path": "apps/crafttable/reviews/panel-0.4.0/rules/patch-recheck.json",
+        "sha256": "ee1a07ae26071b2ce2aeec337ea7f8df6d530b8e92d9916ab6a676673bc3eab8"
+      },
+      "lesson": {
+        "onboarding": "Inherited item handling must include type-specific training restrictions; a subtype cannot use the suit-of-armor restriction as a substitute.",
+        "reviewer": "Read both the trained and untrained Shield case on the actual final card and summary.",
+        "regression": "Assert Shield and Shield+1 cards and summaries require Shield training, retain +2/+3, and do not assign absolute AC3."
+      }
+    },
+    {
+      "id": "RULES-FIREARM-TOOL",
+      "severity": "P2",
+      "status": "verified_fixed",
+      "resolution": "Both actual packaged recipes version2 require explicit DM-approved tool; four Smith/Tinker-only negatives reject unchanged states; two explicit-DM-route positives succeed.",
+      "recheck": {
+        "path": "apps/crafttable/reviews/panel-0.4.0/rules/patch-recheck.json",
+        "sha256": "ee1a07ae26071b2ce2aeec337ea7f8df6d530b8e92d9916ab6a676673bc3eab8"
+      },
+      "lesson": {
+        "onboarding": "Validate the selected magic-tool route against the exact ordinary tool description, not a broad metal-weapon assumption.",
+        "reviewer": "Check firearms and Shield as explicit source-table exceptions and distinguish a DM route from published rules.",
+        "regression": "Owned firearm plus Arcana+Smith only must not satisfy the exception route; selected DM-approved route must satisfy it."
+      }
+    },
+    {
+      "id": "RULES-BG3-PROCESS-LIMITS",
+      "severity": "P2",
+      "status": "verified_fixed",
+      "resolution": "One unconditional ruleset===bg3 notice in packaged openRecipe covers all26 nativeBG3 recipes, including initial8; known recipe/out-of-combat/native-game/tabletop-approval limits present.",
+      "recheck": {
+        "path": "apps/crafttable/reviews/panel-0.4.0/rules/patch-recheck.json",
+        "sha256": "ee1a07ae26071b2ce2aeec337ea7f8df6d530b8e92d9916ab6a676673bc3eab8"
+      },
+      "lesson": {
+        "onboarding": "Shared native-BG3 process assumptions should be a mandatory common UI rule, not optional per-entry prose.",
+        "reviewer": "Include oldest baseline recipes when auditing a shared rule introduced during a later import.",
+        "regression": "Open each of26 BG3 recipe dialogs and assert the same native-game/recipe-known/out-of-combat/tabletop-approval notice."
+      }
+    },
+    {
+      "id": "INT-01",
+      "status": "verified_fixed",
+      "resolution": "Canonical physical_materials_required is true and readiness false before confirmation; direct and recursive positive/negative controls and unchanged rejected-state assertions pass.",
+      "recheck": {
+        "path": "apps/crafttable/reviews/panel-0.4.0/integrity/patch-recheck.json",
+        "sha256": "26a73d63b1f8c60c53d7945fd40f64b73164a157799ead45ccd45de86fc021a0"
+      }
+    },
+    {
+      "id": "INT-02",
+      "status": "verified_fixed",
+      "resolution": "Packaged engine stable vocabulary retains DM-approved shield/firearm tool policies. Removed-shield, pistol and musket recipe fixtures migrate and award original outputs; invented unknown requirement rejected.",
+      "recheck": {
+        "path": "apps/crafttable/reviews/panel-0.4.0/integrity/patch-recheck.json",
+        "sha256": "26a73d63b1f8c60c53d7945fd40f64b73164a157799ead45ccd45de86fc021a0"
+      }
+    },
+    {
+      "id": "INT-03",
+      "status": "verified_fixed",
+      "resolution": "Packaged JS and native DEX both say0.4.0 or newer, consistent with code6 native floor; exact native available branches inspected.",
+      "recheck": {
+        "path": "apps/crafttable/reviews/panel-0.4.0/integrity/patch-recheck.json",
+        "sha256": "26a73d63b1f8c60c53d7945fd40f64b73164a157799ead45ccd45de86fc021a0"
+      }
+    },
+    {
+      "id": "UX1",
+      "severity": "minor",
+      "status": "verified_fixed",
+      "resolution": "UX1:Compare shops44px",
+      "recheck": {
+        "path": "apps/crafttable/reviews/panel-0.4.0/experience/patch-recheck.json",
+        "sha256": "5c0daa475e028dd095daf7fd340124022e2b1390ca5989d934647efeabe06933"
+      },
+      "lesson": {
+        "onboarding": "Include auxiliary shortage/compare actions in touch-target review, not only primary buttons.",
+        "reviewer": "Measure rendered auxiliary controls on a compact viewport.",
+        "regression": "Assert every recipe-detail button bounding height>=44px."
+      }
+    },
+    {
+      "id": "UX2",
+      "severity": "minor",
+      "status": "verified_fixed",
+      "resolution": "UX2:sample notice correctly describesBG3source while All staysselected",
+      "recheck": {
+        "path": "apps/crafttable/reviews/panel-0.4.0/experience/patch-recheck.json",
+        "sha256": "5c0daa475e028dd095daf7fd340124022e2b1390ca5989d934647efeabe06933"
+      },
+      "lesson": {
+        "onboarding": "Check result notices against actual resulting rules filter.",
+        "reviewer": "Read success notice after performing sample action in each ofAll/BG3/D&D, including switch cancellation.",
+        "regression": "Assert All persists and success notice says BG3 sample herbs rather than in BG3 mode."
+      }
+    },
+    {
+      "id": "UX3",
+      "severity": "moderate",
+      "status": "verified_fixed",
+      "resolution": "UX3:expandedcreditsURL wraps within320pxparagraph",
+      "recheck": {
+        "path": "apps/crafttable/reviews/panel-0.4.0/experience/patch-recheck.json",
+        "sha256": "5c0daa475e028dd095daf7fd340124022e2b1390ca5989d934647efeabe06933"
+      },
+      "lesson": {
+        "onboarding": "Include expanded optional panels, source attribution and unbroken URLs in compact layout acceptance.",
+        "reviewer": "Inspect settled expanded panels; compare child scrollWidth/clientWidth. Do not trust document.scrollWidth<=innerWidth because both can expand.",
+        "regression": "After expanding About at320/360px assert each attribution paragraph.scrollWidth<=clientWidth and no expansion beyond expected viewport."
+      }
+    }
+  ],
+  "lessons": {
+    "onboarding": "Preserve conditional subtype benefits, label source-table gaps as DM decisions and apply shared BG3 limits to baseline entries.",
+    "agents": "Full13-family matrix for every lens; actual packaged evidence and affected-reviewer rechecks after fixes.",
+    "scripts": "Nonempty and recursive material-flag fixtures; stable approval identities across removed recipes; native/JS compatibility agreement; compact URL bounds and secondary touch targets; mandatory full-panel publish gate."
+  },
+  "limitations": [
+    "Measured Android10/API29 with WebView74; physicalSM-T290, API23 runtime, TalkBack and iOS remain unverified.",
+    "Source review, code inspection, isolated engine execution and actual Android interaction are distinguished in role reports.",
+    "Every feature family was reviewed; this is not proof of every possible interaction or adversarial save edit."
+  ]
+}

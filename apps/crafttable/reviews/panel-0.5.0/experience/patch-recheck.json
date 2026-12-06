@@ -1,0 +1,59 @@
+{
+  "version": "0.5.0",
+  "artifacts": {
+    "outputs/kahns-crafttable-debug.apk": {
+      "sha256": "334a8f2b06d76807b9263707888507974617c47b5b630ee7c328afcc68e6ec91",
+      "content_sha256": "6eed5af853adec3a6541d87685bb6ae48b22adcac7bdc9a55761189622f83a4f"
+    },
+    "outputs/arms-and-equipment-guide-debug.apk": {
+      "sha256": "9c7100285dab2bf82d76bd26b8a91ec4d3503bbc5f43a7500ca39facacafab50",
+      "content_sha256": "6eed5af853adec3a6541d87685bb6ae48b22adcac7bdc9a55761189622f83a4f"
+    }
+  },
+  "checks": [
+    "Exact workshop JSON preserved across final APK install-r",
+    "Permanent special-gear Android harness passed 11 scenario groups",
+    "Actual Rope card discloses campaign-only 50-ft unit",
+    "Real inline finished-item inspection action works",
+    "Spaced eye patch search finds Craft Eyepatch",
+    "Expanded compact About credits include Carl Olsen and URLs wrap",
+    "Packaged data/UI/engine match reviewed current source",
+    "New canonical Grappling Hook transfer debits one Crafttable hook and native Armory acceptance adds exactly one owned hook."
+  ],
+  "per_lens_verdicts": {
+    "Visual Presentation": {
+      "verdict": "passed_with_limits",
+      "scope": "Original full thirteen-feature review plus final seven-route/compact-card regression and targeted Rope/credits/search fixes."
+    },
+    "Distracted Player": {
+      "verdict": "passed_with_limits",
+      "scope": "Original full thirteen-feature review plus final seven-route/compact-card regression and targeted Rope/credits/search fixes."
+    },
+    "Apprentice Crafter": {
+      "verdict": "passed_with_limits",
+      "scope": "Original full thirteen-feature review plus final seven-route/compact-card regression and targeted Rope/credits/search fixes."
+    },
+    "Device & Platform Reviewer": {
+      "verdict": "passed_with_limits",
+      "scope": "Original full thirteen-feature review plus final seven-route/compact-card regression and targeted Rope/credits/search fixes."
+    }
+  },
+  "findings": [],
+  "limitations": [
+    "One agent applied four explicitly separate lenses; not four independent humans.",
+    "Physical SM-T290, API23 runtime, TalkBack and iOS remain unverified.",
+    "Actual device evidence is Android10/API29 with WebView74; source interpretation is in separate rules/legacy reviews."
+  ],
+  "regression_report": "outputs/crafttable-special-gear-qa/results.json",
+  "credits_bounds": {
+    "client": 320,
+    "scroll": 320,
+    "p": [
+      {
+        "c": 246,
+        "s": 246
+      }
+    ]
+  },
+  "new_canonical_transfer_evidence": "outputs/crafttable-panel-0.5.0/final-patch/new-hook-transfer.json"
+}

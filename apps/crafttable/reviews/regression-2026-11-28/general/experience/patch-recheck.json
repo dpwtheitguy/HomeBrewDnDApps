@@ -1,0 +1,65 @@
+{
+  "apk_sha256": "c35b96088dee48bc24348eec058eeb703c41a2db78efb92629a31a60915351e8",
+  "content_sha256": "577d28e99c8fded5aa6514489ee13a97c576c8497d3c321f855f0e62c7c7967c",
+  "companion_apk_sha256": "e7dc6518fd5f532b017bfb6023d315cfc42da0fa3cae0997240fad9222a39e56",
+  "per_lens_verdicts": {
+    "Visual Presentation": {
+      "verdict": "passed_with_limits",
+      "initial_report": "visual-presentation.json",
+      "scope": "Final0.6.1all14featuredispositions; independentlyreviewed root11-suiteresults and currentvisual/builder exploratory evidence; explicitplatformlimits.",
+      "open_actionable_findings": []
+    },
+    "Distracted Player": {
+      "verdict": "passed_with_limits",
+      "initial_report": "distracted-player.json",
+      "scope": "Final0.6.1all14featuredispositions; independentlyreviewed root11-suiteresults and currentvisual/builder exploratory evidence; explicitplatformlimits.",
+      "open_actionable_findings": []
+    },
+    "Apprentice Crafter": {
+      "verdict": "passed_with_limits",
+      "initial_report": "apprentice-crafter.json",
+      "scope": "Final0.6.1all14featuredispositions; independentlyreviewed root11-suiteresults and currentvisual/builder exploratory evidence; explicitplatformlimits.",
+      "open_actionable_findings": []
+    },
+    "Device & Platform Reviewer": {
+      "verdict": "passed_with_limits",
+      "initial_report": "device-platform.json",
+      "scope": "Final0.6.1all14featuredispositions; independentlyreviewed root11-suiteresults and currentvisual/builder exploratory evidence; explicitplatformlimits.",
+      "open_actionable_findings": []
+    }
+  },
+  "issue_rechecks": [],
+  "method": "Independent review of actualcurrent screenshots and root-executed final11Androidsuites(0failures,0unexpectedskips), builder6exploratoryAndroidcases, and ownpackagedsource/engineinspection.",
+  "screenshots": [
+    {
+      "path": "outputs/regression-2026-11-28/final-android/armor_customization_android/armor-spikes-rules-320.png",
+      "sha256": "8e962451150ba99bf3301a407f6fb76005cab5ddd80041a1ae6f11fc920fa79e"
+    },
+    {
+      "path": "outputs/regression-2026-11-28/final-android/armor_customization_android/armor-owned-360.png",
+      "sha256": "162515984dfad10c1b514071c93e3c5974ed30d1da90f4566f7c168ef1a47d54"
+    },
+    {
+      "path": "outputs/regression-2026-11-28/final-android/panel_regressions_android/credits-320.png",
+      "sha256": "7cb61b5fbda9fb39bcac489501c6a25c4bfa969fe15764e55b966d120155d232"
+    },
+    {
+      "path": "outputs/regression-2026-11-28/custom/android/literal-notes.png",
+      "sha256": "a694e61d819b51e61ccd710ca8be8b61a6e64b030e8ade30f5667d1d55ac6dce"
+    },
+    {
+      "path": "outputs/regression-2026-11-28/custom/android/custom-font200.png",
+      "sha256": "8f3286f59b65fe8c725eb86cd9995ac047624f9485094f891b43f53511f8e188"
+    }
+  ],
+  "android_summary": {
+    "path": "outputs/regression-2026-11-28/final-android/summary.json",
+    "sha256": "af89ddccaf973fb09cd85560002f3b6d91d0b572a0f0960a1ac035e26ebdca3b"
+  },
+  "limitations": [
+    "Android actions were performed by root or the dedicated Builder_Custom agent; this reviewer independently inspected their current results/screenshots and source, not the controls.",
+    "PhysicalSamsungSM-T290/LineageOS, minimumAPI23 runtime, TalkBack/screenreaderorder, low-memory performance and iOS remain unverified.",
+    "No claim of complete manual inspection of every screen or every permutation; full14families combine current Android workflows with isolated engine and source checks.",
+    "50installedarmor budget is bounded under2Mcharacters; unbounded long-note workloads and future composer/instance-awareexchange remain outside currentrelease."
+  ]
+}

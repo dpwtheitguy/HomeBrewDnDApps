@@ -1,0 +1,169 @@
+{
+  "schema_version": 1,
+  "status": "research prototype; not a published recipe",
+  "inspiration": {
+    "name": "Excalibur",
+    "source_url": "https://vault.hanover.edu/~battles/arthur/excalibur",
+    "selected_influence": "Arthurian name and visual motif only; not invulnerability, royal authority or automatic victory"
+  },
+  "authenticity": "New inspired construction, not the unique original relic",
+  "chassis": {
+    "id": "prototype:club",
+    "name": "Club",
+    "category": "simple-melee",
+    "source_url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+    "damage": "1d4 Bludgeoning + Strength modifier",
+    "properties": [
+      "Light"
+    ],
+    "mastery": "Slow, only when unlocked by a feature",
+    "reach_ft": 5,
+    "weight_lb": 2,
+    "proficiency": "Simple Melee weapon; Strength attack; add Proficiency Bonus only if proficient",
+    "raw_material_cp": 5,
+    "craft_hours": 8,
+    "tools": [
+      "Woodcarver’s Tools"
+    ],
+    "raw_material_policy": "Uses 5 CP half-list value for this research plan. Current Android whole-GP convention differs and must be made configurable before import."
+  },
+  "cosmetics": [
+    {
+      "name": "Custom blue-and-gold finish",
+      "cost_cp": 500,
+      "hours": 8,
+      "required_tools": [
+        "Painter’s Supplies"
+      ],
+      "gameplay_changes": false
+    },
+    {
+      "name": "Three decorative diamonds at 100 gp each, plus 20 gp of setting materials",
+      "cost_cp": 32000,
+      "hours": 8,
+      "weight_delta_lb": 0.1,
+      "pricing_basis": "Authored diamond appraisal and setting-material estimate; no hired-labor charge is included in this self-crafting example. Diamonds are ornamental, not Fireball spell components.",
+      "required_tools": [
+        "Jeweler’s Tools"
+      ],
+      "gameplay_changes": false
+    }
+  ],
+  "power_packages": [
+    {
+      "id": "prototype:wand-of-fireballs-power",
+      "kind": "spellcasting",
+      "name": "Fireball casting, based on the 2024 Wand of Fireballs",
+      "source_urls": [
+        "https://www.dndbeyond.com/sources/dnd/br-2024/magic-items-a-z#WandofFireballs",
+        "https://www.dndbeyond.com/sources/dnd/br-2024/magic-items"
+      ],
+      "complete_rules": true,
+      "requires_spell_review": false,
+      "requires_prepared_spells_each_crafting_day": [
+        "Fireball"
+      ],
+      "requires_attunement": "Spellcaster",
+      "activation": "Hold the club; cast with the spell’s normal 1-action casting time (Magic action). Does not replace one attack in Extra Attack.",
+      "uses_caster_spell_slots": false,
+      "requires_casting_components": false,
+      "item_casting_policy": "Casting from this item expends its charges, not the user’s spell slots; no Verbal, Somatic or Material components are needed unless an item rule explicitly changes that. Decorative diamonds are not consumed when casting.",
+      "charges": 7,
+      "charges_per_cast": {
+        "minimum": 1,
+        "maximum": 3
+      },
+      "spell_level": "3 for 1 charge; +1 spell level for each additional charge, maximum 5",
+      "save_dc": 15,
+      "spell": "Fireball: 150-ft range; 20-ft-radius Sphere; Dexterity save; 8d6 Fire at level 3, +1d6 per higher level; half damage on a successful save; instantaneous; no Concentration. Flammable objects in the area that are not worn or carried start burning. Apply normal spell targeting, Sphere and cover rules; no blanket around-corners exception is added.",
+      "spell_source": "https://www.dndbeyond.com/spells/2618887-fireball",
+      "recharge": "Regain 1d6 + 1 expended charges at dawn, up to 7.",
+      "last_charge_risk": "After expending the last charge, roll 1d20: on a 1 the whole custom item is destroyed. Whether ornamented gems survive must be agreed before play; this fixture conservatively treats the complete item as destroyed.",
+      "source_vs_adaptation": "Casting package comes from the 2024 Wand; mounting it in a club and assigning whole-item Rare status are proposed homebrew decisions. No Excalibur sword/scabbard powers or melee +1 bonus are inherited."
+    }
+  ],
+  "whole_item_rarity": "rare",
+  "whole_item_approval": "Simulated approval in research fixture; no real DM approval claimed",
+  "cost_lines": [
+    {
+      "kind": "base physical materials",
+      "cost_cp": 5
+    },
+    {
+      "kind": "magical materials",
+      "cost_cp": 200000
+    },
+    {
+      "kind": "Custom blue-and-gold finish",
+      "cost_cp": 500
+    },
+    {
+      "kind": "Three decorative diamonds at 100 gp each, plus 20 gp of setting materials",
+      "cost_cp": 32000
+    }
+  ],
+  "total_cost_cp": 232505,
+  "solo_hours": 424,
+  "weight_lb_estimate": 2.1,
+  "requirements": {
+    "tool_proficiencies_and_access": [
+      "Woodcarver’s Tools",
+      "Painter’s Supplies",
+      "Jeweler’s Tools"
+    ],
+    "skill_proficiencies": [
+      "Arcana"
+    ],
+    "spells_prepared_on_each_enchanting_day": [
+      "Fireball"
+    ],
+    "enchanting_workdays": 50.0,
+    "dm_approval": "Whole item, material availability, quoted ornament appraisals and fractional-currency policy"
+  },
+  "graph": [
+    {
+      "id": "gather-base",
+      "operation": "Acquire suitable mundane materials; no original named relic required",
+      "requires": [],
+      "hours": 0
+    },
+    {
+      "id": "form-base",
+      "operation": "Craft the selected physical chassis",
+      "requires": [
+        "gather-base"
+      ],
+      "hours": 8
+    },
+    {
+      "id": "cosmetic-1",
+      "operation": "Custom blue-and-gold finish",
+      "requires": [
+        "form-base"
+      ],
+      "hours": 8
+    },
+    {
+      "id": "cosmetic-2",
+      "operation": "Three decorative diamonds at 100 gp each, plus 20 gp of setting materials",
+      "requires": [
+        "cosmetic-1"
+      ],
+      "hours": 8
+    },
+    {
+      "id": "enchant",
+      "operation": "Apply only approved explicit power packages; prepare required spells on every workday",
+      "requires": [
+        "cosmetic-2"
+      ],
+      "hours": 400
+    }
+  ],
+  "limits": [
+    "Rarity and power combination remain a homebrew balance decision.",
+    "Crafting material availability remains subject to DM adjudication.",
+    "Enchantment time excludes assistants; cosmetic/setting work time and material prices are authored estimates.",
+    "This research prototype is not an installed Android feature."
+  ]
+}

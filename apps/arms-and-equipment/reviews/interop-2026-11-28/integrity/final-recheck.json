@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "review_date": "2026-11-28",
+  "verdict": "passed_with_limits",
+  "per_lens_verdicts": {
+    "Database Admin": {
+      "verdict": "passed_with_limits",
+      "scope": "Structural and contract screening of 1,000 IDs, supported engine/native coverage for all 144 mappings, and 856 unsupported negative controls. This does not claim fresh manual sourcebook reconciliation of 1,000 items or physical-device certification."
+    },
+    "Kahn’s Suite Architect": {
+      "verdict": "passed_with_limits",
+      "scope": "Structural and contract screening of 1,000 IDs, supported engine/native coverage for all 144 mappings, and 856 unsupported negative controls. This does not claim fresh manual sourcebook reconciliation of 1,000 items or physical-device certification."
+    },
+    "Quartermaster": {
+      "verdict": "passed_with_limits",
+      "scope": "Structural and contract screening of 1,000 IDs, supported engine/native coverage for all 144 mappings, and 856 unsupported negative controls. This does not claim fresh manual sourcebook reconciliation of 1,000 items or physical-device certification."
+    },
+    "Exploit Hunter": {
+      "verdict": "passed_with_limits",
+      "scope": "Structural and contract screening of 1,000 IDs, supported engine/native coverage for all 144 mappings, and 856 unsupported negative controls. This does not claim fresh manual sourcebook reconciliation of 1,000 items or physical-device certification."
+    }
+  },
+  "armory_version": "0.4.389/code395",
+  "crafttable_version": "0.6.1/code10",
+  "artifacts": {
+    "armory_sha256": "953460b59fb2320cdb9076bee56397fdfea360387f5776583325167989337faa",
+    "crafttable_sha256": "c35b96088dee48bc24348eec058eeb703c41a2db78efb92629a31a60915351e8",
+    "crafting_pack_identical": true,
+    "underlying_database_identical": true,
+    "packaged_ui_matches_reviewed_source": true
+  },
+  "checks": [
+    "Underlying SQLite database bytes, prices and Crafttable pack are identical to the initial review. ZIP wrapper timestamps do not affect catalog identity.",
+    "Actual final UI and clarification assets match the reviewed source.",
+    "All 14 packaged-engine adversarial families passed again.",
+    "Root’s 144 outgoing and 144 return native transfer IDs exactly match the mapped sample; all seven native groups pass.",
+    "A VM execution of the actual packaged UI coalesces 144 notifications into one rebuild while retaining 144 rows. Supported owned controls and unsupported explanations were tested.",
+    "Every selected ID has a final supported-native or unsupported-negative disposition.",
+    "Latest published native matrix independently reconciled: exact latest APK hash, seven passing groups, all144 supported IDs each way and856 unsupported cases."
+  ],
+  "evidence": [
+    {
+      "path": "outputs/armory-crafttable-interop-2026-11-28/integrity/final/artifact-check.json",
+      "sha256": "7be0f4552f6461775f50731be347a0edddafe1cc2a0eecc825f318919f581ba5"
+    },
+    {
+      "path": "outputs/armory-crafttable-interop-2026-11-28/integrity/final/adversarial-results.json",
+      "sha256": "6eaf1bec05e4d26c185dcca82669d2cc5b6bd8f625085ca8127c19a4e2605b04"
+    },
+    {
+      "path": "outputs/armory-crafttable-interop-2026-11-28/integrity/final/ui-coalescer-results.json",
+      "sha256": "cb8b609fd0a8970d2195acb5c936e57aa41734ae1cdad8358c4f7e956c7eeccd"
+    },
+    {
+      "path": "outputs/armory-crafttable-interop-2026-11-28/integrity/final/all-1000-dispositions.json",
+      "sha256": "0415bfdd63fe5b83ceaee0bc171abfabecc3e26f259d69b916f509a23b885011"
+    },
+    {
+      "path": "outputs/armory-crafttable-interop-2026-11-28/native-final/results.json",
+      "sha256": "3cc45be28de0e9e70d45afd807e21df2ed3c06f4bf0bcf6ce4c68ed15d57c89f"
+    },
+    {
+      "path": "outputs/armory-crafttable-interop-2026-11-28/integrity/final/numbered-sources-parity.json",
+      "sha256": "88cebeb3c0f9d7b846a9510352badae760a4003a952395c2ba757f477607bca5"
+    },
+    {
+      "path": "outputs/armory-crafttable-interop-2026-11-28/native-published/results.json",
+      "sha256": "c1865a232e54e993ef7f783b2313c788091f4e34326116a0f1d023b01f94e61a"
+    }
+  ],
+  "root_findings_rechecked": [
+    {
+      "finding": "An unsupported selected item exposed an owned-quantity adjustment control.",
+      "status": "verified_fixed",
+      "evidence": "The packaged UI checks Armory.supportsWorkshopItem before offering the owned control and otherwise explains the limitation. Root’s 856 native membership/rejection controls pass; the isolated UI positive and negative controls also pass."
+    },
+    {
+      "finding": "A burst of incoming transfers caused a UI render storm.",
+      "status": "verified_fixed",
+      "evidence": "The final 100 ms coalescer runs after native inbox persistence. The isolated 144-event probe produces one render with all 144 rows. Root’s final real native matrix completes with quantity and receipt conservation; the initial timeout remains preserved."
+    }
+  ],
+  "limitations": [
+    "Native Android operations were executed by root. This reviewer independently reconciled their report, hashes and all 144 stable IDs, and executed source/database/isolated probes.",
+    "The 1,000-card wide and compact visual approval belongs to the visual reviewer; these four lenses do not claim a blanket UI pass.",
+    "Physical tablet, Android API23 runtime, TalkBack, iOS and unbounded storage remain unverified.",
+    "Quantity-unit/content versioning, custom envelope ID hardening and future owner namespaces remain recommendations rather than reproduced defects in legitimate current flows."
+  ],
+  "prior_armory_sha256": "2f8d2f9d40f275dbfb65d94f9ed752f4af042365c927be7d35e40fdb20af9030",
+  "targeted_latest_package_recheck": {
+    "status": "passed_with_limits",
+    "scope": "Latest item-details.js source label formatting only. Its exact diff adds numbered source labels and separators; SQLite bytes, crafting pack, clarification data and transfer UI agree with previously reviewed assets.",
+    "native_evidence_status": "Verified latest native-published results: exact953460… APK, all seven groups pass; all144 outgoing and144 return stable IDs exactly match the selected mappings. Root executed Android operations; this reviewer independently reconciled report, hashes and IDs."
+  }
+}

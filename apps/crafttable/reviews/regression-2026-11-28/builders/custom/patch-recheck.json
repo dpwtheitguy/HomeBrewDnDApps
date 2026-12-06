@@ -1,0 +1,161 @@
+{
+  "verdict": "passed_with_limits",
+  "features": {
+    "discovery-filters": {
+      "status": "reviewed",
+      "reason": "Owned-armor search uses current label, notes and base name; creative terms are text, not gameplay filters.",
+      "method": "Packaged UI renderEquipmentInstances inspection; current label/notes execution"
+    },
+    "ingredient-item-cards": {
+      "status": "reviewed",
+      "reason": "Literal custom labels and multiline HTML-like notes remain text; base +1 card identity is retained.",
+      "method": "Packaged handler minimal-DOM probe; engine identity assertions; actual Android literal-text rendering and screenshot inspection at200%font"
+    },
+    "workshop-setup": {
+      "status": "reviewed",
+      "reason": "Real Smith’s Tools requirement and DM approval stay separate from names and notes.",
+      "method": "startModification source inspection and equipment regression controls"
+    },
+    "inventory-protection": {
+      "status": "reviewed",
+      "reason": "Protected/reserved armor cannot be individualized; changing a name consumes no extra suit.",
+      "method": "Isolated protected/reserved controls and two-suit ownership tests"
+    },
+    "recursive-crafting-rules": {
+      "status": "reviewed",
+      "reason": "Renaming an instance does not enter recursive recipe inputs or invent mechanical powers.",
+      "method": "Packaged engine plan before/after creative edit; installed rules remain snapshotted"
+    },
+    "plans-gathering": {
+      "status": "reviewed",
+      "reason": "Cosmetic edits do not modify plan results or reserved supplies.",
+      "method": "Packaged engine plan/planAll before/after assertions"
+    },
+    "timed-projects": {
+      "status": "reviewed",
+      "reason": "Two same-base +1 suits install in reverse completion order, rename during work, restore at 7 hours and retain correct target.",
+      "method": "Stateful round3 execution and project-title UI source inspection"
+    },
+    "regional-daily-shops": {
+      "status": "reviewed",
+      "reason": "Evocative Diamond/Fireproof/+99 labels do not change store stock or create shop inventory.",
+      "method": "Packaged stock date/shop before/after assertion; not a full shop-date acceptance"
+    },
+    "basket-pricing": {
+      "status": "reviewed",
+      "reason": "Decorative text cannot alter published aggregate price or basket quote.",
+      "method": "Packaged price and quoteBasket before/after assertions"
+    },
+    "history-undo": {
+      "status": "reviewed",
+      "reason": "Latest label edit undo preserves active work, costs and installed rules; repeated undo is denied.",
+      "method": "Isolated stateful execution; 30 edit/restore loop"
+    },
+    "save-restore-lifecycle": {
+      "status": "reviewed",
+      "reason": "Pure-engine JSON/migrate roundtrips preserve stable suit IDs, Unicode and project state; actual Android canceled edit/reopen keeps committed notes.",
+      "method": "Packaged engine round3; source regression after fix; no native persistence claim"
+    },
+    "exchange-deep-links": {
+      "status": "reviewed",
+      "reason": "Individualized armor is deliberately excluded from flattened catalog transfers; names do not replace base identity.",
+      "method": "prepareTransfer code review and equipment regression negative control"
+    },
+    "about-sources-credits": {
+      "status": "reviewed",
+      "reason": "Custom text does not mutate catalog source links or installed agreement sources; source links remain separate from literal notes.",
+      "method": "Source pack immutability assertion; modification snapshot rules/code review"
+    },
+    "armor-customization": {
+      "status": "reviewed",
+      "reason": "Three rounds and32 final packaged-engine scenarios pass; six actual Android creative-edit/cancel/Unicode/font controls pass. CUSTOM-001 closed.",
+      "method": "Three-round packaged-engine probes; minimal-DOM cancellation and literal text; 12 source regressions; actual Android emulator5584 exploration on0.6.1"
+    }
+  },
+  "findings": [
+    {
+      "id": "CUSTOM-001",
+      "severity": "P3",
+      "status": "closed_packaged_engine_and_android_verified",
+      "title": "Invisible-only armor name creates an empty clickable identity",
+      "reproduction": [
+        "Own one supported armor suit",
+        "individualizeEquipment(state,id,\"\\u200b\",\"\") OR edit existing armor to the same string",
+        "Both packaged UI trim and engine accepted the name"
+      ],
+      "expected": "Reject a name containing no visible content while preserving valid joiners inside international names.",
+      "actual": "Initial0.6.0APK accepted invisible-only name. Final0.6.1APK rejects it atomically for new and existing armor, retaining meaningful international text.",
+      "positive_control": "Persian/Indic joiners, family emoji and combining accent names remain exact after source fix.",
+      "negative_control": "Nine invisible-only values reject atomically in both create and edit after fix; ordinary blank whitespace rejected before and after.",
+      "evidence": [
+        "outputs/regression-2026-11-28/custom/creative-results.json round2 invisible-zero-width-label-observation",
+        "apps/crafttable/tests/equipment_instances.test.js invisible-only armor names test",
+        "outputs/regression-2026-11-28/custom/final/creative-results.json",
+        "outputs/regression-2026-11-28/custom/android/results.json"
+      ],
+      "lesson": "Treat visible labels separately from nonempty strings; test actual user-facing names, preserve international joining characters, keep engine validation authoritative."
+    }
+  ],
+  "limitations": [
+    "Actual Android review used disposable emulator5584 only; physical tablet, native clipboard selection, TalkBack, other Android/WebView versions and iOS remain untested by this reviewer.",
+    "Armor customization in the installed APK is armor name/notes plus armor-spikes installation. Research form/color/gem/power composition is not an installed feature.",
+    "No uninstall/salvage feature exists. Cosmetic notes cannot uninstall a real modification.",
+    "Prototype requires whole-item DM approval and authored accounting; arbitrary free-text power descriptions are not semantically validated.",
+    "Cross-family dispositions are Builder_Custom-focused interaction/invariant checks; they do not replace other personalities’ full subsystem acceptance."
+  ],
+  "apk_sha256": "c35b96088dee48bc24348eec058eeb703c41a2db78efb92629a31a60915351e8",
+  "content_sha256": "577d28e99c8fded5aa6514489ee13a97c576c8497d3c321f855f0e62c7c7967c",
+  "evidence": {
+    "engine_scenarios": 32,
+    "dom_handler_scenarios": 3,
+    "research_only_scenarios": 10,
+    "source_equipment_regression_tests": 12,
+    "rounds": [
+      {
+        "round": 1,
+        "scenarios": "Prefix, suffix, insertion, substitution, deletion, apostrophes, combining Unicode, emoji, same-name twins and mundane armor",
+        "outcome": "10 pass; identities and catalog unchanged",
+        "open_questions": "None for engine; Android rendered touch/long text remains root UI scope."
+      },
+      {
+        "round": 2,
+        "scenarios": "HTML-like literal, multiline, RTL/CJK, exact/over limits, emoji code-unit boundaries, blank/type errors, invisible name, protected/reserved guards",
+        "outcome": "15 assertions pass; invisible name observation promoted to CUSTOM-001",
+        "open_questions": "Closed in final packaged engine and both actual Android create/edit paths."
+      },
+      {
+        "round": 3,
+        "scenarios": "Parallel installations, rename active suit, serialized restore mid-work, reverse completion order, undo, remove word but keep actual effect, 30 edits/restores, cross-feature price/stock/plan invariants",
+        "outcome": "7 pass; original project title intentionally coexists with current suit label in UI",
+        "open_questions": "Actual UI cancel/discard and200%font explored; broader native matrix remains root scope."
+      }
+    ],
+    "research": "10 independent color/gem/form/power-package probes passed; one-vs-three diamond estimate correctly decreased 200 gp and 0.07 lb; no Android claim.",
+    "android_scenarios": 6,
+    "android_results": "outputs/regression-2026-11-28/custom/android/results.json",
+    "final_packaged_engine": "outputs/regression-2026-11-28/custom/final/creative-results.json",
+    "screenshots": [
+      "outputs/regression-2026-11-28/custom/android/literal-notes.png",
+      "outputs/regression-2026-11-28/custom/android/custom-font200.png"
+    ]
+  },
+  "build": "0.6.1 code10",
+  "reviewer": "Builder_Custom",
+  "per_lens_verdicts": {
+    "Builder_Custom": {
+      "verdict": "passed_with_limits",
+      "reason": "32final packaged-engine scenarios and6actual Android creative-edit controls pass; invisible-only name defect closed."
+    }
+  },
+  "issue_rechecks": [
+    {
+      "id": "CUSTOM-001",
+      "status": "verified_fixed",
+      "evidence": [
+        "outputs/regression-2026-11-28/custom/final/creative-results.json",
+        "outputs/regression-2026-11-28/custom/android/results.json",
+        "apps/crafttable/tests/equipment_instances.test.js"
+      ]
+    }
+  ]
+}

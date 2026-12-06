@@ -1,0 +1,1823 @@
+{
+  "release": "Kahn’s Crafttable0.3.0",
+  "companion": "Arms and Equipment0.4.382",
+  "date": "2026-11-18",
+  "content_version": "2026-11-18.3",
+  "counts": {
+    "items": 98,
+    "recipes": 78,
+    "bg3_recipes": 26,
+    "dnd_2024_recipes": 52,
+    "offline_item_cards": 91,
+    "crafttable_shops": 9,
+    "shared_merchants": 10,
+    "settings": 3,
+    "regions": 5,
+    "settlements": 4
+  },
+  "finished_additions": [
+    "Potion of Speed",
+    "Potion of Invisibility",
+    "Potion of Animal Speaking",
+    "Potion of Mind Reading",
+    "Potion of Feather Fall",
+    "Oil of Accuracy",
+    "Oil of Bane",
+    "Basic Poison",
+    "Simple Toxin",
+    "Potion of Superior Healing"
+  ],
+  "extraction_additions": [
+    "recipe:extract-hyena-ear",
+    "recipe:extract-imp-patagium",
+    "recipe:extract-acorn-truffle",
+    "recipe:extract-autumncrocus",
+    "recipe:extract-daggerroot",
+    "recipe:extract-putrefied-tumour",
+    "recipe:extract-bonecap",
+    "recipe:extract-yellow-musk-creeper"
+  ],
+  "deferred": [
+    "Potion of Flying: thrown splash footprint unresolved; replaced in this release by source-complete Potion of Superior Healing."
+  ],
+  "reviewers": {
+    "Player": {
+      "verdict": "Accepted in the role’s stated scope after targeted fixes; no unresolved blocking finding.",
+      "evidence": {
+        "role": "Player",
+        "batch_id": "crafttable-bg3-ten-2026-11-18",
+        "verdict": "PASS for final two-recipe replacement in isolated scope; earlier coverage retained for other 16 recipes",
+        "coverage_recipe_ids": [
+          "recipe:extract-hyena-ear",
+          "recipe:extract-imp-patagium",
+          "recipe:extract-acorn-truffle",
+          "recipe:extract-autumncrocus",
+          "recipe:extract-daggerroot",
+          "recipe:extract-putrefied-tumour",
+          "recipe:extract-bonecap",
+          "recipe:brew-speed",
+          "recipe:brew-invisibility",
+          "recipe:brew-animal-speaking",
+          "recipe:brew-mind-reading",
+          "recipe:brew-feather-fall",
+          "recipe:brew-oil-accuracy",
+          "recipe:brew-oil-bane",
+          "recipe:brew-basic-poison",
+          "recipe:brew-simple-toxin",
+          "recipe:extract-yellow-musk-creeper",
+          "recipe:brew-superior-healing"
+        ],
+        "coverage_count": 18,
+        "finished_count": 10,
+        "extraction_count": 8,
+        "checks": [
+          "For every recipe: empty-state shortage list -> available dated merchant offers -> atomic basket checkout -> craft exact output.",
+          "For every recipe: raw ingredient discovery through actual ingredientNames() function includes all consumed raw ingredient names.",
+          "For every recipe: two-batch craft yields exactly twice promised output.",
+          "For every recipe: protecting all raw ingredients blocks readiness and crafting.",
+          "Nineteen explicit wildcard ingredient choices across ten finished recipes produce exact two-batch output.",
+          "Nine BG3 expansion regression groups passed, including offline powers/card assertions and baseline preservation."
+        ],
+        "blockers": [],
+        "limits": [
+          "No live emulator interactions or screenshots were inspected in this review.",
+          "Full powers assertions use the current source-card builder and pinned-source regression expectations; this review did not independently re-fetch sources."
+        ],
+        "review_history": [
+          {
+            "reason": "Preserved earlier Flying/Eagle review before approved replacement",
+            "report": {
+              "role": "Player",
+              "batch_id": "crafttable-bg3-ten-2026-11-18",
+              "verdict": "PASS for isolated engine and code-review scope; live Android confirmation delegated to root UAT",
+              "coverage_recipe_ids": [
+                "recipe:extract-hyena-ear",
+                "recipe:extract-imp-patagium",
+                "recipe:extract-acorn-truffle",
+                "recipe:extract-autumncrocus",
+                "recipe:extract-eagle-feather",
+                "recipe:extract-daggerroot",
+                "recipe:extract-putrefied-tumour",
+                "recipe:extract-bonecap",
+                "recipe:brew-speed",
+                "recipe:brew-invisibility",
+                "recipe:brew-animal-speaking",
+                "recipe:brew-mind-reading",
+                "recipe:brew-feather-fall",
+                "recipe:brew-flying",
+                "recipe:brew-oil-accuracy",
+                "recipe:brew-oil-bane",
+                "recipe:brew-basic-poison",
+                "recipe:brew-simple-toxin"
+              ],
+              "coverage_count": 18,
+              "finished_count": 10,
+              "extraction_count": 8,
+              "checks": [
+                "For every recipe: empty-state shortage list -> available dated merchant offers -> atomic basket checkout -> craft exact output.",
+                "For every recipe: raw ingredient discovery through actual ingredientNames() function includes all consumed raw ingredient names.",
+                "For every recipe: two-batch craft yields exactly twice promised output.",
+                "For every recipe: protecting all raw ingredients blocks readiness and crafting.",
+                "Nineteen explicit wildcard ingredient choices across ten finished recipes produce exact two-batch output.",
+                "Nine BG3 expansion regression groups passed, including offline powers/card assertions and baseline preservation."
+              ],
+              "blockers": [],
+              "limits": [
+                "No live emulator interactions or screenshots were inspected in this review.",
+                "Full powers assertions use the current source-card builder and pinned-source regression expectations; this review did not independently re-fetch sources."
+              ]
+            }
+          }
+        ],
+        "final_replacement_review": {
+          "recipe_ids": [
+            "recipe:extract-yellow-musk-creeper",
+            "recipe:brew-superior-healing"
+          ],
+          "evidence": "Disposable Node engine and actual ingredientNames execution; local exact pins and reviewed source card; root-rendered records inspected as supplied evidence. No emulator or APK-hash claim.",
+          "positive": [
+            "Both recipes crafted from raw stock at 1 and 2 batches with exact 3/6 petal debits and 1/2 outputs; brewing also consumed 3/6 raw Bullywug.",
+            "Actual ingredientNames discovers Yellow Musk Creeper Petals recursively. Dated regional stock has petal offers.",
+            "Three source prices verified: potion 25 gp, salts 20 gp, petals 14 gp.",
+            "Card shows 8d4+8, Burning removal, 60-ft throw and 3-ft splash; supplied rendered record includes impact-before-healing warning."
+          ],
+          "negative": [
+            "Both recipes rejected empty and protected petal inventories.",
+            "Deferred Flying/Eagle IDs removed from effective coverage."
+          ],
+          "blockers": [],
+          "limits": "Root supplies final native pack hash and owns live Android acceptance."
+        }
+      }
+    },
+    "DM": {
+      "verdict": "Accepted in the role’s stated scope after targeted fixes; no unresolved blocking finding.",
+      "evidence": {
+        "reviewer": "DM",
+        "batch": "crafttable-bg3-ten-2026-11-18",
+        "verdict": "PASS for final two-recipe replacement in isolated scope; earlier coverage retained for other 16 recipes",
+        "scope": {
+          "recipes_reviewed": 18,
+          "finished_outputs": 10,
+          "extractions": 8,
+          "new_item_value_comparisons": 26,
+          "offline_item_cards_generated": 91,
+          "android_ui_reviewed": false
+        },
+        "blocking_findings": [],
+        "notes": [
+          {
+            "id": "bg3:simple-toxin",
+            "severity": "source-conflict",
+            "detail": "Output card explicitly retains item-page one-turn surface versus shared-table permanent duration. Treat this as a DM adjudication point, not an invented definitive tabletop rule."
+          }
+        ],
+        "checks": [
+          "All18 recipes use nativeBG3 ruleset, duration0 and no tabletop tool requirements.",
+          "All18 pass batch2 output conservation, originalstate immutability and emptystock rejection.",
+          "All26 new item source_value_cp match pinned item-page price facts.",
+          "All8 extraction recipes are3 raw to1 extract; all10 finished recipes are1 named plus1 wildcard extract to1 output.",
+          "Nine contenttests pass; separate builder produced91 offlinecards.",
+          "BG3mode warning and recipechanges explicitly require DMapproval for tabletop use."
+        ],
+        "evidence": [
+          "catalog/crafting/bg3-expansion-2026-11-18.json",
+          "catalog/crafting/crafting.json",
+          "shared/crafting/engine.js",
+          "scripts/build_crafting_details.py",
+          "apps/crafttable/tests/content.test.py"
+        ],
+        "limitations": [
+          "No emulator interaction, package parity or rendered13personality UI verification performed by this role.",
+          "Source reconciling uses pinned local revisions and packaged supplements; no claim of live game-engine testing."
+        ],
+        "onboarding_improvements": [
+          "Keep source-conflict notes visible and require a DM policy before claiming one definitive converted duration.",
+          "Retain source-value comparison independently from merchant quote assertions.",
+          "Distinguish Alchemy table ingredient-buying CraftLevel from a crafting prerequisite."
+        ],
+        "review_history": [
+          {
+            "reason": "Preserved earlier Flying/Eagle review before approved replacement",
+            "report": {
+              "reviewer": "DM",
+              "batch": "crafttable-bg3-ten-2026-11-18",
+              "verdict": "pass-with-source-conflict-note",
+              "scope": {
+                "recipes_reviewed": 18,
+                "finished_outputs": 10,
+                "extractions": 8,
+                "new_item_value_comparisons": 26,
+                "offline_item_cards_generated": 91,
+                "android_ui_reviewed": false
+              },
+              "blocking_findings": [],
+              "notes": [
+                {
+                  "id": "bg3:simple-toxin",
+                  "severity": "source-conflict",
+                  "detail": "Output card explicitly retains item-page one-turn surface versus shared-table permanent duration. Treat this as a DM adjudication point, not an invented definitive tabletop rule."
+                }
+              ],
+              "checks": [
+                "All18 recipes use nativeBG3 ruleset, duration0 and no tabletop tool requirements.",
+                "All18 pass batch2 output conservation, originalstate immutability and emptystock rejection.",
+                "All26 new item source_value_cp match pinned item-page price facts.",
+                "All8 extraction recipes are3 raw to1 extract; all10 finished recipes are1 named plus1 wildcard extract to1 output.",
+                "Nine contenttests pass; separate builder produced91 offlinecards.",
+                "BG3mode warning and recipechanges explicitly require DMapproval for tabletop use."
+              ],
+              "evidence": [
+                "catalog/crafting/bg3-expansion-2026-11-18.json",
+                "catalog/crafting/crafting.json",
+                "shared/crafting/engine.js",
+                "scripts/build_crafting_details.py",
+                "apps/crafttable/tests/content.test.py"
+              ],
+              "limitations": [
+                "No emulator interaction, package parity or rendered13personality UI verification performed by this role.",
+                "Source reconciling uses pinned local revisions and packaged supplements; no claim of live game-engine testing."
+              ],
+              "onboarding_improvements": [
+                "Keep source-conflict notes visible and require a DM policy before claiming one definitive converted duration.",
+                "Retain source-value comparison independently from merchant quote assertions.",
+                "Distinguish Alchemy table ingredient-buying CraftLevel from a crafting prerequisite."
+              ]
+            }
+          }
+        ],
+        "coverage_recipe_ids": [
+          "recipe:extract-hyena-ear",
+          "recipe:extract-imp-patagium",
+          "recipe:extract-acorn-truffle",
+          "recipe:extract-autumncrocus",
+          "recipe:extract-daggerroot",
+          "recipe:extract-putrefied-tumour",
+          "recipe:extract-bonecap",
+          "recipe:brew-speed",
+          "recipe:brew-invisibility",
+          "recipe:brew-animal-speaking",
+          "recipe:brew-mind-reading",
+          "recipe:brew-feather-fall",
+          "recipe:brew-oil-accuracy",
+          "recipe:brew-oil-bane",
+          "recipe:brew-basic-poison",
+          "recipe:brew-simple-toxin",
+          "recipe:extract-yellow-musk-creeper",
+          "recipe:brew-superior-healing"
+        ],
+        "coverage_count": 18,
+        "final_replacement_review": {
+          "recipe_ids": [
+            "recipe:extract-yellow-musk-creeper",
+            "recipe:brew-superior-healing"
+          ],
+          "evidence": "Disposable Node engine and actual ingredientNames execution; local exact pins and reviewed source card; root-rendered records inspected as supplied evidence. No emulator or APK-hash claim.",
+          "positive": [
+            "Both recipes crafted from raw stock at 1 and 2 batches with exact 3/6 petal debits and 1/2 outputs; brewing also consumed 3/6 raw Bullywug.",
+            "Actual ingredientNames discovers Yellow Musk Creeper Petals recursively. Dated regional stock has petal offers.",
+            "Three source prices verified: potion 25 gp, salts 20 gp, petals 14 gp.",
+            "Card shows 8d4+8, Burning removal, 60-ft throw and 3-ft splash; supplied rendered record includes impact-before-healing warning."
+          ],
+          "negative": [
+            "Both recipes rejected empty and protected petal inventories.",
+            "Deferred Flying/Eagle IDs removed from effective coverage."
+          ],
+          "blockers": [],
+          "limits": "Root supplies final native pack hash and owns live Android acceptance."
+        }
+      }
+    },
+    "Rules Lawyer": {
+      "verdict": "Accepted in the role’s stated scope after targeted fixes; no unresolved blocking finding.",
+      "evidence": {
+        "role": "Rules Lawyer",
+        "content_version": "2026-11-18.3",
+        "scope": "Independent read-only review of all ten final BG3 craftables and eight extraction recipes. No Flying signoff. No emulator interaction.",
+        "verdict": "PASS for assigned source review and targeted final-package closing checks; no open blocker in this scope.",
+        "automated_checks": {
+          "revision_page_id_and_utf8_wikitext_sha256": {
+            "passed": 39,
+            "total": 39
+          },
+          "finished_pairs_quantity_and_output_compared_to_pinned_alchemy_rows": {
+            "passed": 10,
+            "total": 10
+          },
+          "extraction_three_raw_to_one_named_output": {
+            "passed": 8,
+            "total": 8
+          }
+        },
+        "manual_checks": [
+          "All18 ingredient identities/ratios inspected against cached item/extraction pages and shared Alchemy. Craft Level footnote means ingredient purchase threshold, not crafting proficiency/level gate.",
+          "Speed: three turns, +30ft actual movement, Honour Extra Attack restriction and Lethargic endings; Invisibility termination qualifiers.",
+          "Mind Reading: eligible dialogue, failed-check hostility and reported Intelligence implementation bug; no spell slot, Concentration or spell Action costs inherited.",
+          "Accuracy: +2 attack not damage; no thrown-weapon bonus or bottle area. Bane: DC11CHA,2turns,-1d4 attacks/saves,one target per attack.",
+          "Basic Poison distinguishes impact/coated-hit condition from one-turn cloud; Simple Toxin preserves immediate/persistent saves and unresolved one-turn-vs-permanent surface disagreement."
+        ],
+        "findings": [
+          {
+            "id": "RL-BG3-001",
+            "severity": "P2",
+            "item_id": "bg3:potion-animal-speaking",
+            "catalog_item_id": "bg3-wiki:3789",
+            "actual": "Current inspected APK names Speak with Animals but does not state the granted ability to comprehend and communicate with beasts. Creative advice about talking to animals is not the condition rule.",
+            "expected": "Add explicit Beast communication rule, preserving Bonus Action and Long Rest potion terms.",
+            "source": "https://bg3.wiki/w/index.php?oldid=437010",
+            "regression": "Assert item inspection includes comprehend, communicate and beasts plus condition pin.",
+            "status": "Resolved. Final APK explicitly states understanding and communication with beasts, Long Rest duration, and condition437010 source."
+          }
+        ],
+        "limitations": [
+          "No emulator interaction or game-runtime reproduction. Root separately supplies native UAT.",
+          "Direct-hit caution is shared healing-potion guidance from421944; that revision is Potion of Healing, not a separate Throw page. Existing frozen catalog dependencies were checked selectively, not re-audited as a full Armory release."
+        ],
+        "onboarding_improvement": "A named condition grant needs its operative effect and recipient restrictions in the user-visible card, not merely a condition name. Verify final APK identities after any mid-review substitution.",
+        "apk": {
+          "path": "outputs/kahns-crafttable-debug.apk",
+          "sha256": "f413f42cd9cb4f2ff30ee180df1bcfc610c353430c4b2a620ed621f8b35d8b63",
+          "bytes": 3050701,
+          "content_version": "2026-11-18.3",
+          "recipes": 78,
+          "items": 98,
+          "shops": 9,
+          "item_cards": 91,
+          "pack_matches_workspace": true
+        },
+        "closing_checks": {
+          "Animal Speaking bg3-wiki:3789": "PASS: explicit operative condition rule and exact condition source link.",
+          "Superior Healing bg3-wiki:8769": "PASS: final card and recipe packaged;8d4+8,Burning removal,Bonus Action drink,Action throw60ft,3ft radius,and impact-before-healing warning. Superior item421952 and shared healing-potion note421944 linked.",
+          "Flying": "Absent from pack; no signoff."
+        }
+      }
+    },
+    "Database Admin": {
+      "verdict": "Accepted in the role’s stated scope after targeted fixes; no unresolved blocking finding.",
+      "evidence": {
+        "reviewer": "Database Admin",
+        "batch": "crafttable-bg3-ten-2026-11-18",
+        "scope": "Read-only source, packaged artifacts and isolated engine/content checks; no Android interaction",
+        "verdict": "PASS within reviewed scope",
+        "blockers": [],
+        "counts": {
+          "items": 98,
+          "recipes": 78,
+          "finished_additions": 10,
+          "extraction_additions": 8,
+          "mapped_cards": 91
+        },
+        "baseline_hash_matches": {
+          "items": true,
+          "recipes": true,
+          "processes": true,
+          "shops": true
+        },
+        "tests": {
+          "engine": 28,
+          "content": 9,
+          "bg3_expansion": 9
+        },
+        "positive_controls": [
+          "All new raw ingredients stocked by shop:field at12 and extracts by shop:alchemist at6",
+          "Schema2 prebatch save preserves active project snapshots, inventory, purse, plans, protection, ledger and sent receipts, then project completes",
+          "Schema1 migration preserves revision17 and original inventory",
+          "Pinned revision cache/hash/page identity tests pass",
+          "Both APKs package exact shared crafting pack; CF engine/UI exact source at review"
+        ],
+        "negative_controls": [
+          "Empty/protected/cross-ruleset supply fixtures rejected for all ten finished outputs",
+          "Completed project output cannot be transferred before award",
+          "Duplicate receipt acceptance remains rejected"
+        ],
+        "native_capability": {
+          "armory_min_code": 388,
+          "crafttable_min_code": 4,
+          "source_inspected_before_debit": true,
+          "executed_android_here": false
+        },
+        "artifacts": [
+          {
+            "path": "outputs/kahns-crafttable-debug.apk",
+            "sha256": "1541ef4ec62c1778c978f6ef12ff0da0883d06b37f1c1cc218b33ae419d975d2",
+            "pack_matches_source": true
+          },
+          {
+            "path": "outputs/arms-and-equipment-guide-debug.apk",
+            "sha256": "63b94053d6c91223aa8ee5a8015f6b30d9ec9d920e2fa1e62ee4825e483059e2",
+            "pack_matches_source": true
+          }
+        ],
+        "limitations": [
+          "No independent word-by-word gameplay source verification or interactive Android certification",
+          "Flying throw presentation is assigned to details reviewer; not reviewed here",
+          "APK correspondence applies only to hashes recorded; rebuilds require recertification"
+        ],
+        "closing_reviews": [
+          {
+            "type": "targeted-final-closing-review",
+            "date": "2026-11-18",
+            "verdict": "pass within source/code/package scope",
+            "limits": [
+              "No emulator use",
+              "Earlier broad review retained as history; other powers not all reread"
+            ],
+            "final_batch": {
+              "finished": 10,
+              "extractions": 8,
+              "pins": 39,
+              "replacement": "Superior Healing replaces deferred Flying"
+            },
+            "artifacts": [
+              {
+                "path": "outputs/kahns-crafttable-debug.apk",
+                "sha256": "f413f42cd9cb4f2ff30ee180df1bcfc610c353430c4b2a620ed621f8b35d8b63",
+                "merchant_directory_matches": true,
+                "counts": {
+                  "recipes": 78,
+                  "items": 98,
+                  "shops": 9,
+                  "cards": 91
+                }
+              },
+              {
+                "path": "outputs/arms-and-equipment-guide-debug.apk",
+                "sha256": "b239644794a4e4dbd9dc8829af3d19dad3a48ec02e0b3c20353d51de2292e624",
+                "merchant_directory_matches": true
+              }
+            ],
+            "receiver_gate": {
+              "armory_minimum_code": 388,
+              "crafttable_minimum_code": 4,
+              "evidence": "ExchangeStore.java24–25; source review"
+            },
+            "findings": [],
+            "directory": "Both actual APK merchant directories match shared source"
+          },
+          {
+            "type": "targeted-startup-legacy-migration-persistence",
+            "verdict": "pass within source and supplied Android fixture evidence",
+            "scope": "crafttable.js startup migration branch and legacy_upgrade_android.py only",
+            "observations": [
+              "Schema mismatch is migrated then immediately persisted with revision plus one and expected prior revision before startup continues",
+              "Save error throws before state assignment to migrated persistent revision",
+              "Native save checks expected/incoming revisions before commit",
+              "Android fixture verifies original inventory, gold, one promised healing potion, schema2 and monotonic revision",
+              "Second restart preserves identical persisted state and revision"
+            ],
+            "evidence": "outputs/crafttable-0.3.0-qa/legacy-upgrade-results.json",
+            "limits": [
+              "Android fixture executed by parent; reviewed result and scenario read-only",
+              "Storage-failure branch inspected in code; not fault-injected by this reviewer"
+            ]
+          }
+        ]
+      }
+    },
+    "Visual Presentation": {
+      "verdict": "Accepted in the role’s stated scope after targeted fixes; no unresolved blocking finding.",
+      "evidence": {
+        "reviewer": "Visual Presentation",
+        "release": "Crafttable 0.3.0",
+        "verdict": "PASS for supplied rendered regions; zero observed visual blockers",
+        "evidence": "Actual Android PNGs inspected with view_image; no emulator interaction or app edits. Wide 1280×800, compact 800×1280. Screenshots identify Workshop 0.3.0; no independent APK asset correspondence check.",
+        "finished_item_ids": [
+          "bg3-wiki:3792",
+          "bg3-wiki:3790",
+          "bg3-wiki:3789",
+          "bg3-wiki:8440",
+          "bg3-wiki:8435",
+          "bg3-wiki:12161",
+          "bg3-wiki:13034",
+          "bg3-wiki:3776",
+          "bg3-wiki:8510",
+          "bg3-wiki:8769"
+        ],
+        "coverage": {
+          "finished": "All ten new-*-landscape and all ten new-*-portrait card captures, including Superior Healing rather than deferred Flying. These show top/visible rule regions, not every scrolled section.",
+          "additional": "new-superior-healing-source-portrait.png; new-yellow-musk-extraction-portrait.png; regional-thyatis-landscape.png; regional-thyatis-portrait.png; regional-basket-portrait.png; regional-outside-basket-landscape.png; earlier basket/offers/workbench/plan/receipt controls.",
+          "centralized_credits": "about-credits-landscape.png; about-credits-portrait.png; item-documentation-without-license-landscape.png, inspected with view_image."
+        },
+        "findings": [],
+        "observations": [
+          "Titles, short summaries and gold section headings establish clear hierarchy. Body rules, dice, feet, activation and duration text wrap inside both widths without visible escape leakage or overlap.",
+          "Setting/Region/Town selectors and All locations/Save default controls fit compact width. Visible estimate and tabletop-approval labels distinguish policy from canonical rules.",
+          "Basket rows retain merchant/geographic identity and BG3 mode; totals, purse and confirmation remain legible. Outside-area warning is visible above disabled checkout.",
+          "Two-batch Musk Creeper extraction displays 6 petals, 2 outputs and repeated per-batch instructions distinctly. Short source-link labels avoid visible long-URL overflow.",
+          "Targeted final credits pass: About & Credits attribution, source/license links and artwork credits fit both widths with readable URL wrapping and no overlap. Plate item documentation retains gameplay-source links without the license block. Expanded screenshots do not independently establish the default collapsed state."
+        ],
+        "omissions": [
+          "Only one representative extraction modal visually inspected out of eight; remaining seven extraction modals unpictured.",
+          "No complete scroll-through of all twenty finished-card views; lower/source region sampled on Superior Healing. MD5/table-heavy stress cases, touch behavior and link destinations unverified."
+        ],
+        "onboarding_regression": "Capture top and bottom of each long new card at both widths; add representative extraction totals, regional filter controls, mixed-area basket warning and final About credits. Assert no horizontal scroll or overlap and visually inspect actual screenshots."
+      }
+    },
+    "Exploit Hunter": {
+      "verdict": "Accepted in the role’s stated scope after targeted fixes; no unresolved blocking finding.",
+      "evidence": {
+        "persona": "Exploit Hunter",
+        "version": "Crafttable 0.3.0",
+        "content_version": "2026-11-18.3",
+        "scope": [
+          "recipe:extract-hyena-ear",
+          "recipe:extract-imp-patagium",
+          "recipe:extract-acorn-truffle",
+          "recipe:extract-autumncrocus",
+          "recipe:extract-daggerroot",
+          "recipe:extract-putrefied-tumour",
+          "recipe:extract-bonecap",
+          "recipe:brew-speed",
+          "recipe:brew-invisibility",
+          "recipe:brew-animal-speaking",
+          "recipe:brew-mind-reading",
+          "recipe:brew-feather-fall",
+          "recipe:brew-oil-accuracy",
+          "recipe:brew-oil-bane",
+          "recipe:brew-basic-poison",
+          "recipe:brew-simple-toxin",
+          "recipe:extract-yellow-musk-creeper",
+          "recipe:brew-superior-healing"
+        ],
+        "evidence": "Read-only code review and isolated Node executions with disposable states. No Android interaction or APK correspondence asserted.",
+        "checks": 290,
+        "positive": [
+          "All 18 recipes crafted three batches with exact input debits/output credits; caller state unchanged.",
+          "Saved plan priority prevents sharing supplies twice. JSON round trips validate.",
+          "All ten finished recipes recursively extracted raw ingredients for two batches while view mode was D&D 2024; explicit BG3 recipe scope preserved and seven SRD daggers remained untouched."
+        ],
+        "negative": [
+          "Every recipe rejected zero, negative, fractional, excessive, string and null batches without mutating input.",
+          "Every recipe rejected shortages and protected primary supplies. Wildcard mismatch rejected on all ten finished recipes.",
+          "Outgoing receipt ID reuse and incoming receipt replay rejected on every new output."
+        ],
+        "findings": [],
+        "mode_review": "state.mode is a view selector. UI opening recipes switches to their ruleset. Recipes and wildcard resolution retain explicit BG3 scope; no 2024 inputs were consumed.",
+        "limitations": "Native old-receiver compatibility gate and Android persistence remain root QA scope. Editable bookkeeping and imported receipts are supported trust boundaries.",
+        "verdict": "passed: 290 isolated assertions/scenarios; zero observed transaction blockers"
+      }
+    },
+    "Distracted Player": {
+      "verdict": "Accepted in the role’s stated scope after targeted fixes; no unresolved blocking finding.",
+      "evidence": {
+        "reviewer": "DistractedPlayer",
+        "release": "Crafttable 0.3.0; native compatibility Armory >=388 / Crafttable >=4",
+        "verdict": "PASS for isolated new-batch navigation/transaction checks; Android lifecycle unverified",
+        "coverage": [
+          "recipe:extract-hyena-ear",
+          "recipe:extract-imp-patagium",
+          "recipe:extract-acorn-truffle",
+          "recipe:extract-autumncrocus",
+          "recipe:extract-daggerroot",
+          "recipe:extract-putrefied-tumour",
+          "recipe:extract-bonecap",
+          "recipe:brew-speed",
+          "recipe:brew-invisibility",
+          "recipe:brew-animal-speaking",
+          "recipe:brew-mind-reading",
+          "recipe:brew-feather-fall",
+          "recipe:brew-oil-accuracy",
+          "recipe:brew-oil-bane",
+          "recipe:brew-basic-poison",
+          "recipe:brew-simple-toxin",
+          "recipe:extract-yellow-musk-creeper",
+          "recipe:brew-superior-healing"
+        ],
+        "counts": {
+          "recipes": 18,
+          "finished": 10,
+          "extractions": 8,
+          "pack_recipes": 78,
+          "pack_items": 98,
+          "expected_offline_details": 91
+        },
+        "evidence": {
+          "surface": "Read-only implementation review plus isolated Node VM executing current crafttable.js handlers against a minimal DOM and mocked native bridge. Not Android rendering or packaged-APK verification.",
+          "recipe_controls": "18/18: ingredient-name discovery; two-to-three batch edits; blank quantity rejects without replacing selected batch; inspect/back retains recipe and three batches where inspection exists; failed native save preserves state and open modal; successful retry survives JSON migration.",
+          "craft_controls": "10/10 finished recipes: cancel preserves state; one exact-stock craft succeeds; repeated stale handler cannot award another item after supplies are exhausted.",
+          "receipts": "10/10 finished outputs: incompatible companion rejects before deduction; compatible send deducts once; two History retries send the identical envelope without further deduction.",
+          "source_paths": "crafttable.js: Compare shops uses missing-item name; saved plans retain recipe/options/batches; offline inspection returns selected recipe. MainActivity.save uses synchronous commit/revision checks. ExchangeStore.available requires 388/4."
+        },
+        "blockers": [],
+        "regressions": [],
+        "limitations": "No device, keyboard, rotation, background/process restart, real native-confirm dialog, actual full-rules content or companion delivery exercised. Mock inspection tested navigation, not powers. Regional filters are in-flight and excluded. Existing v0.2 fixes and future features were not reopened.",
+        "onboarding_check": "Keep each added recipe in batch/inspection-return/save-failure tests and each finished output in cancel, exact-stock repeat-click and receipt-retry controls. Parent should validate these real controls on Android."
+      }
+    },
+    "Apprentice Crafter": {
+      "verdict": "Accepted in the role’s stated scope after targeted fixes; no unresolved blocking finding.",
+      "evidence": {
+        "release": "0.3.0 candidate",
+        "scope": {
+          "recipes": 78,
+          "items": 98,
+          "shops": 9,
+          "new_batch": "catalog/crafting/bg3-expansion-2026-11-18.json"
+        },
+        "evidence": [
+          "Current source and data inspection",
+          "28 isolated engine regression tests passed",
+          "11 BG3 expansion regression tests passed",
+          "Rendered new-potion-of-superior-healing-landscape.png"
+        ],
+        "limits": [
+          "No assigned interactive emulator use",
+          "Regional screenshots unavailable at review time",
+          "builds/kahns-crafttable-latest-debug.apk contains older 60-recipe/72-item/3-shop assets; candidate APK correspondence unverified"
+        ],
+        "persona": "Apprentice Crafter",
+        "verdict": "Pass for inspected code and isolated task controls; current packaged and regional rendering acceptance pending",
+        "findings": [
+          {
+            "severity": "minor",
+            "kind": "wording",
+            "task": "Understand raw ingredient to interchangeable extract to potion",
+            "actual": "Wildcard ingredients display any salt or suspension; steps and item summaries explain extraction but no first-use family glossary",
+            "improvement": "Explain that three matching raw ingredients create one extract and any means one eligible extract in the named family",
+            "onboarding_check": "Read each interchangeable family without assumed BG3 knowledge",
+            "reviewer_instruction": "Explain the complete loop in ordinary language",
+            "regression": "First raw-to-potion recipe displays quantity 3-to-1 and family-choice explanation before commit"
+          }
+        ],
+        "controls": {
+          "positive": [
+            "Recursive ingredient-name search includes downstream recipes",
+            "Recipe preview shows exact consumed quantities and repeated process count",
+            "Eight-hour days, tools/proficiency setup and physical-materials confirmation visible in code",
+            "Mode-aware sample supplies and BG3 DM-approval banner present",
+            "Source links and backup/restore controls present"
+          ],
+          "negative": [
+            "No ready recipes explains supplies/tools next steps",
+            "No matching shop offers explains area/rule-mode/search alternatives",
+            "Outside-area basket preserves selections and explains checkout recovery"
+          ]
+        }
+      }
+    },
+    "Quartermaster": {
+      "verdict": "Accepted in the role’s stated scope after targeted fixes; no unresolved blocking finding.",
+      "evidence": {
+        "version": "Crafttable 0.3.0",
+        "content_version": "2026-11-18.3",
+        "evidence": "Disposable Node engine tests, extracted UI location functions and read-only code/catalog inspection. No Android or screenshot UAT claimed.",
+        "blockers": [],
+        "regressions": [],
+        "persona": "Quartermaster",
+        "recipe_coverage": [
+          "recipe:extract-hyena-ear",
+          "recipe:extract-imp-patagium",
+          "recipe:extract-acorn-truffle",
+          "recipe:extract-autumncrocus",
+          "recipe:extract-daggerroot",
+          "recipe:extract-putrefied-tumour",
+          "recipe:extract-bonecap",
+          "recipe:brew-speed",
+          "recipe:brew-invisibility",
+          "recipe:brew-animal-speaking",
+          "recipe:brew-mind-reading",
+          "recipe:brew-feather-fall",
+          "recipe:brew-oil-accuracy",
+          "recipe:brew-oil-bane",
+          "recipe:brew-basic-poison",
+          "recipe:brew-simple-toxin",
+          "recipe:extract-yellow-musk-creeper",
+          "recipe:brew-superior-healing"
+        ],
+        "positive": [
+          "18 recipes crafted four batches from raw dependency supplies with exact outputs, zero leftover extra craft and unchanged purse.",
+          "9 shops reconciled quote copper to purse debit and inventory addition; checkout cleared one basket.",
+          "9 mapped merchant scope positives passed."
+        ],
+        "negative": [
+          "All tested stock overflows rejected without input-state mutation.",
+          "Outside-region basket checkout rejected while basket retained. Invalid region/setting combination rejected."
+        ],
+        "prices": "Items retain source_value_cp/price_basis; merchant quotes apply campaign pricing in integer copper.",
+        "verdict": "passed for isolated accounting and scoped-shopping functions; rendered controls and native defaults remain root UAT scope"
+      }
+    },
+    "Campaign Tinkerer": {
+      "verdict": "Accepted in the role’s stated scope after targeted fixes; no unresolved blocking finding.",
+      "evidence": {
+        "release": "0.3.0 candidate",
+        "scope": {
+          "recipes": 78,
+          "items": 98,
+          "shops": 9,
+          "new_batch": "catalog/crafting/bg3-expansion-2026-11-18.json"
+        },
+        "evidence": [
+          "Current source and data inspection",
+          "28 isolated engine regression tests passed",
+          "11 BG3 expansion regression tests passed",
+          "Rendered new-potion-of-superior-healing-landscape.png"
+        ],
+        "limits": [
+          "No assigned interactive emulator use",
+          "Regional screenshots unavailable at review time",
+          "builds/kahns-crafttable-latest-debug.apk contains older 60-recipe/72-item/3-shop assets; candidate APK correspondence unverified"
+        ],
+        "persona": "Campaign Tinkerer",
+        "verdict": "Pass for current data, code and isolated upgrade controls; final APK acceptance pending",
+        "findings": [],
+        "controls": {
+          "positive": [
+            "Changed output quantity to nine still completes old project as one output",
+            "Removed recipe still completes pinned original output/version",
+            "Saved project pins content version, name, outputs and process steps",
+            "BG3 native batch explicitly states no tabletop conversions",
+            "Campaign shops label estimated prices and tablet-date stock",
+            "Shared directory explicitly limits authority to identity/location",
+            "Checkout outside selected location is disabled and guarded with recovery guidance"
+          ],
+          "negative": [
+            "Unsupported save versions reject before confirmation/persistent commit",
+            "Known item references validate migration; missing dependencies reject rather than silently substituting",
+            "Empty/no-offer autofill preserves old basket; populated replacement asks confirmation"
+          ]
+        },
+        "recommendations": [
+          {
+            "kind": "future",
+            "text": "Custom recipes should receive independent IDs and versions, preserve parent provenance, and reject dependency cycles. No editor promised for this release."
+          },
+          {
+            "kind": "onboarding",
+            "text": "Require source classification plus explicit changes and units for each recipe; preserve deterministic output-mutation/removal controls in release acceptance."
+          }
+        ]
+      }
+    },
+    "Kahn’s Suite Architect": {
+      "verdict": "Accepted in the role’s stated scope after targeted fixes; no unresolved blocking finding.",
+      "evidence": {
+        "version": "Crafttable 0.3.0",
+        "content_version": "2026-11-18.3",
+        "evidence": "Disposable Node engine tests, extracted UI location functions and read-only code/catalog inspection. No Android or screenshot UAT claimed.",
+        "blockers": [],
+        "regressions": [],
+        "persona": "Kahn’s Suite Architect",
+        "coverage": {
+          "recipes": [
+            "recipe:extract-hyena-ear",
+            "recipe:extract-imp-patagium",
+            "recipe:extract-acorn-truffle",
+            "recipe:extract-autumncrocus",
+            "recipe:extract-daggerroot",
+            "recipe:extract-putrefied-tumour",
+            "recipe:extract-bonecap",
+            "recipe:brew-speed",
+            "recipe:brew-invisibility",
+            "recipe:brew-animal-speaking",
+            "recipe:brew-mind-reading",
+            "recipe:brew-feather-fall",
+            "recipe:brew-oil-accuracy",
+            "recipe:brew-oil-bane",
+            "recipe:brew-basic-poison",
+            "recipe:brew-simple-toxin",
+            "recipe:extract-yellow-musk-creeper",
+            "recipe:brew-superior-healing"
+          ],
+          "settings": 3,
+          "regions": 5,
+          "towns": 4,
+          "merchants": 10,
+          "shops": 9
+        },
+        "positive": [
+          "Directory IDs unique; setting/region/town hierarchy reconciled for every merchant.",
+          "Both build scripts copy the same versioned directory. Directory explicitly leaves inventory, stock, pricing and purchases with each standalone app.",
+          "Location scope applies to offers, autofill, basket additions and checkout; invalid parent combinations rejected.",
+          "Transfer envelopes carry version, durable receipt ID, ruleset, catalog item ID and integer quantity.",
+          "Shared native ExchangeStore.available explicitly requires Armory versionCode ≥388 and Crafttable ≥4. Execution of pre-debit gating remains Android UAT scope.",
+          "Location defaults pass through Workshop.saveShopDefaults, with validation and unknown-location fallback visible in UI code."
+        ],
+        "negative": [
+          "Cross-region preserved basket rejected at checkout in isolated UI-function test.",
+          "Unknown or mismatched location hierarchy returns invalid."
+        ],
+        "current_release_verdict": "passed within inspected contracts; native min-version and persistence verification remains root Android QA",
+        "future_integration_verdict": "ready for incremental shopping module and later unified inventory migration through catalog IDs and receipt identities",
+        "deferred": [
+          "Campaign/character profile ownership and stock policy remain explicit future design decisions. No network or shared ledger required for this release."
+        ]
+      }
+    },
+    "BG3 Tabletop Enthusiast": {
+      "verdict": "Accepted in the role’s stated scope after targeted fixes; no unresolved blocking finding.",
+      "evidence": {
+        "reviewer": "BG3 Tabletop Enthusiast",
+        "round": 1,
+        "scope": "Ten finished recipes and eight prerequisite extractions from batch bg3-expansion-2026-11-18. Source/code and isolated Node review only; no emulator interaction.",
+        "source_evidence": "Verified all31 cached page identities/revisionIDs/SHA256; reconciled all18 recipe quantities and item/category matches; read ten generated offline cards and selected underlying condition pages.",
+        "dispositions": [
+          {
+            "recipe_id": "recipe:brew-speed",
+            "item_id": "bg3:potion-speed",
+            "catalog_item_id": "bg3-wiki:3792",
+            "verdict": "pass",
+            "recipe_source": "pass",
+            "raw_single_and_double_crafting": "pass",
+            "mechanics_review": "pass within inspected direct-card scope"
+          },
+          {
+            "recipe_id": "recipe:brew-invisibility",
+            "item_id": "bg3:potion-invisibility",
+            "catalog_item_id": "bg3-wiki:3790",
+            "verdict": "pass",
+            "recipe_source": "pass",
+            "raw_single_and_double_crafting": "pass",
+            "mechanics_review": "pass within inspected direct-card scope"
+          },
+          {
+            "recipe_id": "recipe:brew-animal-speaking",
+            "item_id": "bg3:potion-animal-speaking",
+            "catalog_item_id": "bg3-wiki:3789",
+            "verdict": "pass",
+            "recipe_source": "pass",
+            "raw_single_and_double_crafting": "pass",
+            "mechanics_review": "pass within inspected direct-card scope"
+          },
+          {
+            "recipe_id": "recipe:brew-mind-reading",
+            "item_id": "bg3:potion-mind-reading",
+            "catalog_item_id": "bg3-wiki:8440",
+            "verdict": "needs-detail-fix",
+            "recipe_source": "pass",
+            "raw_single_and_double_crafting": "pass",
+            "mechanics_review": "missing dialogue check/failure consequence"
+          },
+          {
+            "recipe_id": "recipe:brew-feather-fall",
+            "item_id": "bg3:potion-feather-fall",
+            "catalog_item_id": "bg3-wiki:8435",
+            "verdict": "pass",
+            "recipe_source": "pass",
+            "raw_single_and_double_crafting": "pass",
+            "mechanics_review": "pass within inspected direct-card scope"
+          },
+          {
+            "recipe_id": "recipe:brew-flying",
+            "item_id": "bg3:potion-flying",
+            "catalog_item_id": "bg3-wiki:8922",
+            "verdict": "pass",
+            "recipe_source": "pass",
+            "raw_single_and_double_crafting": "pass",
+            "mechanics_review": "pass within inspected direct-card scope"
+          },
+          {
+            "recipe_id": "recipe:brew-oil-accuracy",
+            "item_id": "bg3:oil-accuracy",
+            "catalog_item_id": "bg3-wiki:12161",
+            "verdict": "pass",
+            "recipe_source": "pass",
+            "raw_single_and_double_crafting": "pass",
+            "mechanics_review": "pass within inspected direct-card scope"
+          },
+          {
+            "recipe_id": "recipe:brew-oil-bane",
+            "item_id": "bg3:oil-bane",
+            "catalog_item_id": "bg3-wiki:13034",
+            "verdict": "pass",
+            "recipe_source": "pass",
+            "raw_single_and_double_crafting": "pass",
+            "mechanics_review": "pass within inspected direct-card scope"
+          },
+          {
+            "recipe_id": "recipe:brew-basic-poison",
+            "item_id": "bg3:basic-poison",
+            "catalog_item_id": "bg3-wiki:3776",
+            "verdict": "pass",
+            "recipe_source": "pass",
+            "raw_single_and_double_crafting": "pass",
+            "mechanics_review": "pass within inspected direct-card scope"
+          },
+          {
+            "recipe_id": "recipe:brew-simple-toxin",
+            "item_id": "bg3:simple-toxin",
+            "catalog_item_id": "bg3-wiki:8510",
+            "verdict": "pass",
+            "recipe_source": "pass",
+            "raw_single_and_double_crafting": "pass",
+            "mechanics_review": "pass within inspected direct-card scope"
+          },
+          {
+            "recipe_id": "recipe:extract-hyena-ear",
+            "item_id": "bg3:hyena-ashes",
+            "verdict": "pass",
+            "source_mapping": "pass",
+            "three_to_one_and_shortage_controls": "pass"
+          },
+          {
+            "recipe_id": "recipe:extract-imp-patagium",
+            "item_id": "bg3:imp-ashes",
+            "verdict": "pass",
+            "source_mapping": "pass",
+            "three_to_one_and_shortage_controls": "pass"
+          },
+          {
+            "recipe_id": "recipe:extract-acorn-truffle",
+            "item_id": "bg3:acorn-essence",
+            "verdict": "pass",
+            "source_mapping": "pass",
+            "three_to_one_and_shortage_controls": "pass"
+          },
+          {
+            "recipe_id": "recipe:extract-autumncrocus",
+            "item_id": "bg3:autumn-sublimate",
+            "verdict": "pass",
+            "source_mapping": "pass",
+            "three_to_one_and_shortage_controls": "pass"
+          },
+          {
+            "recipe_id": "recipe:extract-eagle-feather",
+            "item_id": "bg3:eagle-sublimate",
+            "verdict": "pass",
+            "source_mapping": "pass",
+            "three_to_one_and_shortage_controls": "pass"
+          },
+          {
+            "recipe_id": "recipe:extract-daggerroot",
+            "item_id": "bg3:daggerroot-ashes",
+            "verdict": "pass",
+            "source_mapping": "pass",
+            "three_to_one_and_shortage_controls": "pass"
+          },
+          {
+            "recipe_id": "recipe:extract-putrefied-tumour",
+            "item_id": "bg3:tumour-vitriol",
+            "verdict": "pass",
+            "source_mapping": "pass",
+            "three_to_one_and_shortage_controls": "pass"
+          },
+          {
+            "recipe_id": "recipe:extract-bonecap",
+            "item_id": "bg3:bonecap-vitriol",
+            "verdict": "pass",
+            "source_mapping": "pass",
+            "three_to_one_and_shortage_controls": "pass"
+          }
+        ],
+        "positive_controls": [
+          "All ten finished recipes craft from raw-only stock for one and two batches with exact output and no negative stock.",
+          "All eight extraction recipes consume three raw and produce one extract.",
+          "All BG3 raw types are stocked by the campaign Forager shop."
+        ],
+        "negative_controls": [
+          "Two raw ingredients cannot complete a three-raw extraction, and rejected craft leaves source state unchanged.",
+          "D&D Healing potion cannot be selected as a BG3 generic salt.",
+          "BG3-only ingredients cannot satisfy tabletop Healing materials/tool requirements."
+        ],
+        "finding": {
+          "id": "BGT-01",
+          "severity": "P2",
+          "affected_recipe": "recipe:brew-mind-reading",
+          "affected_catalog_item": "bg3-wiki:8440",
+          "expected": "Full potion detail explains the dialogue ability check and failure hostility risk, while keeping potion activation distinct from spell casting costs.",
+          "actual": "Current detail only says eligible dialogue / Detect Thoughts until Long Rest; the practical check/failure result is absent.",
+          "source": "https://bg3.wiki/w/index.php?title=Detect_Thoughts&oldid=328589",
+          "evidence": "Pinned spell notes describe Intelligence or Wisdom dialogue ability check, possible hostility on failure and implementation using Intelligence despite tooltip Wisdom. Verify the condition/potion applicability; do not inherit spell action/slot/Concentration into the potion.",
+          "regression": "Generated Mind Reading detail includes applicable dialogue check and possible hostility, labels the implementation exception, and retains Bonus Action consumption / Long Rest without inventing spell-slot or Concentration costs."
+        },
+        "mode_boundary": "Current global rules-scope banner explicitly calls this BG3 game alchemy and requires DM approval for tabletop use; recipe changes note known-recipe/out-of-combat assumptions and no official D&D2024 conversion.",
+        "result": "Conditional: one detail-completeness finding sent to parent and builder worker.",
+        "limitations": [
+          "No native Android interaction or visual-certification claim.",
+          "No claim of publisher-page pixel/verbatim reconciliation for every mechanic."
+        ],
+        "closing_reviews": [
+          {
+            "type": "targeted-final-closing-review",
+            "date": "2026-11-18",
+            "verdict": "pass within source/code/package scope",
+            "limits": [
+              "No emulator use",
+              "Earlier broad review retained as history; other powers not all reread"
+            ],
+            "final_batch": {
+              "finished": 10,
+              "extractions": 8,
+              "pins": 39,
+              "replacement": "Superior Healing replaces deferred Flying"
+            },
+            "artifacts": [
+              {
+                "path": "outputs/kahns-crafttable-debug.apk",
+                "sha256": "f413f42cd9cb4f2ff30ee180df1bcfc610c353430c4b2a620ed621f8b35d8b63",
+                "merchant_directory_matches": true,
+                "counts": {
+                  "recipes": 78,
+                  "items": 98,
+                  "shops": 9,
+                  "cards": 91
+                }
+              },
+              {
+                "path": "outputs/arms-and-equipment-guide-debug.apk",
+                "sha256": "b239644794a4e4dbd9dc8829af3d19dad3a48ec02e0b3c20353d51de2292e624",
+                "merchant_directory_matches": true
+              }
+            ],
+            "targeted_ids": [
+              "bg3-wiki:8440",
+              "bg3-wiki:8769",
+              "bg3-wiki:8922"
+            ],
+            "findings": [
+              "BGT01 resolved: packaged Mind Reading includes dialogue ability checks, hostility risk and actual Intelligence-only exception, consistent with pin328589",
+              "Superior Healing is installed with 8d4+8, Burning removal, drink/throw actions and splash",
+              "Flying and Eagle extraction absent from active pack"
+            ],
+            "final_dispositions": [
+              {
+                "id": "recipe:brew-speed",
+                "verdict": "pass-native-bg3-only",
+                "ruleset": "bg3"
+              },
+              {
+                "id": "recipe:brew-invisibility",
+                "verdict": "pass-native-bg3-only",
+                "ruleset": "bg3"
+              },
+              {
+                "id": "recipe:brew-animal-speaking",
+                "verdict": "pass-native-bg3-only",
+                "ruleset": "bg3"
+              },
+              {
+                "id": "recipe:brew-mind-reading",
+                "verdict": "pass-native-bg3-only",
+                "ruleset": "bg3"
+              },
+              {
+                "id": "recipe:brew-feather-fall",
+                "verdict": "pass-native-bg3-only",
+                "ruleset": "bg3"
+              },
+              {
+                "id": "recipe:brew-oil-accuracy",
+                "verdict": "pass-native-bg3-only",
+                "ruleset": "bg3"
+              },
+              {
+                "id": "recipe:brew-oil-bane",
+                "verdict": "pass-native-bg3-only",
+                "ruleset": "bg3"
+              },
+              {
+                "id": "recipe:brew-basic-poison",
+                "verdict": "pass-native-bg3-only",
+                "ruleset": "bg3"
+              },
+              {
+                "id": "recipe:brew-simple-toxin",
+                "verdict": "pass-native-bg3-only",
+                "ruleset": "bg3"
+              },
+              {
+                "id": "recipe:brew-superior-healing",
+                "verdict": "pass-native-bg3-only",
+                "ruleset": "bg3"
+              },
+              {
+                "id": "recipe:extract-hyena-ear",
+                "verdict": "pass-native-bg3-only",
+                "ruleset": "bg3"
+              },
+              {
+                "id": "recipe:extract-imp-patagium",
+                "verdict": "pass-native-bg3-only",
+                "ruleset": "bg3"
+              },
+              {
+                "id": "recipe:extract-acorn-truffle",
+                "verdict": "pass-native-bg3-only",
+                "ruleset": "bg3"
+              },
+              {
+                "id": "recipe:extract-autumncrocus",
+                "verdict": "pass-native-bg3-only",
+                "ruleset": "bg3"
+              },
+              {
+                "id": "recipe:extract-daggerroot",
+                "verdict": "pass-native-bg3-only",
+                "ruleset": "bg3"
+              },
+              {
+                "id": "recipe:extract-putrefied-tumour",
+                "verdict": "pass-native-bg3-only",
+                "ruleset": "bg3"
+              },
+              {
+                "id": "recipe:extract-bonecap",
+                "verdict": "pass-native-bg3-only",
+                "ruleset": "bg3"
+              },
+              {
+                "id": "recipe:extract-yellow-musk-creeper",
+                "verdict": "pass-native-bg3-only",
+                "ruleset": "bg3"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "D&D 2024 Purist": {
+      "verdict": "Accepted in the role’s stated scope after targeted fixes; no unresolved blocking finding.",
+      "evidence": {
+        "reviewer": "D&D 2024 Purist",
+        "release_candidate": "0.3.0",
+        "scope": "10 native BG3 finished craftables and eight extraction dependencies; D&D boundary and unchanged tabletop baseline.",
+        "verdict": "pass within source/code/isolated engine boundary scope",
+        "blocking_findings": [],
+        "record_dispositions": [
+          {
+            "recipe_id": "recipe:extract-hyena-ear",
+            "name": "Prepare Ashes of Hyena Ear",
+            "source": "https://bg3.wiki/wiki/Ashes_of_Hyena_Ear",
+            "ruleset": "bg3",
+            "official_dnd_2024": false,
+            "disposition": "pass-native-only-boundary",
+            "evidence": "BG3-labeled recipe and item identities, explicit DM-approved-tabletop disclaimer; no D&D recipe/input/output overwritten.",
+            "regression": "D&D mode recipe/supply/shop filtering excludes this BG3 item; explicit cross-ruleset substitution rejects."
+          },
+          {
+            "recipe_id": "recipe:extract-imp-patagium",
+            "name": "Prepare Ashes of Imp Patagium",
+            "source": "https://bg3.wiki/wiki/Ashes_of_Imp_Patagium",
+            "ruleset": "bg3",
+            "official_dnd_2024": false,
+            "disposition": "pass-native-only-boundary",
+            "evidence": "BG3-labeled recipe and item identities, explicit DM-approved-tabletop disclaimer; no D&D recipe/input/output overwritten.",
+            "regression": "D&D mode recipe/supply/shop filtering excludes this BG3 item; explicit cross-ruleset substitution rejects."
+          },
+          {
+            "recipe_id": "recipe:extract-acorn-truffle",
+            "name": "Prepare Essence of Acorn Truffle",
+            "source": "https://bg3.wiki/wiki/Essence_of_Acorn_Truffle",
+            "ruleset": "bg3",
+            "official_dnd_2024": false,
+            "disposition": "pass-native-only-boundary",
+            "evidence": "BG3-labeled recipe and item identities, explicit DM-approved-tabletop disclaimer; no D&D recipe/input/output overwritten.",
+            "regression": "D&D mode recipe/supply/shop filtering excludes this BG3 item; explicit cross-ruleset substitution rejects."
+          },
+          {
+            "recipe_id": "recipe:extract-autumncrocus",
+            "name": "Prepare Sublimate of Autumn Crocus",
+            "source": "https://bg3.wiki/wiki/Sublimate_of_Autumn_Crocus",
+            "ruleset": "bg3",
+            "official_dnd_2024": false,
+            "disposition": "pass-native-only-boundary",
+            "evidence": "BG3-labeled recipe and item identities, explicit DM-approved-tabletop disclaimer; no D&D recipe/input/output overwritten.",
+            "regression": "D&D mode recipe/supply/shop filtering excludes this BG3 item; explicit cross-ruleset substitution rejects."
+          },
+          {
+            "recipe_id": "recipe:extract-eagle-feather",
+            "name": "Prepare Sublimate of Eagle Feathers",
+            "source": "https://bg3.wiki/wiki/Sublimate_of_Eagle_Feathers",
+            "ruleset": "bg3",
+            "official_dnd_2024": false,
+            "disposition": "pass-native-only-boundary",
+            "evidence": "BG3-labeled recipe and item identities, explicit DM-approved-tabletop disclaimer; no D&D recipe/input/output overwritten.",
+            "regression": "D&D mode recipe/supply/shop filtering excludes this BG3 item; explicit cross-ruleset substitution rejects."
+          },
+          {
+            "recipe_id": "recipe:extract-daggerroot",
+            "name": "Prepare Ashes of Daggerroot",
+            "source": "https://bg3.wiki/wiki/Ashes_of_Daggerroot",
+            "ruleset": "bg3",
+            "official_dnd_2024": false,
+            "disposition": "pass-native-only-boundary",
+            "evidence": "BG3-labeled recipe and item identities, explicit DM-approved-tabletop disclaimer; no D&D recipe/input/output overwritten.",
+            "regression": "D&D mode recipe/supply/shop filtering excludes this BG3 item; explicit cross-ruleset substitution rejects."
+          },
+          {
+            "recipe_id": "recipe:extract-putrefied-tumour",
+            "name": "Prepare Vitriol of Putrefied Tumour",
+            "source": "https://bg3.wiki/wiki/Vitriol_of_Putrefied_Tumour",
+            "ruleset": "bg3",
+            "official_dnd_2024": false,
+            "disposition": "pass-native-only-boundary",
+            "evidence": "BG3-labeled recipe and item identities, explicit DM-approved-tabletop disclaimer; no D&D recipe/input/output overwritten.",
+            "regression": "D&D mode recipe/supply/shop filtering excludes this BG3 item; explicit cross-ruleset substitution rejects."
+          },
+          {
+            "recipe_id": "recipe:extract-bonecap",
+            "name": "Prepare Vitriol of Bonecap",
+            "source": "https://bg3.wiki/wiki/Vitriol_of_Bonecap",
+            "ruleset": "bg3",
+            "official_dnd_2024": false,
+            "disposition": "pass-native-only-boundary",
+            "evidence": "BG3-labeled recipe and item identities, explicit DM-approved-tabletop disclaimer; no D&D recipe/input/output overwritten.",
+            "regression": "D&D mode recipe/supply/shop filtering excludes this BG3 item; explicit cross-ruleset substitution rejects."
+          },
+          {
+            "recipe_id": "recipe:brew-speed",
+            "name": "Brew Potion of Speed",
+            "source": "https://bg3.wiki/wiki/Potion_of_Speed",
+            "ruleset": "bg3",
+            "official_dnd_2024": false,
+            "disposition": "pass-native-only-boundary",
+            "evidence": "BG3-labeled recipe and item identities, explicit DM-approved-tabletop disclaimer; no D&D recipe/input/output overwritten.",
+            "regression": "D&D mode recipe/supply/shop filtering excludes this BG3 item; explicit cross-ruleset substitution rejects."
+          },
+          {
+            "recipe_id": "recipe:brew-invisibility",
+            "name": "Brew Potion of Invisibility",
+            "source": "https://bg3.wiki/wiki/Potion_of_Invisibility",
+            "ruleset": "bg3",
+            "official_dnd_2024": false,
+            "disposition": "pass-native-only-boundary",
+            "evidence": "BG3-labeled recipe and item identities, explicit DM-approved-tabletop disclaimer; no D&D recipe/input/output overwritten.",
+            "regression": "D&D mode recipe/supply/shop filtering excludes this BG3 item; explicit cross-ruleset substitution rejects."
+          },
+          {
+            "recipe_id": "recipe:brew-animal-speaking",
+            "name": "Brew Potion of Animal Speaking",
+            "source": "https://bg3.wiki/wiki/Potion_of_Animal_Speaking",
+            "ruleset": "bg3",
+            "official_dnd_2024": false,
+            "disposition": "pass-native-only-boundary",
+            "evidence": "BG3-labeled recipe and item identities, explicit DM-approved-tabletop disclaimer; no D&D recipe/input/output overwritten.",
+            "regression": "D&D mode recipe/supply/shop filtering excludes this BG3 item; explicit cross-ruleset substitution rejects."
+          },
+          {
+            "recipe_id": "recipe:brew-mind-reading",
+            "name": "Brew Potion of Mind Reading",
+            "source": "https://bg3.wiki/wiki/Potion_of_Mind_Reading",
+            "ruleset": "bg3",
+            "official_dnd_2024": false,
+            "disposition": "pass-native-only-boundary",
+            "evidence": "BG3-labeled recipe and item identities, explicit DM-approved-tabletop disclaimer; no D&D recipe/input/output overwritten.",
+            "regression": "D&D mode recipe/supply/shop filtering excludes this BG3 item; explicit cross-ruleset substitution rejects."
+          },
+          {
+            "recipe_id": "recipe:brew-feather-fall",
+            "name": "Brew Potion of Feather Fall",
+            "source": "https://bg3.wiki/wiki/Potion_of_Feather_Fall",
+            "ruleset": "bg3",
+            "official_dnd_2024": false,
+            "disposition": "pass-native-only-boundary",
+            "evidence": "BG3-labeled recipe and item identities, explicit DM-approved-tabletop disclaimer; no D&D recipe/input/output overwritten.",
+            "regression": "D&D mode recipe/supply/shop filtering excludes this BG3 item; explicit cross-ruleset substitution rejects."
+          },
+          {
+            "recipe_id": "recipe:brew-flying",
+            "name": "Brew Potion of Flying",
+            "source": "https://bg3.wiki/wiki/Potion_of_Flying",
+            "ruleset": "bg3",
+            "official_dnd_2024": false,
+            "disposition": "pass-native-only-boundary",
+            "evidence": "BG3-labeled recipe and item identities, explicit DM-approved-tabletop disclaimer; no D&D recipe/input/output overwritten.",
+            "regression": "D&D mode recipe/supply/shop filtering excludes this BG3 item; explicit cross-ruleset substitution rejects."
+          },
+          {
+            "recipe_id": "recipe:brew-oil-accuracy",
+            "name": "Prepare Oil of Accuracy",
+            "source": "https://bg3.wiki/wiki/Oil_of_Accuracy",
+            "ruleset": "bg3",
+            "official_dnd_2024": false,
+            "disposition": "pass-native-only-boundary",
+            "evidence": "BG3-labeled recipe and item identities, explicit DM-approved-tabletop disclaimer; no D&D recipe/input/output overwritten.",
+            "regression": "D&D mode recipe/supply/shop filtering excludes this BG3 item; explicit cross-ruleset substitution rejects."
+          },
+          {
+            "recipe_id": "recipe:brew-oil-bane",
+            "name": "Prepare Oil of Bane",
+            "source": "https://bg3.wiki/wiki/Oil_of_Bane",
+            "ruleset": "bg3",
+            "official_dnd_2024": false,
+            "disposition": "pass-native-only-boundary",
+            "evidence": "BG3-labeled recipe and item identities, explicit DM-approved-tabletop disclaimer; no D&D recipe/input/output overwritten.",
+            "regression": "D&D mode recipe/supply/shop filtering excludes this BG3 item; explicit cross-ruleset substitution rejects."
+          },
+          {
+            "recipe_id": "recipe:brew-basic-poison",
+            "name": "Prepare Basic Poison",
+            "source": "https://bg3.wiki/wiki/Basic_Poison",
+            "ruleset": "bg3",
+            "official_dnd_2024": false,
+            "disposition": "pass-native-only-boundary",
+            "evidence": "BG3-labeled recipe and item identities, explicit DM-approved-tabletop disclaimer; no D&D recipe/input/output overwritten.",
+            "regression": "D&D mode recipe/supply/shop filtering excludes this BG3 item; explicit cross-ruleset substitution rejects."
+          },
+          {
+            "recipe_id": "recipe:brew-simple-toxin",
+            "name": "Prepare Simple Toxin",
+            "source": "https://bg3.wiki/wiki/Simple_Toxin",
+            "ruleset": "bg3",
+            "official_dnd_2024": false,
+            "disposition": "pass-native-only-boundary",
+            "evidence": "BG3-labeled recipe and item identities, explicit DM-approved-tabletop disclaimer; no D&D recipe/input/output overwritten.",
+            "regression": "D&D mode recipe/supply/shop filtering excludes this BG3 item; explicit cross-ruleset substitution rejects."
+          }
+        ],
+        "baseline_preservation": {
+          "counts": {
+            "items": 72,
+            "recipes": 60,
+            "processes": 60,
+            "shops": 3
+          },
+          "unchanged_dnd_2024_recipes": 52,
+          "method": "Independent SHA-256 comparison using ledger canonical JSON formatting for every baseline record."
+        },
+        "source_pins": [
+          {
+            "title": "Basic Poison",
+            "revision": 416327,
+            "sha256_valid": true
+          },
+          {
+            "title": "Potion of Animal Speaking",
+            "revision": 425903,
+            "sha256_valid": true
+          },
+          {
+            "title": "Potion of Invisibility",
+            "revision": 421946,
+            "sha256_valid": true
+          },
+          {
+            "title": "Potion of Speed",
+            "revision": 441270,
+            "sha256_valid": true
+          },
+          {
+            "title": "Autumncrocus",
+            "revision": 416204,
+            "sha256_valid": true
+          },
+          {
+            "title": "Potion of Feather Fall",
+            "revision": 421938,
+            "sha256_valid": true
+          },
+          {
+            "title": "Potion of Mind Reading",
+            "revision": 421947,
+            "sha256_valid": true
+          },
+          {
+            "title": "Simple Toxin",
+            "revision": 423244,
+            "sha256_valid": true
+          },
+          {
+            "title": "Potion of Flying",
+            "revision": 421939,
+            "sha256_valid": true
+          },
+          {
+            "title": "Daggerroot",
+            "revision": 417475,
+            "sha256_valid": true
+          },
+          {
+            "title": "Oil of Accuracy",
+            "revision": 421459,
+            "sha256_valid": true
+          },
+          {
+            "title": "Hyena Ear",
+            "revision": 419636,
+            "sha256_valid": true
+          },
+          {
+            "title": "Acorn Truffle",
+            "revision": 415769,
+            "sha256_valid": true
+          },
+          {
+            "title": "Oil of Bane",
+            "revision": 421460,
+            "sha256_valid": true
+          },
+          {
+            "title": "Bonecap",
+            "revision": 416645,
+            "sha256_valid": true
+          },
+          {
+            "title": "Imp Patagium",
+            "revision": 419689,
+            "sha256_valid": true
+          },
+          {
+            "title": "Eagle Feather",
+            "revision": 418048,
+            "sha256_valid": true
+          },
+          {
+            "title": "Putrefied Tumour",
+            "revision": 422053,
+            "sha256_valid": true
+          },
+          {
+            "title": "Ashes of Hyena Ear",
+            "revision": 416127,
+            "sha256_valid": true
+          },
+          {
+            "title": "Ashes of Imp Patagium",
+            "revision": 416128,
+            "sha256_valid": true
+          },
+          {
+            "title": "Alchemy",
+            "revision": 408872,
+            "sha256_valid": true
+          },
+          {
+            "title": "Sublimate of Autumn Crocus",
+            "revision": 423675,
+            "sha256_valid": true
+          },
+          {
+            "title": "Ashes of Daggerroot",
+            "revision": 416123,
+            "sha256_valid": true
+          },
+          {
+            "title": "Essence of Acorn Truffle",
+            "revision": 418274,
+            "sha256_valid": true
+          },
+          {
+            "title": "Vitriol of Bonecap",
+            "revision": 424697,
+            "sha256_valid": true
+          },
+          {
+            "title": "Sublimate of Eagle Feathers",
+            "revision": 423679,
+            "sha256_valid": true
+          },
+          {
+            "title": "Vitriol of Putrefied Tumour",
+            "revision": 424701,
+            "sha256_valid": true
+          },
+          {
+            "title": "Bullywug Trumpet",
+            "revision": 422851,
+            "sha256_valid": true
+          },
+          {
+            "title": "Mergrass",
+            "revision": 420917,
+            "sha256_valid": true
+          },
+          {
+            "title": "Suspension of Bullywug Trumpet",
+            "revision": 423748,
+            "sha256_valid": true
+          },
+          {
+            "title": "Suspension of Mergrass",
+            "revision": 423753,
+            "sha256_valid": true
+          }
+        ],
+        "positive_controls": [
+          "Tabletop Healing requires25 suitable material units and Herbalism Kit, consumes them at project start, takes8hours and grants one tabletop potion on completion.",
+          "Spear with Smith’s Tools and confirmed suitable physical materials is ready despite rounded zero gp."
+        ],
+        "negative_controls": [
+          "All BG3 inventory including same-name Healing cannot substitute for tabletop Healing materials; rejection leaves state unchanged.",
+          "No Herbalism Kit blocks tabletop Healing.",
+          "Spear without physical materials or with Woodcarver’s Tools instead of Smith’s Tools remains blocked.",
+          "Explicit tabletop herbal material as BG3 salt substitute is rejected."
+        ],
+        "ui_code_evidence": [
+          "Recipe, supplies and merchant offer filters restrict definitions to the selected mode.",
+          "Recipe modal switches explicitly to the selected recipe ruleset and labels it.",
+          "BG3 scope banner states game alchemy and DM approval; D&D scope banner names reviewed solo recipes and availability.",
+          "Global saved plans and baskets can retain both modes but show explicit mode labels; this is not item equivalence."
+        ],
+        "lessons": [
+          "Retain per-record native-versus-official classification and immutable tabletop baseline hashes for BG3 batches.",
+          "Test same-display-name/non-equivalent identities and raw material substitution rejection.",
+          "Keep clear coverage limits; an accurately labeled native-only BG3 addition is not a missing promised official conversion."
+        ],
+        "limitations": [
+          "No emulator interaction or rendered-card certification.",
+          "No independent word-for-word BG3 effect-source review; BG3 specialist/Rules Lawyer own that scope.",
+          "No claim that all possible official D&D crafting is implemented."
+        ],
+        "closing_reviews": [
+          {
+            "type": "targeted-final-closing-review",
+            "date": "2026-11-18",
+            "verdict": "pass within source/code/package scope",
+            "limits": [
+              "No emulator use",
+              "Earlier broad review retained as history; other powers not all reread"
+            ],
+            "final_batch": {
+              "finished": 10,
+              "extractions": 8,
+              "pins": 39,
+              "replacement": "Superior Healing replaces deferred Flying"
+            },
+            "artifacts": [
+              {
+                "path": "outputs/kahns-crafttable-debug.apk",
+                "sha256": "f413f42cd9cb4f2ff30ee180df1bcfc610c353430c4b2a620ed621f8b35d8b63",
+                "merchant_directory_matches": true,
+                "counts": {
+                  "recipes": 78,
+                  "items": 98,
+                  "shops": 9,
+                  "cards": 91
+                }
+              },
+              {
+                "path": "outputs/arms-and-equipment-guide-debug.apk",
+                "sha256": "b239644794a4e4dbd9dc8829af3d19dad3a48ec02e0b3c20353d51de2292e624",
+                "merchant_directory_matches": true
+              }
+            ],
+            "final_dispositions": [
+              {
+                "id": "recipe:brew-speed",
+                "verdict": "pass-native-bg3-only",
+                "ruleset": "bg3"
+              },
+              {
+                "id": "recipe:brew-invisibility",
+                "verdict": "pass-native-bg3-only",
+                "ruleset": "bg3"
+              },
+              {
+                "id": "recipe:brew-animal-speaking",
+                "verdict": "pass-native-bg3-only",
+                "ruleset": "bg3"
+              },
+              {
+                "id": "recipe:brew-mind-reading",
+                "verdict": "pass-native-bg3-only",
+                "ruleset": "bg3"
+              },
+              {
+                "id": "recipe:brew-feather-fall",
+                "verdict": "pass-native-bg3-only",
+                "ruleset": "bg3"
+              },
+              {
+                "id": "recipe:brew-oil-accuracy",
+                "verdict": "pass-native-bg3-only",
+                "ruleset": "bg3"
+              },
+              {
+                "id": "recipe:brew-oil-bane",
+                "verdict": "pass-native-bg3-only",
+                "ruleset": "bg3"
+              },
+              {
+                "id": "recipe:brew-basic-poison",
+                "verdict": "pass-native-bg3-only",
+                "ruleset": "bg3"
+              },
+              {
+                "id": "recipe:brew-simple-toxin",
+                "verdict": "pass-native-bg3-only",
+                "ruleset": "bg3"
+              },
+              {
+                "id": "recipe:brew-superior-healing",
+                "verdict": "pass-native-bg3-only",
+                "ruleset": "bg3"
+              },
+              {
+                "id": "recipe:extract-hyena-ear",
+                "verdict": "pass-native-bg3-only",
+                "ruleset": "bg3"
+              },
+              {
+                "id": "recipe:extract-imp-patagium",
+                "verdict": "pass-native-bg3-only",
+                "ruleset": "bg3"
+              },
+              {
+                "id": "recipe:extract-acorn-truffle",
+                "verdict": "pass-native-bg3-only",
+                "ruleset": "bg3"
+              },
+              {
+                "id": "recipe:extract-autumncrocus",
+                "verdict": "pass-native-bg3-only",
+                "ruleset": "bg3"
+              },
+              {
+                "id": "recipe:extract-daggerroot",
+                "verdict": "pass-native-bg3-only",
+                "ruleset": "bg3"
+              },
+              {
+                "id": "recipe:extract-putrefied-tumour",
+                "verdict": "pass-native-bg3-only",
+                "ruleset": "bg3"
+              },
+              {
+                "id": "recipe:extract-bonecap",
+                "verdict": "pass-native-bg3-only",
+                "ruleset": "bg3"
+              },
+              {
+                "id": "recipe:extract-yellow-musk-creeper",
+                "verdict": "pass-native-bg3-only",
+                "ruleset": "bg3"
+              }
+            ],
+            "unchanged_tabletop_recipe_ids": [
+              "recipe:make-dagger",
+              "recipe:make-longsword",
+              "recipe:make-battleaxe",
+              "recipe:make-spear",
+              "recipe:make-chain-mail",
+              "recipe:make-plate-armor",
+              "recipe:brew-srd-healing",
+              "recipe:enchant-battleaxe",
+              "recipe:make-blowgun",
+              "recipe:make-breastplate",
+              "recipe:make-chain-shirt",
+              "recipe:make-club",
+              "recipe:make-dart",
+              "recipe:make-flail",
+              "recipe:make-glaive",
+              "recipe:make-greataxe",
+              "recipe:make-greatclub",
+              "recipe:make-greatsword",
+              "recipe:make-halberd",
+              "recipe:make-half-plate-armor",
+              "recipe:make-hand-crossbow",
+              "recipe:make-handaxe",
+              "recipe:make-heavy-crossbow",
+              "recipe:make-hide-armor",
+              "recipe:make-javelin",
+              "recipe:make-lance",
+              "recipe:make-leather-armor",
+              "recipe:make-light-crossbow",
+              "recipe:make-light-hammer",
+              "recipe:make-longbow",
+              "recipe:make-mace",
+              "recipe:make-maul",
+              "recipe:make-morningstar",
+              "recipe:make-musket",
+              "recipe:make-padded-armor",
+              "recipe:make-pike",
+              "recipe:make-pistol",
+              "recipe:make-quarterstaff",
+              "recipe:make-rapier",
+              "recipe:make-ring-mail",
+              "recipe:make-scale-mail",
+              "recipe:make-scimitar",
+              "recipe:make-shortbow",
+              "recipe:make-shortsword",
+              "recipe:make-sickle",
+              "recipe:make-sling",
+              "recipe:make-splint-armor",
+              "recipe:make-studded-leather-armor",
+              "recipe:make-trident",
+              "recipe:make-war-pick",
+              "recipe:make-warhammer",
+              "recipe:make-whip"
+            ],
+            "mode_purity": "All 18 additions BG3;52 tabletop recipe hashes unchanged;UI mode filtering inspected"
+          }
+        ]
+      }
+    }
+  },
+  "blocking_findings_open": 0,
+  "fixed_findings": [
+    "Mind Reading now includes the dialogue check, possible hostility and implementation exception, without inheriting spell-slot/Concentration costs.",
+    "Animal Speaking explicitly permits understanding and communicating with beasts.",
+    "Yellow Musk Petals identify the extraction intermediate instead of implying direct brewing.",
+    "Healing throwing includes the direct-impact caution and source-backed activation/range/area.",
+    "Native compatibility gates reject older recipe-unaware companion apps before item debit.",
+    "Regional shop filters scope offers/autofill and preserve outside-area basket selections while blocking checkout.",
+    "License/attribution text moved from individual cards and global footer into Setup About & Credits; gameplay/source links retained.",
+    "Persist the adopted legacy workshop/project agreement once at startup, so passive future launches do not repeatedly migrate unsaved terms."
+  ],
+  "validation": {
+    "engine_regressions": 28,
+    "core_content_regressions": 9,
+    "bg3_batch_regressions": 11,
+    "merchant_regressions": 9,
+    "android_groups": 40,
+    "android_suites": {
+      "results": {
+        "passed": 14,
+        "checks": [
+          "78 recipes, offline item cards, tool filtering and recursive ingredient discovery render on Android.",
+          "Failed native save retains setup draft across navigation and a later retry saves it.",
+          "Saved goals allocate owned ingredients once, preserve workshop drafts and show a combined shortage list.",
+          "Basket-from-list checkout debits the quoted merchant total atomically and clears planned shortages.",
+          "Empty gathering list preserves an existing basket; tool-only setup save cannot restore spent gold.",
+          "Plans craft through actual controls and the latest safe correction restores resources once.",
+          "Finished-item inspection includes complete mapped potion mechanics beyond its short summary.",
+          "Real Android restore confirmation and cancellation both work.",
+          "Bidirectional item exchange conserves quantities and duplicate receipt retry grants nothing extra.",
+          "Full-item handoff opens the exact stable-ID item in Arms and Equipment.",
+          "Warm recipe links open two distinct targets in the existing app instance.",
+          "Plans, receipts, purse, inventory and history survive APK update and process restart.",
+          "Workbench, plans, shops, history and setup fit the compact tablet viewport without horizontal overflow.",
+          "Native inbox recovers after process death between inventory commit and acknowledgement, without a duplicate award."
+        ]
+      },
+      "bg3-batch-results": {
+        "passed": 15,
+        "checks": [
+          "An older incompatible companion is rejected before any new item debit.",
+          "Raw ingredients craft exactly one Potion of Speed through real controls; full rules and source links render.",
+          "Raw ingredients craft exactly one Potion of Invisibility through real controls; full rules and source links render.",
+          "Raw ingredients craft exactly one Potion of Animal Speaking through real controls; full rules and source links render.",
+          "Raw ingredients craft exactly one Potion of Mind Reading through real controls; full rules and source links render.",
+          "Raw ingredients craft exactly one Potion of Feather Fall through real controls; full rules and source links render.",
+          "Raw ingredients craft exactly one Oil of Accuracy through real controls; full rules and source links render.",
+          "Raw ingredients craft exactly one Oil of Bane through real controls; full rules and source links render.",
+          "Raw ingredients craft exactly one Basic Poison through real controls; full rules and source links render.",
+          "Raw ingredients craft exactly one Simple Toxin through real controls; full rules and source links render.",
+          "Raw ingredients craft exactly one Potion of Superior Healing through real controls; full rules and source links render.",
+          "All eight added extraction cards render the correct three-to-one quantities.",
+          "All 52 original tabletop recipes remain available, and BG3 outputs cannot satisfy tabletop ingredients.",
+          "A newly added mapped item transfers and is accepted by companion0.4.382.",
+          "All ten new finished-item cards fit the compact tablet inspection viewport."
+        ],
+        "finished_records": 10,
+        "extraction_records": 8
+      },
+      "regional-results": {
+        "passed": 7,
+        "checks": [
+          "All nine merchant contexts resolve through setting/region/town and offer comparison stays within that area.",
+          "Location changes preserve the basket and block out-of-area checkout; All locations restores access without dropping selections.",
+          "Gathering-list basket generation uses the selected region and available local stock only.",
+          "Saved canonical location defaults survive a process restart.",
+          "An unindexed saved location recovers to All locations with an explanation and leaves the workshop intact.",
+          "Regional filters, quote basket, extraction totals and lower item/source details fit the compact tablet viewport.",
+          "Both apps load the same canonical merchant directory; existing Armory stock policies remain separate."
+        ],
+        "merchant_contexts": [
+          "merchant:chult-foragers-basket",
+          "merchant:glantri-copper-alembic",
+          "merchant:thyatis-iron-oak",
+          "merchant:thyatis-market-provisioner",
+          "merchant:thyatis-city-outfitter",
+          "merchant:thyatis-imperial-armorer",
+          "merchant:threshold-rivergate-outfitters",
+          "merchant:barovia-thistle-tallow",
+          "merchant:vallaki-lantern-lock"
+        ]
+      },
+      "presentation-results": {
+        "passed": 3,
+        "checks": [
+          "Item gameplay rules and clickable documentation remain, without repeated licensing sections.",
+          "About & Credits is collapsed by default and retains rules and artwork attribution in one place.",
+          "Centralized credits fit the compact tablet layout; the presentation update preserves inventory."
+        ]
+      },
+      "legacy-upgrade-results": {
+        "passed": 1,
+        "checks": [
+          "Legacy workshop migration persists original project agreements and resources once; restart does not re-adopt terms or increment revision again."
+        ]
+      }
+    },
+    "final_packaged_source_agreement": true,
+    "pinned_source_records": 39,
+    "source_pin_note": "Includes three deferred-candidate research records; cache integrity and gameplay interpretation are separate checks.",
+    "device": "Dedicated headless API29 emulator5584; visible emulator upgrade verified separately."
+  },
+  "artifacts": {
+    "kahns-crafttable-latest-debug.apk": {
+      "sha256": "7299e6996304039d032b901b8e2ed9f790704e6aeba4962db4b83101043f1d13",
+      "bytes": 3050701
+    },
+    "crafttable-companion-arms-and-equipment-debug.apk": {
+      "sha256": "b239644794a4e4dbd9dc8829af3d19dad3a48ec02e0b3c20353d51de2292e624",
+      "bytes": 9804945
+    }
+  },
+  "lessons": [
+    "Expand named condition dependencies, not just item labels; test operative effects and exclusions.",
+    "Review every activation mode; do not infer splash radius from ingredient counts or pickup radius.",
+    "Compare raw-item descriptions with actual multi-step recipes.",
+    "Track deferred candidates outside approved counts and rendered worklists.",
+    "Identify transfer test controls by receipt ID and wait for actual rendered control readiness; unrelated pending receipts are valid.",
+    "Keep merchant identity/location separate from stock ownership, with canonical location IDs and invalid-default recovery.",
+    "Retain centralized accessible credits while keeping gameplay documentation on item cards."
+  ],
+  "limitations": [
+    "Review acceptance is scoped evidence, not an assertion of bug-free software or exhaustive BG3/D&D coverage.",
+    "Not every scrolled section of every card or all eight extraction cards was manually visually inspected; full-record content/DOM checks complement representative screenshots.",
+    "Native BG3 recipes are DM-approved optional tabletop material, not official D&D2024 conversions.",
+    "Both apps share merchant definitions and location metadata; their stock, purses and owned inventories are not synchronized."
+  ]
+}

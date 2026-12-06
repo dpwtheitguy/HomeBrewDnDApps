@@ -1,0 +1,417 @@
+{
+  "schema_version": 1,
+  "verdict": "passed_with_limits",
+  "review_completed_on": "2026-12-05",
+  "android_evidence_date": "2026-11-28",
+  "content_version": "1.2e5c08851c276dd162dea004",
+  "database_sha256": "a3fd26ced895e9f955cc70663e4ee89d8b4e9509af61dd8bb114cdcc10c13de7",
+  "scope": {
+    "crafting_items": 156,
+    "documents": 72,
+    "items": 3352,
+    "mappings": 144,
+    "merchants": 12,
+    "offline_cards": 149,
+    "processes": 135,
+    "recipes": 135,
+    "shops": 11,
+    "unresolved_entity_refs": 0,
+    "variants": 6
+  },
+  "artifacts": [
+    {
+      "path": "outputs/arms-and-equipment-guide-debug.apk",
+      "sha256": "4449cedfee47adfdb452a92a30a692db17d32944c456b9b11862b53cb156d89e"
+    },
+    {
+      "path": "outputs/kahns-crafttable-debug.apk",
+      "sha256": "25fcd0354a45319ff62dc75ce455feb2af80df2bed581909f030a2fa0749f0e7"
+    },
+    {
+      "path": "outputs/shared-content/kahns-content.zip",
+      "sha256": "9088570394280fb90d34012ee9a4f881d0b839f81c9b55c6a5739bf0c7f3dc3c"
+    },
+    {
+      "path": "outputs/shared-content/content-manifest.json",
+      "sha256": "13b5eeac5284a26a12f259a4caff68bb093abe6c0247b95777032cfb5d1a2a9e"
+    }
+  ],
+  "requested_personalities": [
+    {
+      "path": "apps/arms-and-equipment/reviews/shared-db-2026-11-28/architect/final-recheck.json",
+      "sha256": "74f652c7ffd92ec0772dcb7d233983da848e3793be378638d6b09a629402e0dd",
+      "role": "architect",
+      "verdict": "passed_with_limits"
+    },
+    {
+      "path": "apps/arms-and-equipment/reviews/shared-db-2026-11-28/admin/final-recheck.json",
+      "sha256": "c6d7f223e69dcfaa4aedb4223f71841aef816dfad18a2d0c1ff2b2a46ca039e1",
+      "role": "admin",
+      "verdict": "passed_with_limits"
+    },
+    {
+      "path": "apps/arms-and-equipment/reviews/shared-db-2026-11-28/developer/final-recheck.json",
+      "sha256": "a7659e3b367d22730205296ebdc55884810c9cdf172ff33d95a11c333362ba8e",
+      "role": "developer",
+      "verdict": "passed_with_limits"
+    },
+    {
+      "path": "apps/arms-and-equipment/reviews/shared-db-2026-11-28/schema/final-recheck.json",
+      "sha256": "8c68f9035415e6abd7ca7fa306e9dcc1f54b6358b6f2f323bb2ef9e99672069c",
+      "role": "schema",
+      "verdict": "passed_with_limits"
+    }
+  ],
+  "full_panel": {
+    "personalities": 16,
+    "features": 15,
+    "dispositions": 240,
+    "verdict": "approved"
+  },
+  "checks": [
+    {
+      "name": "Host regression suites",
+      "checked": 18,
+      "passed": true,
+      "evidence": {
+        "path": "outputs/shared-db-2026-11-28/unit-release/summary.json",
+        "sha256": "dcdfaf36d1cd12d51b5adb705c392dc836a2ac7e298cf69b3fa480dc3bf4c26f"
+      }
+    },
+    {
+      "name": "Android regression suites",
+      "checked": 11,
+      "passed": true,
+      "evidence": {
+        "path": "outputs/shared-db-2026-11-28/android-release/summary.json",
+        "sha256": "ca40c3a588d0609cfe42085a43db79066929d8b73393b788189ca44b41a7ff64"
+      }
+    },
+    {
+      "name": "Crafttable native update/recovery checks",
+      "checked": 54,
+      "passed": true,
+      "evidence": {
+        "path": "outputs/shared-db-2026-11-28/native-import-release-cf-results.json",
+        "sha256": "189bef3f0d18353db21bcf93141b9cb7ea3f6fa976096a1404bfe94ea885b39a"
+      }
+    },
+    {
+      "name": "Armory native update/recovery checks",
+      "checked": 54,
+      "passed": true,
+      "evidence": {
+        "path": "outputs/shared-db-2026-11-28/native-import-armory-final-results.json",
+        "sha256": "189bef3f0d18353db21bcf93141b9cb7ea3f6fa976096a1404bfe94ea885b39a"
+      }
+    },
+    {
+      "name": "Armory private XML parity",
+      "checked": 4,
+      "passed": true,
+      "evidence": {
+        "path": "outputs/shared-db-2026-11-28/native-import-armory-private-parity.json",
+        "sha256": "71c29428d739accf26d5600d0a5bf9f88b0657b317ac5c68008a9fdf68704ef7"
+      }
+    },
+    {
+      "name": "Published APK upgrade snapshot parity",
+      "checked": 7,
+      "passed": true,
+      "evidence": {
+        "path": "outputs/shared-db-2026-11-28/upgrade-result.json",
+        "sha256": "63db999616120115354e85fde457c418073b3af50ce77cf38195ea615b98595a"
+      }
+    },
+    {
+      "name": "Actual Android file-picker import",
+      "checked": 1,
+      "passed": true,
+      "evidence": {
+        "path": "outputs/shared-db-2026-11-28/builder-custom/saf-success/results.json",
+        "sha256": "db24e5537acd19cfa05f21157cb75ccaea06dadd506c52eaa02ace971d3b7581"
+      }
+    },
+    {
+      "name": "Visible sync/rollback and mismatch guards",
+      "checked": 4,
+      "passed": true,
+      "evidence": {
+        "path": "outputs/shared-db-2026-11-28/library-ui-transactions/results.json",
+        "sha256": "27eb38bd7df51574d85d3a849f581de35263d73c49d45b5fc28d241b7df19310"
+      }
+    },
+    {
+      "name": "Unauthorized provider callers denied",
+      "checked": 2,
+      "passed": true,
+      "evidence": {
+        "path": "outputs/shared-db-2026-11-28/library-ui-transactions/results.json",
+        "sha256": "27eb38bd7df51574d85d3a849f581de35263d73c49d45b5fc28d241b7df19310"
+      }
+    },
+    {
+      "name": "Actual Android filter/sort/price compositions",
+      "checked": 311,
+      "passed": true,
+      "evidence": {
+        "path": "outputs/shared-db-2026-11-28/filters-release/results.json",
+        "sha256": "5f4723a41cdb81579acb316adf0cf545252a853da8e2819b9eb23695775238d6"
+      }
+    },
+    {
+      "name": "All native bidirectional mappings and unsupported identities",
+      "checked": 3352,
+      "passed": true,
+      "evidence": {
+        "path": "outputs/shared-db-2026-11-28/interop-release/results.json",
+        "sha256": "27d0c5f7fe5268173c1c21725020cb3fe18592ca1cfb177fd51b9c93228d3466"
+      }
+    },
+    {
+      "name": "Actual crafting and Armory return journeys",
+      "checked": 2,
+      "passed": true,
+      "evidence": {
+        "path": "outputs/shared-db-2026-11-28/journeys-release/results.json",
+        "sha256": "2757a2d27cf7cb9f64735a51d9b757c65af18dbd24b37e447bc92e7c3ddaa9df"
+      }
+    },
+    {
+      "name": "armory full packaged record audit",
+      "checked": 3352,
+      "passed": true,
+      "evidence": {
+        "path": "outputs/shared-db-2026-11-28/armory-release-database/database.json",
+        "sha256": "b8ea5bd767f1a80a8c3bf0b5100f2e1cb4edd8c4c825eef13031f9d3bbbf4710"
+      }
+    },
+    {
+      "name": "crafttable full packaged record audit",
+      "checked": 3352,
+      "passed": true,
+      "evidence": {
+        "path": "outputs/shared-db-2026-11-28/crafttable-release-database/database.json",
+        "sha256": "b8ea5bd767f1a80a8c3bf0b5100f2e1cb4edd8c4c825eef13031f9d3bbbf4710"
+      }
+    },
+    {
+      "name": "wide visual rendered card check",
+      "checked": 3352,
+      "passed": true,
+      "evidence": {
+        "path": "outputs/shared-db-2026-11-28/cards-release-wide/emulator-5584-visual.json",
+        "sha256": "098c881bc93ae4efb80aaee384c073f2bee4c1aeabdbe07b851b06633a8a94de"
+      }
+    },
+    {
+      "name": "wide bg3 rendered card check",
+      "checked": 2192,
+      "passed": true,
+      "evidence": {
+        "path": "outputs/shared-db-2026-11-28/cards-release-wide/emulator-5584-bg3.json",
+        "sha256": "09cc3161269c95646ab7e23591db9d1591f6b5d27af180f75a9e7e8a28a87607"
+      }
+    },
+    {
+      "name": "wide conversions rendered card check",
+      "checked": 186,
+      "passed": true,
+      "evidence": {
+        "path": "outputs/shared-db-2026-11-28/cards-release-wide/emulator-5584-conversions.json",
+        "sha256": "3aacb448313cae3bce9f1d41e4f24170558069bd69cacfdc05802159dd6df791"
+      }
+    },
+    {
+      "name": "compact visual rendered card check",
+      "checked": 3352,
+      "passed": true,
+      "evidence": {
+        "path": "outputs/shared-db-2026-11-28/cards-release-compact/emulator-5584-visual.json",
+        "sha256": "06e5eae3f52a4c352c08a666f83ac05ce2269ccd4074b9d8aa12c16f380a6727"
+      }
+    },
+    {
+      "name": "compact bg3 rendered card check",
+      "checked": 2192,
+      "passed": true,
+      "evidence": {
+        "path": "outputs/shared-db-2026-11-28/cards-release-compact/emulator-5584-bg3.json",
+        "sha256": "09cc3161269c95646ab7e23591db9d1591f6b5d27af180f75a9e7e8a28a87607"
+      }
+    },
+    {
+      "name": "compact conversions rendered card check",
+      "checked": 186,
+      "passed": true,
+      "evidence": {
+        "path": "outputs/shared-db-2026-11-28/cards-release-compact/emulator-5584-conversions.json",
+        "sha256": "3aacb448313cae3bce9f1d41e4f24170558069bd69cacfdc05802159dd6df791"
+      }
+    },
+    {
+      "name": "Actual native Copy/PDF export",
+      "checked": 1,
+      "passed": true,
+      "evidence": {
+        "path": "outputs/shared-db-2026-11-28/export-card/results.json",
+        "sha256": "d38a4256e35e207eda83380e11004a4b956a2b639db6bce3752232c3a0428695"
+      }
+    },
+    {
+      "name": "wide refreshed bound native screenshots",
+      "checked": 16,
+      "passed": true,
+      "evidence": {
+        "path": "outputs/shared-db-2026-11-28/cards-release-wide/screenshot-index.json",
+        "sha256": "49de23aa9f5684c5222c5ca0c8beee251b85b340fe970b41e6b7ad5cd1341705"
+      }
+    },
+    {
+      "name": "compact refreshed bound native screenshots",
+      "checked": 16,
+      "passed": true,
+      "evidence": {
+        "path": "outputs/shared-db-2026-11-28/cards-release-compact/screenshot-index.json",
+        "sha256": "49de23aa9f5684c5222c5ca0c8beee251b85b340fe970b41e6b7ad5cd1341705"
+      }
+    },
+    {
+      "name": "Dec5 unchanged artifact/source revalidation",
+      "checked": 6,
+      "passed": true,
+      "evidence": {
+        "path": "outputs/shared-db-2026-11-28/resume-2026-12-05/source-freshness.json",
+        "sha256": "19ce449824e866f89a199c6350a53e497397e8c216489f7bf6abc34e9a494e52"
+      }
+    },
+    {
+      "name": "Full final app regression stage completion",
+      "checked": 7,
+      "passed": true,
+      "evidence": {
+        "path": "outputs/shared-db-2026-11-28/massive-release-stages.json",
+        "sha256": "301df626320420f9a9fffadb3d8eca1eba7ed6f5520c49b239d93a266862ad4e"
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "path": "outputs/shared-db-2026-11-28/unit-release/summary.json",
+      "sha256": "dcdfaf36d1cd12d51b5adb705c392dc836a2ac7e298cf69b3fa480dc3bf4c26f"
+    },
+    {
+      "path": "outputs/shared-db-2026-11-28/android-release/summary.json",
+      "sha256": "ca40c3a588d0609cfe42085a43db79066929d8b73393b788189ca44b41a7ff64"
+    },
+    {
+      "path": "outputs/shared-db-2026-11-28/native-import-release-cf-results.json",
+      "sha256": "189bef3f0d18353db21bcf93141b9cb7ea3f6fa976096a1404bfe94ea885b39a"
+    },
+    {
+      "path": "outputs/shared-db-2026-11-28/native-import-armory-final-results.json",
+      "sha256": "189bef3f0d18353db21bcf93141b9cb7ea3f6fa976096a1404bfe94ea885b39a"
+    },
+    {
+      "path": "outputs/shared-db-2026-11-28/native-import-armory-private-parity.json",
+      "sha256": "71c29428d739accf26d5600d0a5bf9f88b0657b317ac5c68008a9fdf68704ef7"
+    },
+    {
+      "path": "outputs/shared-db-2026-11-28/upgrade-result.json",
+      "sha256": "63db999616120115354e85fde457c418073b3af50ce77cf38195ea615b98595a"
+    },
+    {
+      "path": "outputs/shared-db-2026-11-28/builder-custom/saf-success/results.json",
+      "sha256": "db24e5537acd19cfa05f21157cb75ccaea06dadd506c52eaa02ace971d3b7581"
+    },
+    {
+      "path": "outputs/shared-db-2026-11-28/library-ui-transactions/results.json",
+      "sha256": "27eb38bd7df51574d85d3a849f581de35263d73c49d45b5fc28d241b7df19310"
+    },
+    {
+      "path": "outputs/shared-db-2026-11-28/library-ui-transactions/results.json",
+      "sha256": "27eb38bd7df51574d85d3a849f581de35263d73c49d45b5fc28d241b7df19310"
+    },
+    {
+      "path": "outputs/shared-db-2026-11-28/filters-release/results.json",
+      "sha256": "5f4723a41cdb81579acb316adf0cf545252a853da8e2819b9eb23695775238d6"
+    },
+    {
+      "path": "outputs/shared-db-2026-11-28/interop-release/results.json",
+      "sha256": "27d0c5f7fe5268173c1c21725020cb3fe18592ca1cfb177fd51b9c93228d3466"
+    },
+    {
+      "path": "outputs/shared-db-2026-11-28/journeys-release/results.json",
+      "sha256": "2757a2d27cf7cb9f64735a51d9b757c65af18dbd24b37e447bc92e7c3ddaa9df"
+    },
+    {
+      "path": "outputs/shared-db-2026-11-28/armory-release-database/database.json",
+      "sha256": "b8ea5bd767f1a80a8c3bf0b5100f2e1cb4edd8c4c825eef13031f9d3bbbf4710"
+    },
+    {
+      "path": "outputs/shared-db-2026-11-28/crafttable-release-database/database.json",
+      "sha256": "b8ea5bd767f1a80a8c3bf0b5100f2e1cb4edd8c4c825eef13031f9d3bbbf4710"
+    },
+    {
+      "path": "outputs/shared-db-2026-11-28/cards-release-wide/emulator-5584-visual.json",
+      "sha256": "098c881bc93ae4efb80aaee384c073f2bee4c1aeabdbe07b851b06633a8a94de"
+    },
+    {
+      "path": "outputs/shared-db-2026-11-28/cards-release-wide/emulator-5584-bg3.json",
+      "sha256": "09cc3161269c95646ab7e23591db9d1591f6b5d27af180f75a9e7e8a28a87607"
+    },
+    {
+      "path": "outputs/shared-db-2026-11-28/cards-release-wide/emulator-5584-conversions.json",
+      "sha256": "3aacb448313cae3bce9f1d41e4f24170558069bd69cacfdc05802159dd6df791"
+    },
+    {
+      "path": "outputs/shared-db-2026-11-28/cards-release-compact/emulator-5584-visual.json",
+      "sha256": "06e5eae3f52a4c352c08a666f83ac05ce2269ccd4074b9d8aa12c16f380a6727"
+    },
+    {
+      "path": "outputs/shared-db-2026-11-28/cards-release-compact/emulator-5584-bg3.json",
+      "sha256": "09cc3161269c95646ab7e23591db9d1591f6b5d27af180f75a9e7e8a28a87607"
+    },
+    {
+      "path": "outputs/shared-db-2026-11-28/cards-release-compact/emulator-5584-conversions.json",
+      "sha256": "3aacb448313cae3bce9f1d41e4f24170558069bd69cacfdc05802159dd6df791"
+    },
+    {
+      "path": "outputs/shared-db-2026-11-28/export-card/results.json",
+      "sha256": "d38a4256e35e207eda83380e11004a4b956a2b639db6bce3752232c3a0428695"
+    },
+    {
+      "path": "outputs/shared-db-2026-11-28/cards-release-wide/screenshot-index.json",
+      "sha256": "49de23aa9f5684c5222c5ca0c8beee251b85b340fe970b41e6b7ad5cd1341705"
+    },
+    {
+      "path": "outputs/shared-db-2026-11-28/cards-release-compact/screenshot-index.json",
+      "sha256": "49de23aa9f5684c5222c5ca0c8beee251b85b340fe970b41e6b7ad5cd1341705"
+    },
+    {
+      "path": "outputs/shared-db-2026-11-28/resume-2026-12-05/source-freshness.json",
+      "sha256": "19ce449824e866f89a199c6350a53e497397e8c216489f7bf6abc34e9a494e52"
+    },
+    {
+      "path": "outputs/shared-db-2026-11-28/massive-release-stages.json",
+      "sha256": "301df626320420f9a9fffadb3d8eca1eba7ed6f5520c49b239d93a266862ad4e"
+    },
+    {
+      "path": "apps/crafttable/reviews/panel-0.7.0/summary.json",
+      "sha256": "313ad8a400f9d3ffaaa580c593cc3d6178678a7d220e95c80266bc2eccb0cf6e"
+    }
+  ],
+  "lessons": {
+    "path": "docs/shared-content/regression-lessons.md",
+    "sha256": "09aab77c59251fd6d61f6ed9cdfc665f4e24bcc6d7c64cd8ba967310712a8423"
+  },
+  "limitations": [
+    "Headless Android 10/API29; physical SM-T290, API23 runtime, TalkBack and iOS remain unverified.",
+    "Full card DOM/text/overflow checks cover 6,704 viewport records; 32 sampled PNGs support visual review, not manual screenshot inspection of every card.",
+    "All 3,352 raw sources are preserved and structurally reconciled; this is not a fresh human reconciliation of every original source page.",
+    "144 catalog identities support bidirectional transfer;156 crafting definitions and135 recipes do not make every catalog entry craftable.",
+    "Only Giant Strength currently has the explicit six-child variant/NULL-family-quote contract. Other source Varies families retain source guide appraisals; this migration did not independently reprice them.",
+    "PDF export retains pre-existing plain pipe-table source text and technical source-status wording; functional export checks are not a claim of polished or freshly source-certified exports.",
+    "Private custom/owned armor instances cannot be flattened into ordinary Armory transfers. Arbitrary campaign requirement retirement needs an explicit future save migration."
+  ]
+}

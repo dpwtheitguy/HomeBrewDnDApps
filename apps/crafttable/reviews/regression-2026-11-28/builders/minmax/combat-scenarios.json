@@ -1,0 +1,198 @@
+[
+  {
+    "family": "lawful-extra-attack",
+    "assumptions": "Fighter5 Str18 PB3, trained plate+1/simple weapons; no feat, no attunement needed",
+    "expected_and_observed_text_disposition": "One successful Attack-action grapple and one spike hit: DC15, attack+7, flat1d4 plus separate1d4+4; no extra action.",
+    "classification": "legal",
+    "method": "Shipped armor text plus official 2024 source comparison; research module cases separately executed. No combat simulation claimed."
+  },
+  {
+    "family": "action-surge-eight-attacks",
+    "assumptions": "Fighter20 Str20 PB6, trained plate/simple, Action Surge available",
+    "expected_and_observed_text_disposition": "Seven spike hits plus one successful grapple fit eight Attack-action attacks; conditional on all hits damage55mean. The one grapple rider stays1d4, not8d4.",
+    "classification": "legal",
+    "method": "Shipped armor text plus official 2024 source comparison; research module cases separately executed. No combat simulation claimed."
+  },
+  {
+    "family": "two-target-grapple",
+    "assumptions": "Fighter5, two free hands; two successful new grapples",
+    "expected_and_observed_text_disposition": "Two conditions possible but only one optional1d4 rider this own turn.",
+    "classification": "bounded",
+    "method": "Shipped armor text plus official 2024 source comparison; research module cases separately executed. No combat simulation claimed."
+  },
+  {
+    "family": "release-regrapple",
+    "assumptions": "Fighter20 with enough attacks, free release and repeat successful grapple",
+    "expected_and_observed_text_disposition": "Once-own-turn cap remains exhausted; repeated release cannot repeatedly earn the rider.",
+    "classification": "bounded",
+    "method": "Shipped armor text plus official 2024 source comparison; research module cases separately executed. No combat simulation claimed."
+  },
+  {
+    "family": "maintain-into-next-turn",
+    "assumptions": "Trained wearer starts next turn already grappling target",
+    "expected_and_observed_text_disposition": "Maintaining hold is not a successful new grapple; no rider.",
+    "classification": "bounded",
+    "method": "Shipped armor text plus official 2024 source comparison; research module cases separately executed. No combat simulation claimed."
+  },
+  {
+    "family": "release-next-own-turn",
+    "assumptions": "Same trained wearer releases and uses next own Attack action to regrapple",
+    "expected_and_observed_text_disposition": "New grapple can earn next turn rider; costs new attack and target save. Strong legal recurring option.",
+    "classification": "legal",
+    "method": "Shipped armor text plus official 2024 source comparison; research module cases separately executed. No combat simulation claimed."
+  },
+  {
+    "family": "reaction-grapple",
+    "assumptions": "Otherwise legal reaction Unarmed Strike grapple",
+    "expected_and_observed_text_disposition": "Explicit homebrew exclusion: no grapple-rider damage outside Attack action even on own turn.",
+    "classification": "bounded",
+    "method": "Shipped armor text plus official 2024 source comparison; research module cases separately executed. No combat simulation claimed."
+  },
+  {
+    "family": "bonus-grapple",
+    "assumptions": "Character gains legal Bonus Action grapple elsewhere",
+    "expected_and_observed_text_disposition": "Grapple may work under its own feature; no armor rider.",
+    "classification": "bounded",
+    "method": "Shipped armor text plus official 2024 source comparison; research module cases separately executed. No combat simulation claimed."
+  },
+  {
+    "family": "failed-grapple",
+    "assumptions": "Target succeeds chosen Str/Dex save",
+    "expected_and_observed_text_disposition": "No damage; ordinary grapple is not an attack-roll hit.",
+    "classification": "bounded",
+    "method": "Shipped armor text plus official 2024 source comparison; research module cases separately executed. No combat simulation claimed."
+  },
+  {
+    "family": "incoming-contact",
+    "assumptions": "Enemy grapples wearer, collides, or maintains grapple",
+    "expected_and_observed_text_disposition": "No automatic retaliation or contact damage.",
+    "classification": "bounded",
+    "method": "Shipped armor text plus official 2024 source comparison; research module cases separately executed. No combat simulation claimed."
+  },
+  {
+    "family": "armor-shield-stacking",
+    "assumptions": "Hypothetical DM-approved shield spikes in addition to armor",
+    "expected_and_observed_text_disposition": "Armor text shares a cap; currently shields cannot be individualized or installed. No actual shield modification shipped.",
+    "classification": "bounded",
+    "method": "Shipped armor text plus official 2024 source comparison; research module cases separately executed. No combat simulation claimed."
+  },
+  {
+    "family": "magic-ac-inheritance",
+    "assumptions": "Fighter with plate+1 and installed spikes",
+    "expected_and_observed_text_disposition": "Armor keepsAC19; spike attack/damage gain no+1 from armor enchantment.",
+    "classification": "bounded",
+    "method": "Shipped armor text plus official 2024 source comparison; research module cases separately executed. No combat simulation claimed."
+  },
+  {
+    "family": "normal-spike-critical",
+    "assumptions": "Fighter5 Str18 actual spike weapon attack scores critical",
+    "expected_and_observed_text_disposition": "2d4+4 before other legitimately applicable effects; flat ability modifier not doubled.",
+    "classification": "legal",
+    "method": "Shipped armor text plus official 2024 source comparison; research module cases separately executed. No combat simulation claimed."
+  },
+  {
+    "family": "grapple-critical",
+    "assumptions": "Unconscious target or imagined natural20 on grapple",
+    "expected_and_observed_text_disposition": "No attack roll for grapple rider; rider cannot critical.",
+    "classification": "bounded",
+    "method": "Shipped armor text plus official 2024 source comparison; research module cases separately executed. No combat simulation claimed."
+  },
+  {
+    "family": "damage-bonuses",
+    "assumptions": "Any class attempts weapon/unarmed/ability additive bonus on grapple rider",
+    "expected_and_observed_text_disposition": "Flat1d4 expressly excludes these additions; weapon mode remains separate.",
+    "classification": "bounded",
+    "method": "Shipped armor text plus official 2024 source comparison; research module cases separately executed. No combat simulation claimed."
+  },
+  {
+    "family": "rage-light-medium",
+    "assumptions": "Barbarian5 Str18, medium trained Samurai suit, active Rage",
+    "expected_and_observed_text_disposition": "Strength spike weapon hit can gain Rage2; homebrew grapple rider remains flat1d4.",
+    "classification": "legal",
+    "method": "Shipped armor text plus official 2024 source comparison; research module cases separately executed. No combat simulation claimed."
+  },
+  {
+    "family": "rage-heavy-armor",
+    "assumptions": "Barbarian with externally gained heavy training wearing plate",
+    "expected_and_observed_text_disposition": "Heavy suit does not evade Rage restrictions; crafting permission grants no class exception.",
+    "classification": "bounded",
+    "method": "Shipped armor text plus official 2024 source comparison; research module cases separately executed. No combat simulation claimed."
+  },
+  {
+    "family": "monk-armor",
+    "assumptions": "Monk5 wearing trained medium armor gained elsewhere",
+    "expected_and_observed_text_disposition": "Wearing armor blocks normal MartialArts benefits; do not replace spikes1d4 with MartialArts die or Dexterity merely because SimpleMelee.",
+    "classification": "bounded",
+    "method": "Shipped armor text plus official 2024 source comparison; research module cases separately executed. No combat simulation claimed."
+  },
+  {
+    "family": "light-nick-dual-wield",
+    "assumptions": "Fighter with two-weapon options claims Light/Nick from spikes",
+    "expected_and_observed_text_disposition": "Text supplies neither Light nor mastery; no property-derived extra attack.",
+    "classification": "bounded",
+    "method": "Shipped armor text plus official 2024 source comparison; research module cases separately executed. No combat simulation claimed."
+  },
+  {
+    "family": "finesse-sneak-attack",
+    "assumptions": "Rogue claims Dexterity/Finesse SneakAttack on armor spikes",
+    "expected_and_observed_text_disposition": "Spikes are Strength, noFinesse; subclass feats elsewhere require independent express exception.",
+    "classification": "bounded",
+    "method": "Shipped armor text plus official 2024 source comparison; research module cases separately executed. No combat simulation claimed."
+  },
+  {
+    "family": "held-weapon-trigger",
+    "assumptions": "Any effect explicitly requiring weapon held in a hand",
+    "expected_and_observed_text_disposition": "Worn spikes expressly not held; no benefit merely by recategorizing armor as weapon.",
+    "classification": "bounded",
+    "method": "Shipped armor text plus official 2024 source comparison; research module cases separately executed. No combat simulation claimed."
+  },
+  {
+    "family": "unarmed-trigger-feats",
+    "assumptions": "Feat requires damage or a hit with an Unarmed Strike",
+    "expected_and_observed_text_disposition": "Spike weapon mode is not unarmed; grapple rider is not a weapon hit and grants no attack-roll hit. No invented feat proc.",
+    "classification": "bounded",
+    "method": "Shipped armor text plus official 2024 source comparison; research module cases separately executed. No combat simulation claimed."
+  },
+  {
+    "family": "training-vs-smith",
+    "assumptions": "Smith proficient but not trained wearer or Simple proficient",
+    "expected_and_observed_text_disposition": "Can install approved spikes; cannot use modification combat benefits without armor training and cannot addPB to weapon attack without Simple proficiency.",
+    "classification": "bounded",
+    "method": "Shipped armor text plus official 2024 source comparison; research module cases separately executed. No combat simulation claimed."
+  },
+  {
+    "family": "free-hand-reach-size",
+    "assumptions": "Medium trained wearer with shield+weapon,10ft target or Huge target",
+    "expected_and_observed_text_disposition": "Ordinary grapple needs free hand,5ft and target at mostLarge unless independent feature explicitly changes it.",
+    "classification": "bounded",
+    "method": "Shipped armor text plus official 2024 source comparison; research module cases separately executed. No combat simulation claimed."
+  },
+  {
+    "family": "resistance-immunity-vulnerability",
+    "assumptions": "Armor rider rolls3 Piercing",
+    "expected_and_observed_text_disposition": "Ordinary resistance yields1, immunity0, vulnerability6; no magical-armor AC bypass of damage immunity.",
+    "classification": "bounded",
+    "method": "Shipped armor text plus official 2024 source comparison; research module cases separately executed. No combat simulation claimed."
+  },
+  {
+    "family": "spell-attack-replacement",
+    "assumptions": "Custom club of Fireballs research scenario; no feature granting replacement",
+    "expected_and_observed_text_disposition": "Prototype explicitly costs normal Magic action, not one ExtraAttack attack; Action Surge does not grant Magic action. Not an Android composer.",
+    "classification": "research-only",
+    "method": "Shipped armor text plus official 2024 source comparison; research module cases separately executed. No combat simulation claimed."
+  },
+  {
+    "family": "charges-and-attunement-budget",
+    "assumptions": "Research Rare prototype with7000charges or attunement removed",
+    "expected_and_observed_text_disposition": "Only accepted after explicit simulated whole-item approval; no automated balance proof or shipped craftability claimed.",
+    "classification": "research-only",
+    "method": "Shipped armor text plus official 2024 source comparison; research module cases separately executed. No combat simulation claimed."
+  },
+  {
+    "family": "renamed-power-duplicate",
+    "assumptions": "Research duplicate module changesID/name then adds inert flavor metadata",
+    "expected_and_observed_text_disposition": "Initial fingerprint bypass reproduced; recognized-field fingerprint fix rejects it;12research tests pass. Synonymous mechanics prose still needs human review.",
+    "classification": "fixed-research",
+    "method": "Shipped armor text plus official 2024 source comparison; research module cases separately executed. No combat simulation claimed."
+  }
+]

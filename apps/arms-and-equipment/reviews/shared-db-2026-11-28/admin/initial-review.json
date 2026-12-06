@@ -1,0 +1,82 @@
+{
+  "personality": "DBA Admin",
+  "scope": "Initial operational-integrity review for migrating two independent Android apps to identical read-only content database copies",
+  "verdict": "initial_review_complete_final_implementation_unverified",
+  "method": [
+    "Read current native installation, search, preference, save and durable receipt code.",
+    "Extracted actual published Armory and Crafttable APKs; queried isolated read-only SQLite copy and reconciled every mapping.",
+    "No Android device operation, user save access, fixture injection or product edits."
+  ],
+  "baseline": "outputs/shared-db-2026-11-28/admin/baseline-audit.json",
+  "confirmed_baseline": {
+    "catalog_items": 3352,
+    "catalog_integrity": "ok",
+    "catalog_foreign_key_errors": 0,
+    "mapped_items": 144,
+    "mapping_unique": true,
+    "missing_mappings": 0,
+    "both_packaged_crafting_documents_byte_identical": true,
+    "crafttable_save_schema": 3,
+    "transport_version": 1
+  },
+  "findings": [
+    {
+      "id": "DBA-INSTALL-001",
+      "severity": "P1 design requirement",
+      "status": "existing_install_weakness_new_installer_must_resolve",
+      "evidence": "apps/arms-and-equipment/src/MainActivity.java openCatalog(): filename derives from content_version; existing file is trusted without digest validation; new extracted bytes are fsynced/renamed but not runtime-hashed before opening.",
+      "expected": "Use content-addressed targets, expected database SHA256 and byte length; verify hash, SQLite integrity, required tables/schema metadata before activation. A reused release label must not silently reuse stale bytes."
+    },
+    {
+      "id": "DBA-INSTALL-002",
+      "severity": "P1 design requirement",
+      "status": "new_installer_must_preserve_rollback",
+      "evidence": "Current openCatalog immediately deletes older catalog-search databases after opening the current target; no shared-pack active pointer/previous verified generation exists.",
+      "expected": "Stage separately; fsync verified bytes and manifest; atomically activate only after complete validation. Keep previous verified generation until successful new activation, and keep it on any partial/corrupt/unsupported update. Never delete private saves when cleaning content."
+    },
+    {
+      "id": "DBA-TRANSFER-001",
+      "severity": "P1 design requirement",
+      "status": "new_compatibility_contract_required",
+      "evidence": "shared/crafting/native/ExchangeStore.java available() currently checks only minimum APK version; transfer envelope carries ID/ruleset/quantity, not content identity or unit contract.",
+      "expected": "Check compatible shared content/mapping contract before any source debit; reject or clearly hold incompatible receipts without inventing equivalence. Updating only one app must not let the same ID mean different units or mechanics across apps. Existing pending/accepted receipts remain durable and retry-safe."
+    },
+    {
+      "id": "DBA-CONTENT-001",
+      "severity": "P2 existing Armory data finding",
+      "status": "carried_forward_open",
+      "affected_id": "open5e-srd-2024:srd-2024_potion-of-giant-strength",
+      "evidence": "Prior focused interoperability report CONTENT-005: variable-rarity family has one generic 50gp category appraisal.",
+      "expected": "Shared semantic model must distinguish family from purchasable variant, with explicit variant pricing provenance/ranges and consistent details/search/shop treatment. Do not normalize this by copying the same misleading scalar everywhere."
+    }
+  ],
+  "mandatory_invariants": [
+    "Preserve Armory preference namespaces item-notes, catalog-preferences, custom-magic-items, workshop-bag-v1; Crafttable workshop-v1 including shop-defaults; and both crafting-exchange-v1 stores.",
+    "Content updates are independent of app-owned inventory, gold, plans, history, notes, custom definitions, armor instances, project agreements and receipts. No player save may be replaced by a content copy.",
+    "Every existing canonical ID and supported local crafting ID must survive compatible updates. Do not reassign stable IDs, rulesets or quantity units. Unknown/retired definitions must remain inspectable or updates must reject safely before activation.",
+    "Existing ordinary and armor project agreements are snapshots: updating recipe/rules documents must not rewrite costs, consumed inputs, outputs, timing or source terms already agreed.",
+    "Every supported crafting mapping references exactly one catalog item of the intended ruleset. Both apps must read the exact same mapping/document generation.",
+    "Preserve the existing Armory prepared search tables/indexes and existing read-only catalog item semantics. Do not introduce runtime schema features unavailable on the oldest supported Android SQLite runtime without an explicit compatibility strategy.",
+    "Both APKs must embed byte-identical kahns-content.db and manifest. JSON document endpoints must come from that database at runtime, not independently maintained shadow assets.",
+    "App metadata, source taxonomy, image credits, clarifications, prices and crafting definitions must all describe the same activated content generation; no stale file-cache endpoint after switching.",
+    "Update archives must reject malformed/duplicate/missing entries, path traversal, oversized payloads, digest mismatch, unknown schema/engine contract and invalid metadata before activation.",
+    "A SHA256 digest proves integrity relative to a manifest, not publisher authenticity. Do not describe a self-authored hash-only pack as cryptographically trusted or signed.",
+    "Read-only content must open without altering bytes or creating persistent shared writable WAL state. Each app owns its own verified copy and uses a supported exchange/provider protocol rather than sharing an arbitrary mutable filesystem path."
+  ],
+  "required_final_tests": [
+    "Extract and compare full DB and manifest bytes from both final APKs, not only counts.",
+    "Reconcile all 3352 catalog IDs, source supplement documents, normalized mapping/recipe/process/shop tables, foreign keys and declared document hashes.",
+    "Build twice and prove deterministic DB/pack fingerprints with unchanged inputs.",
+    "Corrupt bytes, reuse a version label with different digest, remove a required table/document, change schema/engine version and inject an orphan mapping: each must fail closed without moving active pointer or private saves.",
+    "Install old public APK, seed notes/custom items and a real published-v2/3 Crafttable save with projects/history/receipts, upgrade both apps, compare all private data and repeat passive relaunch for byte stability.",
+    "Stage independent content update, simulate partial write/process interruption and storage failure, verify previous active content and project agreements remain usable.",
+    "Update one app only; verify compatibility status and before-debit gating. Synchronize compatible content copies and prove identical fingerprints/read results afterwards.",
+    "Rerun all-mapping native bidirectional transfers, malformed quantities/rulesets, 856 unsupported boundaries, duplicate/replay/process-death recovery and two real crafting-and-return journeys.",
+    "Run full catalog structural audit and wide/compact rendered-card checks, plus actual source-card, recipe-prerequisite, copy/export and large-burst UI regressions."
+  ],
+  "limitations": [
+    "This initial review does not approve unimplemented shared content/update code.",
+    "No physical SM-T290, API23 runtime, TalkBack or iOS evidence was gathered.",
+    "Final artifact and actual update/migration evidence must be reviewed in a resumed independent final pass."
+  ]
+}

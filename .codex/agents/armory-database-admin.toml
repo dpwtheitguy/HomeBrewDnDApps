@@ -8,4 +8,11 @@ For each actionable finding, propose a concrete onboarding skill check, reviewer
 Reconcile each letter batch with its candidate inventory and explicit dispositions. Verify normalized rarity through the JSON payload, SQLite column, tags and Android filter index.
 Cross-check wiki template discovery, indexed name, and pinned source title before assigning the letter. Report index-only aliases such as filenames separately. Check that omitted IDs remain absent and price serialization is deterministic.
 Check canonical-title aliases across letter ledgers. A candidate whose indexed alias begins with this letter may already ship under its canonical title in a different letter.
+Validate the shipped ZIP schema by source ID. For a legacy batch reconcile candidate dispositions and merged target IDs, compare normalized conversion fields with the curated panel, and confirm the three prices and construction policy in the release audit.
+On Gazetteer overlays compare baseline records and prices byte-for-byte at record level. Reconcile approved and queued IDs, and verify modern counterpart edition and rarity.
+For Crafttable assignments, test physical_materials_required on nonempty and recursive recipes, stable requirement identities after recipe removal, and actual Java/JavaScript minimum-version guidance. Use the full feature-review contract and reject stale packaged review evidence.
+For Crafttable local gear, reject fake canonical mappings and mapped-plus-inline overrides. Test full inline-card source/provenance validation without optional JSON Schema, canonical supply-unit notes, unsupported transfer immutability, and original data hashes after append-only onboarding.
+For owned Crafttable armor, audit inventory-to-instance conservation, schema-3 migration of historical snapshots, unique instance/project references, explicit source_urls snapshots and safe undo. Use an actual published v2 APK fixture and two passive launches; keep native storage identity unchanged.
+
+Shared-app regression: compare effective source-first prices and units, every mapping and unsupported rejection, shared authored clarification/recipe constraints in all consumers, Copy/export parity, and burst-notification responsiveness while preserving native receipts. Distinguish raw fallback/source-provenance differences from actual quote or gameplay conflicts.
 """

@@ -1,0 +1,130 @@
+{
+  "personality": "Apprentice Crafter",
+  "verdict": "passed_with_limits",
+  "review_execution": "One assigned reviewer separately applied four documented profiles.",
+  "release": "Crafttable0.6.0/code9;companion0.4.387/code393",
+  "content_version": "2026-11-19.4",
+  "save_schema": 3,
+  "scope": "Task clarity: choose owned suit, see materials/tool/DM requirements, logwork and find the modified original.",
+  "features": {
+    "discovery-filters": {
+      "status": "reviewed",
+      "method": "actual Android + source inspection",
+      "reason": "Current135 recipes and149offline cards render; rules/tool/recursive ingredient discovery tested in full13-scenario UAT. Owned armor search/filter retains named instances separately."
+    },
+    "ingredient-item-cards": {
+      "status": "reviewed",
+      "method": "actual Android",
+      "reason": "Finished potion/base+1armor and namedspikedarmor cards render; full spike/grapple rules, notes, baseAC15 and both legacy/2024source links present."
+    },
+    "workshop-setup": {
+      "status": "reviewed",
+      "method": "actual Android",
+      "reason": "FullUAT exercised dirtytool/purse drafts, native save failure/retry and stale gold protection. Modification preview reports required Smith’s Tools and DM approval gate."
+    },
+    "inventory-protection": {
+      "status": "reviewed",
+      "method": "actual Android",
+      "reason": "Real protection checkbox and savedplan reservation disable personalization; remaining unreserved suit converts once. Preview subtracts reserved/protected materials; manual quantities remain separate from named ownership."
+    },
+    "recursive-crafting-rules": {
+      "status": "reviewed",
+      "method": "actual Android + source inspection",
+      "reason": "FullUAT raw-herb brewing and ordinary timed crafting still work. Installation consumes25owned smithingmaterials exactlyonce, while preserving the existing armor; combat source adjudication belongs to rules reviewers."
+    },
+    "plans-gathering": {
+      "status": "reviewed",
+      "method": "actual Android",
+      "reason": "FullUAT savedgoals/gathering/basket flow passes. Armor/material reservations affect customization availability without spending reserved stacks."
+    },
+    "timed-projects": {
+      "status": "reviewed",
+      "method": "actual Android",
+      "reason": "Ordinary projects remain functional; installation has16hours, logs8+8through real controls, survives process/APK interruption and awardsone modification on the same instance; repeatcompletion controls disappear."
+    },
+    "regional-daily-shops": {
+      "status": "reviewed",
+      "method": "actual Android + source inspection",
+      "reason": "Existing shop checkout and daily-stock-backed quote executed in fullUAT; regional directory/source code inspected. Exhaustive current region×mode selector matrix was not rerun for this unchanged feature."
+    },
+    "basket-pricing": {
+      "status": "reviewed",
+      "method": "actual Android",
+      "reason": "FullUAT checkout debits exact quote atomically, empty gathering list preserves basket; modification preview labels materials versus addedhomebrew guide appraisal rather than charging the armoragain."
+    },
+    "history-undo": {
+      "status": "reviewed",
+      "method": "actual Android",
+      "reason": "Ordinary corrections pass fullUAT. Real completion correction removes installedspikes/reopens8hourproject on sameinstance; completedbackup restores once with no armor duplication."
+    },
+    "save-restore-lifecycle": {
+      "status": "reviewed",
+      "method": "actual Android",
+      "reason": "Real0.5.0schema2→0.6.0schema3 install-r preserves economicstate/projects/plans/receipts, persistsmigrationonce and secondlaunchbyteidentical. Pending/completedbackups restore; malformednewcollections andnativearrayguard reject withoutmutation. Home/process/APKreinstall at8hours retainsnotes and work."
+    },
+    "exchange-deep-links": {
+      "status": "reviewed",
+      "method": "actual Android",
+      "reason": "FullUAT bidirectional ordinary exchange, duplicate receipt, stable-IDhandoff andwarmrecipe deeplinks pass. Additionalnativearmorroundtrip sends only remainingordinary+1stack; separatelyspikedinstance staysbyteidentical andhas noflattenedSendcontrol."
+    },
+    "about-sources-credits": {
+      "status": "reviewed",
+      "method": "actual Android + source inspection",
+      "reason": "Both spike-comparator and governing2024source hrefs inspected on card; existingsource/credits structure and currentfouricon-author text reviewed. No new artwork introduced. External browser navigation itself was not opened during this run."
+    },
+    "armor-customization": {
+      "status": "reviewed",
+      "method": "actual Android",
+      "reason": "Real personalizecancel/confirm,name+notes,DMgate/materialdrilldown/startcancel/start,lockedproject,8+8completion,+1identity preservation, oneinstalledmodification, no duplicatearmor/transferflatten, Historyundo, editnotes and compact/enlarged inspection all passed."
+    }
+  },
+  "findings": [],
+  "limitations": [
+    "One review agent applied four separate named lenses; not four independent humans.",
+    "Physical SM-T290, API23 runtime, TalkBack and iOS remain unverified; no physical device or user-visible emulator was used.",
+    "Device evidence is Android10/API29 with WebView74.0.3729.185; emulator timings do not establish physical low-memory performance.",
+    "Source completeness across every135recipe belongs to independent rules reviewers. This review exercised actual workflows, not every possible interaction.",
+    "Committed armor details survive process death. Unsaved name/notes drafts were tested across Home/resume and keyboard dismissal, not guaranteed after process death."
+  ],
+  "apk_sha256": "b6b82ba6be74acd66fcda24267404ab98caf7e1e0a8315e3b89e9cdcf7e93a8b",
+  "companion_apk_sha256": "5ebdf3866e3c22850cf1faf48798239641337c0e1ec19683ad67430b2b20c908",
+  "content_sha256": "872221acae3e9b63ec7252489e7a59574dd55353626371ca25d4594f94c3979a",
+  "evidence": [
+    "outputs/crafttable-armor-qa/results.json",
+    "outputs/crafttable-armor-qa/upgrade-results.json",
+    "outputs/crafttable-armor-qa/guard-keyboard.json",
+    "outputs/crafttable-armor-qa/stack-transfer.json",
+    "outputs/crafttable-panel-0.6.0/full-uat/results.json",
+    "apps/crafttable/tests/armor_customization_android.py"
+  ],
+  "positive_controls": [
+    "Real personalize cancel preserves draft; confirm moves exactly one+1 suit into a stable named instance with notes",
+    "DM gate, material drilldown, native cancel/start and16hour lock consume25materials once without duplicating armor",
+    "Named+1 armor, notes, committed materials and eight logged hours survive Home, signedAPK reinstall and process interruption",
+    "Pending backup restores through real confirmation; malformed new collections reject without mutating saved ownership",
+    "Completion installs exactly one modification on original+1 armor; fullrules/notes/both sources remain inspectable and repeated award controls disappear",
+    "History correction reopens original installation safely; completed backup restores exact modified ownership",
+    "Editing names/notes on installed armor preserves modification and survives Home/resume before Save",
+    "Settled320px/360pxenlarged/tablet armor cards, longrules and installation projects stay inside physical viewport",
+    "Actual armor protection and saved-plan reservation block personalization unchanged; one unreserved suit converts successfully",
+    "Installation preview subtracts saved-plan material reservations, explains shortages, links owned materials and respects protection",
+    "Real LatinIME notes input and Back keyboard dismissal preserve draft; Save records the same armor notes",
+    "Actual Tab moves from notes to Save then wraps within named modal to Close; textarea participates in focus order",
+    "Real0.5.0 schema2 fixture retains inventory/purse/projects/plans/transfers/purchases through install-r",
+    "Schema3 persisted once at revision+1 with empty new collections",
+    "Second passive process launch byte-identical",
+    "Actual native roundtrip transfers only the remaining interchangeable+1suit while installedspikedinstance remainsbyte-identical",
+    "Armory bag returns to originalquantity; CF ordinarycount restored1; namedspikedinstance stillseparate"
+  ],
+  "negative_controls": [
+    "Real personalization/startcancel preservedstate; DMuncheckedstartdisabled.",
+    "Protected/reservedarmor andmaterials blocked through actualUIcontrols.",
+    "Malformedv3restore/nativearrays rejectedwithoutmutation.",
+    "No duplicatecompletion controls, no secondaggregatearmor minted and noflattenedinstanceSendbutton."
+  ],
+  "lessons": [
+    "Customization must exercise actual ownership conversion and post-completion inspection, not only static modifierdata.",
+    "Run migration on the realpriorAPK and check secondpassive launch, pendinginstallation and completedbackup.",
+    "Measure long modifiercards against physicalviewport/innertextbounds; include noteskeyboard/Tab and below-fold controls."
+  ]
+}

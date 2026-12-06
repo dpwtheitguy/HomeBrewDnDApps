@@ -1,0 +1,138 @@
+{
+  "release": "Crafttable0.6.0/code9; companion0.4.387/code393",
+  "content_version": "2026-11-19.4",
+  "artifacts": {
+    "outputs/kahns-crafttable-debug.apk": {
+      "sha256": "b6b82ba6be74acd66fcda24267404ab98caf7e1e0a8315e3b89e9cdcf7e93a8b",
+      "content_sha256": "872221acae3e9b63ec7252489e7a59574dd55353626371ca25d4594f94c3979a",
+      "content_version": "2026-11-19.4",
+      "packaged_source_agreement": true,
+      "native_v3_collections_guard_message_present": true
+    },
+    "outputs/arms-and-equipment-guide-debug.apk": {
+      "sha256": "5ebdf3866e3c22850cf1faf48798239641337c0e1ec19683ad67430b2b20c908",
+      "content_sha256": "872221acae3e9b63ec7252489e7a59574dd55353626371ca25d4594f94c3979a",
+      "content_version": "2026-11-19.4",
+      "packaged_source_agreement": true
+    }
+  },
+  "checks": {
+    "all_135_recipes_allowed_and_unready_negative_controls": {
+      "status": "passed",
+      "evidence": "135 recipes: exact inputs, output quantity, negative rejection preserves original fixture."
+    },
+    "all_51_upgrades_cannot_double_claim_or_consume_reserved_chassis": {
+      "status": "passed",
+      "evidence": "51 exact output identities and owned chassis consumed after saved-plan allocation."
+    },
+    "universal_prices_checkout_conservation_and_stock_rollback": {
+      "status": "passed",
+      "evidence": "217 current-date offers reconciled, exhausted and reversed without partial change."
+    },
+    "date_stock_stable_across_intervening_dates": {
+      "status": "passed",
+      "evidence": "All eleven shops use stateless local-date fixtures; rollback does not clear date-keyed purchases."
+    },
+    "malformed_save_types_and_unknown_ids_rejected": {
+      "status": "passed",
+      "evidence": "9 rejected malformed fixture types/IDs."
+    },
+    "active_project_terms_survive_changed_recipe_requirements_duration_and_output": {
+      "status": "passed",
+      "evidence": "The old 80-hour one-longsword agreement survives a version2 nine-output one-hour content fixture."
+    },
+    "transfer_roundtrip_all144_mapped_identities_and_duplicates": {
+      "status": "passed",
+      "evidence": "144 mappings preserve one owner per quantity and reject duplicate receipt/wrong ruleset."
+    },
+    "physical_material_flag_nonempty_recipe_contract": {
+      "status": "passed",
+      "evidence": {
+        "declared": true,
+        "actualGate": true,
+        "readyWithoutConfirmation": false,
+        "expectedReady": false
+      }
+    },
+    "new_local_items_reject_transfer_before_any_debit": {
+      "status": "passed",
+      "evidence": "5 local definitions rejected without changing any ledger"
+    },
+    "new_kit_direct_and_recursive_paths_conserve_owned_components": {
+      "status": "passed",
+      "evidence": {
+        "direct_hours": 64,
+        "recursive_hours": 104,
+        "operations": 4,
+        "protected_material_rejected": true
+      }
+    },
+    "saved_kit_and_cultural_outputs_survive_recipe_removal": {
+      "status": "passed",
+      "evidence": "5 new output agreements survive recipe removal"
+    },
+    "two_saved_kit_goals_cannot_reserve_one_crossbow_twice": {
+      "status": "passed",
+      "evidence": "One owned crossbow reserved once; later goal rejected unchanged"
+    },
+    "all25_modifiable_armor_instances_preserve_identity_and_conserve_components": {
+      "status": "passed",
+      "evidence": {
+        "profiles": 25,
+        "owning_total_each": 2,
+        "unmodified_stack_each": 1,
+        "modified_instance_each": 1
+      }
+    },
+    "instance_isolation_reserved_parts_and_aggregate_transfer_do_not_flatten_modifications": {
+      "status": "passed",
+      "evidence": "Instances excluded from aggregate transfer; recipe-reserved or protected materials remain untouched."
+    },
+    "removed_and_changed_modifier_definitions_cannot_rewrite_existing_agreement": {
+      "status": "passed",
+      "evidence": "Original16h/rules/version/both sources preserved after definition removal."
+    },
+    "malformed_v3_equipment_and_completion_graphs_reject": {
+      "status": "passed",
+      "evidence": "6 malformedbackups rejectedwithoutmutation"
+    }
+  },
+  "migration": {
+    "actual_old_apk_schema2_migration": "passed",
+    "ordinary_agreement_4_of_8_hours": "preserved",
+    "once_only_migration": "passed",
+    "reserved_base_exclusion": "passed",
+    "named_plus_one_pending_restore_completion": "passed",
+    "final_schema": 3
+  },
+  "per_lens_verdicts": {
+    "Database Admin": {
+      "verdict": "passed_with_limits",
+      "scope": "All14featurefamilies with actualpackaged engine/data and oldAPK migration fixtures; no Androidinteraction."
+    },
+    "Exploit Hunter": {
+      "verdict": "passed_with_limits",
+      "scope": "All14featurefamilies with actualpackaged engine/data and oldAPK migration fixtures; no Androidinteraction."
+    },
+    "Quartermaster": {
+      "verdict": "passed_with_limits",
+      "scope": "All14featurefamilies with actualpackaged engine/data and oldAPK migration fixtures; no Androidinteraction."
+    },
+    "Campaign Tinkerer": {
+      "verdict": "passed_with_limits",
+      "scope": "All14featurefamilies with actualpackaged engine/data and oldAPK migration fixtures; no Androidinteraction."
+    },
+    "Kahn’s Suite Architect": {
+      "verdict": "passed_with_limits",
+      "scope": "All14featurefamilies with actualpackaged engine/data and oldAPK migration fixtures; no Androidinteraction."
+    }
+  },
+  "findings": [],
+  "limitations": [
+    "One reviewer applied five explicitly separate profile lenses; not five independent agents or human testers.",
+    "No emulator, physicaldevice, Android lifecycle or UI rendering interaction performed by this reviewer. Live Android evidence belongs to separate experience reviewers.",
+    "Backup JSON is editable bookkeeping, not authenticated multiplayer ownership enforcement.",
+    "The50armorinstallation stress is bounded under2Mcharacters; large multi-character workshops need future term-registry deduplication and native-storage budget work.",
+    "Future shared character/campaign IDs and instance-aware transport remain deferred; current stack transfer deliberately excludes customized armor."
+  ]
+}

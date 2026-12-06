@@ -1,0 +1,85 @@
+{
+  "source": "https://www.dmsguild.com/product/16977/GAZ4-The-Kingdom-of-Ierendi-Basic",
+  "records": {
+    "gaz4-ierendi-local:50f748221416dd6f": {
+      "name": "Ierendi Fire Crystal",
+      "page": 58,
+      "legacy": "Fletcher Island yields natural optical crystals. Ground and polished fire starters trade for 200–300 gp in GAZ4.",
+      "summary": "Focus sunlight through the polished crystal to light tinder in about five minutes.",
+      "rules_source": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment#MagnifyingGlass",
+      "rarity": null,
+      "counterpart": "open5e-srd-2024:srd-2024_magnifying-glass",
+      "changes": "Uses the 2024 Magnifying Glass profile as an optical equivalent.",
+      "price_basis": "250 gp regional appraisal, the midpoint of the original 200–300 gp polished-crystal range. Current shop quotes follow the campaign policy.",
+      "value_gp": 250,
+      "fields": {
+        "Activation": "Focus light as bright as sunlight onto tinder for about 5 minutes.",
+        "Inspection": "Gain Advantage on ability checks to appraise or inspect a highly detailed item.",
+        "Limits": "Mundane optical gear. Ignition needs a bright light source and tinder.",
+        "Creative use": "Inspect a tiny maker’s mark on a recovered piece of jewelry."
+      }
+    },
+    "gaz4-ierendi-local:7abfff7c0452283f": {
+      "name": "Ruly’s Seaweed Bread",
+      "summary": "Ruly’s Ierendi bread, made with dried seaweed flour.",
+      "legacy": "Ruly’s bakery specializes in bread made by drying seaweed and grinding it to flour. The neighboring marketplace section names his local seaweed supplier.",
+      "rules_source": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+      "changes": "Uses ordinary 2024 equipment rules. The local description and appraisal are recorded independently of game bonuses.",
+      "price_basis": "Five times the 2 CP bread price for a named bakery specialty.",
+      "price_scope": "One loaf",
+      "rarity": null,
+      "requires_attunement": false,
+      "fields": {
+        "Use": "Serve it fresh, or bring it as an Ierendi food gift.",
+        "Sale unit": "One loaf",
+        "Creative use": "Take a loaf aboard on departure."
+      },
+      "pdf_page": 22,
+      "page": 21,
+      "type": "food",
+      "value_gp": "0.1"
+    },
+    "gaz4-ierendi-local:182741298965b85c": {
+      "name": "Ierendi Seaweed Spirits",
+      "summary": "A distinctive bottle of spirits from Ierendi’s market.",
+      "legacy": "A tour guide singles out seaweed spirits sold at the market and jokes about their aftereffects. The remark supplies local flavor.",
+      "rules_source": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+      "changes": "Uses ordinary 2024 equipment rules. The local description and appraisal are recorded independently of game bonuses.",
+      "price_basis": "Five 2 SP common-wine bottle benchmarks for the local spirit.",
+      "price_scope": "One bottle",
+      "rarity": null,
+      "requires_attunement": false,
+      "fields": {
+        "Use": "Serve it by the cup in a social scene.",
+        "Sale unit": "One bottle",
+        "Creative use": "Offer it as a home-port gift to an Ierendi sailor."
+      },
+      "pdf_page": 21,
+      "page": 20,
+      "type": "food",
+      "value_gp": "1"
+    },
+    "gaz4-ierendi-local:d4847af11d8ad754": {
+      "name": "Bone Ring of Levitation",
+      "summary": "Touch the bone ring to rise off the ground.",
+      "legacy": "The levitation effect in the account starts when the enchanted fish bone ring is touched.",
+      "rules_source": "https://www.dndbeyond.com/sources/dnd/br-2024/spell-descriptions#Levitate",
+      "changes": "Adapts touch activation to an intentional Magic action with attunement and a dawn reset. Uses the 2024 Levitate self-target rules.",
+      "price_basis": "Rare permanent item benchmark of 4,000 GP. This version gives one self-only casting per dawn.",
+      "price_scope": "One item",
+      "rarity": "rare",
+      "requires_attunement": true,
+      "fields": {
+        "Activation": "As a Magic action, touch the ring with a free hand to cast Levitate on yourself. Once used, this property resets at dawn.",
+        "Effect": "Rise vertically up to 20 ft. You can change your altitude by up to 20 ft on your turn as part of movement. Move horizontally only by pushing or pulling against a fixed surface within reach.",
+        "Duration": "Concentration, up to 10 minutes. Float gently to the ground when the spell ends if still aloft.",
+        "Attunement": "Required. The ring can be held or worn.",
+        "Creative use": "Rise to a high balcony and pull toward the railing."
+      },
+      "pdf_page": 23,
+      "page": 22,
+      "type": "ring",
+      "value_gp": "4000"
+    }
+  }
+}

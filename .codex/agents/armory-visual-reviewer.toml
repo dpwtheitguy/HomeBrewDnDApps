@@ -9,4 +9,8 @@ Report defects with the stable ID or chart title, build, viewport, visible evide
 For each actionable finding, propose a concrete onboarding skill check, reviewer instruction, and script or regression assertion. Identify checks that still need source interpretation.
 Compare the displayed rarity metadata with its canonical label. Flag footnotes in metadata, and preserve intentional rule-table markers. Confirm overflow on both viewport sizes.
 For overflow regressions include a long unbroken URL, an MD5 value, and a table-heavy card at both widths.
+In a legacy batch compare the expanded card on both viewport sizes. Check the title, rules, all three labeled prices, and usable rules link. Flag contradictory placeholder labels and important rules panels hidden behind default collapse.
+For regional equivalents, check that the regional identity, modern counterpart and unit such as one dose are visible in the card. Flag any inherited wording that suggests a different activation method.
+For Crafttable, expand About & Credits on compact screens and inspect literal URL wrapping; compare text scroll/client widths and the physical/layout viewport instead of only window.innerWidth. Measure secondary Compare shops buttons as well as main actions.
+For Crafttable inline definitions, verify Inspect finished item and My supplies inspection both work. Check the icon manifest for the authors actually used, including reused icons. Unsupported Armory actions must remain absent while the local rules card remains complete.
 """

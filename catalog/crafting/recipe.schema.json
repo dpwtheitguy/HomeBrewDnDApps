@@ -1,0 +1,619 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Shared crafting content pack",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "content_version",
+    "items",
+    "recipes",
+    "processes",
+    "shops",
+    "currency",
+    "pricing_note",
+    "source_catalog_version"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": 1
+    },
+    "content_version": {
+      "type": "string",
+      "minLength": 1
+    },
+    "currency": {
+      "const": "gp"
+    },
+    "pricing_note": {
+      "type": "string",
+      "minLength": 1
+    },
+    "source_catalog_version": {
+      "type": "string",
+      "minLength": 1
+    },
+    "items": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "name",
+          "tags",
+          "price_cp",
+          "source_value_cp",
+          "price_basis",
+          "summary",
+          "ruleset",
+          "catalog_item_id",
+          "icon",
+          "unit",
+          "source_url"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "tags": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "uniqueItems": true
+          },
+          "price_cp": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "source_value_cp": {
+            "type": [
+              "integer",
+              "null"
+            ],
+            "minimum": 0
+          },
+          "price_basis": {
+            "enum": [
+              "source-list-value",
+              "campaign-estimated-appraisal"
+            ]
+          },
+          "summary": {
+            "type": "string",
+            "minLength": 1
+          },
+          "ruleset": {
+            "enum": [
+              "bg3",
+              "dnd-2024"
+            ]
+          },
+          "catalog_item_id": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "icon": {
+            "type": "string",
+            "pattern": "^[a-z0-9-]+$"
+          },
+          "unit": {
+            "type": "string",
+            "minLength": 1
+          },
+          "source_url": {
+            "type": "string",
+            "pattern": "^https://"
+          },
+          "appraisal_note": {
+            "type": "string",
+            "minLength": 1
+          },
+          "offline_card": {
+            "type": "object",
+            "required": [
+              "sections",
+              "source_urls",
+              "provenance"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "sections": {
+                "type": "array",
+                "minItems": 1,
+                "items": {
+                  "type": "object",
+                  "required": [
+                    "title",
+                    "text"
+                  ],
+                  "additionalProperties": false,
+                  "properties": {
+                    "title": {
+                      "type": "string",
+                      "minLength": 1,
+                      "pattern": "\\S"
+                    },
+                    "text": {
+                      "type": "string",
+                      "minLength": 1,
+                      "pattern": "\\S"
+                    }
+                  }
+                }
+              },
+              "source_urls": {
+                "type": "array",
+                "minItems": 1,
+                "uniqueItems": true,
+                "items": {
+                  "type": "string",
+                  "pattern": "^https://[^/\\s]+"
+                }
+              },
+              "provenance": {
+                "type": "object",
+                "required": [
+                  "kind",
+                  "base_catalog_id",
+                  "changes"
+                ],
+                "additionalProperties": false,
+                "properties": {
+                  "kind": {
+                    "enum": [
+                      "tabletop-reskin",
+                      "homebrew-design",
+                      "published-equipment"
+                    ]
+                  },
+                  "base_catalog_id": {
+                    "type": [
+                      "string",
+                      "null"
+                    ],
+                    "minLength": 1
+                  },
+                  "changes": {
+                    "type": "string",
+                    "minLength": 1,
+                    "pattern": "\\S"
+                  }
+                },
+                "allOf": [
+                  {
+                    "if": {
+                      "properties": {
+                        "kind": {
+                          "const": "tabletop-reskin"
+                        }
+                      }
+                    },
+                    "then": {
+                      "properties": {
+                        "base_catalog_id": {
+                          "type": "string",
+                          "minLength": 1
+                        }
+                      }
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "unit_note": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "allOf": [
+          {
+            "if": {
+              "required": [
+                "offline_card"
+              ]
+            },
+            "then": {
+              "properties": {
+                "catalog_item_id": {
+                  "type": "null"
+                }
+              }
+            }
+          }
+        ]
+      }
+    },
+    "recipes": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "version",
+          "name",
+          "ruleset",
+          "inputs",
+          "outputs",
+          "process_id",
+          "requirements",
+          "source_url",
+          "changes",
+          "category",
+          "physical_materials_required"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "version": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "ruleset": {
+            "enum": [
+              "bg3",
+              "dnd-2024"
+            ]
+          },
+          "inputs": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "quantity"
+              ],
+              "properties": {
+                "quantity": {
+                  "type": "integer",
+                  "minimum": 1
+                },
+                "item_id": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "tag": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              },
+              "oneOf": [
+                {
+                  "required": [
+                    "item_id"
+                  ],
+                  "not": {
+                    "required": [
+                      "tag"
+                    ]
+                  }
+                },
+                {
+                  "required": [
+                    "tag"
+                  ],
+                  "not": {
+                    "required": [
+                      "item_id"
+                    ]
+                  }
+                }
+              ]
+            }
+          },
+          "outputs": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "object",
+              "required": [
+                "item_id",
+                "quantity"
+              ],
+              "properties": {
+                "item_id": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "quantity": {
+                  "type": "integer",
+                  "minimum": 1
+                }
+              }
+            }
+          },
+          "process_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "requirements": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "uniqueItems": true
+          },
+          "source_url": {
+            "type": "string",
+            "pattern": "^https://"
+          },
+          "changes": {
+            "type": "string"
+          },
+          "category": {
+            "type": "string",
+            "minLength": 1
+          },
+          "physical_materials_required": {
+            "type": "boolean"
+          },
+          "source_metadata": {
+            "type": "object"
+          }
+        }
+      }
+    },
+    "processes": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "steps",
+          "duration_hours",
+          "check",
+          "completion"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "steps": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "object",
+              "required": [
+                "order",
+                "text"
+              ],
+              "properties": {
+                "order": {
+                  "type": "integer",
+                  "minimum": 1
+                },
+                "text": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              }
+            }
+          },
+          "duration_hours": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "check": {
+            "type": [
+              "object",
+              "null"
+            ]
+          },
+          "completion": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    },
+    "shops": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "name",
+          "region",
+          "description",
+          "tags",
+          "core_quantity"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "region": {
+            "type": "string",
+            "minLength": 1
+          },
+          "description": {
+            "type": "string",
+            "minLength": 1
+          },
+          "tags": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "uniqueItems": true,
+            "minItems": 1
+          },
+          "core_quantity": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "price_multiplier": {
+            "type": "number",
+            "exclusiveMinimum": 0
+          }
+        }
+      }
+    },
+    "modifications": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "version",
+          "name",
+          "compatible_item_ids",
+          "inputs",
+          "requirements",
+          "duration_hours",
+          "weight_delta_lb",
+          "price_delta_cp",
+          "source_url",
+          "source_urls",
+          "changes",
+          "steps",
+          "rules"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "version": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "compatible_item_ids": {
+            "type": "array",
+            "minItems": 1,
+            "uniqueItems": true,
+            "items": {
+              "type": "string"
+            }
+          },
+          "inputs": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "object",
+              "required": [
+                "item_id",
+                "quantity"
+              ],
+              "properties": {
+                "item_id": {
+                  "type": "string"
+                },
+                "quantity": {
+                  "type": "integer",
+                  "minimum": 1
+                }
+              }
+            }
+          },
+          "requirements": {
+            "type": "array",
+            "uniqueItems": true,
+            "items": {
+              "type": "string"
+            }
+          },
+          "duration_hours": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "weight_delta_lb": {
+            "type": "number",
+            "minimum": 0
+          },
+          "price_delta_cp": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "source_url": {
+            "type": "string",
+            "pattern": "^https://"
+          },
+          "source_urls": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "string",
+              "pattern": "^https://"
+            }
+          },
+          "changes": {
+            "type": "string",
+            "minLength": 1
+          },
+          "steps": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "object",
+              "required": [
+                "order",
+                "text"
+              ],
+              "properties": {
+                "order": {
+                  "type": "integer",
+                  "minimum": 1
+                },
+                "text": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              }
+            }
+          },
+          "rules": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "object",
+              "required": [
+                "title",
+                "text"
+              ],
+              "properties": {
+                "title": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "text": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
