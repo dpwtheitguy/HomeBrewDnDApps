@@ -1,0 +1,405 @@
+{
+  "personality": "Armory Combat Reviewer",
+  "assessment_type": "supplemental_not_core",
+  "verdict": "passed_with_limits",
+  "scope": "Ten selected SRD2024 combat cards: fresh packaged and primary-source review, both current Android viewport DOMs. Seven auxiliary armor/exception controls qualify the renderer fix; they are not additional full combat-card audits.",
+  "findings": [
+    {
+      "id": "RERUN-COMBAT-ARMOR-CONTEXT",
+      "severity": "medium",
+      "repro": "Open Plate Armor in the current Armory APK; current fresh wide card text is preserved in plate-armory-initial-render.json. Compare STR14/15 and trained/untrained use.",
+      "expected": "Explain the10ftspeed reduction belowSTR15 and the STR/DEXD20/spellcasting consequences of lacking armor training. CF already has this usable context.",
+      "actual": "Armory displays Strength requirement15 and TrainingHeavyarmor, but the complete card has neither consequence. Raw stats and source rules are correct; consumer guidance is incomplete.",
+      "source_url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment#Armor",
+      "lesson": "Common source-rule dependencies must render in every consuming card, not only in one app. Test a threshold on both sides and trained/untrained outcomes against the full rendered text."
+    }
+  ],
+  "records": [
+    {
+      "id": "open5e-srd-2024:srd-2024_dagger",
+      "name": "Dagger",
+      "weapon": {
+        "damage_dice": "1d4",
+        "damage_type": "piercing",
+        "distance_unit": null,
+        "document": "srd-2024",
+        "is_improvised": false,
+        "is_simple": true,
+        "long_range": 60,
+        "name": "Dagger",
+        "range": 20
+      },
+      "armor": null,
+      "properties": [
+        "Finesse",
+        "Light",
+        "Nick",
+        "Thrown"
+      ],
+      "description": "Simple Melee Weapons\n\n| Name                   | Damage          | Properties                                                | Mastery | Weight  | Cost   |\n|------------------------|-----------------|-----------------------------------------------------------|---------|---------|--------|\n| Dagger                 | 1d4 Piercing    | Finesse, Light, Thrown (Range 20/60)                      | Nick    | 1 lb.   | 2 GP   |",
+      "source_url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+      "source_comparison": "Fresh primary2024 equipment/A–Z comparison and packaged dependencies checked. Raw0/0 on ordinary melee chassis means no ranged profile; actual renderer supplies5ft melee. No new source facts introduced by the7181 renderer fix.",
+      "positive_case": "Use a chosen STR/DEX modifier consistently for attack and damage; throw at20ft normally.",
+      "exclusion_case": "Do not assume Nick is unlocked merely by owning the dagger; beyond60ft is not a valid throw.",
+      "source_verdict": "verified_in_selected_scope",
+      "rendering_verdict": "verified_in_both_current_Android_viewport_DOMs",
+      "rendering_evidence": "outputs/personality-rerun-2026-12-05/general/final-evidence-reconciliation.json#/combat20_viewport_checks"
+    },
+    {
+      "id": "open5e-srd-2024:srd-2024_longsword",
+      "name": "Longsword",
+      "weapon": {
+        "damage_dice": "1d8",
+        "damage_type": "slashing",
+        "distance_unit": null,
+        "document": "srd-2024",
+        "is_improvised": false,
+        "is_simple": false,
+        "long_range": 0,
+        "name": "Longsword",
+        "range": 0
+      },
+      "armor": null,
+      "properties": [
+        "Sap",
+        "Versatile"
+      ],
+      "description": "Martial Melee Weapons\n\n| Name                   | Damage          | Properties                                                | Mastery | Weight  | Cost   |\n|------------------------|-----------------|-----------------------------------------------------------|---------|---------|--------|\n| Longsword              | 1d8 Slashing    | Versatile (1d10)                                          | Sap     | 3 lb.   | 15 GP  |",
+      "source_url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+      "source_comparison": "Fresh primary2024 equipment/A–Z comparison and packaged dependencies checked. Raw0/0 on ordinary melee chassis means no ranged profile; actual renderer supplies5ft melee. No new source facts introduced by the7181 renderer fix.",
+      "positive_case": "Use1d8 one-handed or1d10 two-handed melee.",
+      "exclusion_case": "Versatile does not grant Finesse or an extra attack.",
+      "source_verdict": "verified_in_selected_scope",
+      "rendering_verdict": "verified_in_both_current_Android_viewport_DOMs",
+      "rendering_evidence": "outputs/personality-rerun-2026-12-05/general/final-evidence-reconciliation.json#/combat20_viewport_checks"
+    },
+    {
+      "id": "open5e-srd-2024:srd-2024_shortbow",
+      "name": "Shortbow",
+      "weapon": {
+        "damage_dice": "1d6",
+        "damage_type": "piercing",
+        "distance_unit": null,
+        "document": "srd-2024",
+        "is_improvised": false,
+        "is_simple": true,
+        "long_range": 320,
+        "name": "Shortbow",
+        "range": 80
+      },
+      "armor": null,
+      "properties": [
+        "Ammunition",
+        "Two-Handed",
+        "Vex"
+      ],
+      "description": "Simple Ranged Weapons\n\n| Name                   | Damage          | Properties                                                | Mastery | Weight  | Cost   |\n|------------------------|-----------------|-----------------------------------------------------------|---------|---------|--------|\n| Shortbow               | 1d6 Piercing    | Ammunition (Range 80/320; Arrow), Two-Handed              | Vex     | 2 lb.   | 25 GP  |",
+      "source_url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+      "source_comparison": "Fresh primary2024 equipment/A–Z comparison and packaged dependencies checked. Raw0/0 on ordinary melee chassis means no ranged profile; actual renderer supplies5ft melee. No new source facts introduced by the7181 renderer fix.",
+      "positive_case": "Use arrows and1d6Piercing; normal80ft.",
+      "exclusion_case": "81–320ft has long-range disadvantage; beyond320ft invalid.",
+      "source_verdict": "verified_in_selected_scope",
+      "rendering_verdict": "verified_in_both_current_Android_viewport_DOMs",
+      "rendering_evidence": "outputs/personality-rerun-2026-12-05/general/final-evidence-reconciliation.json#/combat20_viewport_checks"
+    },
+    {
+      "id": "open5e-srd-2024:srd-2024_heavy-crossbow",
+      "name": "Heavy Crossbow",
+      "weapon": {
+        "damage_dice": "1d10",
+        "damage_type": "piercing",
+        "distance_unit": null,
+        "document": "srd-2024",
+        "is_improvised": false,
+        "is_simple": false,
+        "long_range": 400,
+        "name": "Heavy Crossbow",
+        "range": 100
+      },
+      "armor": null,
+      "properties": [
+        "Ammunition",
+        "Heavy",
+        "Loading",
+        "Push",
+        "Two-Handed"
+      ],
+      "description": "Martial Ranged Weapons\n\n| Name           | Damage          | Properties                                                   | Mastery | Weight  | Cost   |\n|----------------|-----------------|--------------------------------------------------------------|---------|---------|--------|\n| Heavy Crossbow | 1d10 Piercing   | Ammunition (Range 100/400; Bolt), Heavy, Loading, Two-Handed | Push    | 18 lb.  | 50 GP  |",
+      "source_url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+      "source_comparison": "Fresh primary2024 equipment/A–Z comparison and packaged dependencies checked. Raw0/0 on ordinary melee chassis means no ranged profile; actual renderer supplies5ft melee. No new source facts introduced by the7181 renderer fix.",
+      "positive_case": "Use bolts,1d10Piercing,100/400ft; Heavy/Loading restrictions remain.",
+      "exclusion_case": "ExtraAttack alone does not bypass Loading; rangedHeavy usesDEXthreshold,notSTR.",
+      "source_verdict": "verified_in_selected_scope",
+      "rendering_verdict": "verified_in_both_current_Android_viewport_DOMs",
+      "rendering_evidence": "outputs/personality-rerun-2026-12-05/general/final-evidence-reconciliation.json#/combat20_viewport_checks"
+    },
+    {
+      "id": "open5e-srd-2024:srd-2024_musket",
+      "name": "Musket",
+      "weapon": {
+        "damage_dice": "1d12",
+        "damage_type": "piercing",
+        "distance_unit": null,
+        "document": "srd-2024",
+        "is_improvised": false,
+        "is_simple": false,
+        "long_range": 120,
+        "name": "Musket",
+        "range": 40
+      },
+      "armor": null,
+      "properties": [
+        "Ammunition",
+        "Loading",
+        "Slow",
+        "Two-Handed"
+      ],
+      "description": "Martial Ranged Weapons\n\n| Name           | Damage          | Properties                                                   | Mastery | Weight  | Cost   |\n|----------------|-----------------|--------------------------------------------------------------|---------|---------|--------|\n| Musket         | 1d12 Piercing   | Ammunition (Range 40/120; Bullet), Loading, Two-Handed       | Slow    | 10 lb.  | 500 GP |",
+      "source_url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+      "source_comparison": "Fresh primary2024 equipment/A–Z comparison and packaged dependencies checked. Raw0/0 on ordinary melee chassis means no ranged profile; actual renderer supplies5ft melee. No new source facts introduced by the7181 renderer fix.",
+      "positive_case": "Use firearm bullets,1d12Piercing,40/120ft.",
+      "exclusion_case": "Arrows/bolts do not substitute for bullets; Loading remains unless another feature overrides it.",
+      "source_verdict": "verified_in_selected_scope",
+      "rendering_verdict": "verified_in_both_current_Android_viewport_DOMs",
+      "rendering_evidence": "outputs/personality-rerun-2026-12-05/general/final-evidence-reconciliation.json#/combat20_viewport_checks"
+    },
+    {
+      "id": "open5e-srd-2024:srd-2024_longsword-plus-1",
+      "name": "Longsword (+1)",
+      "weapon": {
+        "damage_dice": "1d8",
+        "damage_type": "slashing",
+        "distance_unit": null,
+        "document": "srd-2024",
+        "is_improvised": false,
+        "is_simple": false,
+        "long_range": 0,
+        "name": "Longsword",
+        "range": 0
+      },
+      "armor": null,
+      "properties": [
+        "Sap",
+        "Versatile"
+      ],
+      "description": "You have a bonus to attack rolls and damage rolls made with this magic weapon. The bonus is determined by the weapon's rarity.",
+      "source_url": "https://www.dndbeyond.com/sources/dnd/br-2024/magic-items-a-z",
+      "source_comparison": "Fresh primary2024 equipment/A–Z comparison and packaged dependencies checked. Raw0/0 on ordinary melee chassis means no ranged profile; actual renderer supplies5ft melee. No new source facts introduced by the7181 renderer fix.",
+      "positive_case": "Apply+1 to this weapon attack and damage; inheritedLongsword chassis retained.",
+      "exclusion_case": "Do not apply this bonus to spell attacks or turn it into an AC bonus.",
+      "source_verdict": "verified_in_selected_scope",
+      "rendering_verdict": "verified_in_both_current_Android_viewport_DOMs",
+      "rendering_evidence": "outputs/personality-rerun-2026-12-05/general/final-evidence-reconciliation.json#/combat20_viewport_checks"
+    },
+    {
+      "id": "open5e-srd-2024:srd-2024_plate-armor",
+      "name": "Plate Armor",
+      "weapon": null,
+      "armor": {
+        "ac_add_dexmod": false,
+        "ac_base": 18,
+        "ac_cap_dexmod": null,
+        "document": "srd-2024",
+        "grants_stealth_disadvantage": true,
+        "name": "Plate Armor",
+        "strength_score_required": 15
+      },
+      "properties": [],
+      "description": "Heavy Armor (10 Minutes to Don and 5 Minutes to Doff)\n\n| Armor                                                 | Armor Class (AC)          | Strength | Stealth      | Weight | Cost     |\n|-------------------------------------------------------|---------------------------|----------|--------------|--------|----------|\n| Plate Armor                                           | 18                        | Str 15   | Disadvantage | 65 lb. | 1,500 GP |",
+      "source_url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+      "source_comparison": "Fresh primary2024 equipment/A–Z comparison and packaged dependencies checked. Raw0/0 on ordinary melee chassis means no ranged profile; actual renderer supplies5ft melee. No new source facts introduced by the7181 renderer fix.",
+      "positive_case": "AC18; STR15 avoids the armor strength-speed penalty.",
+      "exclusion_case": "STR14 reduces speed10ft; lack of armor training imposes its separate D20/spellcasting penalties.",
+      "source_verdict": "verified_in_selected_scope",
+      "rendering_verdict": "verified_in_both_current_Android_viewport_DOMs",
+      "rendering_evidence": "outputs/personality-rerun-2026-12-05/general/final-evidence-reconciliation.json#/combat20_viewport_checks"
+    },
+    {
+      "id": "open5e-srd-2024:srd-2024_shield-plus-1",
+      "name": "Shield (+1)",
+      "weapon": null,
+      "armor": {
+        "ac_add_dexmod": false,
+        "ac_base": 2,
+        "ac_cap_dexmod": null,
+        "document": "srd-2024",
+        "grants_stealth_disadvantage": false,
+        "name": "Shield",
+        "strength_score_required": null
+      },
+      "properties": [],
+      "description": "While holding this Shield, you have a bonus to Armor Class determined by the Shield's rarity, in addition to the Shield's normal bonus to AC.",
+      "source_url": "https://www.dndbeyond.com/sources/dnd/br-2024/magic-items-a-z",
+      "source_comparison": "Fresh primary2024 equipment/A–Z comparison and packaged dependencies checked. Raw0/0 on ordinary melee chassis means no ranged profile; actual renderer supplies5ft melee. No new source facts introduced by the7181 renderer fix.",
+      "positive_case": "Trained wearer gains+3AC total while holding the shield.",
+      "exclusion_case": "Untrained holding does not grant the shield AC benefit; magic does not grant training.",
+      "source_verdict": "verified_in_selected_scope",
+      "rendering_verdict": "verified_in_both_current_Android_viewport_DOMs",
+      "rendering_evidence": "outputs/personality-rerun-2026-12-05/general/final-evidence-reconciliation.json#/combat20_viewport_checks"
+    },
+    {
+      "id": "open5e-srd-2024:srd-2024_acid",
+      "name": "Acid",
+      "weapon": null,
+      "armor": null,
+      "properties": [],
+      "description": "When you take the Attack action, you can replace one of your attacks with throwing a vial of Acid. Target one creature or object you can see within 20 feet of yourself. The target must succeed on a Dexterity saving throw (DC 8 plus your Dexterity modifier and Proficiency Bonus) or take 2d6 Acid damage.",
+      "source_url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+      "source_comparison": "Fresh primary2024 equipment/A–Z comparison and packaged dependencies checked. Raw0/0 on ordinary melee chassis means no ranged profile; actual renderer supplies5ft melee. No new source facts introduced by the7181 renderer fix.",
+      "positive_case": "Replace one Attack-action attack; visible creature/object20ft;DEXsave DC8+DEX+PB;2d6Acid on failure.",
+      "exclusion_case": "No ranged weapon attack roll, no automatic half damage on a successful save.",
+      "source_verdict": "verified_in_selected_scope",
+      "rendering_verdict": "verified_in_both_current_Android_viewport_DOMs",
+      "rendering_evidence": "outputs/personality-rerun-2026-12-05/general/final-evidence-reconciliation.json#/combat20_viewport_checks"
+    },
+    {
+      "id": "open5e-srd-2024:srd-2024_arrows-20",
+      "name": "Arrows (20)",
+      "weapon": null,
+      "armor": null,
+      "properties": [],
+      "description": "Ammunition\n\n| Type             | Amount | Storage | Weight | Cost |\n|------------------|--------|---------|--------|------|\n| Arrows           | 20     | Quiver  | 1 lb.  | 1 GP |",
+      "source_url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment",
+      "source_comparison": "Fresh primary2024 equipment/A–Z comparison and packaged dependencies checked. Raw0/0 on ordinary melee chassis means no ranged profile; actual renderer supplies5ft melee. No new source facts introduced by the7181 renderer fix.",
+      "positive_case": "One bundle20arrows; launcher supplies damage/range; eachshot consumesone.",
+      "exclusion_case": "No independent arrow damage/range; quiver purchased separately; recovery costs1minute and returns half roundeddown.",
+      "source_verdict": "verified_in_selected_scope",
+      "rendering_verdict": "verified_in_both_current_Android_viewport_DOMs",
+      "rendering_evidence": "outputs/personality-rerun-2026-12-05/general/final-evidence-reconciliation.json#/combat20_viewport_checks"
+    }
+  ],
+  "limitations": [
+    "Physical Galaxy Tab A SM-T290/LineageOS, minimum API23 runtime, TalkBack, low-memory hardware performance and future iOS remain unverified.",
+    "All6704 card DOM captures were checked automatically;32 representative bound native screenshots,14 targeted armor frames and2 PDF pages were manually inspected. This is not manual inspection of every scroll position of3352 cards.",
+    "Fresh primary-source comparison covers ten selected SRD combat cards plus auxiliary armor-rule exception controls. Frozen source/price/schema consistency for3352 records is not a new3352-sourcepage rules audit, and guide estimates are not newly appraised market prices.",
+    "Crafttable supports156 items,135 recipes and144 canonical transfer mappings; this does not make all3352 Armory records craftable. Five local gear designs remain unmapped, and owned customized suits cannot flatten into canonical transfers.",
+    "Arbitrary retirement of a custom campaign proficiency string remains unsupported. A future two-generation requirement-retirement/save-migration test is required before adding that operation. Current shipped vocabulary is retained.",
+    "Native PDF remains a plain-text export: literal source table pipes and technical source-status wording are pre-existing nonblocking polish limits. Actual two-page Plate export is readable and retains rules and notes. Share chooser was canceled without sending to an external recipient.",
+    "No combat simulator or automatic application of rules to a character sheet was tested; combat verdict concerns the printed usable rules and source context. No unlimited-storage, external-recipient sharing, salvage/removal or generic custom-recipe-composer claim."
+  ],
+  "artifacts": {
+    "apk_sha256": "25fcd0354a45319ff62dc75ce455feb2af80df2bed581909f030a2fa0749f0e7",
+    "companion_apk_sha256": "4449cedfee47adfdb452a92a30a692db17d32944c456b9b11862b53cb156d89e",
+    "content_sha256": "577d28e99c8fded5aa6514489ee13a97c576c8497d3c321f855f0e62c7c7967c",
+    "shared_database_sha256": "a3fd26ced895e9f955cc70663e4ee89d8b4e9509af61dd8bb114cdcc10c13de7",
+    "version": "1.2e5c08851c276dd162dea004",
+    "count": 3352
+  },
+  "features": {
+    "discovery-filters": {
+      "status": "reviewed",
+      "reason": "Fresh311-composition Android filter oracle covers all3352 IDs; exact-record captures select by stable ID even when identical names return multiple editions. Recipe All/BG3/2024 and saved-default paths pass the11-suite matrix.",
+      "method": "Root actual filter/Android evidence; own SQL/DOM identity reconciliation."
+    },
+    "ingredient-item-cards": {
+      "status": "reviewed",
+      "reason": "149 offline Crafttable cards remain available from the shared virtual documents. Fresh3352-wide plus3352-compact DOM captures have no identity, overflow or edition-panel mismatches;32 bound native samples are readable. Plate now explains training and below-Strength consequences in both consumers.",
+      "method": "Own packaged72-document audit; root full DOM capture; own32-frame visual inspection and armor recheck."
+    },
+    "workshop-setup": {
+      "status": "not_applicable",
+      "reason": "Outside this supplemental ten-card combat rules review; the15 separately named Crafttable reports review this feature.",
+      "method": "Explicit scope disposition; no supplemental combat approval of this feature claimed."
+    },
+    "inventory-protection": {
+      "status": "not_applicable",
+      "reason": "Outside this supplemental ten-card combat rules review; the15 separately named Crafttable reports review this feature.",
+      "method": "Explicit scope disposition; no supplemental combat approval of this feature claimed."
+    },
+    "recursive-crafting-rules": {
+      "status": "not_applicable",
+      "reason": "Outside this supplemental ten-card combat rules review; the15 separately named Crafttable reports review this feature.",
+      "method": "Explicit scope disposition; no supplemental combat approval of this feature claimed."
+    },
+    "plans-gathering": {
+      "status": "not_applicable",
+      "reason": "Outside this supplemental ten-card combat rules review; the15 separately named Crafttable reports review this feature.",
+      "method": "Explicit scope disposition; no supplemental combat approval of this feature claimed."
+    },
+    "timed-projects": {
+      "status": "not_applicable",
+      "reason": "Outside this supplemental ten-card combat rules review; the15 separately named Crafttable reports review this feature.",
+      "method": "Explicit scope disposition; no supplemental combat approval of this feature claimed."
+    },
+    "regional-daily-shops": {
+      "status": "not_applicable",
+      "reason": "Outside this supplemental ten-card combat rules review; the15 separately named Crafttable reports review this feature.",
+      "method": "Explicit scope disposition; no supplemental combat approval of this feature claimed."
+    },
+    "basket-pricing": {
+      "status": "not_applicable",
+      "reason": "Outside this supplemental ten-card combat rules review; the15 separately named Crafttable reports review this feature.",
+      "method": "Explicit scope disposition; no supplemental combat approval of this feature claimed."
+    },
+    "history-undo": {
+      "status": "not_applicable",
+      "reason": "Outside this supplemental ten-card combat rules review; the15 separately named Crafttable reports review this feature.",
+      "method": "Explicit scope disposition; no supplemental combat approval of this feature claimed."
+    },
+    "save-restore-lifecycle": {
+      "status": "not_applicable",
+      "reason": "Outside this supplemental ten-card combat rules review; the15 separately named Crafttable reports review this feature.",
+      "method": "Explicit scope disposition; no supplemental combat approval of this feature claimed."
+    },
+    "exchange-deep-links": {
+      "status": "not_applicable",
+      "reason": "Outside this supplemental ten-card combat rules review; the15 separately named Crafttable reports review this feature.",
+      "method": "Explicit scope disposition; no supplemental combat approval of this feature claimed."
+    },
+    "about-sources-credits": {
+      "status": "reviewed",
+      "reason": "All72 virtual source/credit documents agree byte-for-byte between current APKs. Source facts, BG3 behavior and campaign adaptations remain separately labeled. Actual Copy and two-page Plate PDF include new ordinary armor rules and notes; technical PDF source-status wording remains a documented polish limit.",
+      "method": "Own shared-document audit and source comparison; root native Copy/PDF; own both-page visual inspection."
+    },
+    "armor-customization": {
+      "status": "not_applicable",
+      "reason": "Outside this supplemental ten-card combat rules review; the15 separately named Crafttable reports review this feature.",
+      "method": "Explicit scope disposition; no supplemental combat approval of this feature claimed."
+    },
+    "shared-content-library": {
+      "status": "reviewed",
+      "reason": "Current APKs embed identical shared ZIP/database a3fd26;72 documents, typed prices and all5 variable-rarity families reconcile. Current54 native checks pass in each app for admission, coherent negatives, old owned-armor eligibility, leases, pointer failure, signed-peer copy and recovery. Frozen Java/DB bytes remain unchanged by the rendering fix.",
+      "method": "Own current APK/SQL/diff audit and root108 portable-fixture native checks; shared-library source/controller/provider inspection."
+    }
+  },
+  "apk_sha256": "25fcd0354a45319ff62dc75ce455feb2af80df2bed581909f030a2fa0749f0e7",
+  "companion_apk_sha256": "7181b506d8ddaa0ec2183c5948e31b5bb77f59f63ca8a6c042c8eeec3a0e4399",
+  "shared_database_sha256": "a3fd26ced895e9f955cc70663e4ee89d8b4e9509af61dd8bb114cdcc10c13de7",
+  "content_sha256": "577d28e99c8fded5aa6514489ee13a97c576c8497d3c321f855f0e62c7c7967c",
+  "review_execution": "One delegated reviewer applied fifteen named lenses separately and sequentially, using fresh packaged-source/SQL/engine controls. Root operated the exclusive Android QA emulator; this reviewer independently inspected the resulting fresh evidence, all32 bound card PNGs,14 targeted armor PNGs and both PDF pages. This is not fifteen independent agents or a physical-tablet test.",
+  "initial_report": {
+    "path": "outputs/personality-rerun-2026-12-05/general/initial-reports/supplemental/armory-combat-reviewer.json",
+    "sha256": "c0d69271130608f2547db99a3fb54250e565022f26bb19515336cc13dd97e5eb"
+  },
+  "final_rechecks": [
+    {
+      "id": "RERUN-COMBAT-ARMOR-CONTEXT",
+      "status": "verified_fixed",
+      "evidence": "Actual7181 rendered Plate/Chain threshold and armor-training consequences, Shield/+1 no body-penalty leakage, Mithral effective no-Strength penalty and Animated specific hands-free power precedence pass source/unit plus actual7card/nativeCopy controls. Actual Plate PDF two pages retains rules and notes. Both viewport DOM matrices and all32bound frames pass."
+    }
+  ],
+  "open_actionable_findings": [],
+  "evidence": [
+    {
+      "path": "outputs/personality-rerun-2026-12-05/general/final-evidence-reconciliation.json",
+      "sha256": "d5312fb8d08c6a5d1b6ce9c707f01530d84c6fcd392026c5fa0f845bf7162074"
+    },
+    {
+      "path": "outputs/personality-rerun-2026-12-05/general/fresh-controls-results.json",
+      "sha256": "cfc006bb74b2259b455e08d4199eb5b25854cb654adfb05d2f09d60b46cfa0ce"
+    },
+    {
+      "path": "outputs/personality-rerun-2026-12-05/general/fresh-package-audit.json",
+      "sha256": "64dd4caca3e2882f334eb864f4069282e837e13654245211fe2005688607dcca"
+    },
+    {
+      "path": "outputs/personality-rerun-2026-12-05/general/postpatch-artifact-diff.json",
+      "sha256": "750dbe8c8a4d01c8b6b92775787908ba5c9ddfbd41102a733bb5d47b600c4f0c"
+    },
+    {
+      "path": "outputs/personality-rerun-2026-12-05/general/combat10-packaged-source-review.json",
+      "sha256": "14b1bfb5639cbc32708624c3d12395e0a4fafb1a1071ff9d5af67111116b0b9e"
+    }
+  ],
+  "lessons_for_onboarding_agents_and_scripts": "A source-complete combat record is not a consumer-complete card. Reuse common armor context across consumers, derive Strength penalties from effective requirements, keep shield training separate from body armor, label ordinary rules and preserve magic exceptions. Recheck source, actual card, native Copy and PDF."
+}

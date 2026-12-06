@@ -1,0 +1,47 @@
+{
+  "apk_sha256": "25fcd0354a45319ff62dc75ce455feb2af80df2bed581909f030a2fa0749f0e7",
+  "companion_apk_sha256": "7181b506d8ddaa0ec2183c5948e31b5bb77f59f63ca8a6c042c8eeec3a0e4399",
+  "shared_database_sha256": "a3fd26ced895e9f955cc70663e4ee89d8b4e9509af61dd8bb114cdcc10c13de7",
+  "content_sha256": "577d28e99c8fded5aa6514489ee13a97c576c8497d3c321f855f0e62c7c7967c",
+  "assessment_type": "supplemental_not_core",
+  "personality": "Armory Combat Reviewer",
+  "verdict": "passed_with_limits",
+  "issue_rechecks": [
+    {
+      "id": "RERUN-COMBAT-ARMOR-CONTEXT",
+      "status": "verified_fixed",
+      "evidence": "Actual7181 rendered Plate/Chain threshold and armor-training consequences, Shield/+1 no body-penalty leakage, Mithral effective no-Strength penalty and Animated specific hands-free power precedence pass source/unit plus actual7card/nativeCopy controls. Actual Plate PDF two pages retains rules and notes. Both viewport DOM matrices and all32bound frames pass."
+    }
+  ],
+  "evidence": [
+    {
+      "path": "outputs/personality-rerun-2026-12-05/general/final-evidence-reconciliation.json",
+      "sha256": "d5312fb8d08c6a5d1b6ce9c707f01530d84c6fcd392026c5fa0f845bf7162074"
+    },
+    {
+      "path": "outputs/personality-rerun-2026-12-05/general/fresh-controls-results.json",
+      "sha256": "cfc006bb74b2259b455e08d4199eb5b25854cb654adfb05d2f09d60b46cfa0ce"
+    },
+    {
+      "path": "outputs/personality-rerun-2026-12-05/general/fresh-package-audit.json",
+      "sha256": "64dd4caca3e2882f334eb864f4069282e837e13654245211fe2005688607dcca"
+    },
+    {
+      "path": "outputs/personality-rerun-2026-12-05/general/postpatch-artifact-diff.json",
+      "sha256": "750dbe8c8a4d01c8b6b92775787908ba5c9ddfbd41102a733bb5d47b600c4f0c"
+    },
+    {
+      "path": "outputs/personality-rerun-2026-12-05/general/combat10-packaged-source-review.json",
+      "sha256": "14b1bfb5639cbc32708624c3d12395e0a4fafb1a1071ff9d5af67111116b0b9e"
+    }
+  ],
+  "limitations": [
+    "Physical Galaxy Tab A SM-T290/LineageOS, minimum API23 runtime, TalkBack, low-memory hardware performance and future iOS remain unverified.",
+    "All6704 card DOM captures were checked automatically;32 representative bound native screenshots,14 targeted armor frames and2 PDF pages were manually inspected. This is not manual inspection of every scroll position of3352 cards.",
+    "Fresh primary-source comparison covers ten selected SRD combat cards plus auxiliary armor-rule exception controls. Frozen source/price/schema consistency for3352 records is not a new3352-sourcepage rules audit, and guide estimates are not newly appraised market prices.",
+    "Crafttable supports156 items,135 recipes and144 canonical transfer mappings; this does not make all3352 Armory records craftable. Five local gear designs remain unmapped, and owned customized suits cannot flatten into canonical transfers.",
+    "Arbitrary retirement of a custom campaign proficiency string remains unsupported. A future two-generation requirement-retirement/save-migration test is required before adding that operation. Current shipped vocabulary is retained.",
+    "Native PDF remains a plain-text export: literal source table pipes and technical source-status wording are pre-existing nonblocking polish limits. Actual two-page Plate export is readable and retains rules and notes. Share chooser was canceled without sending to an external recipient.",
+    "No combat simulator or automatic application of rules to a character sheet was tested; combat verdict concerns the printed usable rules and source context. No unlimited-storage, external-recipient sharing, salvage/removal or generic custom-recipe-composer claim."
+  ]
+}

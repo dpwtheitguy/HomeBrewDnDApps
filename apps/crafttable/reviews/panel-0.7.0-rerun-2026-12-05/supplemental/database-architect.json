@@ -1,0 +1,188 @@
+{
+  "schema_version": 1,
+  "personality": "Database Architect",
+  "reviewer": "Database Architect",
+  "review_date": "2026-12-05",
+  "review_execution": "Fresh reviewer turn with12new executed architecturecases and explicitnew mutationchoices; not rebinding priorapproval. No app/product/git/emulator changes.",
+  "verdict": "passed_with_limits",
+  "scope": "Supplemental shared database architecture for exact releasedArmory/Crafttablepair. Main16-personality UI/gameplay and physical-device acceptance remain separate.",
+  "artifacts": {
+    "outputs/arms-and-equipment-guide-debug.apk": {
+      "sha256": "7181b506d8ddaa0ec2183c5948e31b5bb77f59f63ca8a6c042c8eeec3a0e4399",
+      "db_sha256": "a3fd26ced895e9f955cc70663e4ee89d8b4e9509af61dd8bb114cdcc10c13de7",
+      "pack_sha256": "9088570394280fb90d34012ee9a4f881d0b839f81c9b55c6a5739bf0c7f3dc3c",
+      "content_version": "1.2e5c08851c276dd162dea004"
+    },
+    "outputs/kahns-crafttable-debug.apk": {
+      "sha256": "25fcd0354a45319ff62dc75ce455feb2af80df2bed581909f030a2fa0749f0e7",
+      "db_sha256": "a3fd26ced895e9f955cc70663e4ee89d8b4e9509af61dd8bb114cdcc10c13de7",
+      "pack_sha256": "9088570394280fb90d34012ee9a4f881d0b839f81c9b55c6a5739bf0c7f3dc3c",
+      "content_version": "1.2e5c08851c276dd162dea004"
+    }
+  },
+  "database_sha256": "a3fd26ced895e9f955cc70663e4ee89d8b4e9509af61dd8bb114cdcc10c13de7",
+  "case_counts": {
+    "fresh_isolated_architecture_cases": 12,
+    "failed": 0,
+    "fresh_native_cases_read_from_root": 108
+  },
+  "features": {
+    "discovery-filters": {
+      "status": "reviewed",
+      "reason": "Fresh canonical projection validator and Ioun Stone source-Varies mutation check; no Android filter operation by this reviewer."
+    },
+    "ingredient-item-cards": {
+      "status": "reviewed",
+      "reason": "Exact149offline-card identity/projection validation and all72document checks; item-rule source fidelity remains Rules Lawyer scope."
+    },
+    "workshop-setup": {
+      "status": "reviewed",
+      "reason": "Read-only content excludes player setup; recipe requirement projection validated. Arbitrary saved requirement retirement remains unsupported without migration."
+    },
+    "inventory-protection": {
+      "status": "reviewed",
+      "reason": "Fresh read-onlyDML rejection and absent mutable ownership tables; root108nativecases independently reconciled on same baseline preserve personal state."
+    },
+    "recursive-crafting-rules": {
+      "status": "reviewed",
+      "reason": "Fresh coherent fractional Boomerang output mutation rejected by authoring semantics despite validFKs and recomputed document digests."
+    },
+    "plans-gathering": {
+      "status": "reviewed",
+      "reason": "Mappings and ingredientunits are shared definitions; future source drift rejected by fresh mappingunit mutation. Player plan workflow belongs mainpanel."
+    },
+    "timed-projects": {
+      "status": "reviewed",
+      "reason": "Sharedprocess projections validate; project ownership stays app-local and content update compatibility is separately exercised by rootnativeevidence."
+    },
+    "regional-daily-shops": {
+      "status": "reviewed",
+      "reason": "Fresh valid-FK merchant region mutation rejected against canonical merchant document; day-generation behavior belongs mainpanel."
+    },
+    "basket-pricing": {
+      "status": "reviewed",
+      "reason": "Fresh canonical source-price mutation rejected; source values/appraisals remain distinct and variantfamilies retain no scalar quote."
+    },
+    "history-undo": {
+      "status": "reviewed",
+      "reason": "User history is not shipped in contentDB; shared content is read-only. Actual history/undo controls belong root/mainpanel."
+    },
+    "save-restore-lifecycle": {
+      "status": "reviewed",
+      "reason": "Fresh root54+54nativecase results read and matched currentDBbaseline/personal-state-preserved; no self-operated Androidclaim."
+    },
+    "exchange-deep-links": {
+      "status": "reviewed",
+      "reason": "Exact sharedpack parity currenttwoAPKs and explicit2-app peer discovery/source review; no14-app discovery claim."
+    },
+    "about-sources-credits": {
+      "status": "reviewed",
+      "reason": "Fresh frozen3352item/tag lineage plus allSVGassetmetadata/document/payload digest agreement; additional namespaced sourceasset accepted in isolated DB."
+    },
+    "armor-customization": {
+      "status": "reviewed",
+      "reason": "Definitions remain immutable/appownedinstancesexcluded; rootnative preserve-state evidence attributed separately. No additional armor combat playtest claimed."
+    },
+    "shared-content-library": {
+      "status": "reviewed",
+      "reason": "Fresh exactAPK/sharedZIP/DB/manifest parity; all canonical projections; additive asset positive and semantic negative fixtures; same-signature provider source inspected."
+    }
+  },
+  "methods": [
+    "ActualreleasedAPK extraction and pairedZIP/manifest/DB bytecomparison.",
+    "Frozen3352rawitemJSONrows andtags directly compared withsourcearchive.",
+    "Read-onlySQLiteDML attempt; allassets/source/pricing/mapping/process/merchant projections checked.",
+    "Isolated coherentBoomerang fraction, merchant region, sourceprice, Ioun Stone rarity and spear mappingunit negatives; checksum andFK failures excluded as unintended reasons.",
+    "Fresh positive extension adds one namespacedSVG/document without changing currentdefinitions.",
+    "Currentrepository/provider source read; rootnative54+54JSONcases independently read and baselinechecked.",
+    "Targeted finalArmory0.5.1 actualmember/source/helper recheck after another personality found missingarmor-use consequences; fresh12-case observations retained underinitialreport."
+  ],
+  "findings": [],
+  "open_actionable_findings": [],
+  "evidence": [
+    {
+      "path": "outputs/personality-rerun-2026-12-05/architect/fresh-results.json",
+      "sha256": "922e26868f2ff7a4488aa0d893f2ab23174e9c6920b1b59c7968bcde18b7e75b"
+    },
+    {
+      "path": "outputs/personality-rerun-2026-12-05/architect/fresh_probe.py",
+      "sha256": "d1fb7fda5b7b7f1d2532acbec4e4fb5fa50c5a5c001d869279dd150f308cf936"
+    },
+    {
+      "path": "outputs/personality-rerun-2026-12-05/architect/run.log",
+      "sha256": "922e26868f2ff7a4488aa0d893f2ab23174e9c6920b1b59c7968bcde18b7e75b"
+    },
+    {
+      "path": "outputs/personality-rerun-2026-12-05/native-crafttable-results.json",
+      "sha256": "189bef3f0d18353db21bcf93141b9cb7ea3f6fa976096a1404bfe94ea885b39a"
+    },
+    {
+      "path": "outputs/personality-rerun-2026-12-05/native-armory-results.json",
+      "sha256": "189bef3f0d18353db21bcf93141b9cb7ea3f6fa976096a1404bfe94ea885b39a"
+    },
+    {
+      "path": "outputs/personality-rerun-2026-12-05/fixed/armor-use/results.json",
+      "sha256": "c186032eab80622975b1716161c1b122c47aa046719d510f9ddd618dcec7dc1a"
+    },
+    {
+      "path": "outputs/personality-rerun-2026-12-05/fixed/armor-export/results.json",
+      "sha256": "c280aa1d52df99453e7cf5faf8bc1065a2ffc166544dc1827ca7f608a8c46116"
+    },
+    {
+      "path": "outputs/personality-rerun-2026-12-05/fixed/interop/results.json",
+      "sha256": "5f541e77708a85f0ecd4c8e077e01cc51fa13f9f37b67fa61788f5449c825f66"
+    },
+    {
+      "path": "outputs/personality-rerun-2026-12-05/fixed/android/summary.json",
+      "sha256": "e6d116e88a4403c0fe2bcf6c81550efcdb0e567653d77664b62122a253274367"
+    }
+  ],
+  "lessons": {
+    "onboarding": "Test coupled authoring-document/projection mutations with updated digests so semantic rejection is genuine. Select different concrete recipes/merchants/rarity families across reruns.",
+    "reviewer": "Require fresh casechoices and source comparisons. Reconcile external native evidence baseline and per-case pass/personal-state fields; never claim another operator’s session as your own.",
+    "script": "Use JSON semantic mutators and verify intended mutation occurred; brittle literal replacements can silently leave a negative fixture unchanged. Retain that harness correction separately from product findings.",
+    "future_suite": "Before a third consumer ships, review currenttwo-app discovery against an explicit suite consumer/capability registry. Keep character/effect schemas as extension seams until implemented.",
+    "consumer_semantics": "One sharedDB prevents source drift but does not ensure each UI consumes every operative rule. Add consumer checks for armortraining consequences, shields versus bodyarmor, item-specific exceptions and Copy/PDF export, while preserving canonical reference cards."
+  },
+  "limitations": [
+    "This is architecture scope, not a freshgameplay-source reconciliation or self-operated Android session.",
+    "Current same-signature contentcopy/discovery targets Armory and Crafttable. A fourteen-app installed discovery/capability graph and fullclass/spell/effect engines are futurework.",
+    "Arbitrary saved campaign requirement vocabulary retirement remains unsupported without a state migration/two-generationfixture; current shipped requirements retain standard vocabulary.",
+    "API23/physicalSM-T290/TalkBack/iOS remain unverified by this reviewer.",
+    "The initial price mutation fixture failed to change the15gpLongsword because it targeted a literal2gp string. It was corrected to semanticJSONdecode/write/assert999, and then rejected correctly; no product defect was inferred."
+  ],
+  "initial_report": {
+    "path": "outputs/personality-rerun-2026-12-05/architect/initial-database-architect-report.json",
+    "sha256": "3bc5e0fac85f1de0c3f56712a27df3d480e2f72e0905740d0c0f8bdeea79f4ab"
+  },
+  "initial_artifacts": {
+    "builds/kahns-crafttable-latest-debug.apk": {
+      "sha256": "25fcd0354a45319ff62dc75ce455feb2af80df2bed581909f030a2fa0749f0e7",
+      "db_sha256": "a3fd26ced895e9f955cc70663e4ee89d8b4e9509af61dd8bb114cdcc10c13de7",
+      "pack_sha256": "9088570394280fb90d34012ee9a4f881d0b839f81c9b55c6a5739bf0c7f3dc3c",
+      "content_version": "1.2e5c08851c276dd162dea004"
+    },
+    "builds/crafttable-companion-arms-and-equipment-debug.apk": {
+      "sha256": "4449cedfee47adfdb452a92a30a692db17d32944c456b9b11862b53cb156d89e",
+      "db_sha256": "a3fd26ced895e9f955cc70663e4ee89d8b4e9509af61dd8bb114cdcc10c13de7",
+      "pack_sha256": "9088570394280fb90d34012ee9a4f881d0b839f81c9b55c6a5739bf0c7f3dc3c",
+      "content_version": "1.2e5c08851c276dd162dea004"
+    }
+  },
+  "final_targeted_recheck": {
+    "verdict": "passed_with_limits",
+    "reason": "Actual final APK/member comparison shows only AndroidManifest, signingmetadata and item-details.js changed. Native classes.dex, sharedpack/DB/documents and everyotherAPKmember remain byte-identical. SourceJS matches finalAPK and its executable armorcontext helper passed; sharedcards immutability assertion passed. Newly extractedDB semanticvalidation passed, and user-owned state remains excluded.",
+    "new_armory_version": "0.5.1/code397",
+    "evidence": [
+      {
+        "path": "outputs/personality-rerun-2026-12-05/architect/post-armor-fix-targeted-recheck.json",
+        "sha256": "1d856ae1eb9cabeb2b266331e245d6e600f2c2778e9824bccd43b1d6928c9e09"
+      },
+      {
+        "path": "outputs/personality-rerun-2026-12-05/architect/armor-helper-targeted.log",
+        "sha256": "0452f1e20575d8e11044c5389381efeaa3653f2c2c1d7ca86f3c66e699f46870"
+      }
+    ],
+    "prior_scope_applicability": "The12fresh architecturecases remain applicable to identicalDB/native bytes. Original report is preserved separately; this is an actual targeted package recheck, not a blind hash substitution."
+  }
+}

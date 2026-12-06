@@ -1,0 +1,433 @@
+{
+  "schema_version": 1,
+  "reviewed_on": "2026-12-05",
+  "verdict": "passed_with_limits",
+  "total_named_lenses": 22,
+  "core_coverage": {
+    "personalities": 16,
+    "features": 15,
+    "dispositions": 240,
+    "verdict": "approved"
+  },
+  "artifacts": [
+    {
+      "path": "outputs/kahns-crafttable-debug.apk",
+      "sha256": "25fcd0354a45319ff62dc75ce455feb2af80df2bed581909f030a2fa0749f0e7"
+    },
+    {
+      "path": "outputs/arms-and-equipment-guide-debug.apk",
+      "sha256": "7181b506d8ddaa0ec2183c5948e31b5bb77f59f63ca8a6c042c8eeec3a0e4399"
+    },
+    {
+      "path": "catalog/crafting/crafting.json",
+      "sha256": "577d28e99c8fded5aa6514489ee13a97c576c8497d3c321f855f0e62c7c7967c"
+    },
+    {
+      "path": "outputs/shared-content/content-manifest.json",
+      "sha256": "13b5eeac5284a26a12f259a4caff68bb093abe6c0247b95777032cfb5d1a2a9e"
+    },
+    {
+      "path": "outputs/shared-content/kahns-content.zip",
+      "sha256": "9088570394280fb90d34012ee9a4f881d0b839f81c9b55c6a5739bf0c7f3dc3c"
+    }
+  ],
+  "reviewers": [
+    {
+      "personality": "Builder_Custom",
+      "verdict": "passed_with_limits",
+      "report": {
+        "path": "apps/crafttable/reviews/panel-0.7.0-rerun-2026-12-05/builders/custom/initial-review.json",
+        "sha256": "d5fb25b7d68387b39096f1db53cebc14c1887a44c8aeb329717d225c837e9f93"
+      },
+      "scope": "15 registered feature families; see report for actual methods/limits"
+    },
+    {
+      "personality": "Builder_minmax",
+      "verdict": "passed_with_limits",
+      "report": {
+        "path": "apps/crafttable/reviews/panel-0.7.0-rerun-2026-12-05/builders/minmax/initial-review.json",
+        "sha256": "9110c8231d13da7e17625aaf30191a707a503d11f8b6a78cbcd75b50153ceaef"
+      },
+      "scope": "15 registered feature families; see report for actual methods/limits"
+    },
+    {
+      "personality": "Apprentice Crafter",
+      "verdict": "passed_with_limits",
+      "report": {
+        "path": "apps/crafttable/reviews/panel-0.7.0-rerun-2026-12-05/experience/apprentice-crafter.json",
+        "sha256": "462cc4340aef7156c54b26d1d8f59b346a5be52bb6b5bbd944cc6b75e99195ec"
+      },
+      "scope": "15 registered feature families; see report for actual methods/limits"
+    },
+    {
+      "personality": "Device & Platform Reviewer",
+      "verdict": "passed_with_limits",
+      "report": {
+        "path": "apps/crafttable/reviews/panel-0.7.0-rerun-2026-12-05/experience/device-platform.json",
+        "sha256": "3fc42c81e5e6bb5307de978a1259acd94db21587aaa7580617d9e52153f5f6fb"
+      },
+      "scope": "15 registered feature families; see report for actual methods/limits"
+    },
+    {
+      "personality": "Distracted Player",
+      "verdict": "passed_with_limits",
+      "report": {
+        "path": "apps/crafttable/reviews/panel-0.7.0-rerun-2026-12-05/experience/distracted-player.json",
+        "sha256": "1de71e7f311ca911c5676ff9756c036016a5ad97403c0d5e5b7cc80087791eb2"
+      },
+      "scope": "15 registered feature families; see report for actual methods/limits"
+    },
+    {
+      "personality": "Visual Presentation",
+      "verdict": "passed_with_limits",
+      "report": {
+        "path": "apps/crafttable/reviews/panel-0.7.0-rerun-2026-12-05/experience/visual-presentation.json",
+        "sha256": "2b7d44c44aaba099d4b8b7ff4b235049d62454358a09dea5f6f8ce699c34bbbf"
+      },
+      "scope": "15 registered feature families; see report for actual methods/limits"
+    },
+    {
+      "personality": "Campaign Tinkerer",
+      "verdict": "passed_with_limits",
+      "report": {
+        "path": "apps/crafttable/reviews/panel-0.7.0-rerun-2026-12-05/integrity/campaign-tinkerer.json",
+        "sha256": "231bb3a880309ddb055faa66178983034598b6185021d47d9eef692a27ed6995"
+      },
+      "scope": "15 registered feature families; see report for actual methods/limits"
+    },
+    {
+      "personality": "Database Admin",
+      "verdict": "passed_with_limits",
+      "report": {
+        "path": "apps/crafttable/reviews/panel-0.7.0-rerun-2026-12-05/integrity/database-admin.json",
+        "sha256": "63a3a4761de18aaa8b404fb6c27f529d6da9d7f8cc1b5fc9cca8032741063524"
+      },
+      "scope": "15 registered feature families; see report for actual methods/limits"
+    },
+    {
+      "personality": "Exploit Hunter",
+      "verdict": "passed_with_limits",
+      "report": {
+        "path": "apps/crafttable/reviews/panel-0.7.0-rerun-2026-12-05/integrity/exploit-hunter.json",
+        "sha256": "cb0778db8b7d608127d986d3dd4e773c60fec317966535fd7976aea249a3a4e1"
+      },
+      "scope": "15 registered feature families; see report for actual methods/limits"
+    },
+    {
+      "personality": "Quartermaster",
+      "verdict": "passed_with_limits",
+      "report": {
+        "path": "apps/crafttable/reviews/panel-0.7.0-rerun-2026-12-05/integrity/quartermaster.json",
+        "sha256": "942225c125d2033cf60e0af091ff29bb87f4d25e4b7d79fd692d686df726f5d2"
+      },
+      "scope": "15 registered feature families; see report for actual methods/limits"
+    },
+    {
+      "personality": "Kahn’s Suite Architect",
+      "verdict": "passed_with_limits",
+      "report": {
+        "path": "apps/crafttable/reviews/panel-0.7.0-rerun-2026-12-05/integrity/suite-architect.json",
+        "sha256": "b928a1c1eb1d3485f660ea49592c89b8e653e5f6149d0d0e23f17c08f8eae51d"
+      },
+      "scope": "15 registered feature families; see report for actual methods/limits"
+    },
+    {
+      "personality": "BG3 Tabletop Enthusiast",
+      "verdict": "passed_with_limits",
+      "report": {
+        "path": "apps/crafttable/reviews/panel-0.7.0-rerun-2026-12-05/rules/bg3-tabletop-enthusiast.json",
+        "sha256": "4e0691dea2428a96a925e6a41792191a833fb20953b92f54dc2a1e6b94a73ec3"
+      },
+      "scope": "15 registered feature families; see report for actual methods/limits"
+    },
+    {
+      "personality": "DM",
+      "verdict": "passed_with_limits",
+      "report": {
+        "path": "apps/crafttable/reviews/panel-0.7.0-rerun-2026-12-05/rules/dm.json",
+        "sha256": "00a1c3ca8b0ab1b4ecad2b415bc27c2d18f46bd9e79a31452c927bb7fb4b64dc"
+      },
+      "scope": "15 registered feature families; see report for actual methods/limits"
+    },
+    {
+      "personality": "D&D 2024 Purist",
+      "verdict": "passed_with_limits",
+      "report": {
+        "path": "apps/crafttable/reviews/panel-0.7.0-rerun-2026-12-05/rules/dnd2024-purist.json",
+        "sha256": "e1b874fe29e3490c5859f024d83a2e98e2b8f36ccda765e640a1e64194faac9e"
+      },
+      "scope": "15 registered feature families; see report for actual methods/limits"
+    },
+    {
+      "personality": "Player",
+      "verdict": "passed_with_limits",
+      "report": {
+        "path": "apps/crafttable/reviews/panel-0.7.0-rerun-2026-12-05/rules/player.json",
+        "sha256": "673ece2d2e151d6dcc0e03cb1989156240bb2acdf1a074ec72e436c52cdf51ef"
+      },
+      "scope": "15 registered feature families; see report for actual methods/limits"
+    },
+    {
+      "personality": "Rules Lawyer",
+      "verdict": "passed_with_limits",
+      "report": {
+        "path": "apps/crafttable/reviews/panel-0.7.0-rerun-2026-12-05/rules/rules-lawyer.json",
+        "sha256": "15b577bfa419fcf8fa466638a3c0f16e17e03be169c31da9ccf6566fe1369f6c"
+      },
+      "scope": "15 registered feature families; see report for actual methods/limits"
+    },
+    {
+      "personality": "Legacy Converter",
+      "verdict": "passed_with_limits",
+      "report": {
+        "path": "apps/crafttable/reviews/panel-0.7.0-rerun-2026-12-05/rules/legacy-converter.json",
+        "sha256": "4410c831cf8aef5803f973274c7e0b3cf67c041f69e7a4e05d7820fe8e156f20"
+      },
+      "scope": "15 registered feature families; see report for actual methods/limits"
+    },
+    {
+      "personality": "Armory Combat Reviewer",
+      "verdict": "passed_with_limits",
+      "report": {
+        "path": "apps/crafttable/reviews/panel-0.7.0-rerun-2026-12-05/supplemental/armory-combat-reviewer.json",
+        "sha256": "38cde635a17248689d9da15f68e1ce560668383b5d5f3cf16faa1701f235506c"
+      },
+      "scope": "Supplemental named scope; see actual source/isolated/runtime attribution in report"
+    },
+    {
+      "personality": "Database Architect",
+      "verdict": "passed_with_limits",
+      "report": {
+        "path": "apps/crafttable/reviews/panel-0.7.0-rerun-2026-12-05/supplemental/database-architect.json",
+        "sha256": "89f3d516d851a52ee92ebd6cc5ae3c38d32dbcd6e79bc5b389d3f563827b25fe"
+      },
+      "scope": "Supplemental named scope; see actual source/isolated/runtime attribution in report"
+    },
+    {
+      "personality": "DBA Admin",
+      "verdict": "passed_with_limits",
+      "report": {
+        "path": "apps/crafttable/reviews/panel-0.7.0-rerun-2026-12-05/supplemental/database-admin.json",
+        "sha256": "f5e986c1ee7f8c145d94bd70d6bab4c15a682f08276e4304e9e588c306cc1029"
+      },
+      "scope": "Supplemental named scope; see actual source/isolated/runtime attribution in report"
+    },
+    {
+      "personality": "DBA Developer",
+      "verdict": "passed_with_limits",
+      "report": {
+        "path": "apps/crafttable/reviews/panel-0.7.0-rerun-2026-12-05/supplemental/database-developer.json",
+        "sha256": "20b9030fe54d6c0a4bd8a37f6b7277f307ae9dca15327e3c407d6fd7273419a1"
+      },
+      "scope": "Supplemental named scope; see actual source/isolated/runtime attribution in report"
+    },
+    {
+      "personality": "D&D Schema Expert",
+      "verdict": "passed_with_limits",
+      "report": {
+        "path": "apps/crafttable/reviews/panel-0.7.0-rerun-2026-12-05/supplemental/dnd-schema-expert.json",
+        "sha256": "71bc05ae1190c6cb869f4265e4d81e060b0664fa5f29b2cd8a0bcff3429cea15"
+      },
+      "scope": "Supplemental named scope; see actual source/isolated/runtime attribution in report"
+    }
+  ],
+  "checks": [
+    {
+      "name": "Host regression suites",
+      "checked": 21,
+      "passed": true,
+      "evidence": {
+        "path": "outputs/personality-rerun-2026-12-05/unit-release/summary.json",
+        "sha256": "737ca947d2aa7ef70aeeceb73def3da5f856633a606e6fb8fa45435c44957905"
+      }
+    },
+    {
+      "name": "Android regression suites",
+      "checked": 11,
+      "passed": true,
+      "evidence": {
+        "path": "outputs/personality-rerun-2026-12-05/fixed/android/summary.json",
+        "sha256": "e6d116e88a4403c0fe2bcf6c81550efcdb0e567653d77664b62122a253274367"
+      }
+    },
+    {
+      "name": "crafttable native update/recovery checks",
+      "checked": 54,
+      "passed": true,
+      "evidence": {
+        "path": "outputs/personality-rerun-2026-12-05/fixed/portable-native-crafttable-results.json",
+        "sha256": "803b3ba3b94942d9ffe908202f12cf2f2e2dd3edd6e95aeb70b0c3ad606f4e3f"
+      }
+    },
+    {
+      "name": "armory native update/recovery checks",
+      "checked": 54,
+      "passed": true,
+      "evidence": {
+        "path": "outputs/personality-rerun-2026-12-05/fixed/portable-native-armory-results.json",
+        "sha256": "28982894003dfbe66f29b901a89c3453de11c3a777561638026775cccf202edb"
+      }
+    },
+    {
+      "name": "All catalog identities: 144 bidirectional mappings and 3208 safe negatives",
+      "checked": 3352,
+      "passed": true,
+      "evidence": {
+        "path": "outputs/personality-rerun-2026-12-05/fixed/interop/results.json",
+        "sha256": "5f541e77708a85f0ecd4c8e077e01cc51fa13f9f37b67fa61788f5449c825f66"
+      }
+    },
+    {
+      "name": "Android filter/sort/price compositions",
+      "checked": 311,
+      "passed": true,
+      "evidence": {
+        "path": "outputs/personality-rerun-2026-12-05/fixed/filters/results.json",
+        "sha256": "5f4723a41cdb81579acb316adf0cf545252a853da8e2819b9eb23695775238d6"
+      }
+    },
+    {
+      "name": "Actual crafting and return journeys",
+      "checked": 2,
+      "passed": true,
+      "evidence": {
+        "path": "outputs/personality-rerun-2026-12-05/fixed/journeys/results.json",
+        "sha256": "2757a2d27cf7cb9f64735a51d9b757c65af18dbd24b37e447bc92e7c3ddaa9df"
+      }
+    },
+    {
+      "name": "wide visual DOM/rules check",
+      "checked": 3352,
+      "passed": true,
+      "evidence": {
+        "path": "outputs/personality-rerun-2026-12-05/fixed/cards-wide/emulator-5584-visual.json",
+        "sha256": "098c881bc93ae4efb80aaee384c073f2bee4c1aeabdbe07b851b06633a8a94de"
+      }
+    },
+    {
+      "name": "wide bg3 DOM/rules check",
+      "checked": 2192,
+      "passed": true,
+      "evidence": {
+        "path": "outputs/personality-rerun-2026-12-05/fixed/cards-wide/emulator-5584-bg3.json",
+        "sha256": "09cc3161269c95646ab7e23591db9d1591f6b5d27af180f75a9e7e8a28a87607"
+      }
+    },
+    {
+      "name": "wide conversions DOM/rules check",
+      "checked": 186,
+      "passed": true,
+      "evidence": {
+        "path": "outputs/personality-rerun-2026-12-05/fixed/cards-wide/emulator-5584-conversions.json",
+        "sha256": "3aacb448313cae3bce9f1d41e4f24170558069bd69cacfdc05802159dd6df791"
+      }
+    },
+    {
+      "name": "wide bound native screenshots",
+      "checked": 16,
+      "passed": true,
+      "evidence": {
+        "path": "outputs/personality-rerun-2026-12-05/fixed/cards-wide/screenshot-index.json",
+        "sha256": "66382651ded0bd362d9c3a59aedae5a5c2736dc486a0323affd520ca83be6089"
+      }
+    },
+    {
+      "name": "compact visual DOM/rules check",
+      "checked": 3352,
+      "passed": true,
+      "evidence": {
+        "path": "outputs/personality-rerun-2026-12-05/fixed/cards-compact/emulator-5584-visual.json",
+        "sha256": "06e5eae3f52a4c352c08a666f83ac05ce2269ccd4074b9d8aa12c16f380a6727"
+      }
+    },
+    {
+      "name": "compact bg3 DOM/rules check",
+      "checked": 2192,
+      "passed": true,
+      "evidence": {
+        "path": "outputs/personality-rerun-2026-12-05/fixed/cards-compact/emulator-5584-bg3.json",
+        "sha256": "09cc3161269c95646ab7e23591db9d1591f6b5d27af180f75a9e7e8a28a87607"
+      }
+    },
+    {
+      "name": "compact conversions DOM/rules check",
+      "checked": 186,
+      "passed": true,
+      "evidence": {
+        "path": "outputs/personality-rerun-2026-12-05/fixed/cards-compact/emulator-5584-conversions.json",
+        "sha256": "3aacb448313cae3bce9f1d41e4f24170558069bd69cacfdc05802159dd6df791"
+      }
+    },
+    {
+      "name": "compact bound native screenshots",
+      "checked": 16,
+      "passed": true,
+      "evidence": {
+        "path": "outputs/personality-rerun-2026-12-05/fixed/cards-compact/screenshot-index.json",
+        "sha256": "09f95f2a24b2256914de0b99ee147517b87a2c2b254db374f5a83ca4cd2aacfb"
+      }
+    },
+    {
+      "name": "Actual armor cards and native Copy controls",
+      "checked": 7,
+      "passed": true,
+      "evidence": {
+        "path": "outputs/personality-rerun-2026-12-05/fixed/armor-use/results.json",
+        "sha256": "c186032eab80622975b1716161c1b122c47aa046719d510f9ddd618dcec7dc1a"
+      }
+    },
+    {
+      "name": "Actual Plate PDF export including rules and notes",
+      "checked": 1,
+      "passed": true,
+      "evidence": {
+        "path": "outputs/personality-rerun-2026-12-05/fixed/armor-export/results.json",
+        "sha256": "c280aa1d52df99453e7cf5faf8bc1065a2ffc166544dc1827ca7f608a8c46116"
+      }
+    },
+    {
+      "name": "Recorded review validates without local build cache",
+      "checked": 1,
+      "passed": true,
+      "evidence": {
+        "path": "outputs/personality-rerun-2026-12-05/clean-checkout-review-gate.json",
+        "sha256": "c2a939176ec082d541669ef31c9c38c5b61f96faa8d16799b947ebbe03ef24a1"
+      }
+    }
+  ],
+  "findings": [
+    {
+      "id": "RERUN-COMBAT-ARMOR-CONTEXT",
+      "status": "verified_fixed",
+      "resolution": "Armory now reuses the shared armor-use guidance, effective Strength exception and ordinary/specific handling scope. Renderer, seven native cards/Copy, PDF and full viewport scans verify it."
+    },
+    {
+      "id": "DBADEV-QA-PORTABILITY-001",
+      "status": "verified_fixed",
+      "resolution": "Authored51-case generators and cache verifier are tracked; released-input sparse-checkout reproduction and actual108 native checks passed."
+    },
+    {
+      "id": "DBA-DEC05-PUBLISH-001",
+      "status": "verified_fixed",
+      "resolution": "Published certificates now bind current APK/report hashes; historical certificate archived and independently reconciled."
+    },
+    {
+      "id": "DBA-DEC05-PUBLISH-002",
+      "status": "verified_fixed",
+      "resolution": "Metadata preflight rejects malformed/nonobject/mistyped certificates before release changes; nine isolated controls are now a repeatable host suite."
+    }
+  ],
+  "lessons": {
+    "path": "docs/shared-content/regression-lessons.md",
+    "sha256": "f604978d51fc142d5128d48b89db0db3e45e9bc8e4f80d05c90324981fc9de46"
+  },
+  "limitations": [
+    "Headless Android10/API29; physical SM-T290, API23 runtime, TalkBack and iOS remain unverified.",
+    "Source comparisons are scoped in each role. Full3352-record capture and structural reconciliation do not certify every original source page.",
+    "16core reviewers have240feature dispositions; Legacy Converter, Combat andfourdatabase specialists have separate named scopes. Several lenses were grouped within agents, with methods disclosed.",
+    "The current135recipes/144transfer mappings do not make every3352catalog item craftable. Owned/customized armor cannot be flattened into ordinary item transfers.",
+    "The arbitrary research composer is a prototype. Future14-app discovery/character/effect integration and retirement of custom saved requirement names need additional work.",
+    "PDF source tables/status wording retain known presentation limitations; source appraisals outside explicitly modeled variants were not comprehensively repriced.",
+    "Detailed runtime captures are generated locally. Committed reviewer reports bind exact artifacts, and repository fixture scripts document reproducible native execution."
+  ]
+}

@@ -37,3 +37,10 @@ __pycache__/
 !/catalog/supplements/bg3-armor-effects.json
 !/catalog/supplements/diablo-2-base-armor-facts.json
 !/catalog/supplements/diablo-2-unique-armor-facts.json
+
+# Local generated intermediate archives; reviewed baselines are pinned explicitly.
+/builds/releases/archived-apk-*/
+/builds/releases/arms-and-equipment-companion-0.4.386/
+/builds/releases/kahns-crafttable-0.5.0/
+# Downloaded research snapshots, not authored app entry points or review fixtures.
+/research/**/*-source.html

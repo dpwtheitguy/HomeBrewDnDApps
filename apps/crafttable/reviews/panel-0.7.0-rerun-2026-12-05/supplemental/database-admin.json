@@ -1,0 +1,392 @@
+{
+  "personality": "DBA Admin",
+  "review_date": "2026-12-05",
+  "verdict": "passed_with_limits",
+  "database_verdict": "passed_with_limits",
+  "publication_verdict": "passed_actual_publication_recheck",
+  "build_specific": [
+    {
+      "path": "builds/kahns-crafttable-latest-debug.apk",
+      "apk_sha256": "25fcd0354a45319ff62dc75ce455feb2af80df2bed581909f030a2fa0749f0e7",
+      "database_sha256": "a3fd26ced895e9f955cc70663e4ee89d8b4e9509af61dd8bb114cdcc10c13de7",
+      "pack_sha256": "9088570394280fb90d34012ee9a4f881d0b839f81c9b55c6a5739bf0c7f3dc3c",
+      "bootstrap_sha256": "13b5eeac5284a26a12f259a4caff68bb093abe6c0247b95777032cfb5d1a2a9e",
+      "content_version": "1.2e5c08851c276dd162dea004"
+    },
+    {
+      "path": "builds/crafttable-companion-arms-and-equipment-debug.apk",
+      "apk_sha256": "4449cedfee47adfdb452a92a30a692db17d32944c456b9b11862b53cb156d89e",
+      "database_sha256": "a3fd26ced895e9f955cc70663e4ee89d8b4e9509af61dd8bb114cdcc10c13de7",
+      "pack_sha256": "9088570394280fb90d34012ee9a4f881d0b839f81c9b55c6a5739bf0c7f3dc3c",
+      "bootstrap_sha256": "13b5eeac5284a26a12f259a4caff68bb093abe6c0247b95777032cfb5d1a2a9e",
+      "content_version": "1.2e5c08851c276dd162dea004"
+    }
+  ],
+  "method": "New own read-only extraction and five isolated mutations; fresh root-executed native results reconciled separately. No device operation or real publication.",
+  "findings": [
+    {
+      "id": "DBA-DEC05-PUBLISH-001",
+      "personality": "DBA Admin",
+      "status": "resolved_actual_publication_recheck",
+      "severity": "P2",
+      "method": "Fresh direct read/hash comparison of released APK and its adjacent review metadata on2026-12-05. No old verdict copied.",
+      "affected_apk": "builds/crafttable-companion-arms-and-equipment-debug.apk",
+      "affected_sidecar": "builds/crafttable-companion-arms-and-equipment-debug.apk.review.json",
+      "actual_apk_sha256": "4449cedfee47adfdb452a92a30a692db17d32944c456b9b11862b53cb156d89e",
+      "claimed_apk_sha256": "953460b59fb2320cdb9076bee56397fdfea360387f5776583325167989337faa",
+      "claimed_version": "0.4.389/code395",
+      "claimed_scope": "1000-item-focused-interoperability",
+      "stale_open_findings": [
+        "CONTENT-005"
+      ],
+      "observation": "The shipped companion APK is the0.5.0 shared-library release, but its review sidecar still identifies0.4.389/953460 and carries CONTENT-005 from the old focused interoperability review.",
+      "expected": "Each publication must generate metadata for the exact copied APK, shared database and current approval report; preserve the old sidecar separately.",
+      "closure_condition": "Inspect actual newly published sidecars after the fresh full-panel gate and compare APK/content/report hashes, scope and archived previous metadata. Source-code changes or a synthetic publisher test alone do not close this finding.",
+      "lessons": {
+        "onboarding": "Treat publication metadata as a versioned artifact in the release checklist.",
+        "reviewer": "Hash the delivered APK and dereference its exact review sidecar/report rather than trusting latest filenames.",
+        "regression": "Publish twice in an isolated fixture, then verify both actual delivered sidecars after the real gate."
+      },
+      "resolution": "Actual newly published companion and Crafttable certificates bind exact7181/25fc APK hashes, a3fd database, current content version and approved fresh16x15panel report digest. Original953 certificate is archived byte-identically; prior4449APK archived intact. NativeDEX and sharedDB/pack unchanged in7181presentation rebuild. Actual checksums and source publication bytes agree.",
+      "closure_evidence": "outputs/personality-rerun-2026-12-05/admin/final-publication-results.json"
+    },
+    {
+      "id": "DBA-DEC05-PUBLISH-002",
+      "status": "resolved_source_fix_isolated_recheck",
+      "severity": "P2 publication robustness",
+      "method": "Exact current publisher executed in disposable filesystem; real files untouched.",
+      "trigger": "An existing sidecar is malformed JSON.",
+      "observation": "Publication raises a JSON decoder error only after replacing an APK and its checksum, leaving a partially updated release and stale metadata.",
+      "error": "JSONDecodeError: Expecting property name enclosed in double quotes: line 1 column 2 (char 1)",
+      "changed_paths": [
+        "builds/kahns-crafttable-latest-debug.apk",
+        "builds/kahns-crafttable-latest-debug.apk.sha256",
+        "builds/releases/archived-apk-d39387bab45d430d/kahns-crafttable-latest-debug.apk"
+      ],
+      "expected": "Preflight existing metadata before any mutation, or archive malformed bytes by digest and then write the new correctly bound certificate. Do not leave a partially published set.",
+      "onboarding": "Exercise invalid historical metadata as well as a valid stale sidecar.",
+      "reviewer": "Separate corrupt certificate handling from content-data validation; inspect release state after failure.",
+      "regression": "A malformed old sidecar either recovers safely into archived bytes/current metadata or causes a completely unchanged publication.",
+      "recheck_source_sha256": "e4450cad891f5f700308afd82a5276b4c9b2fa9b50509ea4ed7894ea247c2b4d",
+      "recheck_cases": [
+        "DBA-DEC05-PUB05",
+        "DBA-DEC05-PUB06",
+        "DBA-DEC05-PUB07",
+        "DBA-DEC05-PUB08",
+        "DBA-DEC05-PUB09"
+      ],
+      "resolution": "All existing metadata is parsed and structurally checked before the first release mutation. Five invalid historical shapes now reject while preserving every release byte. Positive normal/archive/re-report controls still pass."
+    }
+  ],
+  "fresh_cases": [
+    {
+      "id": "DBA-DEC05-DB01",
+      "kind": "positive",
+      "result": "passed",
+      "reason": "Both delivered APKs share exact verified database/pack/bootstrap; current semantic validator accepts baseline.",
+      "counts": {
+        "items": 3352,
+        "crafting_items": 156,
+        "mappings": 144,
+        "recipes": 135,
+        "processes": 135,
+        "shops": 11,
+        "merchants": 12,
+        "documents": 72,
+        "variants": 6,
+        "offline_cards": 149,
+        "unresolved_entity_refs": 0
+      }
+    },
+    {
+      "id": "DBA-DEC05-DB02",
+      "kind": "positive",
+      "result": "passed",
+      "reason": "All72 document digests/declared entries and both runtime aliases agree;144mappings unique;3352 canonical item identities, source-varies modes, six typed variants and private-state exclusion verified.",
+      "source_varies_ids": [
+        "open5e-srd-2024:srd-2024_horn-of-valhalla",
+        "open5e-srd-2024:srd-2024_ioun-stone",
+        "open5e-srd-2024:srd-2024_potions-of-healing",
+        "open5e-srd-2024:srd-2024_spell-scroll"
+      ]
+    },
+    {
+      "id": "DBA-DEC05-NEG01",
+      "kind": "negative",
+      "result": "passed",
+      "reason": "Runtime-only valid unit text diverges from normalized Rogues item",
+      "rejection": "Crafting item definitions differs from canonical content",
+      "baseline_preserved": true
+    },
+    {
+      "id": "DBA-DEC05-NEG02",
+      "kind": "negative",
+      "result": "passed",
+      "reason": "Prepared price contains a text suffix rather than INTEGERcopper",
+      "rejection": "bg3-wiki:12864 universal guide price index differs from canonical content",
+      "baseline_preserved": true
+    },
+    {
+      "id": "DBA-DEC05-NEG03",
+      "kind": "negative",
+      "result": "passed",
+      "reason": "One original source-varies family loses its rarity filter index",
+      "rejection": "open5e-srd-2024:srd-2024_ioun-stone effective rarity filter index differs from canonical content",
+      "baseline_preserved": true
+    },
+    {
+      "id": "DBA-DEC05-NEG04",
+      "kind": "negative",
+      "result": "passed",
+      "reason": "Typed source-backed variant profile changed independently",
+      "rejection": "open5e-srd-2024:srd-2024_potion-of-giant-strength:variant:storm variant profile differs from canonical content",
+      "baseline_preserved": true
+    },
+    {
+      "id": "DBA-DEC05-NEG05",
+      "kind": "negative",
+      "result": "passed",
+      "reason": "Normalized recipe component references a missing local item",
+      "rejection": "Shared database foreign keys failed: [('content_recipe_components', 213, 'content_crafting_items', 0)]",
+      "baseline_preserved": true
+    },
+    {
+      "id": "DBA-DEC05-NATIVE01",
+      "kind": "root-executed Android evidence independently reconciled",
+      "result": "passed",
+      "reason": "Fresh108 actual native checks and all51fixture names/expectations/private-preservation fields match current baseline, without reusing old result paths.",
+      "runs": [
+        {
+          "target": "Crafttable",
+          "passed": 54,
+          "failed": 0,
+          "fixture_names_reconciled": 51,
+          "result_path": "outputs/personality-rerun-2026-12-05/native-crafttable-results.json",
+          "result_sha256": "189bef3f0d18353db21bcf93141b9cb7ea3f6fa976096a1404bfe94ea885b39a"
+        },
+        {
+          "target": "Armory",
+          "passed": 54,
+          "failed": 0,
+          "fixture_names_reconciled": 51,
+          "result_path": "outputs/personality-rerun-2026-12-05/native-armory-results.json",
+          "result_sha256": "189bef3f0d18353db21bcf93141b9cb7ea3f6fa976096a1404bfe94ea885b39a"
+        }
+      ]
+    },
+    {
+      "id": "DBA-DEC05-PUB01",
+      "passed": true,
+      "method": "Exact publisher code, isolated filesystem, approval gate stub explicitly QA-only",
+      "control": "Both actual copied APK hashes, library versions, report digest, old sidecar archives, checksum files and unrelated frozen-beta checksum preserved."
+    },
+    {
+      "id": "DBA-DEC05-PUB02",
+      "passed": true,
+      "control": "Same APK republished under another report updates both report bindings rather than retaining stale certification."
+    },
+    {
+      "id": "DBA-DEC05-PUB03",
+      "passed": true,
+      "control": "Mismatched source library rejects before changing any published file, metadata or checksum.",
+      "error": "ValueError: outputs/arms-and-equipment-guide-debug.apk: shared library differs from release master"
+    },
+    {
+      "id": "DBA-DEC05-PUB04",
+      "passed": true,
+      "control": "Approval rejection prevents all publication mutations.",
+      "error": "ValueError: Deliberate QA gate rejection"
+    },
+    {
+      "id": "DBA-DEC05-PUB05",
+      "passed": true,
+      "control": "Malformed or structurally invalid historical certificate rejects before any published bytes change.",
+      "input": "{malformed QA old sidecar",
+      "error": "ValueError: Invalid existing review metadata; release unchanged: /tmp/kahns-dec5-broken-cert-gqu08kkl/builds/kahns-crafttable-latest-debug.apk.review.json",
+      "publication_preserved": true
+    },
+    {
+      "id": "DBA-DEC05-PUB06",
+      "passed": true,
+      "control": "Malformed or structurally invalid historical certificate rejects before any published bytes change.",
+      "input": "[]",
+      "error": "ValueError: Invalid existing review metadata; release unchanged: /tmp/kahns-dec5-broken-cert-bikxi06s/builds/kahns-crafttable-latest-debug.apk.review.json",
+      "publication_preserved": true
+    },
+    {
+      "id": "DBA-DEC05-PUB07",
+      "passed": true,
+      "control": "Malformed or structurally invalid historical certificate rejects before any published bytes change.",
+      "input": "null",
+      "error": "ValueError: Invalid existing review metadata; release unchanged: /tmp/kahns-dec5-broken-cert-wd8uj1y9/builds/kahns-crafttable-latest-debug.apk.review.json",
+      "publication_preserved": true
+    },
+    {
+      "id": "DBA-DEC05-PUB08",
+      "passed": true,
+      "control": "Malformed or structurally invalid historical certificate rejects before any published bytes change.",
+      "input": "{\"apk_sha256\":null}",
+      "error": "ValueError: Invalid existing review metadata; release unchanged: /tmp/kahns-dec5-broken-cert-tq1wyxzi/builds/kahns-crafttable-latest-debug.apk.review.json",
+      "publication_preserved": true
+    },
+    {
+      "id": "DBA-DEC05-PUB09",
+      "passed": true,
+      "control": "Malformed or structurally invalid historical certificate rejects before any published bytes change.",
+      "input": "{\"apk_sha256\":123}",
+      "error": "ValueError: Invalid existing review metadata; release unchanged: /tmp/kahns-dec5-broken-cert-fsh7s6ic/builds/kahns-crafttable-latest-debug.apk.review.json",
+      "publication_preserved": true
+    }
+  ],
+  "summary": {
+    "fresh_own_database_checks_passed": 8,
+    "fresh_own_database_mutations_rejected": 5,
+    "fresh_isolated_publisher_checks_passed": 9,
+    "actual_root_executed_native_checks_independently_reconciled": 108,
+    "native_checks_failed": 0,
+    "source_artifacts_preserved": true,
+    "final_publication_checks_passed": 5,
+    "fresh_portable_native_checks_reconciled": 108,
+    "panel_gate_rechecked": {
+      "personalities": 16,
+      "features": 15,
+      "dispositions": 240,
+      "verdict": "approved"
+    }
+  },
+  "evidence": [
+    {
+      "path": "outputs/personality-rerun-2026-12-05/admin/fresh_database_probe.py",
+      "sha256": "df6760bf5544c4e3bb086f2ee11ba81e2080dd8c0065985a4d84f3fb79a0f7f9"
+    },
+    {
+      "path": "outputs/personality-rerun-2026-12-05/admin/fresh-database-results.json",
+      "sha256": "fe535672e1f62656d9f3caa3ea48581ffafcbcf308081d6ac556db47f6177f47"
+    },
+    {
+      "path": "outputs/personality-rerun-2026-12-05/admin/publisher_probe.py",
+      "sha256": "8a66c1c1533ca775d956c0264e28a7152aaafb531ebc5c8cc9b3b7f8fffc1cb5"
+    },
+    {
+      "path": "outputs/personality-rerun-2026-12-05/admin/publisher-probe-initial-results.json",
+      "sha256": "a3fc5b1779b1596fea868e70686c0b0275b716c7dc4f933f50dc6e2549723f9f"
+    },
+    {
+      "path": "outputs/personality-rerun-2026-12-05/admin/publisher-probe-results.json",
+      "sha256": "7b368fa8aa96bf4793b9ffecc1ac076bee23509f0c11ff88ceea6a0b8e28ad6f"
+    },
+    {
+      "path": "outputs/personality-rerun-2026-12-05/admin/initial-finding.json",
+      "sha256": "3f84174a0d207b882d52b9be5763c65c949542d9c8d5afaa17fce2a09af845e0"
+    },
+    {
+      "path": "outputs/personality-rerun-2026-12-05/admin/stale-sidecar-original.json",
+      "sha256": "412e7d38d630957b650cf847f912e7bf4e84f01cc5106a6c0fdb8188a6f36e73"
+    },
+    {
+      "path": "outputs/personality-rerun-2026-12-05/admin/final_publication_probe.py",
+      "sha256": "9f10e95d72ed457e00fd72bc764b673c66185297d3479834ef1b7bf3c45f265c"
+    },
+    {
+      "path": "outputs/personality-rerun-2026-12-05/admin/final-publication-results.json",
+      "sha256": "2ab1956a9e84e7af0567675c49d2c7467fecacaf3d234ae5cf53095d9be68a2b"
+    },
+    {
+      "path": "outputs/personality-rerun-2026-12-05/admin/initial-supplemental-database-admin.json",
+      "sha256": "8ff0fe4d49be7ca0ed88e4e431afde0be75530764b16495bb3016b2419609c06"
+    }
+  ],
+  "lessons": {
+    "onboarding": [
+      "Package manifests, prepared indexes and raw source data are independent representations; validate their exact relationships, retaining source fields.",
+      "Release certificates must be bound to actual APK, shared database, library version and current reviewer report on every publication.",
+      "Preflight historical metadata before any file mutation; malformed JSON and wrong JSON types are distinct cases."
+    ],
+    "agents": [
+      "DBA Admin must inspect delivered artifacts and metadata, then run new positive and adversarial probes rather than copying previous verdicts.",
+      "Separate own isolated execution from another operator's actual Android evidence and reconcile baseline, fixture names, outcomes and preserved state.",
+      "A source fix and temporary-root success do not close a stale certificate in the actual published directory."
+    ],
+    "scripts": [
+      "Keep byte equality across both packaged databases/packs and all72 declared document digests.",
+      "Regress runtime-only unit drift, noninteger prepared prices, source-varies filter disappearance, variant profile drift and FK orphans.",
+      "Publisher regression must test normal archive/report refresh, gate/library rejection, malformed JSON, nonobject JSON and nonstring apk_sha256; assert every published byte unchanged on rejection."
+    ]
+  },
+  "scope_limits": [
+    "These probes test database/contract consistency, not fresh sourcebook reconciliation of every item.",
+    "No physical tablet, API23runtime, TalkBack or iOS execution by this reviewer.",
+    "No fresh sourcebook reconciliation of all3352items; this role checks storage, projections, update integrity and publication contracts.",
+    "No device or emulator operation by this reviewer. The108 native checks were freshly run by root and independently reconciled here.",
+    "Isolated publisher tests stub only the approval checker inside disposable roots; they are neither full-panel approval nor actual publication.",
+    "SQLite and semantic validation do not prove arbitrary future rules or private save migration compatibility.",
+    "Initial4449build observations remain preserved; targeted7181recheck verifies unchanged nativeDEX/shared data and actual publication bindings. Presentation correctness is evaluated by other reviewers."
+  ],
+  "follow_up": "No open DBA finding. Future publications must rerun exact-APK/database/report binding, metadata preflight and rejection-preservation checks. Physical/API23/TalkBack/iOS and fresh sourcebook correctness remain outside this review.",
+  "final_build_specific": {
+    "crafttable_apk_sha256": "25fcd0354a45319ff62dc75ce455feb2af80df2bed581909f030a2fa0749f0e7",
+    "armory_apk_sha256": "7181b506d8ddaa0ec2183c5948e31b5bb77f59f63ca8a6c042c8eeec3a0e4399",
+    "database_sha256": "a3fd26ced895e9f955cc70663e4ee89d8b4e9509af61dd8bb114cdcc10c13de7",
+    "content_version": "1.2e5c08851c276dd162dea004"
+  },
+  "final_publication_recheck": {
+    "date": "2026-12-05",
+    "method": "Independent direct reads/hashes of actual publication and archives; no device or release mutation. Native execution attributed to root.",
+    "checks": [
+      {
+        "id": "DBA-DEC05-FINAL-kahns-crafttable-latest-debug.apk",
+        "passed": true,
+        "apk_sha256": "25fcd0354a45319ff62dc75ce455feb2af80df2bed581909f030a2fa0749f0e7",
+        "report_sha256": "1068fba411535ab564a866af224b7235a37f7a9ef8833b55cf78b1c5e8e5c90c",
+        "database_sha256": "a3fd26ced895e9f955cc70663e4ee89d8b4e9509af61dd8bb114cdcc10c13de7",
+        "control": "Actual published certificate, approved report, shared content, checksums and source master bind exact delivered APK."
+      },
+      {
+        "id": "DBA-DEC05-FINAL-crafttable-companion-arms-and-equipment-debug.apk",
+        "passed": true,
+        "apk_sha256": "7181b506d8ddaa0ec2183c5948e31b5bb77f59f63ca8a6c042c8eeec3a0e4399",
+        "report_sha256": "1068fba411535ab564a866af224b7235a37f7a9ef8833b55cf78b1c5e8e5c90c",
+        "database_sha256": "a3fd26ced895e9f955cc70663e4ee89d8b4e9509af61dd8bb114cdcc10c13de7",
+        "control": "Actual published certificate, approved report, shared content, checksums and source master bind exact delivered APK."
+      },
+      {
+        "id": "DBA-DEC05-FINAL-ARCHIVE",
+        "passed": true,
+        "control": "Original953 certificate bytes preserved; prior4449 APK exact archive;7181 all native DEX entries and shared library unchanged.",
+        "dex_sha256": {
+          "classes.dex": "7d73bdf30f3aad43e1a8add59457ac5a7db80760025cae2bd60bf2c0b6c4f7f3"
+        }
+      },
+      {
+        "id": "DBA-DEC05-FINAL-CONTENT",
+        "passed": true,
+        "control": "Separately distributed content pack/manifest and adjacent/global checksums agree."
+      },
+      {
+        "id": "DBA-DEC05-FINAL-NATIVE",
+        "passed": true,
+        "control": "Fresh portable root-executed native108 checks reference same shipped baseline and report personal-state preservation.",
+        "runs": [
+          {
+            "target": "crafttable",
+            "path": "outputs/personality-rerun-2026-12-05/fixed/portable-native-crafttable-results.json",
+            "sha256": "803b3ba3b94942d9ffe908202f12cf2f2e2dd3edd6e95aeb70b0c3ad606f4e3f",
+            "passed": 54,
+            "failed": 0
+          },
+          {
+            "target": "armory",
+            "path": "outputs/personality-rerun-2026-12-05/fixed/portable-native-armory-results.json",
+            "sha256": "28982894003dfbe66f29b901a89c3453de11c3a777561638026775cccf202edb",
+            "passed": 54,
+            "failed": 0
+          }
+        ]
+      }
+    ],
+    "passed": 5,
+    "failed": 0,
+    "publication_finding": "DBA-DEC05-PUBLISH-001 closed after actual publication inspection",
+    "scope": "Feature acceptance/shared interoperability with reviewer report limits; not a new complete sourcebook audit."
+  }
+}

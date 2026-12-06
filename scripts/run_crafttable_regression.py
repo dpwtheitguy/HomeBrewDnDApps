@@ -13,15 +13,17 @@ parser.add_argument('--suite',choices=['unit','android'],default='unit')
 parser.add_argument('--output',type=Path,required=True)
 args=parser.parse_args();out=args.output.resolve();out.mkdir(parents=True,exist_ok=True)
 node=shutil.which('node') or str(Path('/home/admin/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/bin/node'))
-python_tests=['content','bg3_expansion','merchant','plus_one','special_gear','armor_modification_content','inline_cards','personality_gate','shared_item_clarifications']
+python_tests=['content','bg3_expansion','merchant','plus_one','special_gear','armor_modification_content','inline_cards','personality_gate','shared_item_clarifications','publisher_regression']
 node_tests=['engine','plus_one_engine','special_gear_engine','equipment_instances','shared_item_clarifications']
 android_tests=['v2_android_acceptance','exchange_recovery','armor_customization_android','special_gear_android','panel_regressions_android','regional_android','legacy_upgrade_android','plus_one_android','bg3_batch_android','presentation_android','usability_031_android']
 if args.suite=='unit':
  jobs=[(name,[sys.executable,f'apps/crafttable/tests/{name}.test.py']) for name in python_tests]
  jobs += [(name,[node,f'apps/crafttable/tests/{name}.test.js']) for name in node_tests]
  jobs += [('shared-content-quotes',[node,'apps/arms-and-equipment/tests/shared_content_quotes.test.js'])]
+ jobs += [('armor-use-context',[node,'apps/arms-and-equipment/tests/armor_use_context.test.js'])]
  jobs += [('armory-exchange-burst',[node,'apps/arms-and-equipment/tests/workshop_exchange_burst.test.js'])]
  jobs += [('shared-content-database',[sys.executable,'-m','unittest','discover','-s','tests','-p','test_shared_content*.py'])]
+ jobs += [('native-fixture-preflight',[sys.executable,'-m','unittest','discover','-s','apps/content-tests/tests','-p','test_*.py'])]
  jobs += [('research-prototype',[sys.executable,'-m','unittest','discover','-s','tests','-p','test_crafting_blueprint_research.py'])]
 else:
  subprocess.run(['adb','-s','emulator-5584','get-state'],check=True,capture_output=True)

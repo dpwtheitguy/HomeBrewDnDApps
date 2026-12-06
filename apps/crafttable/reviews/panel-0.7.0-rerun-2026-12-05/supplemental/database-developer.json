@@ -1,0 +1,220 @@
+{
+  "personality": "DBA Developer",
+  "review_date": "2026-12-05",
+  "verdict": "passed_with_limits",
+  "fresh_review": true,
+  "summary": "Closed the fresh QA portability defect with tracked fixture generators, release-input-only reproduction, strict preflight, 11 new adversarial tests, and 108 actual native checks against final app candidates. Current source independently recompiles to byte-identical native DEX for both apps.",
+  "scope": "Shared content update/deployment reproducibility and native source/package parity. Developer changes limited to apps/content-tests plus this report and isolated ignored evidence; no product/shared native changes or emulator operations by this reviewer.",
+  "artifacts": {
+    "armory": {
+      "path": "outputs/arms-and-equipment-guide-debug.apk",
+      "sha256": "7181b506d8ddaa0ec2183c5948e31b5bb77f59f63ca8a6c042c8eeec3a0e4399"
+    },
+    "crafttable": {
+      "path": "builds/kahns-crafttable-latest-debug.apk",
+      "sha256": "25fcd0354a45319ff62dc75ce455feb2af80df2bed581909f030a2fa0749f0e7"
+    },
+    "content_pack": {
+      "path": "builds/kahns-content-latest.zip",
+      "sha256": "9088570394280fb90d34012ee9a4f881d0b839f81c9b55c6a5739bf0c7f3dc3c"
+    }
+  },
+  "content_version": "1.2e5c08851c276dd162dea004",
+  "database_sha256": "a3fd26ced895e9f955cc70663e4ee89d8b4e9509af61dd8bb114cdcc10c13de7",
+  "findings": [
+    {
+      "id": "DBADEV-QA-PORTABILITY-001",
+      "severity": "P1",
+      "status": "verified_fixed",
+      "before": "The QA APK build copied 51 fixture ZIPs from ignored dated outputs, whose four generators were also untracked. A fresh checkout could not reproduce the 108 native checks.",
+      "fix": "Ported authored generators into apps/content-tests/fixtures; generate.py consumes released pack/APK only and supports outside-workspace caches. build.sh accepts KAHNS_QA_FIXTURE_DIR, fails with an actionable generation command, verifies a fixed exact scenario/name/file/hash/disposition contract, and stages only referenced fixtures. README documents generation, signing, target rebuilding and instrumentation.",
+      "verification": "Sparse clean-checkout simulation with only authored QA source, four tracked helper modules and the two released inputs produced all 51 cases and passed full positive semantics. Eleven fresh adversarial preflight tests passed. Root executed both resulting QA APKs: all 108 native checks passed with private state preserved.",
+      "initial_evidence": "outputs/personality-rerun-2026-12-05/developer/initial-finding.json"
+    }
+  ],
+  "fresh_checks": [
+    {
+      "name": "Portable generation and positive controls",
+      "result": "pass",
+      "details": "51 unique authored scenarios, 49 reject and 2 accept; both positive databases pass full canonical semantic validation, not just metadata/checksum checks."
+    },
+    {
+      "name": "Clean checkout input isolation",
+      "result": "pass",
+      "details": "No dated outputs/PDFs/source extracts/old caches/test-module imports available; explicit generated cache outside checkout; released-content bundle materialized byte-exactly."
+    },
+    {
+      "name": "Adversarial QA preflight",
+      "result": "pass",
+      "details": "11 tests cover incomplete/duplicate suites, swapped dispositions and filenames, missing/tampered archives, unsafe paths, mixed baseline, non-QA index, and missing-cache diagnostic."
+    },
+    {
+      "name": "Actual native execution reconciliation",
+      "result": "pass",
+      "details": {
+        "method": "Independent exact-set/disposition reconciliation of newly generated portable 51-case index against both root-executed native result files; all rejection error/pointer/private preservation and accepted-control private preservation asserted. No native execution by this reviewer.",
+        "passed": true,
+        "total_passed": 108,
+        "results": [
+          {
+            "app": "crafttable",
+            "passed": 54,
+            "failed": 0,
+            "unique_fixture_cases": 51,
+            "rejected_malformed_or_incompatible": 49,
+            "accepted_valid_controls": 2,
+            "operations_passed": 3,
+            "baseline_database_sha256": "a3fd26ced895e9f955cc70663e4ee89d8b4e9509af61dd8bb114cdcc10c13de7",
+            "personal_state_preserved": true,
+            "qa_apk_sha256": "323679a7ec143e354eed542c36e66324ddba6f0817de3d31d9697682679e37fc",
+            "evidence": "outputs/personality-rerun-2026-12-05/fixed/portable-native-crafttable-results.json",
+            "evidence_sha256": "803b3ba3b94942d9ffe908202f12cf2f2e2dd3edd6e95aeb70b0c3ad606f4e3f"
+          },
+          {
+            "app": "armory",
+            "passed": 54,
+            "failed": 0,
+            "unique_fixture_cases": 51,
+            "rejected_malformed_or_incompatible": 49,
+            "accepted_valid_controls": 2,
+            "operations_passed": 3,
+            "baseline_database_sha256": "a3fd26ced895e9f955cc70663e4ee89d8b4e9509af61dd8bb114cdcc10c13de7",
+            "personal_state_preserved": true,
+            "qa_apk_sha256": "712767b695ffeaf773c9037185e7b23be702c4e83764482b7cb0e0f905c12417",
+            "evidence": "outputs/personality-rerun-2026-12-05/fixed/portable-native-armory-results.json",
+            "evidence_sha256": "28982894003dfbe66f29b901a89c3453de11c3a777561638026775cccf202edb"
+          }
+        ],
+        "operations": [
+          "atomic-pointer-write-failure",
+          "damaged-active-recovery",
+          "read-lease-and-signed-peer-sync"
+        ]
+      }
+    },
+    {
+      "name": "Instrumentation tests production classes",
+      "result": "pass",
+      "details": "Both QA APKs contain only the QAInstrumentation defined DEX class and exactly the indexed 51 ZIPs. Production repository/validator implementations resolve from target apps."
+    },
+    {
+      "name": "Fresh final source/native parity",
+      "result": "pass",
+      "details": "New Java 8 compile and D8 min-API23 conversion independently match final Armory7181 and CF25fc DEX bytes. Both package the same released shared content pack."
+    },
+    {
+      "name": "Chunked document Unicode boundary review",
+      "result": "pass_with_limit",
+      "details": "Current unchanged native source uses SQLite codepoint lengths and constant chunk offsets plus UTF8 digest verification. Fresh isolated SQLite experiments including 2,310,006-byte mixed Unicode text reconstructed exact hashes; host experiment is not Android CursorWindow proof."
+    }
+  ],
+  "onboarding_and_qa_lessons": [
+    "Commit authored adversarial generators alongside the tested code; ignored historical artifacts are evidence, never prerequisites.",
+    "Bind every fixture to released input hashes and a fixed scenario/file/disposition contract; reject silent case loss or expectation swaps.",
+    "Validate positive controls with full canonical semantics so a no-op or malformed success case cannot inflate acceptance.",
+    "Record exact instrumentation APK hashes and prove tests invoke target native implementations rather than bundled copies.",
+    "Keep generation/preflight success distinct from actual native rejection, recovery, concurrency and private-state preservation evidence.",
+    "Document the matching signing certificate requirement and provide fresh-clone target rebuild instructions."
+  ],
+  "reproduction_document": "apps/content-tests/README.md",
+  "limits": [
+    "Native runs were executed by root on its QA emulator; this reviewer independently reconciled exact case sets and evidence, without operating devices.",
+    "Clean-checkout test is an isolated sparse source-copy simulation, not a literal network git clone; its inputs and helper allowlist are recorded.",
+    "No new physical SM-T290, Android API23 runtime, TalkBack or iOS execution is claimed.",
+    "SDK/JDK and one matching local signing key remain external prerequisites. Fresh clone users without the original target signing key must rebuild both targets and QA with the same local key.",
+    "Unicode experiment is host SQLite plus source inspection, not standalone Android CursorWindow execution."
+  ],
+  "source_files": [
+    {
+      "path": "apps/content-tests/README.md",
+      "sha256": "e9d23e1540b41d104dfd2ab4a9b98249144d763d6f0952ac4945967330344dab"
+    },
+    {
+      "path": "apps/content-tests/build.sh",
+      "sha256": "f7cace332fcc85d63113154fbdae35ad2d99da7e6ccddf782c5f62490fe95fa0"
+    },
+    {
+      "path": "apps/content-tests/fixtures/generate.py",
+      "sha256": "8806202920183ffa07de6609f71634ff8566020913b3ce873876eed9635ee779"
+    },
+    {
+      "path": "apps/content-tests/fixtures/generate_native_fixtures.py",
+      "sha256": "7bab3f9188a01b5c741fc10d2244a51d3f7dc68418ca6fffa159c7dcec280f1e"
+    },
+    {
+      "path": "apps/content-tests/fixtures/make_profile_fixtures.py",
+      "sha256": "8d596a2140f8c3c85b8efea09e6aa146acd9a65cfeee13b87e755420f585a7f7"
+    },
+    {
+      "path": "apps/content-tests/fixtures/make_update_fixtures.py",
+      "sha256": "0b9fbaf3b62a0a5b7138dd0394e6f4c7b785ba7a27954e3cef285c12b74a65da"
+    },
+    {
+      "path": "apps/content-tests/fixtures/verify.py",
+      "sha256": "a5e2bb9827e5a70bdc82e721cc4a9a8a81e00429068605df32a9fb9fcd0b162f"
+    },
+    {
+      "path": "apps/content-tests/tests/test_fixture_preflight.py",
+      "sha256": "068edaca7a3f79b6c665c53015fb1adfc083176a13d0965598fb5acbfa60db89"
+    }
+  ],
+  "evidence": [
+    {
+      "path": "outputs/personality-rerun-2026-12-05/developer/initial-finding.json",
+      "sha256": "c1652b1f7ba605304651bc7b530d8393e758c29e07a24a1b68a427acb29b1c25"
+    },
+    {
+      "path": "outputs/personality-rerun-2026-12-05/developer/fixture-verification.json",
+      "sha256": "7d1f6480f29528a149de8ea7cda5ca90cc538cea24d0b96a1c3226dd26184bcd"
+    },
+    {
+      "path": "outputs/personality-rerun-2026-12-05/developer/clean-checkout-results.json",
+      "sha256": "288f8d12915b7a7ecdd9c350264dfee5f2e5de7ca8fc189b90298efcd9964137"
+    },
+    {
+      "path": "outputs/personality-rerun-2026-12-05/developer/clean-checkout-verification.json",
+      "sha256": "7d1f6480f29528a149de8ea7cda5ca90cc538cea24d0b96a1c3226dd26184bcd"
+    },
+    {
+      "path": "outputs/personality-rerun-2026-12-05/developer/qa-apk-audit.json",
+      "sha256": "2c9b093b00d33c2a23688d85ab0946a0b2afeffa2bdd228174b44f46cfb2d105"
+    },
+    {
+      "path": "outputs/personality-rerun-2026-12-05/developer/native-scope-parity.json",
+      "sha256": "0189bceafcff582389b066243aebdb36626fc536f2726f84c8ae2a52aa85e262"
+    },
+    {
+      "path": "outputs/personality-rerun-2026-12-05/developer/fresh-native-dex-parity.json",
+      "sha256": "ff1710ee59b9a1ac268a70eb0bf829509540529d982c8d6ef89b9329de5e76ad"
+    },
+    {
+      "path": "outputs/personality-rerun-2026-12-05/developer/unicode-chunk-experiment.json",
+      "sha256": "c6bead619de280eeb25767ff3b9885ae2cc8c9cd45d87aa08992ce1de02a9765"
+    },
+    {
+      "path": "outputs/personality-rerun-2026-12-05/developer/portable-native-reconciliation.json",
+      "sha256": "f979b5e53c5984466e172690f6604222559bacb09fdd65fcfdf16c1820ad323f"
+    },
+    {
+      "path": "outputs/personality-rerun-2026-12-05/developer/preflight-tests.log",
+      "sha256": "6e2c2e2d0c5d4f2445feb5005937a4d47635379f8adf4113de6f692d171b2766"
+    },
+    {
+      "path": "outputs/personality-rerun-2026-12-05/developer/clean-checkout-generation.log",
+      "sha256": "f39c421c18425a9d1e88695b4acecccadaa5140bc46be491fb375b5d8a586e7a"
+    },
+    {
+      "path": "outputs/personality-rerun-2026-12-05/developer/generation.log",
+      "sha256": "ed810b309cb29ae5b2a3502496d556c0e6ed91820ac0828a547cc0ac54ee15ba"
+    },
+    {
+      "path": "outputs/personality-rerun-2026-12-05/developer/build-crafttable.log",
+      "sha256": "0125c04654793be97042137844423b955490b7491ccc92688f0cad6136e528c5"
+    },
+    {
+      "path": "outputs/personality-rerun-2026-12-05/developer/build-armory.log",
+      "sha256": "7b666612d9f3fc37ea5d3944af2f9bd6366e2659d1a5d1d759b6d80ba0a3957a"
+    }
+  ],
+  "source_freeze": "No further source changes planned by this reviewer after this report."
+}

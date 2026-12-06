@@ -21,3 +21,11 @@ Use explicit disposable emulator serials. Separate native bulk bridge checks fro
 ## Deliberate boundaries
 
 Future custom packs must not retire arbitrary saved campaign requirement vocabulary without a state migration. Current shipped requirements use the engine's retained standard vocabulary; arbitrary requirement retirement is unsupported. Add a two-generation saved-requirements fixture before supporting it. Character classes, spells and detailed effect/action/resource schemas have explicit extension seams, not a claim that those future features already exist. API 23, physical tablets, TalkBack and iOS require separate runtime validation.
+
+## Fresh full-panel lessons, 2026-12-05
+
+Numeric armor statistics alone are not a playable card. In both consuming apps, verify the consequence below the effective Strength threshold, the no-penalty boundary at that score, body-armor training penalties and shield-specific training benefits. Reuse the same source-backed guidance rather than maintaining separate prose. Respect Mithral's removed Strength requirement, and label ordinary rules so item-specific abilities such as Animated Shield's hands-free use remain operative. Check Copy/PDF closures as well as the visible card. `armor_use_context.test.js` exercises the actual renderer with packaged source records and shared cards.
+
+A release certificate must identify the APK beside it. Archive replaced certificates with their historical APK, regenerate certificates from current gated reports, and parse/type-check all prior metadata before replacing any release file. Malformed JSON, nonobject documents and mistyped hash fields must fail without partial publication. Retain rejected-publication tests alongside successful copy/archive and wrong-pack controls.
+
+QA that depends on ignored local fixtures cannot be reproduced from Git. Keep authored mutation generators in the repository, accept explicit released APK/pack inputs and output directories, and generate large databases/ZIPs only in ignored output folders. Rebuild target and instrumentation APKs with the same signing identity when using a fresh checkout.

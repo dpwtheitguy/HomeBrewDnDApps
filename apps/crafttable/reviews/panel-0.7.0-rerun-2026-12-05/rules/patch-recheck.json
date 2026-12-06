@@ -1,0 +1,99 @@
+{
+  "apk_sha256": "25fcd0354a45319ff62dc75ce455feb2af80df2bed581909f030a2fa0749f0e7",
+  "companion_apk_sha256": "7181b506d8ddaa0ec2183c5948e31b5bb77f59f63ca8a6c042c8eeec3a0e4399",
+  "shared_database_sha256": "a3fd26ced895e9f955cc70663e4ee89d8b4e9509af61dd8bb114cdcc10c13de7",
+  "content_sha256": "577d28e99c8fded5aa6514489ee13a97c576c8497d3c321f855f0e62c7c7967c",
+  "shared_content_version": "1.2e5c08851c276dd162dea004",
+  "final_approval_date": "2026-12-05",
+  "per_lens_verdicts": {
+    "BG3 Tabletop Enthusiast": {
+      "verdict": "passed_with_limits",
+      "initial_report": "outputs/personality-rerun-2026-12-05/general/initial-reports/rules/bg3-tabletop-enthusiast.json",
+      "final_report": "bg3-tabletop-enthusiast.json",
+      "scope": "Checks extraction chains, wildcard ingredient cards and BG3 output identity while preserving explicit nativeBG3 versus tabletop rules. All15 feature families have explicit current dispositions.",
+      "open_actionable_findings": []
+    },
+    "DM": {
+      "verdict": "passed_with_limits",
+      "initial_report": "outputs/personality-rerun-2026-12-05/general/initial-reports/rules/dm.json",
+      "final_report": "dm.json",
+      "scope": "Can distinguish a source rule from a guide estimate, find material/tool/time limits, and adjudicate STR14 versus15 or untrained armor without looking elsewhere. All15 feature families have explicit current dispositions.",
+      "open_actionable_findings": []
+    },
+    "D&D 2024 Purist": {
+      "verdict": "passed_with_limits",
+      "initial_report": "outputs/personality-rerun-2026-12-05/general/initial-reports/rules/dnd2024-purist.json",
+      "final_report": "dnd2024-purist.json",
+      "scope": "Checks 2024 tools, materials, mastery/training and separate shield semantics; BG3/raw2014 content must not inherit new2024 armor context. All15 feature families have explicit current dispositions.",
+      "open_actionable_findings": []
+    },
+    "Legacy Converter": {
+      "verdict": "passed_with_limits",
+      "initial_report": "outputs/personality-rerun-2026-12-05/general/initial-reports/rules/legacy-converter.json",
+      "final_report": "legacy-converter.json",
+      "scope": "Checks explicit conversion provenance and culturally distinct gear without inventing new conversions in this build; removed-live-definition Samurai agreements retain old terms. All15 feature families have explicit current dispositions.",
+      "open_actionable_findings": []
+    },
+    "Player": {
+      "verdict": "passed_with_limits",
+      "initial_report": "outputs/personality-rerun-2026-12-05/general/initial-reports/rules/player.json",
+      "final_report": "player.json",
+      "scope": "Can find and use the crafted item, read the actual trained/untrained and below-threshold outcomes, and preserve a particular named suit. All15 feature families have explicit current dispositions.",
+      "open_actionable_findings": []
+    },
+    "Rules Lawyer": {
+      "verdict": "passed_with_limits",
+      "initial_report": "outputs/personality-rerun-2026-12-05/general/initial-reports/rules/rules-lawyer.json",
+      "final_report": "rules-lawyer.json",
+      "scope": "Checks precise 2024 action, threshold and exception wording; common shield rules cannot override Animated Shield hands-free magic or import body-armor penalties. All15 feature families have explicit current dispositions.",
+      "open_actionable_findings": []
+    }
+  },
+  "issue_rechecks": [
+    {
+      "id": "RERUN-COMBAT-ARMOR-CONTEXT",
+      "status": "verified_fixed",
+      "evidence": "Actual7181 rendered Plate/Chain threshold and armor-training consequences, Shield/+1 no body-penalty leakage, Mithral effective no-Strength penalty and Animated specific hands-free power precedence pass source/unit plus actual7card/nativeCopy controls. Actual Plate PDF two pages retains rules and notes. Both viewport DOM matrices and all32bound frames pass."
+    }
+  ],
+  "method": "One delegated reviewer applied fifteen named lenses separately and sequentially, using fresh packaged-source/SQL/engine controls. Root operated the exclusive Android QA emulator; this reviewer independently inspected the resulting fresh evidence, all32 bound card PNGs,14 targeted armor PNGs and both PDF pages. This is not fifteen independent agents or a physical-tablet test.",
+  "evidence": [
+    {
+      "path": "outputs/personality-rerun-2026-12-05/general/final-evidence-reconciliation.json",
+      "sha256": "d5312fb8d08c6a5d1b6ce9c707f01530d84c6fcd392026c5fa0f845bf7162074"
+    },
+    {
+      "path": "outputs/personality-rerun-2026-12-05/general/fresh-controls-results.json",
+      "sha256": "cfc006bb74b2259b455e08d4199eb5b25854cb654adfb05d2f09d60b46cfa0ce"
+    },
+    {
+      "path": "outputs/personality-rerun-2026-12-05/general/fresh-package-audit.json",
+      "sha256": "64dd4caca3e2882f334eb864f4069282e837e13654245211fe2005688607dcca"
+    },
+    {
+      "path": "outputs/personality-rerun-2026-12-05/general/postpatch-artifact-diff.json",
+      "sha256": "750dbe8c8a4d01c8b6b92775787908ba5c9ddfbd41102a733bb5d47b600c4f0c"
+    },
+    {
+      "path": "outputs/personality-rerun-2026-12-05/general/combat10-packaged-source-review.json",
+      "sha256": "14b1bfb5639cbc32708624c3d12395e0a4fafb1a1071ff9d5af67111116b0b9e"
+    }
+  ],
+  "limitations": [
+    "Physical Galaxy Tab A SM-T290/LineageOS, minimum API23 runtime, TalkBack, low-memory hardware performance and future iOS remain unverified.",
+    "All6704 card DOM captures were checked automatically;32 representative bound native screenshots,14 targeted armor frames and2 PDF pages were manually inspected. This is not manual inspection of every scroll position of3352 cards.",
+    "Fresh primary-source comparison covers ten selected SRD combat cards plus auxiliary armor-rule exception controls. Frozen source/price/schema consistency for3352 records is not a new3352-sourcepage rules audit, and guide estimates are not newly appraised market prices.",
+    "Crafttable supports156 items,135 recipes and144 canonical transfer mappings; this does not make all3352 Armory records craftable. Five local gear designs remain unmapped, and owned customized suits cannot flatten into canonical transfers.",
+    "Arbitrary retirement of a custom campaign proficiency string remains unsupported. A future two-generation requirement-retirement/save-migration test is required before adding that operation. Current shipped vocabulary is retained.",
+    "Native PDF remains a plain-text export: literal source table pipes and technical source-status wording are pre-existing nonblocking polish limits. Actual two-page Plate export is readable and retains rules and notes. Share chooser was canceled without sending to an external recipient.",
+    "No combat simulator or automatic application of rules to a character sheet was tested; combat verdict concerns the printed usable rules and source context. No unlimited-storage, external-recipient sharing, salvage/removal or generic custom-recipe-composer claim."
+  ],
+  "lessons_for_onboarding_agents_and_scripts": [
+    "A successful recipe is not enough: click the actual input and output cards and exercise the canonical transfer boundary.",
+    "Keep a boundary pair and negative-use case per rules prerequisite; include native Copy/PDF alongside cards.",
+    "Test positive2024 profiles and negative rawBG3/2014 controls when adding common rules, rather than applying a category-wide string injection.",
+    "Keep adaptation evidence and original agreements independent of mutable live definitions; migration is not permission to rewrite rules or prices.",
+    "Require a usable outcome for every displayed prerequisite. A source-complete record can still be incomplete in a consuming renderer.",
+    "Reusable general text needs an ordinary-rule label and specific-ability precedence; effective Mithral requirements govern penalties."
+  ]
+}

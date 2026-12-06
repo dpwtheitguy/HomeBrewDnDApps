@@ -26,3 +26,10 @@ flowchart TD
 ```
 
 Library sync updates the two reference copies. Item transfers use a separate receipt protocol and only supported identity mappings; neither mechanism copies the other app's private save.
+
+The personality evidence gate verifies exact published APK/pack/manifest bytes
+when their local `outputs/` copies are absent in a clean checkout. An existing
+local artifact always takes precedence: a changed, unreviewed build still fails
+instead of being concealed by a published fallback. This validates recorded
+approval and hashes; it does not rerun agents or Android tests. See
+`apps/content-tests/README.md` for the reproducible native fixture workflow.

@@ -1,9 +1,9 @@
 {
   "published_on": "2026-12-05",
-  "publication": "Local workspace release; GitHub push and physical tablet installation remain pending.",
+  "publication": "Reviewed release artifacts for main; physical-tablet validation remains pending.",
   "versions": {
     "crafttable": "0.7.0",
-    "arms_and_equipment": "0.5.0"
+    "arms_and_equipment": "0.5.1"
   },
   "content_version": "1.2e5c08851c276dd162dea004",
   "database_sha256": "a3fd26ced895e9f955cc70663e4ee89d8b4e9509af61dd8bb114cdcc10c13de7",
@@ -14,7 +14,7 @@
     },
     {
       "path": "builds/crafttable-companion-arms-and-equipment-debug.apk",
-      "sha256": "4449cedfee47adfdb452a92a30a692db17d32944c456b9b11862b53cb156d89e"
+      "sha256": "7181b506d8ddaa0ec2183c5948e31b5bb77f59f63ca8a6c042c8eeec3a0e4399"
     },
     {
       "path": "builds/kahns-content-latest.zip",
@@ -23,15 +23,23 @@
     {
       "path": "builds/kahns-content-latest.manifest.json",
       "sha256": "13b5eeac5284a26a12f259a4caff68bb093abe6c0247b95777032cfb5d1a2a9e"
+    },
+    {
+      "path": "builds/kahns-crafttable-latest-debug.apk.review.json",
+      "sha256": "8c33ec8c965ca1a3cb2e1f5fe381cc5c6b63fa9f3046897ab8b23e58c9c15858"
+    },
+    {
+      "path": "builds/crafttable-companion-arms-and-equipment-debug.apk.review.json",
+      "sha256": "f13d0e911a11f641fdbb2265b6998568a613cf6158a99741a348c38d049f7cf8"
     }
   ],
   "review": {
-    "path": "apps/arms-and-equipment/reviews/shared-db-2026-11-28/summary.json",
-    "sha256": "f4b58df13d818597e9169f2d1e63e07afaf6b7de69e36365bbc04626f55e7d9a"
+    "path": "apps/crafttable/reviews/panel-0.7.0-rerun-2026-12-05/all-personalities.json",
+    "sha256": "623ebba6111910f4a391240e5dd277c688877fed793405002b2044beaf56c49e"
   },
   "panel": {
-    "path": "apps/crafttable/reviews/panel-0.7.0/summary.json",
-    "sha256": "313ad8a400f9d3ffaaa580c593cc3d6178678a7d220e95c80266bc2eccb0cf6e"
+    "path": "apps/crafttable/reviews/panel-0.7.0-rerun-2026-12-05/summary.json",
+    "sha256": "1068fba411535ab564a866af224b7235a37f7a9ef8833b55cf78b1c5e8e5c90c"
   },
   "upgrade_baselines": [
     {
@@ -44,5 +52,7 @@
       "archived_path": "builds/releases/archived-apk-953460b59fb2320c/crafttable-companion-arms-and-equipment-debug.apk",
       "sha256": "953460b59fb2320cdb9076bee56397fdfea360387f5776583325167989337faa"
     }
-  ]
+  ],
+  "git_repository": "https://github.com/dpwtheitguy/HomeBrewDnDApps",
+  "git_branch": "main"
 }

@@ -1,0 +1,21 @@
+{
+  "scope": "Crafttable feature acceptance and shared-library interoperability; source/gameplay limits are in the reviewer reports.",
+  "verdict": "passed_with_limits",
+  "apk_sha256": "25fcd0354a45319ff62dc75ce455feb2af80df2bed581909f030a2fa0749f0e7",
+  "content_version": "1.2e5c08851c276dd162dea004",
+  "database_sha256": "a3fd26ced895e9f955cc70663e4ee89d8b4e9509af61dd8bb114cdcc10c13de7",
+  "report": "apps/crafttable/reviews/panel-0.7.0-rerun-2026-12-05/summary.json",
+  "report_sha256": "1068fba411535ab564a866af224b7235a37f7a9ef8833b55cf78b1c5e8e5c90c",
+  "coverage": {
+    "personalities": 16,
+    "features": 15,
+    "dispositions": 240,
+    "verdict": "approved"
+  },
+  "limitations": [
+    "Physical SM-T290, API23 runtime, TalkBack and iOS remain unverified. See individual scope/method limits.",
+    "Five new local item designs can be crafted and inspected here but are not mapped for Armory transfer yet. Hook and Rope retain canonical identities.",
+    "Owned/customized equipment instances remain separate from aggregate quantities and cannot be flattened into ordinary Armory transfers. Installation removal/salvage is not implemented.",
+    "Arbitrary custom campaign requirement retirement needs an explicit future save migration; current shipped vocabulary is retained. The full native importer matrix ran separately in each app against its installed production repository. Both-app save migration and representative UI checks are separate evidence."
+  ]
+}

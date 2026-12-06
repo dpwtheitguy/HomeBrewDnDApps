@@ -18,6 +18,10 @@ def check(report,root=ROOT):
   need(isinstance(row,dict),context+': invalid evidence')
   if not isinstance(row,dict):return
   path=row.get('path','');p=(root/path).resolve()
+  # A clean checkout has the reviewed release files, not the local build cache.
+  # Never conceal an existing, changed local artifact by falling back.
+  published={'outputs/kahns-crafttable-debug.apk':'builds/kahns-crafttable-latest-debug.apk','outputs/arms-and-equipment-guide-debug.apk':'builds/crafttable-companion-arms-and-equipment-debug.apk','outputs/shared-content/kahns-content.zip':'builds/kahns-content-latest.zip','outputs/shared-content/content-manifest.json':'builds/kahns-content-latest.manifest.json'}
+  if not p.exists() and path in published:p=(root/published[path]).resolve()
   need(bool(path) and p.is_relative_to(root.resolve()) and p.is_file(),context+': missing evidence '+path)
   if path and p.is_relative_to(root.resolve()) and p.is_file():need(sha(p)==row.get('sha256'),context+': changed evidence '+path)
  need(report.get('schema_version')==1,'Unsupported review report')

@@ -48,4 +48,19 @@ class ReviewGate(unittest.TestCase):
  def test_profile_or_report_name_does_not_substitute_for_evidence(self):
   r=deepcopy(self.report);r['reviews'][0]['reports'][0]['path']='missing-personality-report.json'
   with self.assertRaisesRegex(ValueError,'missing evidence'):self.check(r)
+ def test_clean_checkout_can_verify_exact_published_artifact(self):
+  local=self.root/'outputs/kahns-crafttable-debug.apk';published=self.root/'builds/kahns-crafttable-latest-debug.apk';published.parent.mkdir(exist_ok=True)
+  original=local.read_bytes();local.rename(published)
+  try:self.assertEqual(self.check(self.report)['personalities'],16)
+  finally:published.rename(local)
+ def test_changed_published_bytes_reject_when_cache_absent(self):
+  local=self.root/'outputs/kahns-crafttable-debug.apk';published=self.root/'builds/kahns-crafttable-latest-debug.apk';published.parent.mkdir(exist_ok=True);original=local.read_bytes();local.rename(published);published.write_bytes(b'Unreviewed release')
+  try:
+   with self.assertRaisesRegex(ValueError,'changed evidence'):self.check(self.report)
+  finally:local.write_bytes(original);published.unlink()
+ def test_existing_unreviewed_cache_is_not_hidden_by_published_fallback(self):
+  local=self.root/'outputs/kahns-crafttable-debug.apk';published=self.root/'builds/kahns-crafttable-latest-debug.apk';published.parent.mkdir(exist_ok=True);original=local.read_bytes();published.write_bytes(original);local.write_bytes(b'Unreviewed local build')
+  try:
+   with self.assertRaisesRegex(ValueError,'changed evidence'):self.check(self.report)
+  finally:local.write_bytes(original);published.unlink()
 if __name__=='__main__':unittest.main()

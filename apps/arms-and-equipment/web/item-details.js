@@ -24,7 +24,8 @@ const itemDetails = Promise.all([
     loadSupplement("diablo-2-unique-armor-facts.json"),
     loadSupplement("srd-2024-source-blocks.json"),
     loadSupplement("crafting-recipes.json"),
-    loadSupplement("item-clarifications.json")
+    loadSupplement("item-clarifications.json"),
+    loadSupplement("item-details.json")
 ]);
 const equipmentRulesUrl = "https://www.dndbeyond.com/sources/dnd/br-2024/equipment";
 const magicItemRulesUrl = "https://www.dndbeyond.com/sources/dnd/br-2024/magic-items";
@@ -576,7 +577,28 @@ function addSpellReference(panel, item, spells) {
     }
 }
 
-function addPublishedEquipment(panel, item, published, core) {
+function addShared2024ArmorUse(panel, item, base, armor, armorRule, sharedCards) {
+    // Reuse the same source-backed handling text shown by Crafttable. The
+    // effective Strength requirement still comes from the item's armor rules.
+    if (!(item.ruleset === "dnd-2024" || (armorRule && base.ruleset === "dnd-2024"))) return;
+    const cards = sharedCards && sharedCards.items;
+    if (!cards) return;
+    const shield = armor.name === "Shield";
+    const common = cards[shield ? "open5e-srd-2024:srd-2024_shield" : "open5e-srd-2024:srd-2024_plate-armor"];
+    const card = cards[base.id] || common;
+    const sectionName = shield ? "Shield use" : "Armor training";
+    const section = card && card.sections.find(row => row.title === sectionName) ||
+        (common && common.sections.find(row => row.title === sectionName));
+    const fields = [["Rule scope", "These are the ordinary 2024 rules. An item’s stated special abilities can change them."]];
+    if (section) fields.push([sectionName, section.text]);
+    const strength = armorRule && armorRule.mithral ? null : armor.strength_score_required;
+    if (!shield && Number.isInteger(strength) && strength > 0) {
+        fields.push(["Strength penalty", "If your Strength is below " + strength + ", reduce your Speed by 10 ft. Meeting the requirement avoids this Strength penalty."]);
+    }
+    if (fields.length) itemDetailsSection(panel, "Ordinary 2024 armor use", fields, equipmentRulesUrl + "#Armor", true);
+}
+
+function addPublishedEquipment(panel, item, published, core, sharedCards) {
     const counterpart = core && core.records[item.id];
     const family = core && core.modern && core.modern[item.id];
     const armorRule = counterpart || family;
@@ -608,6 +630,7 @@ function addPublishedEquipment(panel, item, published, core) {
         ["Special powers", armorRule ? armorRule.effect : reference && reference.effects],
         ["2024 rules note", counterpart && counterpart.change]
     ], armorRule ? armorRule.source : reference ? published.source : item.ruleset === "dnd-2024" ? equipmentRulesUrl : "", true);
+    addShared2024ArmorUse(panel, item, base, armor, armorRule, sharedCards);
 }
 
 function addRecordedEncounters(panel, item) {
@@ -831,7 +854,7 @@ function addItemDetails(panel, item, supplements, returnFocus) {
     }
     if (!entries.some(entry => entry.profile_kind === "adapted-barding" || entry.dexterity_cap_override
         || (entry.profile_kind === "adapted-source-armor" && entry.stealth_exception))) {
-        addPublishedEquipment(panel, item, publishedArmor, coreArmor);
+        addPublishedEquipment(panel, item, publishedArmor, coreArmor, supplements[20]);
     }
     addSpellReference(panel, item, spells);
     add2024Crafting(panel, item);

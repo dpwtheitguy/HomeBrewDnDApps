@@ -1,0 +1,173 @@
+{
+  "schema_version": 1,
+  "personality": "D&D Schema Expert",
+  "reviewer": "D&D Schema Expert",
+  "review_date": "2026-12-05",
+  "review_execution": "Fresh reviewer turn with 11 packaged-schema case groups and 13 candidate renderer case groups, including eight actual Mithral profiles. This is not a copied prior approval. No product, source, Git or emulator changes.",
+  "verdict": "passed_with_limits",
+  "scope": "Supplemental D&D schema and source-informed armor-use review of the exact shared content and new Armory candidate. This is not a fresh reconciliation of every sourcebook claim for all 3,352 items.",
+  "apk_sha256": "25fcd0354a45319ff62dc75ce455feb2af80df2bed581909f030a2fa0749f0e7",
+  "armory_apk_sha256": "7181b506d8ddaa0ec2183c5948e31b5bb77f59f63ca8a6c042c8eeec3a0e4399",
+  "database_sha256": "a3fd26ced895e9f955cc70663e4ee89d8b4e9509af61dd8bb114cdcc10c13de7",
+  "content_version": "1.2e5c08851c276dd162dea004",
+  "artifacts": {
+    "outputs/arms-and-equipment-guide-debug.apk": {
+      "sha256": "7181b506d8ddaa0ec2183c5948e31b5bb77f59f63ca8a6c042c8eeec3a0e4399",
+      "db_sha256": "a3fd26ced895e9f955cc70663e4ee89d8b4e9509af61dd8bb114cdcc10c13de7",
+      "content_version": "1.2e5c08851c276dd162dea004"
+    },
+    "outputs/kahns-crafttable-debug.apk": {
+      "sha256": "25fcd0354a45319ff62dc75ce455feb2af80df2bed581909f030a2fa0749f0e7",
+      "db_sha256": "a3fd26ced895e9f955cc70663e4ee89d8b4e9509af61dd8bb114cdcc10c13de7",
+      "content_version": "1.2e5c08851c276dd162dea004"
+    }
+  },
+  "case_counts": {
+    "fresh_schema_casegroups": 11,
+    "fresh_rendered_rule_casegroups": 13,
+    "actual_mithral_profiles": 8,
+    "failed": 0
+  },
+  "features": {
+    "discovery-filters": {
+      "status": "reviewed",
+      "method": "source/SQLite/package",
+      "reason": "Direct SQL checks cover five variable-rarity families, typed family quote exclusion and all 3,352 price/budget index values. Actual Android filtering belongs to root."
+    },
+    "ingredient-item-cards": {
+      "status": "reviewed",
+      "method": "source/SQLite/package/isolatedrenderer",
+      "reason": "The exact candidate renderer uses the shared 149 offline cards. Fresh Splint, Ring Mail, Scale Mail, Breastplate, +3 Plate, shield and eight Mithral profiles retain operative handling context without rewriting those cards."
+    },
+    "workshop-setup": {
+      "status": "reviewed",
+      "method": "source/SQLite/package",
+      "reason": "All 135 recipe definitions preserve source-specific proficiency and approval identities. Crafting requirements do not grant armor training or character features."
+    },
+    "inventory-protection": {
+      "status": "reviewed",
+      "method": "source/SQLite/package",
+      "reason": "The packaged database excludes mutable player inventory, notes and instances. The renderer probe verifies that shared cards remain unchanged; this is not an operated inventory workflow."
+    },
+    "recursive-crafting-rules": {
+      "status": "reviewed",
+      "method": "source/SQLite/package",
+      "reason": "All 135 recipes retain outputs, processes and explicit component rulesets. Similarly named BG3 and tabletop materials are not treated as interchangeable."
+    },
+    "plans-gathering": {
+      "status": "reviewed",
+      "method": "source/SQLite/package",
+      "reason": "All 144 mappings retain exact identities and units. The Rope card explicitly preserves its campaign 50-ft convention and source limitation. Plan execution belongs to the core panel."
+    },
+    "timed-projects": {
+      "status": "reviewed",
+      "method": "source/SQLite/package",
+      "reason": "Content contains process definitions, not player project progress. Project snapshot and supported work-time requirements were inspected; no Android completion is claimed here."
+    },
+    "regional-daily-shops": {
+      "status": "reviewed",
+      "method": "source/SQLite/package",
+      "reason": "The database retains 12 merchant definitions and 11 shop definitions. Known World resolves to Mystara without inventing cultural attribution for unrelated items."
+    },
+    "basket-pricing": {
+      "status": "reviewed",
+      "method": "source/SQLite/package",
+      "reason": "All 3,352 price/budget indices match effective guide CP. Hill and Storm Giant endpoints and the unselected family’s null scalar quote pass. Other source-variable families retain existing appraisal policies."
+    },
+    "history-undo": {
+      "status": "reviewed",
+      "method": "source/SQLite/package",
+      "reason": "Player history and transport receipts are excluded from the shared content tables. Undo behavior is root/core-panel runtime evidence, not inferred from database equality."
+    },
+    "save-restore-lifecycle": {
+      "status": "reviewed",
+      "method": "source/SQLite/package",
+      "reason": "Immutable definitions remain distinct from owned instances and snapshotted agreements. Native migration and save tests belong to root; this reviewer did not modify saves."
+    },
+    "exchange-deep-links": {
+      "status": "reviewed",
+      "method": "source/SQLite/package",
+      "reason": "All 144 catalog ID/ruleset/unit mappings and both packaged database copies agree. Six Giant child definitions receive no implicit transfer mapping or crafting recipe."
+    },
+    "about-sources-credits": {
+      "status": "reviewed",
+      "method": "source/SQLite/package",
+      "reason": "All 3,352 original source rows and source supplements were compared. Official 2024 armor, Mithral and Animated Shield qualifiers were reopened for the new context checks."
+    },
+    "armor-customization": {
+      "status": "reviewed",
+      "method": "source/SQLite/package/isolatedrenderer",
+      "reason": "Fresh operative-rule cases distinguish training, Strength-based Speed penalties and Mithral/Animated exceptions. They do not grant armor training through crafting or simulate combat."
+    },
+    "shared-content-library": {
+      "status": "reviewed",
+      "method": "source/SQLite/package",
+      "reason": "Actual candidate APKs embed identical ZIP/database/manifests with no loose JSON duplicates. Characters and effects remain declared extension seams, not implemented engines."
+    }
+  },
+  "findings": [],
+  "issue_rechecks": [
+    {
+      "id": "RERUN-COMBAT-ARMOR-CONTEXT",
+      "status": "verified_fixed_in_packaged_renderer",
+      "evidence": "The exact candidate renderer reuses existing shared Crafttable handling text. Thirteen fresh case groups check training/spellcasting consequences, Strength thresholds and Speed loss, all eight Mithral exceptions, shield/body distinctions, Animated Shield scope, negative edition cases and immutable cards. No database change was needed."
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.dndbeyond.com/sources/dnd/br-2024/equipment#Armor",
+      "checked_on": "2026-12-05",
+      "scope": "Armortraining consequences, one suit/shield, listedStrength threshold and10ftspeedconsequence."
+    },
+    {
+      "url": "https://www.dndbeyond.com/sources/dnd/br-2024/magic-items-a-z#MithralArmor",
+      "checked_on": "2026-12-05",
+      "scope": "Removes baseStrength requirement andStealthdisadvantage; doesnotgranttraining."
+    },
+    {
+      "url": "https://www.dndbeyond.com/sources/dnd/br-2024/magic-items-a-z#AnimatedShield",
+      "checked_on": "2026-12-05",
+      "scope": "Specificactivatedhandsfreeeffect; ordinaryshieldholdingtextmustnoteraseitemexception."
+    }
+  ],
+  "evidence": [
+    {
+      "path": "outputs/personality-rerun-2026-12-05/schema/artifacts.json",
+      "sha256": "d54eef3034a7722d86554e61b971794dbaa113a0ee997607a5397c84021c2e70"
+    },
+    {
+      "path": "outputs/personality-rerun-2026-12-05/schema/fresh-schema-results.json",
+      "sha256": "c5412ec29668c9d518e1bb9022b554a51120b97e0026892f685feab594ddee6e"
+    },
+    {
+      "path": "outputs/personality-rerun-2026-12-05/schema/fresh-armor-results.json",
+      "sha256": "ccd068c22c66e0a212f2b76d3d81032d8df4c87ffa0ad93b9d62fea1185612e5"
+    },
+    {
+      "path": "outputs/personality-rerun-2026-12-05/schema/fresh-schema-probe.py",
+      "sha256": "653b4c3b610c839636365528758f61d4287c2d15621be1a665ef62222af48724"
+    },
+    {
+      "path": "outputs/personality-rerun-2026-12-05/schema/fresh-armor-probe.cjs",
+      "sha256": "e0403b0a3d8f06f17e7a1667e5b530dceb4ee1309dc3395582255686bfaa13ee"
+    }
+  ],
+  "lessons": {
+    "onboarding": "Shared database completeness does not guarantee every consumer shows operative consequences. Check handling rules as well as AC/Strength metadata, item exceptions and edition boundaries.",
+    "schema": "Training, eligibility, ownership and numeric requirements are different concepts. Unknown or variable rarity does not establish mundane status or complete subtype pricing.",
+    "agents": "Fresh cases must include heavy armor with no Strength minimum and actual Mithral bases, not only Plate and mocked numeric fields.",
+    "regressions": "Assert consequences and threshold qualifiers using actual shared rules, including shield and edition negatives. Byte equality is not a gameplay check."
+  },
+  "future_recommendations": [
+    "Use stable namespaced rule IDs for common rules when localization or new modules are added. Current consumers use pinned English section titles, which were tested here.",
+    "Classes, species, feats, spells and detailed effects remain extension seams. No fourteen-class hard limit or automatic character progression is implied by copying the database.",
+    "Continue explicit family-variant onboarding. The four original variable-rarity families retain existing estimates; this review does not certify all subtype prices."
+  ],
+  "limitations": [
+    "No Android, native, gesture or physical-device operation by this reviewer. Root/core reviewers execute update, save, transfer, filter and full card tests.",
+    "Isolated execution used the actual packaged renderer and data. It does not simulate combat or certify build balance.",
+    "Fresh primary-source comparison covers ordinary 2024 armor, Mithral and Animated Shield qualifiers. Source preservation is not fresh verification of every existing gameplay claim.",
+    "Future character/effect engines, every setting/class, API 23, physical SM-T290, TalkBack and iOS remain outside this approval.",
+    "Root’s Android/import/rollback test counts are not represented as this reviewer’s own execution."
+  ]
+}

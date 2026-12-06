@@ -183,3 +183,7 @@ Use `python3 scripts/validate_catalog_schema.py --archive RELEASE.zip --source-i
 - Preserve branch and ownership distinctions in the candidate ledger. The Ionian master gem has a power the other gems lack. The alternate Yellow Kohl is a separate rules profile. Barimoor’s spellcaster-controlled dagger has powers and limits tied to its owner. Keep unresolved variants queued until reviewed.
 - Layer new source packs onto the verified archive and compare existing stable IDs, payloads and prices. The Gazetteer packager enforces explicit publication dispositions, a real 2024 counterpart with matching rarity, and open audit status while any records remain queued.
 - Record original costs with their unit and purpose. A legacy crafting bill, a price range for polished goods, an individual dose, and a modern merchant quote carry different meanings. Set each applicable value at its own scope.
+
+### Armor context regression from the fresh full panel (2026-12-05)
+
+Check operative consequences, not just numeric fields: Plate's Strength 15 must explain the 10-ft Speed reduction below 15 and its absence at 15. Compare body-armor untrained D20/spellcasting penalties separately from shields, which require shield training for their AC benefit. Use effective item-specific requirements: Mithral removes its Strength requirement, and Animated Shield explicitly changes ordinary holding requirements. Label common handling as ordinary rules with item-specific exceptions. Compare both apps' cards and exported text; common source data does not prove both renderers expose it.
