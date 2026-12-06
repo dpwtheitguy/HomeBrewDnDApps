@@ -6,13 +6,15 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
 <title>Kahn’s Complete Guide to Arms and Equipment</title>
 <link rel="stylesheet" href="guide.css">
+<link rel="stylesheet" href="workshop-exchange.css">
 <script src="weapon-rules.js" defer></script>
 <script src="item-details.js" defer></script>
 <script src="shop.js" defer></script>
 <script src="merchants.js" defer></script>
 <script src="guide.js" defer></script>
 <script src="custom-items.js" defer></script>
-</head>
+<script src="workshop-exchange.js" defer></script>
+<link rel="stylesheet" href="shared-content.css"><script src="shared-content.js" defer></script></head>
 <body>
 <header class="masthead">
   <h1>Kahn’s Complete Guide to Arms and Equipment</h1>
@@ -24,12 +26,13 @@
       <button id="filter-toggle" aria-expanded="false" aria-controls="filters">Filters</button>
     </div>
     <nav id="categories" aria-label="Equipment categories"></nav>
+    <button id="open-workshop-bag" type="button">Workshop bag</button>
     <button id="open-custom-items" type="button">My magic items</button>
     <button id="open-merchants" type="button">Shops</button>
     <section id="filters" hidden aria-label="Filter results">
       <div id="facets"></div>
       <fieldset id="budget">
-        <legend>Shop by price · base buy</legend>
+        <legend>Shop by price · guide price</legend>
         <label>Min gp <input id="price-min" type="number" min="0" max="10000000000" step="0.01" inputmode="decimal"></label>
         <label>Max gp <input id="price-max" type="number" min="0" max="10000000000" step="0.01" inputmode="decimal"></label>
         <p id="budget-error" role="status" hidden></p>
@@ -53,8 +56,8 @@
         <option value="relevance">Best match</option>
         <option value="alpha">Name A–Z</option>
         <option value="reverse">Name Z–A</option>
-        <option value="price-asc">Base cost · low to high</option>
-        <option value="price-desc">Base cost · high to low</option>
+        <option value="price-asc">Guide price · low to high</option>
+        <option value="price-desc">Guide price · high to low</option>
       </select></label></div>
     </div>
     <div id="items" class="grid" aria-label="Equipment results"></div>
